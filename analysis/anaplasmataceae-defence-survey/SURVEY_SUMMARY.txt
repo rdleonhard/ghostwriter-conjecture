@@ -1,0 +1,76 @@
+=== HEADLINE ===
+Wolbachia, all assemblies                n=492   >=1 system=70   (14.2%)  CRISPR=0
+Wolbachia, complete genomes only         n=332   >=1 system=54   (16.3%)  CRISPR=0
+Anaplasmataceae (all genera)             n=623   >=1 system=76   (12.2%)  CRISPR=0
+Anaplasmataceae, complete only           n=381   >=1 system=55   (14.4%)  CRISPR=0
+Rickettsia, complete genomes             n=164   >=1 system=18   (11.0%)  CRISPR=0
+Positive controls                        n=3     >=1 system=3    (100.0%)  CRISPR=3
+
+=== SYSTEM TYPES, WOLBACHIA ONLY ===
+  SoFIC                   57 genomes
+  RM_Type_II              19 genomes
+  AbiE                    3 genomes
+  ShosTA                  2 genomes
+  DarTG                   1 genomes
+
+=== SYSTEM TYPES, RICKETTSIA ===
+  MazEF                   7 genomes
+  SoFIC                   6 genomes
+  RM_Type_IIG             6 genomes
+  RM_Type_II              6 genomes
+  RM_Type_I               4 genomes
+
+=== ASSEMBLY LEVEL BREAKDOWN, WOLBACHIA ===
+  Complete Genome     332
+  Scaffold            71
+  Contig              67
+  Chromosome          22
+=== GENE-LEVEL Cas/CRISPR HITS IN ANAPLASMATACEAE (systems need multiple genes) ===
+  none
+
+=== RAW HMM PROFILE HITS (unassembled; not evidence of a system) ===
+  Cas: 262 genome-hits across 5 profiles
+      cas3_I_2                            214
+      cas11_IV-C_2                        28
+      cas11_IV-C_1                        10
+      cas11_IV-C_3                        9
+      cas12f2_V-F_1                       1
+  Retron: 256 genome-hits across 2 profiles
+      Retron_III__PRTase                  164
+      Retron_I_A__ATPase_TypeIA           92
+  RT/DRT: 603 genome-hits across 1 profiles
+      DRT2__RmuC                          603
+  Abi: 1578 genome-hits across 7 profiles
+      Gabija__GajB_2                      621
+      Gabija__GajB_1                      587
+      Gabija__GajB_3                      361
+      AbiEii__AbiEii                      3
+      AbiR__AbiRc                         3
+      AbiEii__AbiEi_1                     2
+
+=== MODELS SEARCHED (does the panel include retrons / DGRs?) ===
+  total model definitions: 763
+  Retron     -> 18 : Anti_Retron, Retron, Retron_II, Retron_III, Retron_IV, Retron_IX
+  DRT        -> 13 : DRT, DRT-like_UG, DRT10, DRT6, DRT7, DRT7_UG10_small
+  DGR        -> 0 : 
+  Cas        -> 45 : CAS_Class1-Subtype-I-A, CAS_Class1-Subtype-I-B, CAS_Class1-Subtype-I-C, CAS_Class1-Subtype-I-D, CAS_Class1-Subtype-I-E, CAS_Class1-Subtype-I-F
+  Abi        -> 26 : Abi2, AbiA, AbiA_large, AbiA_small, AbiAlpha, AbiB
+  Thoeris    -> 14 : Anti_Thoeris, Thoeris, Thoeris_I, Thoeris_II, Thoeris_III, Thoeris_IV
+  Gao        -> 11 : Gao_Ape, Gao_Her, Gao_Hhe, Gao_Iet, Gao_Mza, Gao_Ppl
+  Septu      -> 1 : Septu
+  Hachiman   -> 3 : Anti_Hachiman, Hachiman, Hachiman_II
+cas3_I_2: n=214 best i_eval=1.4e-18 median=8.5e-18 worst=1.2e-17 median_profile_cov=0.887
+DRT2__RmuC: n=605 best i_eval=1.0e-112 median=3.1e-45 worst=4.0e-11 median_profile_cov=0.889
+Gabija__GajB: n=2250 best i_eval=3.3e-104 median=2.3e-45 worst=3.6e-07 median_profile_cov=0.767
+
+Controls, same profiles:
+  GCF_000005845.2 cas3HD_I_1 i_eval=8.2e-29 cov=0.98
+  GCF_000005845.2 cas3_I_2 i_eval=3.9e-143 cov=1.0
+  GCF_000005845.2 cas3_I_5 i_eval=3.8e-162 cov=0.999
+  GCF_000006785.2 cas9_II-C_4 i_eval=8.4e-85 cov=0.681
+  GCF_000006785.2 cas9_II-A_1 i_eval=7.4e-268 cov=0.997
+  GCF_000006785.2 cas9_II-A_II-B_II-C_1 i_eval=0.0 cov=1.0
+  GCF_000006785.2 cas9_II-A_II-B_II-C_3 i_eval=0.0 cov=1.0
+  GCF_000006785.2 cas3HD_I_1 i_eval=1e-28 cov=0.98
+  GCF_000006785.2 cas3_I_2 i_eval=2.5e-37 cov=0.963
+  GCF_000006785.2 cas3_I_5 i_eval=1.4e-149 cov=0.995

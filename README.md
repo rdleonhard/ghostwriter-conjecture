@@ -2,9 +2,9 @@
 
 ### The Ghostwriter Hypothesis: a two-minute explainer
 
-[![Animated preview of the Ghostwriter Hypothesis explainer](media/ghostwriter-hypothesis-explainer-preview.webp)](media/ghostwriter-hypothesis-explainer.mp4)
+![Silent animated preview of the Ghostwriter Hypothesis explainer](media/ghostwriter-hypothesis-preview.webp)
 
-**[▶ Watch the explainer with narration (1:51)](media/ghostwriter-hypothesis-explainer.mp4)**. The preview above is silent; click it for the full video with sound.
+The preview above is silent. **[Download the full explainer with narration (MP4, 1:51, 38 MB)](https://github.com/rdleonhard/papers/raw/main/media/ghostwriter-hypothesis-explainer.mp4)**.
 
 ## What is here
 

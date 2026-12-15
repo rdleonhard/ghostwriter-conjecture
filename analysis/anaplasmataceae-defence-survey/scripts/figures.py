@@ -1,7 +1,7 @@
 """Draw the README figures from the per-genome tables in this directory.
 
 Reads   ../results_per_genome.tsv, ../mobile_per_genome.tsv, ../cas3_hits.tsv
-Writes  <repo>/figures/{defence,mobile,cas3}-{light,dark}.png
+Writes  <repo>/figures/{argument,defence,mobile,cas3}-{light,dark}.png
 
 Requires matplotlib and pandas.  python3 scripts/figures.py
 """
@@ -161,6 +161,47 @@ def cas3(mode):
     plt.close(fig)
 
 
+def ladder(mode):
+    """The argument's links with their evidentiary status (paper, section 2). Not data: a diagram."""
+    from matplotlib.patches import FancyBboxPatch
+    t = THEMES[mode]
+    status = {'supported': ('#1a7f37', '#3fb950'), 'documented': ('#257de0', '#338ced'),
+              'split': ('#bf8700', '#d29922'), 'unobserved': ('#8c959f', '#6e7681')}
+    cards = [('LINK 1', 'Prokaryotes write,\nedit and target\nDNA', 'Strongly\nsupported', 'supported'),
+             ('2a', 'Sequence\ncrosses into\nhost genomes', 'Documented,\nusually inert', 'documented'),
+             ('2b', 'A dedicated\napparatus\ninstalls it', 'Documented,\nin plants', 'documented'),
+             ('2c', 'Installation\nis addressed', 'Split\n(see table)', 'split'),
+             ('2d', 'Sequence is\nmanufactured\nfor the job', 'Unobserved\nanywhere', 'unobserved'),
+             ('LINK 3', 'Crossing is\ndirected and\nbuilds adaptive\nstructure', 'Unobserved:\nopen frontier', 'unobserved')]
+    fig = plt.figure(figsize=(W, 3.0))
+    ax = fig.add_axes([0, 0, 1, 1])
+    fig.patch.set_facecolor(t['surface']); ax.set_facecolor(t['surface']); ax.axis('off')
+    ax.set_xlim(0, 100); ax.set_ylim(0, 35)
+    n, m, gap = len(cards), 1.8, 2.3
+    w = (100 - 2 * m - gap * (n - 1)) / n
+    y0, h = 3.0, 23.5
+    for i, (tag, prop, stat, key) in enumerate(cards):
+        x = m + i * (w + gap)
+        c = status[key][0 if mode == 'light' else 1]
+        ax.add_patch(FancyBboxPatch((x, y0), w, h, boxstyle='round,pad=0,rounding_size=0.9', linewidth=1,
+                                    edgecolor=t['axis'], facecolor=t['surface'], zorder=2))
+        ax.add_patch(FancyBboxPatch((x, y0 + h - 1.1), w, 1.1, boxstyle='round,pad=0,rounding_size=0.5', linewidth=0,
+                                    facecolor=c, zorder=3))
+        ax.text(x + 1.1, y0 + h - 3.3, tag, color=t['ink2'], fontsize=8.6, fontweight='bold', va='center')
+        ax.text(x + 1.1, y0 + h - 5.4, prop, color=t['ink'], fontsize=9.2, va='top', linespacing=1.3)
+        ax.scatter([x + 1.75], [y0 + 4.05], s=42, color=c, zorder=4)
+        ax.text(x + 3.2, y0 + 4.9, stat, color=t['ink'], fontsize=8.5, va='top', linespacing=1.25, fontweight='bold')
+        if i < n - 1:
+            ax.annotate('', xy=(x + w + gap - 0.25, y0 + h / 2), xytext=(x + w + 0.25, y0 + h / 2),
+                        arrowprops=dict(arrowstyle='-|>', color=t['ink2'], lw=1, mutation_scale=9))
+    xa, xb = m + (w + gap), m + 4 * (w + gap) + w
+    ax.plot([xa, xa, xb, xb], [y0 + h + 1.4, y0 + h + 2.6, y0 + h + 2.6, y0 + h + 1.4], color=t['axis'], lw=1)
+    ax.text((xa + xb) / 2, y0 + h + 3.5, 'LINK 2: material crosses into hosts', color=t['ink2'], fontsize=8.6,
+            fontweight='bold', ha='center', va='bottom')
+    fig.savefig(OUT / f'argument-{mode}.png', dpi=200, facecolor=t['surface'])
+    plt.close(fig)
+
+
 for m in THEMES:
-    defence(m); mobile(m); cas3(m)
+    defence(m); mobile(m); cas3(m); ladder(m)
 print('wrote', sorted(p.name for p in OUT.glob('*.png')))

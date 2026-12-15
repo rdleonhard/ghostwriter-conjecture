@@ -27,25 +27,10 @@ The mechanism proposed is not the transfer of bacterial genes into a host. It is
 
 The argument is three links, each labelled with what the evidence actually carries, so that no part of it can be read as established beyond that.
 
-```mermaid
-flowchart TD
-    L1["<b>Link 1</b><br>Prokaryotes write,<br>edit and target DNA"]:::supported
-    subgraph L2["Link 2: material crosses into hosts"]
-        direction LR
-        A["<b>2a</b><br>Sequence crosses<br>into host genomes"]:::documented
-        B["<b>2b</b><br>A dedicated apparatus<br>installs it"]:::documented
-        C["<b>2c</b><br>Installation<br>is addressed"]:::split
-        D["<b>2d</b><br>Sequence is manufactured<br>for the job"]:::unobserved
-        A --> B --> C --> D
-    end
-    L3["<b>Link 3</b><br>Crossing is directed and<br>builds adaptive structure"]:::unobserved
-    L1 --> L2
-    L2 --> L3
-    classDef supported fill:#1a7f37,stroke:#1a7f37,color:#ffffff
-    classDef documented fill:#257de0,stroke:#257de0,color:#ffffff
-    classDef split fill:#bf8700,stroke:#bf8700,color:#ffffff
-    classDef unobserved fill:#6e7781,stroke:#6e7781,color:#ffffff
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="figures/argument-dark.png">
+  <img src="figures/argument-light.png" alt="The argument as a chain of six cards. Link 1, prokaryotes write, edit and target DNA: strongly supported. 2a, sequence crosses into host genomes: documented, usually inert. 2b, a dedicated apparatus installs it: documented, in plants. 2c, installation is addressed: split. 2d, sequence is manufactured for the job: unobserved anywhere. Link 3, crossing is directed and builds adaptive structure: unobserved, the open frontier." width="860">
+</picture>
 
 | Link | Proposition | Status |
 | --- | --- | --- |
@@ -167,7 +152,7 @@ python3 scripts/dl.py          # fetch the 790 pinned proteomes from NCBI
 ./scripts/sweep.sh             # DefenseFinder sweep, about 1h45m on four cores
 python3 scripts/aggregate.py   # per-genome calls -> results_per_genome.tsv
 python3 scripts/tables.py      # mobile-element census and cas3 hit tables
-python3 scripts/figures.py     # the three figures above, light and dark
+python3 scripts/figures.py     # the figures above, light and dark
 ```
 
 Requires Python 3.11+ and HMMER 3.4. `accessions.txt` and `targets.json` pin the exact 790 assemblies, so the set is reproducible as RefSeq grows. The figures are drawn only from the committed tables, so the last step runs on its own.

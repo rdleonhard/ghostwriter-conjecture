@@ -44,7 +44,7 @@ h3 { font-size: 15px; margin: 0 0 10px; color: var(--ink); }
 .card { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 18px; }
 .card + .card { margin-top: 20px; }
 canvas { display: block; width: 100%; border-radius: 8px; }
-#world { background: #04070e; cursor: crosshair; touch-action: none; image-rendering: pixelated; }
+#world { background: #04070e; cursor: crosshair; touch-action: none; aspect-ratio: 5 / 3; }
 .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 .row.between { justify-content: space-between; }
 button, select { font: inherit; font-size: 14px; color: var(--ink); background: var(--panel-2); border: 1px solid var(--axis); border-radius: 8px; padding: 7px 13px; cursor: pointer; }
@@ -384,7 +384,7 @@ function makeChart(canvas, tip, opts) {
 }
 
 /* =============================== MODEL 1 =============================== */
-const GW = 120, GH = 72, N = GW * GH, CELL = 6;
+const GW = 120, GH = 72, N = GW * GH;
 let cur = new Uint8Array(N), nxt = new Uint8Array(N);
 const P = { sh: .9, sf: .1, mu: .03, p0: .25, r: 0 };
 let gen = 0, hist = [], pred = [], predCur = 0, playing = !reduced, brush = 1;
@@ -432,12 +432,20 @@ function seed() {
 }
 function reanchor() { predCur = freq(); hist[hist.length - 1] = predCur; pred[pred.length - 1] = predCur; }
 function paint() {
-  wctx.fillStyle = '#04070e'; wctx.fillRect(0, 0, world.width, world.height);
+  // back the canvas with real device pixels and snap every cell to whole pixels, so no moire at any size
+  const dpr = window.devicePixelRatio || 1, W = Math.round(world.clientWidth * dpr), H = Math.round(W * GH / GW);
+  if (world.width !== W || world.height !== H) { world.width = W; world.height = H; }
+  const cw = W / GW, ch = H / GH, gap = cw >= 4 ? 1 : 0;
+  wctx.fillStyle = '#04070e'; wctx.fillRect(0, 0, W, H);
   for (let pass = 0; pass < 2; pass++) {
     wctx.fillStyle = pass ? C.aqua : C.blueDim;
-    for (let i = 0; i < N; i++) if (cur[i] === pass) wctx.fillRect((i % GW) * CELL + 1, ((i / GW) | 0) * CELL + 1, CELL - 1, CELL - 1);
+    for (let i = 0; i < N; i++) if (cur[i] === pass) {
+      const gx = i % GW, gy = (i / GW) | 0, x0 = Math.round(gx * cw), y0 = Math.round(gy * ch);
+      wctx.fillRect(x0 + gap, y0 + gap, Math.round((gx + 1) * cw) - x0 - gap, Math.round((gy + 1) * ch) - y0 - gap);
+    }
   }
 }
+window.addEventListener('resize', () => paint());
 const freqChart = makeChart($('freqChart'), $('freqTip'), { ratio: .36, xlabel: 'Generation', xname: 'Generation' });
 function render() {
   paint();

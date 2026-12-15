@@ -9,7 +9,7 @@ Robert Donald Leonhard · working paper · posted 3 October 2026, revised 13 Dec
 [![Genomes surveyed](https://img.shields.io/badge/genomes%20surveyed-790-00a888)](analysis/anaplasmataceae-defence-survey/)
 [![Status](https://img.shields.io/badge/status-hypothesis%2C%20untested-8a8f98)](#what-would-prove-it-wrong)
 
-[![The Ghostwriter Hypothesis: a two-minute animated explainer. Click to watch on YouTube.](media/ghostwriter-hypothesis-preview.webp)](https://www.youtube.com/watch?v=Og4_N5kzqcw)
+<p align="center"><a href="https://www.youtube.com/watch?v=Og4_N5kzqcw"><img src="media/ghostwriter-hypothesis-preview.webp" alt="The Ghostwriter Hypothesis: a two-minute animated explainer. Click to watch on YouTube." width="100%"></a></p>
 
 <p align="center"><b><a href="https://www.youtube.com/watch?v=Og4_N5kzqcw">▶ Watch "The Ghostwriter Hypothesis" with narration (1:51)</a></b><br><sub>The preview above is silent. Click it, or this link, for the full explainer on YouTube.</sub></p>
 
@@ -28,7 +28,7 @@ The mechanism proposed is not the transfer of bacterial genes into a host. It is
 The argument is three links, each labelled with what the evidence actually carries, so that no part of it can be read as established beyond that.
 
 ```mermaid
-flowchart LR
+flowchart TD
     L1["<b>Link 1</b><br>Prokaryotes write,<br>edit and target DNA"]:::supported
     subgraph L2["Link 2: material crosses into hosts"]
         direction LR
@@ -39,8 +39,8 @@ flowchart LR
         A --> B --> C --> D
     end
     L3["<b>Link 3</b><br>Crossing is directed and<br>builds adaptive structure"]:::unobserved
-    L1 --> A
-    D --> L3
+    L1 --> L2
+    L2 --> L3
     classDef supported fill:#1a7f37,stroke:#1a7f37,color:#ffffff
     classDef documented fill:#257de0,stroke:#257de0,color:#ffffff
     classDef split fill:#bf8700,stroke:#bf8700,color:#ffffff

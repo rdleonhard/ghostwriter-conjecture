@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interactive companion · Complex Life as Constructed Substrate</title>
+<meta name="description" content="Two interactive models for the working paper: a live simulation of Wolbachia's cytoplasmic incompatibility, and a calculator that sizes the paper's untested parent-of-origin test.">
+<meta property="og:title" content="Complex Life as Constructed Substrate: interactive companion">
+<meta property="og:description" content="Simulate what Wolbachia is documented to do, then size the test the paper proposes.">
+<meta property="og:image" content="https://raw.githubusercontent.com/rdleonhard/papers/main/media/social-preview.png">
+<style>
+:root {
+  color-scheme: dark;
+  --bg: #060a14; --panel: #0c1220; --panel-2: #111a2c; --line: #1f2a3f; --axis: #33405a;
+  --ink: #eef2f8; --ink-2: #9aa6ba; --ink-3: #6f7b90;
+  --blue: #338ced; --orange: #e76624; --aqua: #00a888;
+  --blue-dim: #1d4f8c;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; -webkit-font-smoothing: antialiased; }
+a { color: #6aabf1; text-underline-offset: 3px; }
+a:hover { color: #9dc8f7; }
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+header.top { padding: 56px 0 28px; border-bottom: 1px solid var(--line); background: radial-gradient(1200px 420px at 70% -10%, #10213f 0%, transparent 70%); }
+.eyebrow { font-size: 12.5px; letter-spacing: .14em; text-transform: uppercase; color: #6aabf1; font-weight: 600; }
+h1 { font-size: clamp(30px, 5vw, 46px); line-height: 1.12; margin: 10px 0 10px; letter-spacing: -.01em; text-wrap: balance; }
+.sub { font-size: 19px; color: var(--ink-2); max-width: 46em; margin: 0 0 18px; }
+.byline { color: var(--ink); font-weight: 600; }
+.byline span { color: var(--ink-2); font-weight: 400; }
+nav.links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+nav.links a { text-decoration: none; color: var(--ink); border: 1px solid var(--axis); border-radius: 999px; padding: 7px 15px; font-size: 14.5px; }
+nav.links a:hover { border-color: #6aabf1; }
+nav.links a.primary { background: var(--blue); border-color: var(--blue); color: #fff; font-weight: 600; }
+.notice { margin: 28px 0 0; padding: 16px 18px; border: 1px solid var(--line); border-left: 3px solid var(--ink-2); border-radius: 8px; background: var(--panel); color: var(--ink-2); }
+.notice strong { color: var(--ink); }
+section.model { padding: 52px 0 12px; }
+h2 { font-size: 28px; line-height: 1.2; margin: 6px 0 12px; text-wrap: balance; }
+h3 { font-size: 15px; margin: 0 0 10px; color: var(--ink); }
+.lede { color: var(--ink-2); max-width: 50em; }
+.lede strong { color: var(--ink); font-weight: 600; }
+.grid2 { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: 20px; margin-top: 24px; align-items: start; }
+@media (max-width: 880px) { .grid2 { grid-template-columns: 1fr; } }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 18px; }
+.card + .card { margin-top: 20px; }
+canvas { display: block; width: 100%; border-radius: 8px; }
+#world { background: #04070e; cursor: crosshair; touch-action: none; image-rendering: pixelated; }
+.row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.row.between { justify-content: space-between; }
+button, select { font: inherit; font-size: 14px; color: var(--ink); background: var(--panel-2); border: 1px solid var(--axis); border-radius: 8px; padding: 7px 13px; cursor: pointer; }
+button:hover, select:hover { border-color: #6aabf1; }
+button.on { background: var(--blue); border-color: var(--blue); color: #fff; font-weight: 600; }
+button:focus-visible, select:focus-visible, input:focus-visible { outline: 2px solid #9dc8f7; outline-offset: 2px; }
+.ctrl { margin: 14px 0 0; }
+.ctrl label { display: flex; justify-content: space-between; gap: 12px; font-size: 14px; color: var(--ink); }
+.ctrl output { font-variant-numeric: tabular-nums; color: var(--ink); font-weight: 600; }
+.ctrl small { display: block; color: var(--ink-3); font-size: 12.5px; line-height: 1.4; margin-top: 2px; }
+input[type=range] { width: 100%; accent-color: var(--blue); margin: 6px 0 0; }
+.tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin-top: 14px; }
+@media (max-width: 560px) { .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.tile { background: var(--panel-2); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; }
+.tile .k { font-size: 12px; color: var(--ink-2); line-height: 1.3; }
+.tile .v { font-size: 22px; font-weight: 650; line-height: 1.25; margin-top: 2px; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 13px; color: var(--ink-2); margin: 10px 0 4px; }
+.legend i { display: inline-block; vertical-align: middle; margin-right: 6px; }
+.sw { width: 11px; height: 11px; border-radius: 3px; }
+.ln { width: 18px; height: 0; border-top: 2px solid; }
+.ln.dash { border-top-style: dashed; border-top-width: 1.5px; }
+.chartbox { position: relative; }
+.tip { position: absolute; pointer-events: none; background: #0a0f1b; border: 1px solid var(--axis); border-radius: 8px; padding: 8px 10px; font-size: 12.5px; color: var(--ink-2); white-space: nowrap; display: none; z-index: 3; box-shadow: 0 6px 24px rgba(0,0,0,.45); }
+.tip b { color: var(--ink); font-variant-numeric: tabular-nums; }
+.tip .th { color: var(--ink); font-weight: 600; margin-bottom: 3px; }
+.verdict { margin-top: 12px; padding: 12px 14px; border-radius: 8px; background: var(--panel-2); border: 1px solid var(--line); font-size: 14.5px; color: var(--ink-2); }
+.verdict strong { color: var(--ink); }
+.dots { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 12px; min-height: 14px; }
+.dots i { width: 11px; height: 11px; border-radius: 50%; }
+details { margin-top: 16px; color: var(--ink-2); font-size: 14.5px; }
+details summary { cursor: pointer; color: var(--ink); font-weight: 600; }
+.math { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; background: #080d18; border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; overflow-x: auto; white-space: pre; color: var(--ink); margin: 10px 0; }
+.hint { font-size: 13px; color: var(--ink-3); margin-top: 8px; }
+footer { margin-top: 56px; padding: 28px 0 56px; border-top: 1px solid var(--line); color: var(--ink-2); font-size: 14px; }
+footer ol { padding-left: 20px; }
+footer li { margin-bottom: 6px; }
+.sr { position: absolute; left: -9999px; }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="eyebrow">Interactive companion to a working paper</div>
+    <h1>Complex Life as Constructed Substrate</h1>
+    <p class="sub">A testable hypothesis of prokaryotic genome engineering and the Cambrian radiation. Two models you can run in the browser: one of established biology, one of the test the paper proposes.</p>
+    <div class="byline">Robert Donald Leonhard, J.D., LL.M. <span>· revised December 2026</span></div>
+    <nav class="links" aria-label="Project links">
+      <a class="primary" href="https://github.com/rdleonhard/papers/blob/main/evolutionary_mechanism.md">Read the paper</a>
+      <a href="https://www.youtube.com/watch?v=Og4_N5kzqcw">Watch the 2-minute explainer</a>
+      <a href="https://github.com/rdleonhard/papers">Repository and survey data</a>
+      <a href="#model-1">Model 1: the prime suspect</a>
+      <a href="#model-2">Model 2: size the test</a>
+    </nav>
+    <p class="notice"><strong>These are models, not evidence.</strong> A model shows what follows from its assumptions. It cannot show that the assumptions hold. Model 1 simulates what <em>Wolbachia</em> is documented to do. Model 2 turns the paper's untested prediction into a study design. Neither shows that the hypothesis is true, and the paper does not claim it is.</p>
+  </div>
+</header>
+
+<main class="wrap">
+
+<section class="model" id="model-1" aria-labelledby="m1h">
+  <div class="eyebrow">Model 1 · established biology</div>
+  <h2 id="m1h">The prime suspect, doing what it is documented to do</h2>
+  <p class="lede"><em>Wolbachia</em> lives inside the egg cells of roughly half of arthropod species and passes from mother to offspring. Its best-documented trick is <strong>cytoplasmic incompatibility</strong>: when an infected male mates with an uninfected female, some or most of the embryos die. Infected females are protected. So the more common the infection becomes, the more offspring uninfected females lose, and the infection drives itself through the population. It only works above a threshold. Below it, the infection's own cost wins and it disappears.</p>
+  <p class="lede">Each cell below is one host. <strong>Click or drag on the grid to release infected hosts</strong>, the way mosquito-control programmes do, and see whether your release takes hold.</p>
+
+  <div class="grid2">
+    <div>
+      <div class="card">
+        <div class="row between">
+          <div class="row" role="group" aria-label="Simulation controls">
+            <button id="play" class="on" aria-pressed="true">Pause</button>
+            <button id="stepBtn">Step</button>
+            <button id="reset">Reset</button>
+          </div>
+          <div class="row" role="group" aria-label="Release tool">
+            <button id="brushInf" class="on" aria-pressed="true">Release infected</button>
+            <button id="brushUn" aria-pressed="false">Release uninfected</button>
+          </div>
+        </div>
+        <div class="legend" aria-hidden="true">
+          <span><i class="sw" style="background:var(--aqua)"></i>Infected host</span>
+          <span><i class="sw" style="background:var(--blue-dim)"></i>Uninfected host</span>
+        </div>
+        <canvas id="world" width="720" height="432" role="img" aria-label="Grid of hosts. Infected hosts are green, uninfected hosts are blue. Click or drag to release hosts."></canvas>
+        <div class="tiles" aria-live="polite">
+          <div class="tile"><div class="k">Generation</div><div class="v" id="tGen">0</div></div>
+          <div class="tile"><div class="k">Infected share</div><div class="v" id="tFreq">0%</div></div>
+          <div class="tile"><div class="k">Invasion threshold</div><div class="v" id="tThr">–</div></div>
+          <div class="tile"><div class="k">Stable level if it invades</div><div class="v" id="tStab">–</div></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Infected share over time</h3>
+        <div class="legend">
+          <span><i class="ln" style="border-color:var(--aqua)"></i>Simulation</span>
+          <span><i class="ln dash" style="border-color:var(--ink-2)"></i>Well-mixed equation</span>
+          <span><i class="ln dash" style="border-color:var(--orange)"></i>Invasion threshold</span>
+        </div>
+        <div class="chartbox"><canvas id="freqChart" width="720" height="260" role="img" aria-label="Line chart of infected share by generation, with the equation's prediction and the invasion threshold."></canvas><div class="tip" id="freqTip"></div></div>
+        <p class="hint">The dashed curve is the textbook equation for a perfectly mixed population. With local mating, the simulation departs from it: an infection can spread as a wave from a large enough patch even when its overall share is below the threshold, and a small patch collapses even when the equation says it should not matter.</p>
+      </div>
+    </div>
+
+    <div>
+      <div class="card">
+        <h3>Try a scenario</h3>
+        <div class="row">
+          <button data-preset="sweep">Sweeps through</button>
+          <button data-preset="stall">Stalls below threshold</button>
+          <button data-preset="patch">Seed a patch yourself</button>
+          <button data-preset="costly">Too costly to invade</button>
+        </div>
+
+        <div class="ctrl">
+          <label for="sh">Incompatibility strength <output id="shO"></output></label>
+          <input type="range" id="sh" min="0" max="1" step="0.01" value="0.9">
+          <small>Share of embryos lost when an infected male mates with an uninfected female.</small>
+        </div>
+        <div class="ctrl">
+          <label for="sf">Fecundity cost <output id="sfO"></output></label>
+          <input type="range" id="sf" min="0" max="0.5" step="0.01" value="0.1">
+          <small>How many fewer offspring an infected female produces.</small>
+        </div>
+        <div class="ctrl">
+          <label for="mu">Transmission failure <output id="muO"></output></label>
+          <input type="range" id="mu" min="0" max="0.2" step="0.005" value="0.03">
+          <small>Share of an infected mother's eggs that miss the infection.</small>
+        </div>
+        <div class="ctrl">
+          <label for="p0">Starting infected share <output id="p0O"></output></label>
+          <input type="range" id="p0" min="0" max="1" step="0.01" value="0.25">
+          <small>Scattered at random when you press Reset.</small>
+        </div>
+        <div class="ctrl">
+          <label for="mix">Mating range</label>
+          <select id="mix" style="width:100%;margin-top:6px">
+            <option value="2">Neighbours only</option>
+            <option value="6">Regional</option>
+            <option value="0" selected>Well mixed (whole population)</option>
+          </select>
+          <small>How far a host looks for a mate, and how far offspring settle.</small>
+        </div>
+
+        <details>
+          <summary>The model, exactly</summary>
+          <p>Non-overlapping generations on a wrapped grid of 8,640 hosts. For each site, a mother and a father are drawn from the mating range. Infected mothers are drawn with relative weight <em>F</em>. The egg carries the infection with probability 1 − μ. An uninfected egg fertilised by an infected father dies with probability <em>s<sub>h</sub></em>, and the draw repeats. Sexes are not tracked separately. With mating over the whole population this reproduces the standard recursion:</p>
+          <div class="math">p' = p(1 − μ)F / [1 − s_f·p − s_h·p(1 − p) − μ·s_h·p²·F]
+
+F = 1 − s_f      (relative fecundity of infected females)
+s_h              (embryo loss in incompatible crosses)
+μ                (fraction of uninfected eggs from infected mothers)</div>
+          <p>The threshold and the stable level are the two roots of s<sub>h</sub>(1 − μF)p² − (s<sub>f</sub> + s<sub>h</sub>)p + (s<sub>f</sub> + μF) = 0. When there are no real roots between 0 and 1, the infection cannot invade from any starting share. See references 1 to 3.</p>
+        </details>
+      </div>
+
+      <div class="card">
+        <h3>Why this is in the paper</h3>
+        <p style="color:var(--ink-2);font-size:14.5px;margin:0 0 10px">Cytoplasmic incompatibility is a symbiont rewriting the rules of its host's reproduction from inside the germline, with an effect that depends on <em>which parent</em> carries it. The proteins responsible are encoded by a prophage, enter the nuclei of developing sperm, and act on paternal chromatin. That is the strongest documented evidence for one rung of the paper's argument: symbiont access to the animal germline nucleus.</p>
+        <p style="color:var(--ink-2);font-size:14.5px;margin:0 0 10px">It is also the paper's own objection. This is manipulation, not construction. A system that spreads by killing embryos is not evidence that anything edits a genome, and the paper says so.</p>
+        <p style="color:var(--ink-2);font-size:14.5px;margin:0">The dynamics are not hypothetical. Releases of <em>Wolbachia</em>-carrying mosquitoes rely on exactly this threshold, and a cluster-randomised trial in Yogyakarta measured a protective efficacy of 77.1% against virologically confirmed dengue (reference 4).</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="model" id="model-2" aria-labelledby="m2h">
+  <div class="eyebrow">Model 2 · the paper's own prediction</div>
+  <h2 id="m2h">Sizing the test nobody has run</h2>
+  <p class="lede">Ordinary point mutations come mostly from fathers: roughly 80% arise in the paternal germline. The paper predicts that large, coordinated innovations should run the other way and enter lineages through the <strong>maternal</strong> germline more often than that background allows. No one has measured it. Before anyone does, the first question is practical: <strong>how many events would a study need to score?</strong></p>
+
+  <div class="grid2">
+    <div>
+      <div class="card">
+        <div class="tiles" style="margin-top:0" aria-live="polite">
+          <div class="tile"><div class="k">Decision rule</div><div class="v" id="pRule">–</div></div>
+          <div class="tile"><div class="k">Chance of detecting it (power)</div><div class="v" id="pPower">–</div></div>
+          <div class="tile"><div class="k">False-alarm rate at that rule</div><div class="v" id="pAlpha">–</div></div>
+          <div class="tile"><div class="k">Events needed for 80% power</div><div class="v" id="pNeed">–</div></div>
+        </div>
+        <h3 style="margin-top:18px">Power by number of events scored</h3>
+        <div class="legend">
+          <span><i class="ln" style="border-color:var(--blue)"></i>Power of the test</span>
+          <span><i class="ln dash" style="border-color:var(--ink-2)"></i>80% target</span>
+        </div>
+        <div class="chartbox"><canvas id="powChart" width="720" height="280" role="img" aria-label="Line chart of statistical power against the number of events scored, with a marker at the chosen study size."></canvas><div class="tip" id="powTip"></div></div>
+        <p class="hint">The curve is jagged because events are whole numbers: adding one event sometimes raises the bar for significance before it raises the chance of clearing it. That is why "events needed" is the size after which power stays above 80%.</p>
+      </div>
+
+      <div class="card">
+        <div class="row between">
+          <h3 style="margin:0">Run one imaginary study</h3>
+          <button id="runStudy">Draw a study</button>
+        </div>
+        <div class="legend">
+          <span><i class="sw" style="background:var(--orange);border-radius:50%"></i>Maternal origin</span>
+          <span><i class="sw" style="background:var(--blue-dim);border-radius:50%"></i>Paternal origin</span>
+        </div>
+        <div class="dots" id="dots" aria-hidden="true"></div>
+        <div class="verdict" id="studyOut" aria-live="polite">Each draw scores the chosen number of events in a world where the hypothesised maternal share is true, then applies the decision rule.</div>
+      </div>
+    </div>
+
+    <div>
+      <div class="card">
+        <h3>Assumptions</h3>
+        <div class="ctrl" style="margin-top:0">
+          <label for="q0">Maternal share if nothing unusual is happening <output id="q0O"></output></label>
+          <input type="range" id="q0" min="0.05" max="0.5" step="0.01" value="0.2">
+          <small>The null. About 20% for point mutations. For coordinated innovations it is unknown, which is why it is a slider.</small>
+        </div>
+        <div class="ctrl">
+          <label for="q1">Maternal share if the hypothesis is right <output id="q1O"></output></label>
+          <input type="range" id="q1" min="0.06" max="0.95" step="0.01" value="0.45">
+          <small>The paper predicts "above chance" and does not name a number. Try several.</small>
+        </div>
+        <div class="ctrl">
+          <label for="nn">Events scored <output id="nnO"></output></label>
+          <input type="range" id="nn" min="5" max="200" step="1" value="40">
+          <small>Independent innovations whose parent of origin can be traced.</small>
+        </div>
+        <div class="ctrl">
+          <label for="al">Significance level</label>
+          <select id="al" style="width:100%;margin-top:6px">
+            <option value="0.05" selected>5%, one-sided</option>
+            <option value="0.01">1%, one-sided</option>
+          </select>
+        </div>
+        <details>
+          <summary>The calculation, exactly</summary>
+          <p>An exact one-sided binomial test. With <em>n</em> events and null share <em>p</em><sub>0</sub>, the rule is "reject if at least <em>k</em> are maternal", where <em>k</em> is the smallest count whose tail probability under the null is at or below the significance level. Power is the probability of reaching <em>k</em> when the true share is <em>p</em><sub>1</sub>. Nothing is approximated.</p>
+        </details>
+      </div>
+
+      <div class="card">
+        <h3>What a positive result would not show</h3>
+        <p style="color:var(--ink-2);font-size:14.5px;margin:0 0 10px">A maternal excess is necessary for the hypothesis and nowhere near sufficient. Mitochondria are maternally inherited. Maternal provisioning shapes offspring without changing their genomes. Regulatory changes to existing genes build wings and limbs with no editor involved.</p>
+        <p style="color:var(--ink-2);font-size:14.5px;margin:0">The paper lists these confounds, and a harder problem this calculator cannot touch: parent of origin cannot be recovered for ancient fixed traits, so the events have to come from recent or still-segregating adaptations. Finding enough of those is the real constraint. See <a href="https://github.com/rdleonhard/papers/blob/main/evolutionary_mechanism.md#101-primary-prediction-parent-of-origin-asymmetry">section 10.1</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <strong style="color:var(--ink)">References for the models</strong>
+    <ol>
+      <li>Caspari E, Watson GS (1959). On the evolutionary importance of cytoplasmic sterility in mosquitoes. <em>Evolution</em> 13(4):568–570. <a href="https://doi.org/10.2307/2406138">doi:10.2307/2406138</a></li>
+      <li>Hoffmann AA, Turelli M, Harshman LG (1990). Factors affecting the distribution of cytoplasmic incompatibility in <em>Drosophila simulans</em>. <em>Genetics</em> 126(4):933–948. <a href="https://doi.org/10.1093/genetics/126.4.933">doi:10.1093/genetics/126.4.933</a></li>
+      <li>Barton NH, Turelli M (2011). Spatial waves of advance with bistable dynamics: cytoplasmic and genetic analogues of Allee effects. <em>The American Naturalist</em> 178(3):E48–E75. <a href="https://doi.org/10.1086/661246">doi:10.1086/661246</a></li>
+      <li>Utarini A, et al. (2021). Efficacy of <em>Wolbachia</em>-infected mosquito deployments for the control of dengue. <em>New England Journal of Medicine</em> 384:2177–2186. <a href="https://doi.org/10.1056/NEJMoa2030243">doi:10.1056/NEJMoa2030243</a></li>
+    </ol>
+    <p>The germline and chromatin findings summarised under Model 1, and the mutation-bias figures under Model 2, are cited in full in <a href="https://github.com/rdleonhard/papers/blob/main/evolutionary_mechanism.md">the paper</a>, sections 5 and 10.</p>
+    <p>Robert Donald Leonhard · J.D., University of Pittsburgh School of Law · LL.M., Energy and Sustainable Development Law, West Virginia University College of Law · <a href="https://github.com/rdleonhard/papers/blob/main/docs/index.html">Source for this page</a></p>
+  </div>
+</footer>
+
+<script>
+(() => {
+'use strict';
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const C = { ink: css('--ink'), ink2: css('--ink-2'), ink3: css('--ink-3'), line: css('--line'), axis: css('--axis'),
+            blue: css('--blue'), orange: css('--orange'), aqua: css('--aqua'), blueDim: css('--blue-dim'), panel: css('--panel') };
+const $ = id => document.getElementById(id);
+const pct = (v, d = 0) => (100 * v).toFixed(d) + '%';
+const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ---------- a small line-chart helper: crosshair, tooltip, reference lines ---------- */
+function makeChart(canvas, tip, opts) {
+  const ctx = canvas.getContext('2d');
+  const M = { l: 46, r: 14, t: 12, b: 46 };
+  let state = null, hoverX = null;
+  function size() {
+    const dpr = window.devicePixelRatio || 1, w = canvas.clientWidth, h = Math.round(w * opts.ratio);
+    canvas.width = Math.round(w * dpr); canvas.height = Math.round(h * dpr); canvas.style.height = h + 'px';
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    return { w, h };
+  }
+  function draw(s) {
+    state = s || state; if (!state) return;
+    const { w, h } = size(), pw = w - M.l - M.r, ph = h - M.t - M.b;
+    const X = v => M.l + pw * (v - state.x0) / (state.x1 - state.x0), Y = v => M.t + ph * (1 - v);
+    ctx.clearRect(0, 0, w, h);
+    ctx.font = '12px system-ui, sans-serif'; ctx.textBaseline = 'middle';
+    for (const g of [0, .25, .5, .75, 1]) {
+      ctx.strokeStyle = g === 0 ? C.axis : C.line; ctx.lineWidth = 1;
+      ctx.beginPath(); ctx.moveTo(M.l, Math.round(Y(g)) + .5); ctx.lineTo(w - M.r, Math.round(Y(g)) + .5); ctx.stroke();
+      ctx.fillStyle = C.ink2; ctx.textAlign = 'right'; ctx.fillText(pct(g), M.l - 8, Y(g));
+    }
+    ctx.textAlign = 'center'; ctx.textBaseline = 'top';
+    for (const tx of state.xticks) ctx.fillText(String(tx), X(tx), h - M.b + 8);
+    ctx.fillText(opts.xlabel, M.l + pw / 2, h - 17);
+    for (const r of state.refs || []) {
+      if (r.y == null || r.y < 0 || r.y > 1) continue;
+      ctx.save(); ctx.setLineDash([6, 4]); ctx.strokeStyle = r.color; ctx.lineWidth = 1.5;
+      ctx.beginPath(); ctx.moveTo(M.l, Y(r.y)); ctx.lineTo(w - M.r, Y(r.y)); ctx.stroke(); ctx.restore();
+      ctx.fillStyle = C.ink2; ctx.textAlign = 'right'; ctx.textBaseline = 'bottom'; ctx.fillText(r.label, w - M.r - 2, Y(r.y) - 4);
+    }
+    for (const sr of state.series) {
+      ctx.save(); ctx.beginPath(); ctx.rect(M.l, M.t - 2, pw, ph + 4); ctx.clip();
+      ctx.strokeStyle = sr.color; ctx.lineWidth = sr.dash ? 1.5 : 2; ctx.lineJoin = 'round'; ctx.lineCap = 'round';
+      if (sr.dash) ctx.setLineDash([6, 4]);
+      ctx.beginPath(); let pen = false;
+      for (const [x, y] of sr.pts) { if (y == null) { pen = false; continue; } pen ? ctx.lineTo(X(x), Y(y)) : ctx.moveTo(X(x), Y(y)); pen = true; }
+      ctx.stroke(); ctx.restore();
+    }
+    if (state.marker) {
+      ctx.fillStyle = state.marker.color; ctx.strokeStyle = C.panel; ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.arc(X(state.marker.x), Y(state.marker.y), 5, 0, 7); ctx.fill(); ctx.stroke();
+    }
+    if (hoverX != null) {
+      const xv = Math.max(state.x0, Math.min(state.x1, Math.round(state.x0 + (hoverX - M.l) / pw * (state.x1 - state.x0))));
+      const rows = state.series.map(sr => { const p = sr.pts.find(q => q[0] === xv); return p && p[1] != null ? [sr, p[1]] : null; }).filter(Boolean);
+      if (rows.length) {
+        ctx.strokeStyle = C.ink3; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(X(xv) + .5, M.t); ctx.lineTo(X(xv) + .5, h - M.b); ctx.stroke();
+        for (const [sr, y] of rows) { ctx.fillStyle = sr.color; ctx.strokeStyle = C.panel; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(X(xv), Y(y), 4, 0, 7); ctx.fill(); ctx.stroke(); }
+        tip.replaceChildren();
+        const th = document.createElement('div'); th.className = 'th'; th.textContent = opts.xname + ' ' + xv; tip.append(th);
+        for (const [sr, y] of rows) {
+          const d = document.createElement('div'), k = document.createElement('i'), b = document.createElement('b');
+          k.className = 'ln' + (sr.dash ? ' dash' : ''); k.style.cssText = 'display:inline-block;vertical-align:middle;margin-right:6px;border-color:' + sr.color;
+          b.textContent = pct(y, 1); d.append(k, b, document.createTextNode(' ' + sr.name)); tip.append(d);
+        }
+        tip.style.display = 'block';
+        const tw = tip.offsetWidth, left = X(xv) + 12 + tw > w ? X(xv) - 12 - tw : X(xv) + 12;
+        tip.style.left = left + 'px'; tip.style.top = (M.t + 4) + 'px';
+      } else tip.style.display = 'none';
+    } else tip.style.display = 'none';
+  }
+  canvas.addEventListener('pointermove', e => { hoverX = e.clientX - canvas.getBoundingClientRect().left; draw(); });
+  canvas.addEventListener('pointerleave', () => { hoverX = null; draw(); });
+  window.addEventListener('resize', () => draw());
+  return { draw };
+}
+
+/* =============================== MODEL 1 =============================== */
+const GW = 120, GH = 72, N = GW * GH, CELL = 6;
+let cur = new Uint8Array(N), nxt = new Uint8Array(N);
+const P = { sh: .9, sf: .1, mu: .03, p0: .25, r: 0 };
+let gen = 0, hist = [], pred = [], predCur = 0, playing = !reduced, brush = 1;
+const world = $('world'), wctx = world.getContext('2d');
+
+function equilibria() {
+  const F = 1 - P.sf, a = P.sh * (1 - P.mu * F), b = -(P.sf + P.sh), c = P.sf + P.mu * F;
+  if (a <= 0) return null;
+  const disc = b * b - 4 * a * c; if (disc < 0) return null;
+  const lo = (-b - Math.sqrt(disc)) / (2 * a), hi = (-b + Math.sqrt(disc)) / (2 * a);
+  if (lo > 1 || hi <= 0) return null;
+  return { thr: Math.max(0, lo), stab: Math.min(1, hi) };
+}
+function recur(p) {
+  const F = 1 - P.sf, den = 1 - P.sf * p - P.sh * p * (1 - p) - P.mu * P.sh * p * p * F;
+  return den <= 0 ? 0 : Math.max(0, Math.min(1, p * (1 - P.mu) * F / den));
+}
+function freq() { let s = 0; for (let i = 0; i < N; i++) s += cur[i]; return s / N; }
+function pick(x, y, r) {
+  if (!r) return (Math.random() * N) | 0;
+  const dx = ((Math.random() * (2 * r + 1)) | 0) - r, dy = ((Math.random() * (2 * r + 1)) | 0) - r;
+  return ((y + dy + GH) % GH) * GW + ((x + dx + GW) % GW);
+}
+function step() {
+  const F = 1 - P.sf, { sh, mu, r } = P;
+  for (let y = 0; y < GH; y++) for (let x = 0; x < GW; x++) {
+    let out = 0;
+    for (let tries = 0; tries < 200; tries++) {
+      const m = cur[pick(x, y, r)];
+      if (m && Math.random() > F) continue;                 // fecundity cost
+      const egg = m && Math.random() >= mu ? 1 : 0;         // imperfect transmission
+      out = egg;
+      if (!egg && cur[pick(x, y, r)] && Math.random() < sh) continue;   // incompatible cross: embryo dies
+      break;
+    }
+    nxt[y * GW + x] = out;
+  }
+  [cur, nxt] = [nxt, cur];
+  gen++; predCur = recur(predCur);
+  hist.push(freq()); pred.push(predCur);
+}
+function seed() {
+  for (let i = 0; i < N; i++) cur[i] = Math.random() < P.p0 ? 1 : 0;
+  gen = 0; const f = freq(); hist = [f]; pred = [f]; predCur = f;
+}
+function reanchor() { predCur = freq(); hist[hist.length - 1] = predCur; pred[pred.length - 1] = predCur; }
+function paint() {
+  wctx.fillStyle = '#04070e'; wctx.fillRect(0, 0, world.width, world.height);
+  for (let pass = 0; pass < 2; pass++) {
+    wctx.fillStyle = pass ? C.aqua : C.blueDim;
+    for (let i = 0; i < N; i++) if (cur[i] === pass) wctx.fillRect((i % GW) * CELL + 1, ((i / GW) | 0) * CELL + 1, CELL - 1, CELL - 1);
+  }
+}
+const freqChart = makeChart($('freqChart'), $('freqTip'), { ratio: .36, xlabel: 'Generation', xname: 'Generation' });
+function render() {
+  paint();
+  const eq = equilibria(), f = hist[hist.length - 1];
+  $('tGen').textContent = gen; $('tFreq').textContent = pct(f, 1);
+  $('tThr').textContent = eq ? pct(eq.thr, 1) : 'Cannot invade';
+  $('tThr').style.fontSize = eq ? '' : '16px';
+  $('tStab').textContent = eq ? pct(eq.stab, 1) : '–';
+  const x1 = Math.max(60, Math.ceil(gen / 20) * 20), stepT = x1 <= 100 ? 20 : x1 <= 300 ? 50 : 100, xticks = [];
+  for (let t = 0; t <= x1; t += stepT) xticks.push(t);
+  freqChart.draw({ x0: 0, x1, xticks,
+    series: [ { name: 'well-mixed equation', color: C.ink2, dash: true, pts: pred.map((v, i) => [i, v]) },
+              { name: 'simulation', color: C.aqua, pts: hist.map((v, i) => [i, v]) } ],
+    refs: eq && eq.thr > 0.005 ? [{ y: eq.thr, color: C.orange, label: 'threshold ' + pct(eq.thr, 1) }] : [] });
+}
+let last = 0;
+function loop(ts) {
+  if (playing && ts - last > 90 && gen < 2000) { step(); render(); last = ts; }
+  requestAnimationFrame(loop);
+}
+function setPlaying(v) { playing = v; $('play').textContent = v ? 'Pause' : 'Play'; $('play').classList.toggle('on', v); $('play').setAttribute('aria-pressed', v); }
+$('play').onclick = () => setPlaying(!playing);
+$('stepBtn').onclick = () => { setPlaying(false); step(); render(); };
+$('reset').onclick = () => { seed(); render(); };
+function setBrush(v) { brush = v; $('brushInf').classList.toggle('on', v === 1); $('brushUn').classList.toggle('on', v === 0); $('brushInf').setAttribute('aria-pressed', v === 1); $('brushUn').setAttribute('aria-pressed', v === 0); }
+$('brushInf').onclick = () => setBrush(1); $('brushUn').onclick = () => setBrush(0);
+function release(e) {
+  const b = world.getBoundingClientRect(), gx = ((e.clientX - b.left) / b.width * GW) | 0, gy = ((e.clientY - b.top) / b.height * GH) | 0, R = 6;
+  for (let dy = -R; dy <= R; dy++) for (let dx = -R; dx <= R; dx++) if (dx * dx + dy * dy <= R * R)
+    cur[((gy + dy + GH) % GH) * GW + ((gx + dx + GW) % GW)] = brush;
+  reanchor(); render();
+}
+let down = false;
+world.addEventListener('pointerdown', e => { down = true; world.setPointerCapture(e.pointerId); release(e); });
+world.addEventListener('pointermove', e => { if (down) release(e); });
+world.addEventListener('pointerup', () => { down = false; });
+world.addEventListener('pointercancel', () => { down = false; });
+const fmt = { sh: v => pct(v), sf: v => pct(v), mu: v => pct(v, 1), p0: v => pct(v) };
+function syncInputs() { for (const k of ['sh', 'sf', 'mu', 'p0']) { $(k).value = P[k]; $(k + 'O').textContent = fmt[k](P[k]); } $('mix').value = String(P.r); }
+for (const k of ['sh', 'sf', 'mu', 'p0']) $(k).addEventListener('input', e => { P[k] = +e.target.value; $(k + 'O').textContent = fmt[k](P[k]); if (k === 'p0') seed(); else reanchor(); render(); });
+$('mix').addEventListener('change', e => { P.r = +e.target.value; reanchor(); render(); });
+const PRESETS = { sweep: { sh: .9, sf: .1, mu: .03, p0: .25, r: 0 }, stall: { sh: .9, sf: .1, mu: .03, p0: .08, r: 0 },
+                  patch: { sh: .9, sf: .1, mu: .03, p0: 0, r: 2 }, costly: { sh: .3, sf: .35, mu: .03, p0: .5, r: 0 } };
+document.querySelectorAll('[data-preset]').forEach(b => b.onclick = () => { Object.assign(P, PRESETS[b.dataset.preset]); syncInputs(); seed(); setBrush(1); setPlaying(true); render(); });
+
+/* =============================== MODEL 2 =============================== */
+const Q = { p0: .2, p1: .45, n: 40, a: .05 };
+function lgam(x) { // Lanczos
+  const g = [76.18009172947146, -86.50532032941677, 24.01409824083091, -1.231739572450155, .1208650973866179e-2, -.5395239384953e-5];
+  let y = x, t = x + 5.5; t -= (x + .5) * Math.log(t); let s = 1.000000000190015;
+  for (const c of g) s += c / ++y;
+  return -t + Math.log(2.5066282746310005 * s / x);
+}
+function tail(n, k, p) { // P(X >= k), X ~ Binomial(n, p)
+  if (k <= 0) return 1; if (k > n) return 0; let s = 0;
+  for (let i = k; i <= n; i++) s += Math.exp(lgam(n + 1) - lgam(i + 1) - lgam(n - i + 1) + i * Math.log(p) + (n - i) * Math.log(1 - p));
+  return Math.min(1, s);
+}
+function design(n, p0, p1, a) {
+  let k = n + 1; for (let i = 0; i <= n; i++) if (tail(n, i, p0) <= a) { k = i; break; }
+  return { k, size: tail(n, k, p0), power: tail(n, k, p1) };
+}
+const powChart = makeChart($('powChart'), $('powTip'), { ratio: .39, xlabel: 'Events scored', xname: 'Events scored:' });
+function needed() {
+  let lastBelow = 0; const LIM = 600;
+  for (let n = 1; n <= LIM; n++) if (design(n, Q.p0, Q.p1, Q.a).power < .8) lastBelow = n;
+  return lastBelow >= LIM ? null : lastBelow + 1;
+}
+function renderPower() {
+  if (Q.p1 <= Q.p0) { Q.p1 = Math.min(.95, Q.p0 + .01); $('q1').value = Q.p1; }
+  $('q0O').textContent = pct(Q.p0); $('q1O').textContent = pct(Q.p1); $('nnO').textContent = Q.n;
+  const d = design(Q.n, Q.p0, Q.p1, Q.a);
+  $('pRule').textContent = d.k > Q.n ? 'None possible' : '≥ ' + d.k + ' of ' + Q.n;
+  $('pRule').style.fontSize = d.k > Q.n ? '16px' : '';
+  $('pPower').textContent = pct(d.power, 0); $('pAlpha').textContent = d.k > Q.n ? '–' : pct(d.size, 1);
+  const nd = needed(); $('pNeed').textContent = nd == null ? 'Over 600' : nd;
+  const pts = []; for (let n = 5; n <= 200; n++) pts.push([n, design(n, Q.p0, Q.p1, Q.a).power]);
+  powChart.draw({ x0: 5, x1: 200, xticks: [5, 50, 100, 150, 200], series: [{ name: 'power', color: C.blue, pts }],
+    refs: [{ y: .8, color: C.ink2, label: '80% target' }], marker: { x: Q.n, y: d.power, color: C.blue } });
+}
+$('q0').addEventListener('input', e => { Q.p0 = +e.target.value; renderPower(); });
+$('q1').addEventListener('input', e => { Q.p1 = Math.max(+e.target.value, Q.p0 + .01); e.target.value = Q.p1; renderPower(); });
+$('nn').addEventListener('input', e => { Q.n = +e.target.value; renderPower(); });
+$('al').addEventListener('change', e => { Q.a = +e.target.value; renderPower(); });
+$('runStudy').onclick = () => {
+  const d = design(Q.n, Q.p0, Q.p1, Q.a), box = $('dots'); box.replaceChildren(); let m = 0;
+  const draws = []; for (let i = 0; i < Q.n; i++) { const mat = Math.random() < Q.p1; m += mat; draws.push(mat); }
+  draws.sort((a, b) => b - a).forEach(mat => { const i = document.createElement('i'); i.style.background = mat ? C.orange : C.blueDim; box.append(i); });
+  const out = $('studyOut'), hit = m >= d.k; out.replaceChildren();
+  const s = document.createElement('strong'); s.textContent = m + ' of ' + Q.n + ' maternal. ';
+  out.append(s, document.createTextNode(hit
+    ? 'That clears the bar of ' + d.k + ', so this study would report a maternal excess.'
+    : (d.k > Q.n ? 'No count could reach significance at this size.' : 'That falls short of the ' + d.k + ' needed, so this study would report nothing, even though the excess is real in this imaginary world.')));
+};
+
+syncInputs(); seed(); render(); renderPower(); requestAnimationFrame(loop);
+})();
+</script>
+</body>
+</html>

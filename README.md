@@ -2,7 +2,7 @@
 
 **A testable hypothesis of prokaryotic genome engineering and the Cambrian radiation**
 
-Robert Donald Leonhard · working paper · posted 3 October 2026, revised 13 December 2026
+Robert Donald Leonhard, J.D., LL.M. · working paper · posted 3 October 2026, revised 13 December 2026
 
 [![Read the paper](https://img.shields.io/badge/paper-read%20the%20full%20text-257de0)](evolutionary_mechanism.md)
 [![Watch the explainer](https://img.shields.io/badge/explainer-2%20min%20on%20YouTube-e0392b?logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=Og4_N5kzqcw)
@@ -186,6 +186,11 @@ GitHub's "Cite this repository" button reads the same details from [`CITATION.cf
 
 ## Author
 
-**Robert Donald Leonhard** is a Pennsylvania attorney, General Counsel at CW Digital Funds and founder of Open Esquire. This paper is independent research.
+**Robert Donald Leonhard, J.D., LL.M.**
+
+- LL.M., Energy and Sustainable Development Law, West Virginia University College of Law
+- J.D., University of Pittsburgh School of Law
+
+This paper is independent research.
 
 [Profile](https://rdleonhard.github.io/rob_profile/) · [GitHub](https://github.com/rdleonhard)

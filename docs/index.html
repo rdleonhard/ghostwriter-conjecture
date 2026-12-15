@@ -44,7 +44,8 @@ h3 { font-size: 15px; margin: 0 0 10px; color: var(--ink); }
 .card { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 18px; }
 .card + .card { margin-top: 20px; }
 canvas { display: block; width: 100%; border-radius: 8px; }
-#world { background: #04070e; cursor: crosshair; touch-action: none; aspect-ratio: 5 / 3; }
+#worldBox { width: 100%; }
+#world { background: #04070e; cursor: crosshair; touch-action: none; aspect-ratio: 5 / 3; margin: 0 auto; }
 .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 .row.between { justify-content: space-between; }
 button, select { font: inherit; font-size: 14px; color: var(--ink); background: var(--panel-2); border: 1px solid var(--axis); border-radius: 8px; padding: 7px 13px; cursor: pointer; }
@@ -129,7 +130,7 @@ footer li { margin-bottom: 6px; }
           <span><i class="sw" style="background:var(--aqua)"></i>Infected host</span>
           <span><i class="sw" style="background:var(--blue-dim)"></i>Uninfected host</span>
         </div>
-        <canvas id="world" width="720" height="432" role="img" aria-label="Grid of hosts. Infected hosts are green, uninfected hosts are blue. Click or drag to release hosts."></canvas>
+        <div id="worldBox"><canvas id="world" width="720" height="432" role="img" aria-label="Grid of hosts. Infected hosts are green, uninfected hosts are blue. Click or drag to release hosts."></canvas></div>
         <div class="tiles" aria-live="polite">
           <div class="tile"><div class="k">Generation</div><div class="v" id="tGen">0</div></div>
           <div class="tile"><div class="k">Infected share</div><div class="v" id="tFreq">0%</div></div>
@@ -432,17 +433,14 @@ function seed() {
 }
 function reanchor() { predCur = freq(); hist[hist.length - 1] = predCur; pred[pred.length - 1] = predCur; }
 function paint() {
-  // back the canvas with real device pixels and snap every cell to whole pixels, so no moire at any size
-  const dpr = window.devicePixelRatio || 1, W = Math.round(world.clientWidth * dpr), H = Math.round(W * GH / GW);
-  if (world.width !== W || world.height !== H) { world.width = W; world.height = H; }
-  const cw = W / GW, ch = H / GH, gap = cw >= 4 ? 1 : 0;
+  // every cell is a whole number of device pixels, so the grid is even at any size or zoom
+  const dpr = window.devicePixelRatio || 1, cell = Math.max(1, Math.floor($('worldBox').clientWidth * dpr / GW));
+  const W = GW * cell, H = GH * cell, gap = cell >= 4 ? 1 : 0;
+  if (world.width !== W || world.height !== H) { world.width = W; world.height = H; world.style.width = (W / dpr) + 'px'; }
   wctx.fillStyle = '#04070e'; wctx.fillRect(0, 0, W, H);
   for (let pass = 0; pass < 2; pass++) {
     wctx.fillStyle = pass ? C.aqua : C.blueDim;
-    for (let i = 0; i < N; i++) if (cur[i] === pass) {
-      const gx = i % GW, gy = (i / GW) | 0, x0 = Math.round(gx * cw), y0 = Math.round(gy * ch);
-      wctx.fillRect(x0 + gap, y0 + gap, Math.round((gx + 1) * cw) - x0 - gap, Math.round((gy + 1) * ch) - y0 - gap);
-    }
+    for (let i = 0; i < N; i++) if (cur[i] === pass) wctx.fillRect((i % GW) * cell + gap, ((i / GW) | 0) * cell + gap, cell - gap, cell - gap);
   }
 }
 window.addEventListener('resize', () => paint());

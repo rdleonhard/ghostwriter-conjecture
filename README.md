@@ -6,6 +6,7 @@ Robert Donald Leonhard, J.D., LL.M. · working paper · posted 3 October 2026, r
 
 [![Read the paper](https://img.shields.io/badge/paper-read%20the%20full%20text-257de0)](evolutionary_mechanism.md)
 [![Watch the explainer](https://img.shields.io/badge/explainer-2%20min%20on%20YouTube-e0392b?logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=Og4_N5kzqcw)
+[![Interactive models](https://img.shields.io/badge/interactive-run%20the%20models-6a4ce2)](https://rdleonhard.github.io/papers/)
 [![Genomes surveyed](https://img.shields.io/badge/genomes%20surveyed-790-00a888)](analysis/anaplasmataceae-defence-survey/)
 [![Status](https://img.shields.io/badge/status-hypothesis%2C%20untested-8a8f98)](#what-would-prove-it-wrong)
 
@@ -14,6 +15,17 @@ Robert Donald Leonhard, J.D., LL.M. · working paper · posted 3 October 2026, r
 <p align="center"><b><a href="https://www.youtube.com/watch?v=Og4_N5kzqcw">▶ Watch "The Ghostwriter Hypothesis" with narration (1:51)</a></b><br><sub>The preview above is silent. Click it, or this link, for the full explainer on YouTube.</sub></p>
 
 > **This paper proposes a test, not a finding.**
+
+## Try it: two models that run in your browser
+
+<p align="center"><a href="https://rdleonhard.github.io/papers/"><img src="figures/model-ci.png" alt="A grid of 8,640 simulated hosts. Two green waves of Wolbachia-infected hosts are spreading outward through a blue uninfected population." width="100%"></a></p>
+
+**[Open the interactive companion →](https://rdleonhard.github.io/papers/)**
+
+- **Model 1, established biology.** A live simulation of cytoplasmic incompatibility, the thing *Wolbachia* is documented to do. Release infected hosts with a click and watch the infection either sweep through the population or collapse below its invasion threshold. The simulation is checked against the published recursion.
+- **Model 2, the paper's own prediction.** An exact power calculator for the parent-of-origin test. Set the maternal share you expect and see how many traceable innovations a study would have to score before it could detect it.
+
+These are models, not evidence. A model shows what follows from its assumptions and cannot show that the assumptions hold.
 
 ## The question
 
@@ -169,6 +181,7 @@ analysis/anaplasmataceae-defence-survey/
     cas3_hits.tsv                          every raw cas3 profile hit, with E-values
     accessions.txt, targets.json           the pinned assembly set
     scripts/                               download, sweep, aggregate, probe, figures
+docs/index.html                            the interactive companion, one file, no dependencies
 figures/                                   README figures, light and dark
 media/                                     explainer preview and share card
 CITATION.cff                               citation metadata

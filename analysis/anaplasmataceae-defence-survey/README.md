@@ -23,7 +23,11 @@ integrases or site-specific recombinases occur in 492/492 *Wolbachia* genomes, t
 in 98%, reverse transcriptases in 89%. *Wolbachia* is mobile-element rich; what it lacks is
 immunity. The two must not be conflated.
 
-See `SURVEY_SUMMARY.txt` for all figures and `results_per_genome.tsv` for per-genome calls.
+See `SURVEY_SUMMARY.txt` for all figures, `results_per_genome.tsv` for per-genome defence-system
+calls, `mobile_per_genome.tsv` for the per-genome mobile-element census, and `cas3_hits.tsv` for
+every raw *cas3* profile hit. Within the family the mobile-element load is specific to
+*Wolbachia*: across the 114 *Anaplasma* and *Ehrlichia* genomes, reverse transcriptases appear
+in none and transposases in one.
 
 ## Caveats that belong with any use of these numbers
 
@@ -54,6 +58,8 @@ python3 scripts/final.py       # headline table by group
 python3 scripts/probe.py       # gene-level and raw-profile probes, model inventory
 python3 scripts/ev.py          # E-value contrast, candidate hits vs controls
 python3 scripts/mobile.py      # mobile-element census from annotation
+python3 scripts/tables.py      # per-genome tables: mobile_per_genome.tsv, cas3_hits.tsv
+python3 scripts/figures.py     # README figures from the committed tables (needs matplotlib, pandas)
 ```
 
 `targets.json` and `accessions.txt` pin the exact 790 assemblies used, so the set is

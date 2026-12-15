@@ -1,0 +1,791 @@
+acc	genus	level	n_proteins	phage_structural	integrase_recombinase	transposase_IS	reverse_transcriptase	phage_named	ankyrin_repeat	cif_CI_factor	host_recombination
+GCF_000026005.1	Ehrlichia	Complete Genome	928	5	4	0	0	6	4	0	13
+GCF_000013145.1	Ehrlichia	Complete Genome	911	7	4	0	0	6	5	0	13
+GCF_051097115.1	Ehrlichia	Complete Genome	865	5	4	0	0	6	5	0	13
+GCF_000022525.1	Neorickettsia	Complete Genome	766	4	3	1	0	4	3	0	13
+GCF_000024505.1	Anaplasma	Complete Genome	926	5	4	0	0	6	2	0	13
+GCF_000632985.1	Neorickettsia	Complete Genome	800	4	3	1	0	4	4	0	11
+GCF_000013165.1	Ehrlichia	Complete Genome	754	4	3	0	0	4	3	0	13
+GCF_000632845.1	Ehrlichia	Complete Genome	890	5	4	0	0	6	5	0	13
+GCF_009856525.1	Neorickettsia	Complete Genome	746	4	3	1	0	4	3	0	13
+GCF_007971685.1	Wolbachia	Complete Genome	1104	13	6	25	9	16	26	2	15
+GCF_000020305.1	Anaplasma	Complete Genome	919	5	4	0	0	6	2	0	13
+GCF_947533255.1	Wolbachia	Complete Genome	1093	13	6	22	8	16	26	2	15
+GCF_000008385.1	Wolbachia	Complete Genome	972	3	5	5	0	4	20	0	13
+GCF_002214625.1	Anaplasma	Complete Genome	953	5	4	0	0	6	3	0	14
+GCF_000530755.1	Wolbachia	Complete Genome	681	0	3	0	0	1	3	0	9
+GCF_013458815.1	Wolbachia	Complete Genome	1276	30	9	36	3	35	83	0	17
+GCF_029856955.1	Wolbachia	Complete Genome	1133	1	9	136	2	1	35	0	13
+GCF_008033215.1	Wolbachia	Complete Genome	1095	23	7	24	5	27	30	1	14
+GCF_054149795.1	Wolbachia	Complete Genome	1094	13	8	38	1	19	22	0	13
+GCF_000012565.1	Ehrlichia	Complete Genome	937	5	4	0	0	6	4	0	13
+GCF_000376605.1	Wolbachia	Complete Genome	1044	15	6	21	1	19	34	1	16
+GCF_947251775.1	Wolbachia	Complete Genome	1279	35	15	55	3	48	55	3	17
+GCF_025617515.1	Wolbachia	Complete Genome	1365	44	12	20	5	69	79	1	20
+GCF_046529255.1	Wolbachia	Complete Genome	1144	2	7	114	0	5	52	0	14
+GCF_947251935.1	Wolbachia	Complete Genome	1279	44	11	32	2	62	53	1	19
+GCF_947250665.1	Wolbachia	Complete Genome	1048	6	8	70	13	8	24	0	13
+GCF_977011065.1	Wolbachia	Complete Genome	1194	18	8	46	4	19	31	1	14
+GCF_947250625.1	Wolbachia	Complete Genome	1130	23	7	26	2	29	41	1	17
+GCF_947251435.1	Wolbachia	Complete Genome	1128	19	6	26	3	29	32	1	14
+GCF_947251765.1	Wolbachia	Complete Genome	1082	10	7	30	6	19	30	0	14
+GCF_020995475.1	Wolbachia	Complete Genome	1135	18	10	10	5	27	54	2	14
+GCF_947251625.1	Wolbachia	Complete Genome	1088	16	10	8	3	22	54	2	14
+GCF_947250585.1	Wolbachia	Complete Genome	1055	11	6	16	6	15	27	2	15
+GCF_947250465.1	Wolbachia	Complete Genome	1023	12	6	6	1	13	47	0	14
+GCF_947251965.1	Wolbachia	Complete Genome	943	3	4	27	0	3	15	2	13
+GCF_013365435.1	Wolbachia	Complete Genome	761	0	2	7	0	0	1	0	10
+GCF_040084705.1	Wolbachia	Complete Genome	1129	15	8	54	5	18	32	0	14
+GCF_000306885.1	Wolbachia	Complete Genome	686	0	4	0	0	1	3	0	9
+GCF_947251585.1	Wolbachia	Complete Genome	1462	49	29	68	13	67	73	2	19
+GCF_947251465.1	Wolbachia	Complete Genome	1381	42	14	35	5	63	84	0	20
+GCF_947250755.1	Wolbachia	Complete Genome	1426	52	17	27	5	72	89	3	21
+GCF_947251755.1	Wolbachia	Complete Genome	1355	37	12	56	3	51	50	0	18
+GCF_947250705.1	Wolbachia	Complete Genome	1329	39	14	25	7	57	74	0	21
+GCF_947250535.1	Wolbachia	Complete Genome	1308	40	14	17	4	54	72	0	21
+GCF_001931755.2	Wolbachia	Complete Genome	1466	29	16	39	6	46	87	0	16
+GCF_918697765.1	Wolbachia	Complete Genome	1224	22	9	55	10	34	37	2	16
+GCF_964273535.1	Wolbachia	Complete Genome	1141	10	10	18	7	20	39	4	14
+GCF_964277435.1	Wolbachia	Complete Genome	1352	41	13	25	8	59	78	3	17
+GCF_964026785.1	Wolbachia	Complete Genome	1314	37	14	40	2	51	66	1	16
+GCF_947250615.1	Wolbachia	Complete Genome	1487	53	19	28	15	73	87	7	25
+GCF_964026865.1	Wolbachia	Complete Genome	1391	39	25	48	8	59	64	0	17
+GCF_964028135.1	Wolbachia	Complete Genome	1269	24	18	41	12	30	73	0	18
+GCF_947251815.1	Wolbachia	Complete Genome	1299	25	24	45	14	42	54	0	15
+GCF_947251735.1	Wolbachia	Complete Genome	1322	32	8	27	16	45	73	0	19
+GCF_964026825.1	Wolbachia	Complete Genome	1345	37	14	40	7	49	77	1	18
+GCF_964028615.1	Wolbachia	Complete Genome	1308	37	12	21	5	56	71	1	17
+GCF_964028435.1	Wolbachia	Complete Genome	1330	28	26	40	4	43	52	3	17
+GCF_040207875.1	Wolbachia	Complete Genome	1294	23	14	37	19	34	60	1	14
+GCF_947250775.1	Wolbachia	Complete Genome	1407	35	33	24	8	54	57	2	18
+GCF_964030915.1	Wolbachia	Complete Genome	1277	30	15	30	10	43	69	6	15
+GCF_947250805.1	Wolbachia	Complete Genome	1298	42	11	28	10	61	63	1	20
+GCF_964026975.1	Wolbachia	Complete Genome	1182	18	23	19	3	30	64	0	16
+GCF_964028235.1	Wolbachia	Complete Genome	1283	25	12	29	4	43	68	0	16
+GCF_964028365.1	Wolbachia	Complete Genome	1300	37	14	59	4	56	54	3	18
+GCF_947251825.1	Wolbachia	Complete Genome	1441	25	39	28	20	34	81	0	18
+GCF_964028405.1	Wolbachia	Complete Genome	1274	24	28	27	3	36	77	4	15
+GCF_947250515.1	Wolbachia	Complete Genome	1341	49	16	23	2	60	86	1	17
+GCF_964263225.1	Wolbachia	Complete Genome	1219	30	11	21	2	41	51	1	16
+GCF_947250655.1	Wolbachia	Complete Genome	1199	35	11	8	1	48	57	2	17
+GCF_964028355.1	Wolbachia	Complete Genome	1206	15	9	51	5	26	57	0	16
+GCF_947250475.1	Wolbachia	Complete Genome	1253	25	12	19	5	42	69	1	19
+GCF_964028575.1	Wolbachia	Complete Genome	1326	31	25	87	9	35	40	1	16
+GCF_963931955.1	Wolbachia	Complete Genome	1211	22	14	31	10	35	40	2	18
+GCF_964031005.1	Wolbachia	Complete Genome	1310	42	9	32	7	59	61	1	18
+GCF_964028515.1	Wolbachia	Complete Genome	1221	29	9	24	8	35	53	2	15
+GCF_964028535.1	Wolbachia	Complete Genome	1257	33	8	28	6	44	61	2	18
+GCF_964026695.1	Wolbachia	Complete Genome	1285	36	15	22	0	49	73	0	16
+GCF_021609905.1	Wolbachia	Complete Genome	1240	31	17	33	4	45	37	2	17
+GCF_965178645.1	Wolbachia	Complete Genome	1277	42	14	13	4	56	66	2	17
+GCF_947250745.1	Wolbachia	Complete Genome	1189	26	10	18	1	34	62	2	19
+GCF_031205055.1	Wolbachia	Complete Genome	1231	15	12	24	10	30	52	1	14
+GCF_964028415.1	Wolbachia	Complete Genome	1303	25	17	71	14	38	45	3	13
+GCF_964028625.1	Wolbachia	Complete Genome	1258	26	22	33	1	36	61	1	16
+GCF_964028475.1	Wolbachia	Complete Genome	1269	35	12	73	9	47	37	0	19
+GCF_964264715.1	Wolbachia	Complete Genome	1139	10	5	98	6	14	26	2	14
+GCF_048537655.1	Wolbachia	Complete Genome	1168	20	10	24	18	25	42	3	17
+GCF_947251895.1	Wolbachia	Complete Genome	1185	19	11	36	11	33	40	2	14
+GCF_964030885.1	Wolbachia	Complete Genome	1154	18	12	46	11	24	40	0	14
+GCF_936270145.1	Wolbachia	Complete Genome	1144	14	6	42	7	17	27	0	14
+GCF_964030625.1	Wolbachia	Complete Genome	1265	35	14	26	1	52	74	2	16
+GCF_964028375.1	Wolbachia	Complete Genome	1161	24	10	18	3	31	59	1	14
+GCF_947251865.1	Wolbachia	Complete Genome	1186	15	21	19	0	25	58	0	16
+GCF_964026875.1	Wolbachia	Complete Genome	1252	24	12	63	9	37	42	1	15
+GCF_947250635.1	Wolbachia	Complete Genome	1216	23	7	20	6	33	55	1	18
+GCF_947250605.1	Wolbachia	Complete Genome	1221	30	9	16	5	44	63	0	19
+GCF_964027085.1	Wolbachia	Complete Genome	1309	31	13	81	5	44	40	0	14
+GCF_947251615.1	Wolbachia	Complete Genome	1387	27	13	35	5	46	47	1	15
+GCF_947250545.1	Wolbachia	Complete Genome	1192	31	10	19	3	40	66	1	15
+GCF_947251915.1	Wolbachia	Complete Genome	1074	10	6	37	13	8	24	1	16
+GCF_947251835.1	Wolbachia	Complete Genome	1237	27	10	21	4	40	65	0	17
+GCF_947250715.1	Wolbachia	Complete Genome	1235	23	14	15	4	33	42	2	17
+GCF_947250555.1	Wolbachia	Complete Genome	1239	33	10	14	7	46	67	0	18
+GCF_947250595.1	Wolbachia	Complete Genome	1239	31	12	13	5	48	60	2	18
+GCF_964026795.1	Wolbachia	Complete Genome	1115	17	12	16	5	21	54	2	14
+GCF_964026845.1	Wolbachia	Complete Genome	1217	25	15	19	4	38	60	2	14
+GCF_964028185.1	Wolbachia	Complete Genome	1385	27	17	48	4	41	38	1	17
+GCF_964028155.1	Wolbachia	Complete Genome	1189	24	6	20	6	35	49	0	15
+GCF_947250565.1	Wolbachia	Complete Genome	1240	25	7	44	4	37	36	0	16
+GCF_964028325.1	Wolbachia	Complete Genome	1233	21	15	19	5	37	46	2	14
+GCF_947251545.1	Wolbachia	Complete Genome	1272	13	12	40	4	18	43	2	16
+GCF_964026805.1	Wolbachia	Complete Genome	1369	20	15	58	5	34	41	2	15
+GCF_947251595.1	Wolbachia	Complete Genome	1241	32	8	33	6	44	40	4	19
+GCF_964031025.1	Wolbachia	Complete Genome	1115	24	7	27	0	35	25	2	15
+GCF_964019585.1	Candidatus	Complete Genome	1175	11	7	15	4	13	74	0	14
+GCF_964026815.1	Wolbachia	Complete Genome	1205	15	11	78	13	22	30	1	13
+GCF_964026945.1	Wolbachia	Complete Genome	1206	25	10	24	6	33	61	0	17
+GCF_964027055.1	Wolbachia	Complete Genome	1269	19	13	42	5	32	41	0	13
+GCF_964026995.1	Wolbachia	Complete Genome	1340	31	15	75	4	41	33	4	15
+GCF_964028425.1	Wolbachia	Complete Genome	1159	18	9	54	0	26	32	2	16
+GCF_964028605.1	Wolbachia	Complete Genome	958	0	4	95	1	0	13	0	11
+GCF_964026705.1	Wolbachia	Complete Genome	1264	30	14	24	5	45	47	2	15
+GCF_964028245.1	Wolbachia	Complete Genome	1219	21	23	24	2	29	47	0	16
+GCF_006542295.1	Wolbachia	Complete Genome	1153	28	6	30	1	37	39	0	15
+GCF_964026895.1	Wolbachia	Complete Genome	1198	30	12	55	1	42	42	0	14
+GCF_963966195.1	Wolbachia	Complete Genome	1210	18	9	75	5	26	24	0	14
+GCF_947251555.1	Wolbachia	Complete Genome	1150	23	12	19	5	37	39	1	14
+GCF_947250795.1	Wolbachia	Complete Genome	1198	20	8	34	5	34	35	0	15
+GCF_918342435.1	Wolbachia	Complete Genome	1132	12	5	55	18	15	30	0	15
+GCF_964028445.1	Wolbachia	Complete Genome	1174	22	11	21	5	30	34	2	14
+GCF_964026955.1	Wolbachia	Complete Genome	1151	11	9	78	1	15	18	2	13
+GCF_947251425.1	Wolbachia	Complete Genome	1222	32	8	27	8	43	48	3	15
+GCF_964019365.1	Wolbachia	Complete Genome	1179	16	15	90	5	20	27	0	13
+GCF_947250765.1	Wolbachia	Complete Genome	1197	16	11	35	9	19	28	0	16
+GCF_964028285.1	Wolbachia	Complete Genome	1195	15	9	45	12	23	53	0	15
+GCF_964026965.1	Wolbachia	Complete Genome	1175	21	10	64	2	30	25	4	14
+GCF_947251575.1	Wolbachia	Complete Genome	1081	14	7	23	1	17	31	1	15
+GCF_964188425.1	Wolbachia	Complete Genome	1199	24	11	19	5	35	55	1	16
+GCF_964026755.1	Wolbachia	Complete Genome	1104	9	11	88	1	14	25	0	13
+GCF_964030905.1	Wolbachia	Complete Genome	1136	24	13	23	5	34	33	3	15
+GCF_964026715.1	Wolbachia	Complete Genome	1233	18	11	72	5	27	27	0	14
+GCF_018467135.1	Wolbachia	Complete Genome	1126	19	7	24	7	26	34	1	15
+GCF_051130665.1	Wolbachia	Complete Genome	1076	13	9	53	6	10	34	0	14
+GCF_947250645.1	Wolbachia	Complete Genome	1090	7	14	35	3	13	38	2	14
+GCF_964277345.1	Wolbachia	Complete Genome	1229	24	12	82	6	36	32	1	17
+GCF_947250575.1	Wolbachia	Complete Genome	1183	23	10	11	4	31	60	0	17
+GCF_963969245.1	Wolbachia	Complete Genome	1172	16	12	81	2	23	27	2	15
+GCF_964027005.1	Wolbachia	Complete Genome	1152	16	21	50	5	30	34	0	15
+GCF_947250525.1	Wolbachia	Complete Genome	1124	18	10	19	2	21	58	1	14
+GCF_018467115.1	Wolbachia	Complete Genome	1132	19	7	23	8	26	34	1	15
+GCF_964027035.1	Wolbachia	Complete Genome	1113	16	7	15	8	22	55	0	14
+GCF_964028525.1	Wolbachia	Complete Genome	1164	17	10	23	7	21	40	2	17
+GCF_964026835.1	Wolbachia	Complete Genome	1174	26	13	65	5	34	37	2	14
+GCF_964277405.1	Wolbachia	Complete Genome	1085	5	8	35	2	7	36	0	13
+GCF_947251955.1	Wolbachia	Complete Genome	1168	25	6	28	9	33	40	5	15
+GCF_964028555.1	Wolbachia	Complete Genome	1216	24	13	19	0	36	52	0	17
+GCF_947251605.1	Wolbachia	Complete Genome	1125	19	10	10	3	28	55	1	14
+GCF_964027095.1	Wolbachia	Complete Genome	1198	23	11	21	5	33	38	2	15
+GCF_947250015.1	Wolbachia	Complete Genome	1074	16	7	23	14	22	28	2	14
+GCF_964031125.1	Wolbachia	Complete Genome	1022	11	7	29	3	16	24	1	14
+GCF_988205105.1	Wolbachia	Complete Genome	1065	0	5	0	0	0	1	0	9
+GCF_008245065.1	Wolbachia	Complete Genome	1105	16	12	5	3	19	51	0	17
+GCF_042182995.1	Wolbachia	Complete Genome	1103	9	9	81	6	7	27	0	11
+GCF_947250675.1	Wolbachia	Complete Genome	1140	22	12	8	3	30	55	0	14
+GCF_947251635.1	Wolbachia	Complete Genome	1129	5	5	73	3	10	27	0	13
+GCF_964026985.1	Wolbachia	Complete Genome	1131	13	10	74	9	13	24	0	15
+GCF_964026735.1	Wolbachia	Complete Genome	1198	10	8	30	6	13	47	2	13
+GCF_964264765.1	Wolbachia	Complete Genome	1217	25	8	65	7	32	37	4	15
+GCF_947251645.1	Wolbachia	Complete Genome	1216	15	9	43	2	20	29	2	16
+GCF_947250735.1	Wolbachia	Complete Genome	1178	24	13	21	1	36	41	0	16
+GCF_947251565.1	Wolbachia	Complete Genome	1141	25	7	24	7	31	36	4	15
+GCF_964028465.1	Wolbachia	Complete Genome	1135	12	9	82	9	17	19	0	14
+GCF_051602725.1	Wolbachia	Complete Genome	1109	14	5	25	8	20	50	0	15
+GCF_964028265.1	Wolbachia	Complete Genome	1158	15	12	68	0	20	26	2	15
+GCF_947251845.1	Wolbachia	Complete Genome	1117	22	7	8	3	31	54	0	17
+GCF_947251795.1	Wolbachia	Complete Genome	986	5	5	41	9	11	14	0	13
+GCF_978021855.1	Wolbachia	Complete Genome	1084	23	8	23	4	25	29	2	15
+GCF_964027015.1	Wolbachia	Complete Genome	1142	6	14	64	6	14	38	0	13
+GCF_964030705.1	Wolbachia	Complete Genome	1099	16	6	10	4	26	53	0	13
+GCF_964027025.1	Wolbachia	Complete Genome	1165	23	12	58	5	31	29	1	14
+GCF_018141665.1	Wolbachia	Complete Genome	1083	10	5	15	3	13	54	0	17
+GCF_964028505.1	Wolbachia	Complete Genome	1002	6	7	69	1	6	25	0	14
+GCF_964028225.1	Wolbachia	Complete Genome	1108	17	8	11	1	22	52	1	14
+GCF_947250725.1	Wolbachia	Complete Genome	1088	20	8	5	1	26	48	1	14
+GCF_964030675.1	Wolbachia	Complete Genome	1117	21	6	24	5	30	36	2	16
+GCF_947251725.1	Wolbachia	Complete Genome	1127	12	7	23	5	19	26	1	13
+GCF_947251805.1	Wolbachia	Complete Genome	1094	17	8	5	1	23	51	1	14
+GCF_964028305.1	Wolbachia	Complete Genome	1183	20	11	19	5	28	36	2	15
+GCF_964028595.1	Wolbachia	Complete Genome	1130	19	9	19	5	26	51	2	16
+GCF_964026915.1	Wolbachia	Complete Genome	1052	8	9	67	6	8	23	0	14
+GCF_023559125.1	Wolbachia	Complete Genome	1059	8	5	15	5	12	46	0	15
+GCF_964031185.1	Wolbachia	Complete Genome	1146	17	10	15	5	26	32	2	14
+GCF_023559145.1	Wolbachia	Complete Genome	1076	8	5	17	5	12	48	0	15
+GCF_947251875.1	Wolbachia	Complete Genome	1082	18	7	10	1	22	51	0	15
+GCF_964020175.1	Candidatus	Complete Genome	1112	11	7	19	0	20	50	0	12
+GCF_026015925.1	Wolbachia	Complete Genome	1125	21	4	28	10	24	25	2	15
+GCF_947251975.1	Wolbachia	Complete Genome	1094	19	8	8	2	25	49	3	15
+GCF_947251945.1	Wolbachia	Complete Genome	1076	13	8	29	8	18	29	0	13
+GCF_964277465.1	Wolbachia	Complete Genome	1150	11	8	69	5	15	19	0	13
+GCF_964277395.1	Wolbachia	Complete Genome	1048	11	7	23	3	11	49	0	13
+GCF_947251695.1	Wolbachia	Complete Genome	1073	17	8	25	1	23	21	1	14
+GCF_964027105.1	Wolbachia	Complete Genome	1154	15	9	65	5	18	20	0	14
+GCF_947251675.1	Wolbachia	Complete Genome	1021	12	6	30	7	13	22	0	15
+GCF_964028585.1	Wolbachia	Complete Genome	1108	11	4	12	4	15	50	1	12
+GCF_964028275.1	Wolbachia	Complete Genome	1079	12	10	16	3	17	49	2	14
+GCF_021378375.1	Wolbachia	Complete Genome	1129	16	7	18	40	14	35	0	12
+GCF_947251665.1	Wolbachia	Complete Genome	936	2	4	66	5	3	13	0	13
+GCF_947251505.1	Wolbachia	Complete Genome	1065	17	6	8	4	20	48	1	14
+GCF_964273365.1	Wolbachia	Complete Genome	1123	9	7	69	4	10	21	2	14
+GCF_032849005.1	Wolbachia	Complete Genome	1109	18	6	26	7	22	27	2	15
+GCF_017869285.1	Wolbachia	Complete Genome	1053	9	5	45	8	10	22	0	13
+GCF_964031055.1	Wolbachia	Complete Genome	1057	12	7	7	3	18	47	0	15
+GCF_947250695.1	Wolbachia	Complete Genome	1065	18	7	6	1	23	44	1	13
+GCF_947251515.1	Wolbachia	Complete Genome	1021	6	10	16	0	10	26	0	14
+GCF_004795975.1	Wolbachia	Complete Genome	1073	10	8	9	5	16	54	0	14
+GCF_947250505.1	Wolbachia	Complete Genome	1052	14	5	23	4	21	30	2	15
+GCF_042928915.1	Wolbachia	Complete Genome	1158	13	11	74	13	16	27	3	14
+GCF_964277365.1	Wolbachia	Complete Genome	1087	16	11	56	3	14	23	2	14
+GCF_947251655.1	Wolbachia	Complete Genome	1036	12	7	5	2	14	46	0	14
+GCF_021496215.1	Wolbachia	Complete Genome	1103	13	6	24	8	16	26	2	15
+GCF_964028545.1	Wolbachia	Complete Genome	1070	12	7	17	3	16	51	0	13
+GCF_947251495.1	Wolbachia	Complete Genome	1017	15	4	11	6	15	45	0	13
+GCF_947250785.1	Wolbachia	Complete Genome	1087	18	6	25	6	23	29	0	14
+GCF_964028495.1	Wolbachia	Complete Genome	1119	19	9	50	1	26	32	2	16
+GCF_964028455.1	Wolbachia	Complete Genome	1070	13	7	11	2	15	46	1	14
+GCF_964026725.1	Wolbachia	Complete Genome	1095	13	9	15	4	16	42	0	13
+GCF_964028205.1	Wolbachia	Complete Genome	1069	19	9	13	2	23	46	3	13
+GCF_964026765.1	Wolbachia	Complete Genome	1096	12	11	67	1	17	28	2	13
+GCF_964027115.1	Wolbachia	Complete Genome	1110	14	10	23	2	24	37	0	14
+GCF_964028485.1	Wolbachia	Complete Genome	1097	9	11	50	6	9	32	1	12
+GCF_000829315.1	Wolbachia	Complete Genome	1042	5	9	36	0	5	35	0	13
+GCF_032848195.1	Wolbachia	Complete Genome	1081	13	6	28	9	16	24	1	14
+GCF_964026745.1	Wolbachia	Complete Genome	1121	11	10	55	3	14	25	0	15
+GCF_048537595.1	Wolbachia	Complete Genome	1147	12	10	34	2	14	24	2	12
+GCF_039540065.1	Wolbachia	Complete Genome	1139	8	9	23	3	9	39	0	13
+GCF_024299005.1	Neoehrlichia	Complete Genome	930	5	5	0	0	6	2	0	13
+GCF_018491735.2	Wolbachia	Complete Genome	1099	8	8	7	4	12	42	1	14
+GCF_964263235.1	Wolbachia	Complete Genome	1043	10	8	14	4	16	18	0	13
+GCF_964028175.1	Wolbachia	Complete Genome	1066	7	7	61	4	7	17	0	14
+GCF_964026905.1	Wolbachia	Complete Genome	890	1	4	56	0	2	8	0	13
+GCF_964028125.1	Wolbachia	Complete Genome	1046	9	10	42	0	9	25	1	14
+GCF_012277315.1	Wolbachia	Complete Genome	1110	6	6	16	3	7	33	0	14
+GCF_947251475.1	Wolbachia	Complete Genome	1008	10	4	22	0	11	25	3	14
+GCF_024804185.1	Wolbachia	Complete Genome	1137	15	7	22	1	17	24	2	15
+GCF_964028565.1	Wolbachia	Complete Genome	1070	8	10	50	6	7	21	0	13
+GCF_964028115.1	Wolbachia	Complete Genome	1060	13	11	19	0	18	20	0	13
+GCF_947251485.1	Wolbachia	Complete Genome	1076	3	5	23	3	6	19	0	13
+GCF_012030695.1	Wolbachia	Complete Genome	979	3	5	2	0	3	19	0	13
+GCF_020002265.1	Candidatus	Complete Genome	905	5	4	0	0	4	1	0	13
+GCF_013365455.1	Wolbachia	Complete Genome	679	0	3	0	0	0	2	0	8
+GCF_013365475.1	Wolbachia	Complete Genome	642	0	4	0	0	0	2	0	12
+GCF_013365495.1	Wolbachia	Complete Genome	614	0	1	0	0	0	2	0	9
+GCF_025021925.1	Wolbachia	Complete Genome	486	0	2	0	0	0	0	0	9
+GCF_000073005.1	Wolbachia	Chromosome	1143	24	8	14	5	27	51	1	17
+GCF_947250485.1	Wolbachia	Chromosome	1061	16	7	6	1	17	54	0	14
+GCF_017869155.1	Wolbachia	Chromosome	1014	9	5	16	0	9	26	2	15
+GCF_012790675.1	Anaplasma	Chromosome	888	6	4	0	0	5	3	0	13
+GCF_003999585.1	Wolbachia	Chromosome	1043	21	5	10	7	22	42	0	13
+GCF_918315375.1	Wolbachia	Chromosome	480	3	1	3	0	7	21	0	9
+GCF_014771645.1	Candidatus	Chromosome	1009	13	6	28	4	15	34	0	13
+GCF_001758565.1	Wolbachia	Chromosome	1068	16	6	20	10	22	27	1	15
+GCF_001439985.1	Wolbachia	Chromosome	1051	2	7	2	2	1	30	0	13
+GCF_000964685.1	Anaplasma	Contig	1029	8	4	0	0	7	2	0	13
+GCF_007115015.1	Wolbachia	Scaffold	1338	33	11	25	13	56	78	0	20
+GCF_025628805.1	Anaplasma	Scaffold	856	4	4	0	0	6	2	0	12
+GCF_004181775.1	Ehrlichia	Contig	970	5	4	0	0	6	5	0	13
+GCF_002204235.2	Wolbachia	Scaffold	990	6	7	9	0	6	24	0	12
+GCF_048054115.1	Wolbachia	Scaffold	935	0	4	8	0	1	34	2	13
+GCF_947179405.1	Wolbachia	Contig	1113	13	9	33	8	18	29	0	14
+GCF_000333795.1	Wolbachia	Contig	1117	24	9	61	4	28	26	2	14
+GCF_947179535.1	Wolbachia	Contig	1331	42	13	26	7	55	73	1	22
+GCF_947179425.1	Wolbachia	Contig	1321	33	11	28	5	51	75	0	21
+GCF_947179345.1	Wolbachia	Contig	1301	41	12	25	10	54	78	2	17
+GCF_000964795.1	Candidatus	Contig	916	5	4	0	0	6	4	0	13
+GCF_947179385.1	Wolbachia	Contig	1198	30	12	17	2	40	69	0	16
+GCF_018555315.1	Wolbachia	Contig	1113	16	8	18	5	18	53	0	15
+GCF_947179475.1	Wolbachia	Contig	1112	13	7	40	0	18	30	1	14
+GCF_947179505.1	Wolbachia	Contig	1278	30	10	22	10	42	72	2	17
+GCF_947179555.1	Wolbachia	Contig	1351	33	29	45	13	55	55	0	15
+GCF_016031645.1	Wolbachia	Contig	1153	11	5	20	3	12	29	2	16
+GCF_947179575.1	Wolbachia	Contig	1125	14	6	35	2	21	47	4	16
+GCF_947179465.1	Wolbachia	Contig	1089	17	17	6	3	23	51	1	15
+GCF_947179455.1	Wolbachia	Contig	1133	25	13	9	4	27	49	1	15
+GCF_947179545.1	Wolbachia	Contig	1035	7	4	39	1	9	19	2	13
+GCF_947179355.1	Wolbachia	Contig	1174	18	10	25	8	27	58	0	13
+GCF_947179375.1	Wolbachia	Contig	1265	31	10	24	8	46	72	0	18
+GCF_001027565.1	Wolbachia	Contig	1257	29	18	17	18	33	65	0	15
+GCF_947179145.1	Wolbachia	Contig	1349	40	14	25	11	63	73	2	20
+GCF_947179565.1	Wolbachia	Contig	1161	25	12	17	6	29	47	3	14
+GCF_045765165.1	Wolbachia	Contig	1032	3	4	4	0	7	27	0	13
+GCF_947179415.1	Wolbachia	Contig	1076	9	5	20	4	10	23	1	13
+GCF_007115045.1	Wolbachia	Scaffold	1232	21	14	30	9	31	59	0	16
+GCF_020405475.1	Wolbachia	Contig	1195	23	8	21	11	39	60	0	17
+GCF_018454475.1	Wolbachia	Contig	1126	18	6	25	5	22	33	4	14
+GCF_029169405.1	Wolbachia	Scaffold	684	0	2	0	0	0	2	0	9
+GCF_013366805.1	Wolbachia	Contig	828	1	2	7	0	0	3	0	10
+GCF_006334525.1	Wolbachia	Contig	1017	3	21	16	0	2	45	0	13
+GCF_041154185.1	Wolbachia	Contig	983	8	3	9	0	7	32	0	9
+GCF_009012935.1	Wolbachia	Scaffold	1055	16	6	26	6	16	27	2	15
+GCF_053891855.1	Wolbachia	Scaffold	1028	7	5	23	2	10	44	1	15
+GCF_018454455.1	Wolbachia	Contig	1104	17	6	49	6	21	28	1	15
+GCF_002300525.1	Wolbachia	Scaffold	1090	24	7	26	5	28	26	1	14
+GCF_028982115.1	Wolbachia	Scaffold	985	4	7	14	0	7	13	2	13
+GCF_032584115.1	Wolbachia	Scaffold	1149	23	7	29	6	29	31	2	15
+GCF_028981865.1	Wolbachia	Scaffold	1010	6	10	13	0	8	13	2	13
+GCF_000723225.2	Wolbachia	Scaffold	1152	23	8	15	5	29	53	0	15
+GCF_014354315.1	Wolbachia	Scaffold	1064	15	6	24	1	18	35	1	16
+GCF_003344345.1	Wolbachia	Contig	1437	39	25	49	27	58	76	0	19
+GCF_033042245.1	Wolbachia	Scaffold	1181	34	7	31	8	40	35	2	15
+GCF_028981745.1	Wolbachia	Scaffold	1104	23	6	25	4	28	32	1	15
+GCF_048054155.1	Wolbachia	Scaffold	1119	10	7	14	2	13	46	2	16
+GCF_036903315.1	Anaplasma	Contig	870	6	4	0	0	5	2	0	13
+GCF_001675695.1	Wolbachia	Contig	1263	19	9	24	4	34	38	0	14
+GCF_001675715.1	Wolbachia	Contig	1322	29	11	22	5	43	46	0	15
+GCF_001675775.1	Wolbachia	Contig	1261	24	10	23	6	33	44	1	14
+GCF_017916175.1	Wolbachia	Scaffold	1080	20	6	31	5	23	25	2	15
+GCF_902713635.1	Wolbachia	Scaffold	1130	21	6	22	3	29	29	2	14
+GCF_028981925.1	Wolbachia	Scaffold	1085	16	6	34	6	19	23	2	14
+GCF_014534705.1	Wolbachia	Scaffold	1260	31	10	42	0	41	111	0	15
+GCF_005862135.1	Wolbachia	Scaffold	1094	18	7	20	5	24	32	1	15
+GCF_020278625.1	Wolbachia	Scaffold	1017	3	6	1	1	2	21	0	13
+GCF_001675785.1	Wolbachia	Scaffold	1276	23	12	18	4	31	44	0	15
+GCF_036711655.1	Wolbachia	Contig	991	5	6	5	1	5	53	0	10
+GCF_028982105.1	Wolbachia	Scaffold	1051	3	4	19	7	3	20	2	13
+GCF_001266585.1	Wolbachia	Scaffold	970	11	7	3	1	16	34	1	13
+GCF_013309895.1	Wolbachia	Contig	1091	7	9	21	10	9	17	0	15
+GCF_900343045.1	Wolbachia	Contig	1083	19	9	10	3	28	42	0	13
+GCF_059414725.1	Wolbachia	Contig	1263	15	7	16	10	22	54	0	14
+GCF_020278605.1	Wolbachia	Scaffold	976	2	6	0	1	2	16	0	15
+GCF_028981765.1	Wolbachia	Scaffold	1041	10	6	23	6	11	23	2	13
+GCF_028982185.1	Wolbachia	Scaffold	987	5	4	22	0	5	18	4	13
+GCF_028981785.1	Wolbachia	Scaffold	992	6	7	20	2	5	16	1	14
+GCF_044752445.1	Wolbachia	Scaffold	1109	22	7	26	2	20	32	1	15
+GCF_013366855.1	Wolbachia	Contig	947	2	4	13	0	2	13	0	15
+GCF_028982005.1	Wolbachia	Scaffold	977	7	7	13	2	6	18	1	13
+GCF_032584155.1	Wolbachia	Contig	1068	17	6	19	6	19	29	2	14
+GCF_000689175.1	Wolbachia	Scaffold	859	9	8	21	0	8	12	0	12
+GCF_900343035.1	Wolbachia	Contig	1189	18	12	19	8	22	49	1	13
+GCF_000050425.1	Ehrlichia	Complete Genome	921	5	4	0	0	6	4	0	13
+GCF_000508225.1	Ehrlichia	Complete Genome	879	5	4	0	0	6	5	0	12
+GCF_045865005.1	Wolbachia	Complete Genome	1465	59	16	71	0	90	65	1	21
+GCF_045865015.1	Wolbachia	Complete Genome	1346	42	12	30	1	66	66	0	18
+GCF_030295095.1	Wolbachia	Complete Genome	1222	34	12	24	3	36	75	0	17
+GCF_017604245.1	Wolbachia	Complete Genome	1292	35	10	29	10	51	50	1	16
+GCF_055379005.1	Wolbachia	Complete Genome	1232	32	9	15	6	48	54	1	20
+GCF_045865075.1	Wolbachia	Complete Genome	1209	31	12	18	3	35	71	0	15
+GCF_019665805.1	Wolbachia	Complete Genome	1084	4	5	33	22	9	34	0	15
+GCF_002374845.2	Wolbachia	Complete Genome	1080	4	5	33	22	9	34	0	15
+GCF_002379145.2	Wolbachia	Complete Genome	1072	5	5	33	22	9	34	0	15
+GCF_030295115.1	Wolbachia	Complete Genome	1162	27	10	15	2	33	68	0	16
+GCF_045865065.1	Wolbachia	Complete Genome	1221	30	10	26	8	39	55	1	17
+GCF_060810185.1	Wolbachia	Complete Genome	1226	16	37	37	43	18	33	0	15
+GCF_965253415.1	Wolbachia	Complete Genome	1010	11	5	34	11	12	20	2	14
+GCF_055380965.1	Wolbachia	Complete Genome	1100	10	13	17	1	13	52	0	15
+GCF_045865035.1	Wolbachia	Complete Genome	1135	19	10	20	7	26	51	1	16
+GCF_009732755.1	Wolbachia	Complete Genome	1081	12	7	31	11	16	26	4	14
+GCF_058310035.1	Wolbachia	Complete Genome	1086	9	4	21	2	14	46	0	13
+GCF_965267065.1	Wolbachia	Complete Genome	1119	17	6	29	5	22	30	2	14
+GCF_061290975.1	Wolbachia	Complete Genome	1083	21	6	26	7	24	26	2	15
+GCF_045865045.1	Wolbachia	Complete Genome	1132	18	9	19	7	25	51	1	16
+GCF_045865055.1	Wolbachia	Complete Genome	1084	8	5	22	4	12	47	0	15
+GCF_045865025.1	Wolbachia	Complete Genome	1171	18	11	60	4	24	29	1	16
+GCF_007972595.1	Wolbachia	Complete Genome	1099	12	6	23	9	15	26	2	15
+GCF_965253345.1	Wolbachia	Complete Genome	1088	15	5	21	6	18	32	0	14
+GCF_061292715.1	Wolbachia	Complete Genome	1096	18	5	22	5	18	32	0	14
+GCF_053604395.1	Wolbachia	Complete Genome	1085	13	6	21	9	16	26	2	15
+GCF_007972745.1	Wolbachia	Complete Genome	1102	13	6	25	9	16	26	2	15
+GCF_061291865.1	Wolbachia	Complete Genome	1094	15	6	22	8	18	25	2	14
+GCF_061291895.1	Wolbachia	Complete Genome	1096	15	6	21	9	18	25	2	14
+GCF_018491625.2	Wolbachia	Complete Genome	1086	0	4	4	5	1	34	0	15
+GCF_004171285.1	Wolbachia	Complete Genome	1084	5	5	34	22	9	34	0	15
+GCF_061402425.1	Anaplasma	Complete Genome	1009	8	4	0	0	8	3	0	13
+GCF_050955495.1	Anaplasma	Complete Genome	1010	7	4	0	0	7	2	0	13
+GCF_058312735.1	Anaplasma	Complete Genome	988	9	4	0	0	8	3	0	13
+GCF_023278635.1	Anaplasma	Complete Genome	982	5	4	0	0	6	2	0	14
+GCF_061402405.1	Anaplasma	Complete Genome	915	8	4	0	0	8	2	0	14
+GCF_013487825.1	Anaplasma	Complete Genome	1074	7	4	0	0	6	4	0	13
+GCF_000689635.2	Anaplasma	Complete Genome	1064	8	4	0	0	6	3	0	13
+GCF_000439775.1	Anaplasma	Complete Genome	1015	8	4	0	0	7	2	0	13
+GCF_000439755.1	Anaplasma	Complete Genome	1008	8	4	0	0	7	2	0	13
+GCF_000013125.1	Anaplasma	Complete Genome	997	7	4	0	0	6	3	0	13
+GCF_000011945.1	Anaplasma	Complete Genome	937	4	4	0	0	5	2	0	14
+GCF_016584325.1	Wolbachia	Complete Genome	1090	13	6	21	8	16	26	2	15
+GCF_016584355.1	Wolbachia	Complete Genome	1090	13	6	21	8	16	26	2	15
+GCF_049544845.1	Wolbachia	Complete Genome	1090	13	6	22	8	16	26	2	14
+GCF_947538885.1	Wolbachia	Complete Genome	1084	13	6	23	8	16	26	2	15
+GCF_016584405.1	Wolbachia	Complete Genome	1099	13	6	23	8	16	26	2	15
+GCF_016584425.1	Wolbachia	Complete Genome	1096	13	6	22	9	16	26	2	15
+GCF_000008025.1	Wolbachia	Complete Genome	1154	13	11	59	8	17	25	2	15
+GCF_016584375.1	Wolbachia	Complete Genome	1078	13	6	20	8	16	25	2	14
+GCF_022814825.1	Ehrlichia	Complete Genome	925	5	4	0	0	6	4	0	13
+GCF_013461095.1	Ehrlichia	Complete Genome	924	5	4	0	0	6	5	0	13
+GCF_013462075.1	Ehrlichia	Complete Genome	920	5	4	0	0	6	5	0	13
+GCF_013461585.1	Ehrlichia	Complete Genome	917	5	4	0	0	6	4	0	13
+GCF_013460375.1	Ehrlichia	Complete Genome	921	5	4	0	0	6	5	0	13
+GCF_013461435.1	Ehrlichia	Complete Genome	928	5	4	0	0	6	4	0	13
+GCF_013460855.1	Ehrlichia	Complete Genome	920	5	4	0	0	6	5	0	13
+GCF_000050405.1	Ehrlichia	Complete Genome	931	5	4	0	0	6	5	0	13
+GCF_004795935.1	Wolbachia	Complete Genome	977	3	6	4	0	3	21	0	12
+GCF_000632865.1	Ehrlichia	Complete Genome	902	7	4	0	0	6	5	0	13
+GCF_000632885.1	Ehrlichia	Complete Genome	901	7	4	0	0	6	5	0	13
+GCF_000632905.1	Ehrlichia	Complete Genome	905	7	4	0	0	6	5	0	13
+GCF_000632945.1	Ehrlichia	Complete Genome	901	7	4	0	0	6	5	0	13
+GCF_000632925.1	Ehrlichia	Complete Genome	891	7	4	0	0	6	5	0	13
+GCF_000632815.1	Ehrlichia	Complete Genome	895	7	4	0	0	6	5	0	13
+GCF_000632965.1	Ehrlichia	Complete Genome	899	7	4	0	0	6	5	0	13
+GCF_053502655.1	Neorickettsia	Complete Genome	765	4	3	1	0	4	4	0	13
+GCF_019355355.1	Wolbachia	Complete Genome	1191	28	9	34	1	28	67	0	16
+GCF_019355375.1	Wolbachia	Complete Genome	1181	26	9	34	1	28	67	0	16
+GCF_019355235.1	Wolbachia	Complete Genome	1208	26	8	35	1	28	68	0	16
+GCF_018689955.1	Wolbachia	Complete Genome	1130	15	7	23	7	22	33	1	15
+GCF_021869995.1	Ehrlichia	Complete Genome	940	5	4	0	0	6	4	0	13
+GCF_021870015.1	Ehrlichia	Complete Genome	940	5	4	0	0	6	4	0	13
+GCF_021870035.1	Ehrlichia	Complete Genome	940	5	4	0	0	6	4	0	13
+GCF_018690035.1	Wolbachia	Complete Genome	1081	10	8	9	5	16	52	0	14
+GCF_018690095.1	Wolbachia	Complete Genome	1095	16	5	22	5	16	32	0	14
+GCF_000376585.1	Wolbachia	Complete Genome	1101	16	9	9	5	22	59	0	15
+GCF_947251685.1	Wolbachia	Complete Genome	1226	31	14	17	7	46	41	2	17
+GCF_947251925.1	Wolbachia	Complete Genome	1229	21	12	20	8	36	39	3	17
+GCF_947251535.1	Wolbachia	Complete Genome	1202	29	10	15	1	38	71	0	18
+GCF_947251745.1	Wolbachia	Complete Genome	1115	18	7	24	3	24	39	2	17
+GCF_947250815.1	Wolbachia	Complete Genome	1132	19	11	10	3	28	54	2	14
+GCF_947251525.1	Wolbachia	Complete Genome	1107	18	9	33	9	25	35	2	15
+GCF_947250685.1	Wolbachia	Complete Genome	1051	8	4	37	21	8	21	3	14
+GCF_947250495.1	Wolbachia	Complete Genome	1024	7	4	37	2	8	24	2	13
+GCF_947251705.1	Wolbachia	Complete Genome	1043	8	10	23	7	11	25	0	13
+GCF_959347385.1	Wolbachia	Complete Genome	769	0	2	8	0	0	1	0	11
+GCF_964026885.1	Wolbachia	Complete Genome	1396	46	15	34	8	62	80	0	14
+GCF_963966205.1	Wolbachia	Complete Genome	1240	24	17	87	7	29	35	1	11
+GCF_964027125.1	Wolbachia	Complete Genome	1235	26	16	32	4	35	47	0	13
+GCF_964028315.1	Wolbachia	Complete Genome	1364	40	20	46	14	60	59	1	16
+GCF_964028195.1	Wolbachia	Complete Genome	1334	34	22	44	23	45	56	0	17
+GCF_964027045.1	Wolbachia	Complete Genome	1294	31	19	72	14	45	41	1	15
+GCF_056314365.1	Wolbachia	Complete Genome	1132	13	7	40	20	18	39	0	15
+GCF_964028215.1	Wolbachia	Complete Genome	1281	22	13	80	25	28	25	5	12
+GCF_048537605.1	Wolbachia	Complete Genome	1261	35	11	30	5	49	45	1	15
+GCF_048537645.1	Wolbachia	Complete Genome	1201	23	16	20	2	40	65	0	15
+GCF_012277295.1	Wolbachia	Complete Genome	1184	10	4	30	5	13	60	0	15
+GCF_964028105.1	Wolbachia	Complete Genome	1282	28	16	22	5	44	45	2	16
+GCF_964028165.1	Wolbachia	Complete Genome	1173	16	14	84	2	20	28	0	13
+GCF_964026855.1	Wolbachia	Complete Genome	1254	25	10	47	4	37	38	2	14
+GCF_964026925.1	Wolbachia	Complete Genome	1201	13	14	69	12	16	27	2	13
+GCF_000022285.1	Wolbachia	Complete Genome	1124	24	10	57	4	27	30	1	14
+GCF_964026775.1	Wolbachia	Complete Genome	1225	25	16	67	6	32	34	1	13
+GCF_964028345.1	Wolbachia	Complete Genome	1172	11	13	35	8	13	28	2	15
+GCF_964028395.1	Wolbachia	Complete Genome	1216	17	8	55	10	28	24	2	16
+GCF_964028385.1	Wolbachia	Complete Genome	1239	18	13	46	4	29	42	0	13
+GCF_988205095.1	Wolbachia	Complete Genome	1113	0	5	13	0	0	5	0	10
+GCF_964028095.1	Wolbachia	Complete Genome	1156	19	16	19	4	28	56	2	14
+GCF_964028295.1	Wolbachia	Complete Genome	1145	12	13	50	2	20	32	0	14
+GCF_059025285.1	Wolbachia	Complete Genome	1056	7	9	46	0	7	36	0	13
+GCF_004795955.1	Wolbachia	Complete Genome	1079	10	8	8	5	16	52	0	14
+GCF_964026935.1	Wolbachia	Complete Genome	1105	17	9	49	0	20	29	4	14
+GCF_017896365.1	Wolbachia	Complete Genome	1082	13	6	22	8	16	26	2	15
+GCF_017896245.1	Wolbachia	Complete Genome	1097	13	6	22	8	16	26	2	15
+GCF_021496155.1	Wolbachia	Complete Genome	1102	13	6	24	8	16	26	2	15
+GCF_021496175.1	Wolbachia	Complete Genome	1102	13	6	24	8	16	26	2	15
+GCF_021496195.1	Wolbachia	Complete Genome	1102	13	6	24	8	16	26	2	15
+GCF_021496235.1	Wolbachia	Complete Genome	1102	13	6	24	8	16	26	2	15
+GCF_017896325.1	Wolbachia	Complete Genome	1097	13	6	22	8	16	26	2	15
+GCF_017896345.1	Wolbachia	Complete Genome	1099	13	6	22	8	16	26	2	15
+GCF_021497225.1	Wolbachia	Complete Genome	1099	13	6	26	8	16	26	2	15
+GCF_017896285.1	Wolbachia	Complete Genome	1100	13	6	22	8	16	26	2	15
+GCF_017896305.1	Wolbachia	Complete Genome	1084	13	6	21	8	16	26	2	15
+GCF_017896265.1	Wolbachia	Complete Genome	1096	13	6	21	8	16	26	2	15
+GCF_024299025.1	Neoehrlichia	Complete Genome	929	5	5	0	0	6	2	0	13
+GCF_049435495.1	Wolbachia	Complete Genome	982	6	4	21	5	9	16	2	12
+GCF_024205405.1	Wolbachia	Chromosome	1123	7	7	62	3	9	50	0	14
+GCF_061290955.1	Wolbachia	Chromosome	1099	18	5	24	5	19	32	0	14
+GCF_022343865.1	Wolbachia	Chromosome	1100	13	6	24	8	16	26	2	15
+GCF_014107475.1	Wolbachia	Chromosome	1028	16	6	20	0	22	22	2	15
+GCF_014107455.1	Wolbachia	Chromosome	1020	6	8	14	0	8	13	2	13
+GCF_022343885.1	Wolbachia	Chromosome	1094	13	6	24	8	16	26	2	15
+GCF_022343925.1	Wolbachia	Chromosome	1093	13	6	25	8	16	26	2	15
+GCF_022343905.1	Wolbachia	Chromosome	1094	13	6	24	8	16	26	2	15
+GCF_022343845.1	Wolbachia	Chromosome	1094	13	6	24	8	16	26	2	15
+GCF_000439795.1	Anaplasma	Chromosome	1016	8	4	0	0	7	2	0	13
+GCF_003515675.1	Anaplasma	Chromosome	916	5	4	0	0	6	1	0	13
+GCF_003515735.1	Anaplasma	Chromosome	920	5	4	0	0	6	1	0	13
+GCF_000495535.1	Anaplasma	Chromosome	892	5	3	0	0	6	1	0	11
+GCF_000495495.1	Anaplasma	Chromosome	916	5	4	0	0	6	2	0	14
+GCF_013461265.1	Ehrlichia	Chromosome	929	5	4	0	0	6	5	0	13
+GCF_013461855.1	Ehrlichia	Chromosome	920	5	4	0	0	6	5	0	13
+GCF_013461715.1	Ehrlichia	Chromosome	924	5	4	0	0	6	5	0	13
+GCF_009728835.1	Ehrlichia	Chromosome	941	5	4	0	0	5	5	0	13
+GCF_009728815.1	Ehrlichia	Chromosome	934	5	4	0	0	5	5	0	13
+GCF_013460615.1	Ehrlichia	Chromosome	921	5	4	0	0	6	5	0	13
+GCF_022814805.1	Ehrlichia	Chromosome	923	5	4	0	0	6	5	0	13
+GCF_009728855.1	Ehrlichia	Chromosome	936	5	4	0	0	5	5	0	13
+GCF_022833055.1	Ehrlichia	Chromosome	922	5	4	0	0	6	5	0	13
+GCF_013096535.2	Wolbachia	Chromosome	1213	26	9	32	2	30	71	0	16
+GCF_013096355.2	Wolbachia	Chromosome	1218	26	9	32	2	30	71	0	17
+GCF_013096725.2	Wolbachia	Chromosome	1193	30	9	36	1	35	70	0	16
+GCF_021497245.1	Wolbachia	Chromosome	1104	13	6	24	8	16	26	2	15
+GCF_021497205.1	Wolbachia	Chromosome	1098	13	6	24	8	16	26	2	15
+GCF_936270435.1	Wolbachia	Chromosome	1171	16	20	42	13	25	38	0	14
+GCF_019186745.1	Neoehrlichia	Chromosome	843	5	4	0	0	6	2	0	13
+GCF_019186785.1	Neoehrlichia	Chromosome	844	5	4	0	0	6	2	0	13
+GCF_019186765.1	Neoehrlichia	Chromosome	845	5	4	0	0	6	2	0	13
+GCF_000215485.1	Anaplasma	Contig	902	3	4	0	0	4	1	0	14
+GCF_030267425.1	Wolbachia	Scaffold	1059	18	6	20	0	22	36	1	14
+GCF_030373985.1	Wolbachia	Contig	1002	2	5	3	3	1	23	0	13
+GCF_014129655.1	Wolbachia	Scaffold	1106	14	7	29	13	15	38	3	13
+GCF_965253375.1	Wolbachia	Contig	1001	11	5	27	8	12	20	2	14
+GCF_014129515.1	Wolbachia	Scaffold	1100	19	7	26	10	22	24	2	15
+GCF_014129525.1	Wolbachia	Scaffold	1080	16	5	21	5	16	32	0	14
+GCF_014129685.1	Wolbachia	Scaffold	1042	3	15	20	7	3	23	1	13
+GCF_014129535.1	Wolbachia	Scaffold	1263	18	16	36	12	33	40	0	14
+GCF_965253335.1	Wolbachia	Contig	1045	10	5	30	7	11	20	2	14
+GCF_014129565.1	Wolbachia	Scaffold	1271	19	15	28	10	34	39	0	14
+GCF_001752665.1	Wolbachia	Scaffold	875	0	4	4	0	0	27	0	11
+GCF_965253305.1	Wolbachia	Scaffold	1057	10	5	32	8	11	20	2	14
+GCF_014129645.1	Wolbachia	Scaffold	1029	3	4	17	6	3	20	1	13
+GCF_014129615.1	Wolbachia	Scaffold	1066	11	6	28	14	12	28	0	13
+GCF_000742435.1	Wolbachia	Contig	1041	8	5	22	9	9	22	1	13
+GCF_965258315.1	Wolbachia	Scaffold	1091	15	5	25	5	18	32	0	14
+GCF_965258305.1	Wolbachia	Contig	1097	14	5	26	5	17	32	0	14
+GCF_965253435.1	Wolbachia	Contig	1092	15	5	25	5	16	32	0	14
+GCF_014333535.1	Wolbachia	Scaffold	1112	26	7	16	3	27	28	0	15
+GCF_965253355.1	Wolbachia	Contig	1124	14	7	29	6	19	28	1	13
+GCF_965258295.1	Wolbachia	Scaffold	1108	17	6	29	4	22	29	2	14
+GCF_965253405.1	Wolbachia	Contig	1045	11	5	30	7	12	20	2	14
+GCF_965253315.1	Wolbachia	Scaffold	1068	10	5	31	6	11	20	2	14
+GCF_965253425.1	Wolbachia	Scaffold	1080	10	5	29	6	11	20	2	14
+GCF_014129605.1	Wolbachia	Scaffold	951	3	4	36	0	4	17	4	12
+GCF_023661085.1	Wolbachia	Scaffold	1095	14	7	17	2	19	33	1	17
+GCF_000242415.2	Wolbachia	Contig	1027	10	5	7	1	14	35	0	15
+GCF_000333775.1	Wolbachia	Contig	1180	36	11	13	1	42	59	1	20
+GCF_000475015.1	Wolbachia	Scaffold	1090	13	6	25	7	16	25	2	16
+GCF_002318985.1	Wolbachia	Contig	1017	16	7	6	2	19	42	0	14
+GCF_001983615.1	Wolbachia	Contig	1083	19	8	18	2	24	32	1	17
+GCF_000968465.1	Anaplasma	Contig	1019	8	4	0	0	7	3	0	12
+GCF_900088625.1	Anaplasma	Contig	1039	5	4	0	0	6	3	0	15
+GCF_900078505.1	Anaplasma	Contig	1108	7	4	0	0	6	4	0	16
+GCF_900088615.1	Anaplasma	Contig	1055	5	4	0	0	6	2	0	15
+GCF_002849375.1	Anaplasma	Scaffold	1014	7	4	0	0	6	3	0	14
+GCF_061576645.1	Anaplasma	Contig	1014	8	4	0	0	8	2	0	13
+GCF_900000025.1	Anaplasma	Scaffold	973	7	4	0	0	6	3	0	14
+GCF_061579155.1	Anaplasma	Contig	1044	9	4	0	0	8	2	0	15
+GCF_061579115.1	Anaplasma	Contig	1072	9	4	0	0	8	2	0	15
+GCF_061579245.1	Anaplasma	Contig	1058	8	4	0	0	9	2	0	15
+GCF_061579125.1	Anaplasma	Contig	1036	8	4	0	0	8	3	0	14
+GCF_023476575.1	Anaplasma	Scaffold	981	6	4	0	0	7	4	0	13
+GCF_061576485.1	Anaplasma	Contig	1060	9	4	0	0	8	3	0	14
+GCF_061576555.1	Anaplasma	Contig	1061	9	4	0	0	8	4	0	13
+GCF_061576595.1	Anaplasma	Contig	1062	9	4	0	0	8	3	0	14
+GCF_061579225.1	Anaplasma	Contig	1064	9	4	0	0	7	2	0	14
+GCF_061576465.1	Anaplasma	Contig	1064	9	4	0	0	8	3	0	15
+GCF_061576575.1	Anaplasma	Contig	1029	8	4	0	0	8	2	0	16
+GCF_900088645.1	Anaplasma	Contig	1144	9	7	0	0	7	3	0	13
+GCF_000964945.1	Anaplasma	Contig	992	8	4	0	0	7	3	0	13
+GCF_000964935.1	Anaplasma	Contig	997	8	4	0	0	7	3	0	13
+GCF_000478445.1	Anaplasma	Contig	1026	8	4	0	0	7	3	0	13
+GCF_000478425.1	Anaplasma	Contig	1014	8	4	0	0	7	3	0	13
+GCF_000689655.1	Anaplasma	Contig	1011	7	4	0	0	7	2	0	13
+GCF_000965125.1	Anaplasma	Contig	1024	8	4	0	0	7	3	0	13
+GCF_000964985.1	Anaplasma	Contig	1023	8	4	0	0	7	2	0	12
+GCF_000689615.1	Anaplasma	Contig	1041	8	4	0	0	7	3	0	13
+GCF_000964725.1	Anaplasma	Contig	1012	9	4	0	0	6	3	0	12
+GCF_000964915.1	Anaplasma	Contig	1027	9	4	0	0	7	3	0	15
+GCF_053312435.1	Anaplasma	Scaffold	918	6	4	0	0	7	1	0	13
+GCF_008690255.1	Anaplasma	Contig	928	5	4	0	0	6	2	0	13
+GCF_008274665.1	Anaplasma	Contig	924	5	4	0	0	6	2	0	12
+GCF_008801325.1	Anaplasma	Contig	918	5	4	0	0	6	2	0	13
+GCF_003331125.1	Anaplasma	Contig	934	5	4	0	0	6	2	0	13
+GCF_008801275.1	Anaplasma	Contig	923	5	4	0	0	6	2	0	14
+GCF_008690265.1	Anaplasma	Contig	932	5	4	0	0	6	2	0	14
+GCF_008801305.1	Anaplasma	Contig	925	5	4	0	0	6	2	0	12
+GCF_002849365.1	Anaplasma	Scaffold	912	5	4	0	0	6	1	0	14
+GCF_000215525.1	Anaplasma	Contig	919	5	4	0	0	6	2	0	14
+GCF_000215565.1	Anaplasma	Contig	917	5	4	0	0	7	2	0	14
+GCF_000215605.1	Anaplasma	Contig	1233	6	6	19	0	7	2	0	12
+GCF_000215505.1	Anaplasma	Contig	890	5	4	0	0	6	1	0	14
+GCF_000172495.1	Anaplasma	Contig	915	5	3	0	0	6	1	0	13
+GCF_021347805.1	Wolbachia	Scaffold	1079	12	6	29	5	15	27	2	15
+GCF_021347845.1	Wolbachia	Scaffold	1079	13	6	28	5	16	26	2	15
+GCF_017916155.1	Wolbachia	Scaffold	1066	12	6	28	6	15	27	2	15
+GCF_014354345.1	Wolbachia	Scaffold	1084	12	6	26	5	15	27	2	15
+GCF_014354335.1	Wolbachia	Scaffold	1090	13	7	22	7	16	27	2	15
+GCF_002019755.1	Ehrlichia	Scaffold	894	5	4	0	0	5	5	0	13
+GCF_002189655.1	Ehrlichia	Scaffold	896	5	4	0	0	5	5	0	13
+GCF_001686265.1	Ehrlichia	Contig	925	5	4	0	0	6	5	0	13
+GCF_001686285.1	Ehrlichia	Contig	909	5	4	0	0	5	6	0	13
+GCF_001686325.1	Ehrlichia	Contig	925	6	4	0	0	6	6	0	15
+GCF_001608495.1	Ehrlichia	Contig	991	5	4	0	0	6	5	0	13
+GCF_001686305.1	Ehrlichia	Contig	964	7	4	0	0	7	5	0	12
+GCF_000964755.1	Ehrlichia	Contig	869	5	4	0	0	6	6	0	13
+GCF_044467345.1	Ehrlichia	Contig	885	5	4	0	0	6	5	0	13
+GCF_025628785.1	Anaplasma	Scaffold	858	4	4	0	0	6	3	0	13
+GCF_001637495.1	Wolbachia	Contig	1075	11	4	24	0	15	46	0	15
+GCF_003671365.1	Wolbachia	Contig	1093	24	7	25	3	28	29	1	14
+GCF_003671375.1	Wolbachia	Contig	1083	21	8	23	3	25	29	1	14
+GCF_003671405.1	Wolbachia	Contig	1100	23	7	21	3	27	33	1	14
+GCF_000174095.1	Wolbachia	Scaffold	815	3	3	19	0	4	12	0	12
+GCF_047502755.1	Wolbachia	Scaffold	1108	18	8	33	2	23	34	1	17
+GCF_048054095.1	Wolbachia	Scaffold	1106	18	8	32	2	23	32	1	14
+GCF_000156735.1	Wolbachia	Scaffold	1164	16	8	20	5	22	52	0	15
+GCF_000204545.1	Wolbachia	Scaffold	973	7	5	14	0	10	50	0	13
+GCF_947179495.1	Wolbachia	Contig	1130	16	5	44	5	22	25	0	15
+GCF_947179435.1	Wolbachia	Contig	1210	21	11	24	22	25	31	0	15
+GCF_947179175.1	Wolbachia	Contig	1084	17	6	25	1	20	35	1	16
+GCF_058731785.1	Wolbachia	Scaffold	1163	2	6	19	16	6	55	0	15
+GCF_001593535.1	Neorickettsia	Scaffold	747	4	3	0	0	4	3	0	13
+GCF_002148345.1	Ehrlichia	Contig	807	5	3	0	0	5	5	0	12
+GCF_004795415.1	Wolbachia	Contig	1092	4	8	37	37	9	33	0	15
+GCF_963930935.1	Candidatus	Contig	947	4	7	0	0	4	7	0	11
+GCF_004685025.1	Wolbachia	Scaffold	1081	11	9	12	5	16	53	0	14
+GCF_054165185.1	Wolbachia	Scaffold	1093	14	6	29	5	18	27	2	17
+GCF_026274225.1	Wolbachia	Contig	1343	24	6	31	18	25	40	2	21
+GCF_018454445.1	Wolbachia	Contig	1010	12	14	8	4	16	41	0	13
+GCF_028204095.1	Candidatus	Contig	851	3	3	0	0	3	3	0	11
+GCF_054165205.1	Wolbachia	Scaffold	1115	13	7	18	3	14	51	3	18
+GCF_048054175.1	Wolbachia	Scaffold	1106	13	7	27	7	15	32	3	17
+GCF_032584135.1	Wolbachia	Scaffold	1105	23	6	27	4	28	33	1	15
+GCF_005862115.1	Wolbachia	Scaffold	1111	23	7	18	5	27	32	1	15
+GCF_902713645.1	Wolbachia	Scaffold	1148	20	7	27	0	29	43	2	17
+GCF_044752425.1	Wolbachia	Scaffold	1051	4	4	19	7	4	17	2	13
+GCF_002907445.1	Wolbachia	Contig	1036	13	9	23	5	16	29	2	15
+GCF_002907525.1	Wolbachia	Contig	1036	13	9	22	5	16	24	2	14
+GCF_032584075.1	Wolbachia	Scaffold	1047	10	6	23	6	11	23	2	13
+GCF_002907405.1	Wolbachia	Contig	1012	19	7	19	2	22	33	1	14
+GCF_005862095.1	Wolbachia	Contig	1064	22	7	13	5	22	36	1	14
+GCF_900097055.1	Wolbachia	Contig	1147	13	6	42	1	18	53	0	16
+GCF_013317055.1	Wolbachia	Contig	1132	12	9	26	22	17	32	0	10
+GCF_000007025.1	Rickettsia(cmp)	Complete Genome	1331	1	4	11	0	2	9	0	11
+GCF_000283595.1	Rickettsia(cmp)	Complete Genome	1287	1	6	14	0	1	10	0	11
+GCF_000012145.1	Rickettsia(cmp)	Complete Genome	1382	2	7	17	0	6	25	0	12
+GCF_000284075.1	Rickettsia(cmp)	Complete Genome	1271	2	5	12	0	4	8	0	11
+GCF_000012385.1	Rickettsia(cmp)	Complete Genome	1397	4	6	30	0	6	26	0	11
+GCF_000166935.1	Rickettsia(cmp)	Complete Genome	1312	2	4	11	0	3	10	0	11
+GCF_000499665.2	Rickettsia(cmp)	Complete Genome	1167	4	4	37	0	3	13	0	12
+GCF_000237845.1	Rickettsia(cmp)	Complete Genome	1337	2	3	9	0	3	8	0	10
+GCF_000008045.1	Rickettsia(cmp)	Complete Genome	804	0	4	0	0	0	1	0	11
+GCF_016743795.2	Rickettsia(cmp)	Complete Genome	1244	4	4	11	0	5	15	0	11
+GCF_043099335.2	Rickettsia(cmp)	Complete Genome	1236	1	5	9	0	2	5	0	13
+GCF_056242675.1	Rickettsia(cmp)	Complete Genome	1301	3	4	10	0	2	8	0	11
+GCF_039954865.1	Rickettsia(cmp)	Complete Genome	901	0	5	2	0	0	0	0	12
+GCF_000018225.1	Rickettsia(cmp)	Complete Genome	1289	1	4	10	0	3	10	0	11
+GCF_000277165.1	Rickettsia(cmp)	Complete Genome	831	0	5	0	0	0	3	0	11
+GCF_000284155.1	Rickettsia(cmp)	Complete Genome	1266	4	5	17	0	2	5	0	11
+GCF_963970025.1	Rickettsia(cmp)	Complete Genome	1372	1	6	18	3	3	18	0	11
+GCF_000283915.1	Rickettsia(cmp)	Complete Genome	916	0	4	3	0	0	4	0	11
+GCF_000018205.1	Rickettsia(cmp)	Complete Genome	1120	2	4	8	0	4	6	0	11
+GCF_936269705.1	Rickettsia(cmp)	Complete Genome	1745	9	26	464	10	5	5	0	12
+GCF_964026385.1	Rickettsia(cmp)	Complete Genome	1555	10	20	146	5	10	8	0	10
+GCF_964026435.1	Rickettsia(cmp)	Complete Genome	1839	2	8	363	2	2	15	0	12
+GCF_965196655.1	Rickettsia(cmp)	Complete Genome	1430	3	10	225	4	2	6	0	12
+GCF_964026565.1	Rickettsia(cmp)	Complete Genome	1960	15	17	50	3	12	13	0	12
+GCF_964291875.1	Rickettsia(cmp)	Complete Genome	1532	3	5	148	4	4	15	0	12
+GCF_964026465.1	Rickettsia(cmp)	Complete Genome	1474	3	7	78	10	5	15	0	11
+GCF_964030775.1	Rickettsia(cmp)	Complete Genome	1770	11	13	38	3	6	6	0	11
+GCF_058983605.1	Rickettsia(cmp)	Complete Genome	1411	11	13	64	1	11	5	0	12
+GCF_964026455.1	Rickettsia(cmp)	Complete Genome	1377	2	4	20	3	3	15	0	11
+GCF_964030815.1	Rickettsia(cmp)	Complete Genome	1363	2	4	20	3	3	16	0	11
+GCF_964026445.1	Rickettsia(cmp)	Complete Genome	1301	0	6	106	0	2	11	0	10
+GCF_007989425.1	Rickettsia(cmp)	Complete Genome	1406	5	9	13	3	6	16	0	12
+GCF_059738645.1	Rickettsia(cmp)	Complete Genome	798	0	4	0	0	0	1	0	11
+GCF_000221205.1	Rickettsia(cmp)	Complete Genome	1292	0	4	11	0	2	7	0	11
+GCF_001951015.1	Rickettsia(cmp)	Complete Genome	1304	2	4	10	0	3	10	0	11
+GCF_001950995.1	Rickettsia(cmp)	Complete Genome	1304	2	4	10	0	3	10	0	11
+GCF_000017445.4	Rickettsia(cmp)	Complete Genome	1305	2	4	10	0	3	10	0	11
+GCF_000367405.1	Rickettsia(cmp)	Complete Genome	817	0	4	0	0	0	3	0	11
+GCF_054847985.1	Rickettsia(cmp)	Complete Genome	1418	2	8	19	2	3	13	0	11
+GCF_053819485.1	Rickettsia(cmp)	Complete Genome	1446	2	8	21	2	3	13	0	11
+GCF_023674445.1	Rickettsia(cmp)	Complete Genome	1321	2	4	14	1	3	13	0	11
+GCF_009731545.1	Rickettsia(cmp)	Complete Genome	1292	0	4	11	0	2	8	0	11
+GCF_009731485.1	Rickettsia(cmp)	Complete Genome	1294	0	4	11	0	2	10	0	11
+GCF_009731505.1	Rickettsia(cmp)	Complete Genome	1294	0	4	11	0	2	10	0	11
+GCF_009731525.1	Rickettsia(cmp)	Complete Genome	1294	0	4	11	0	2	10	0	11
+GCF_026410905.1	Rickettsia(cmp)	Complete Genome	1257	2	5	13	0	3	9	0	11
+GCF_002357195.1	Rickettsia(cmp)	Complete Genome	1280	1	6	14	0	1	10	0	11
+GCF_002356695.1	Rickettsia(cmp)	Complete Genome	1282	1	6	14	0	1	10	0	11
+GCF_002357115.1	Rickettsia(cmp)	Complete Genome	1282	1	6	14	0	1	10	0	11
+GCF_002357175.1	Rickettsia(cmp)	Complete Genome	1282	1	6	14	0	1	10	0	11
+GCF_002357215.1	Rickettsia(cmp)	Complete Genome	1282	1	6	14	0	1	10	0	11
+GCF_002357295.1	Rickettsia(cmp)	Complete Genome	1284	1	6	14	0	1	10	0	11
+GCF_002357255.1	Rickettsia(cmp)	Complete Genome	1281	1	6	14	0	1	10	0	11
+GCF_002357235.1	Rickettsia(cmp)	Complete Genome	1282	1	6	14	0	1	10	0	11
+GCF_002357135.1	Rickettsia(cmp)	Complete Genome	1294	1	6	14	0	1	10	0	11
+GCF_002357275.1	Rickettsia(cmp)	Complete Genome	1294	1	6	14	0	1	10	0	11
+GCF_056897735.1	Rickettsia(cmp)	Complete Genome	1287	1	6	14	0	2	10	0	11
+GCF_062012309.1	Rickettsia(cmp)	Complete Genome	1283	1	6	14	0	1	11	0	11
+GCF_009857995.1	Rickettsia(cmp)	Complete Genome	1291	1	6	14	0	1	10	0	11
+GCF_003454715.1	Rickettsia(cmp)	Complete Genome	1296	1	6	14	0	1	10	0	11
+GCF_002357155.1	Rickettsia(cmp)	Complete Genome	1285	1	6	14	0	1	10	0	11
+GCF_044058815.1	Rickettsia(cmp)	Complete Genome	1308	2	4	12	0	2	10	0	11
+GCF_044058185.1	Rickettsia(cmp)	Complete Genome	1317	2	4	12	0	2	10	0	11
+GCF_044059125.1	Rickettsia(cmp)	Complete Genome	1321	2	4	12	0	2	10	0	11
+GCF_044058835.1	Rickettsia(cmp)	Complete Genome	1321	2	4	12	0	2	10	0	11
+GCF_044058165.1	Rickettsia(cmp)	Complete Genome	1330	2	4	12	0	2	10	0	11
+GCF_043929135.1	Rickettsia(cmp)	Complete Genome	1322	2	4	12	0	2	10	0	11
+GCF_044038705.1	Rickettsia(cmp)	Complete Genome	1325	2	4	12	0	2	10	0	11
+GCF_044058175.1	Rickettsia(cmp)	Complete Genome	1324	2	4	12	0	2	10	0	11
+GCF_044058825.1	Rickettsia(cmp)	Complete Genome	1324	2	4	12	0	2	10	0	11
+GCF_044038695.1	Rickettsia(cmp)	Complete Genome	1306	2	4	12	0	2	10	0	11
+GCF_023716745.1	Rickettsia(cmp)	Complete Genome	1320	2	4	10	0	3	10	0	11
+GCF_023716785.1	Rickettsia(cmp)	Complete Genome	1310	0	4	11	0	2	10	0	11
+GCF_023716765.1	Rickettsia(cmp)	Complete Genome	1310	0	4	11	0	2	10	0	11
+GCF_027252975.2	Rickettsia(cmp)	Complete Genome	1296	1	4	12	0	3	11	0	11
+GCF_029909735.1	Rickettsia(cmp)	Complete Genome	1301	1	4	10	0	3	11	0	11
+GCF_000283935.1	Rickettsia(cmp)	Complete Genome	1307	3	4	11	0	2	9	0	11
+GCF_000283775.1	Rickettsia(cmp)	Complete Genome	1316	1	4	10	0	3	10	0	11
+GCF_000283815.1	Rickettsia(cmp)	Complete Genome	1322	2	4	10	0	3	10	0	11
+GCF_000831545.1	Rickettsia(cmp)	Complete Genome	1319	2	4	10	0	3	10	0	11
+GCF_000283795.1	Rickettsia(cmp)	Complete Genome	1321	2	4	10	0	3	10	0	10
+GCF_000831525.1	Rickettsia(cmp)	Complete Genome	1297	1	4	10	0	3	10	0	11
+GCF_000283955.1	Rickettsia(cmp)	Complete Genome	1301	0	4	10	0	2	10	0	11
+GCF_000195735.1	Rickettsia(cmp)	Complete Genome	823	0	5	0	0	0	3	0	11
+GCF_001602215.1	Rickettsia(cmp)	Complete Genome	832	0	5	0	0	0	3	0	11
+GCF_000277265.1	Rickettsia(cmp)	Complete Genome	830	0	5	0	0	0	2	0	11
+GCF_000277245.1	Rickettsia(cmp)	Complete Genome	821	0	5	0	0	0	2	0	11
+GCF_000022785.1	Rickettsia(cmp)	Complete Genome	833	0	5	0	0	0	3	0	11
+GCF_000363905.1	Rickettsia(cmp)	Complete Genome	792	0	5	0	0	0	3	0	9
+GCF_000277185.1	Rickettsia(cmp)	Complete Genome	836	0	5	0	0	0	3	0	11
+GCF_000277205.1	Rickettsia(cmp)	Complete Genome	836	0	5	0	0	0	3	0	11
+GCF_005549115.1	Rickettsia(cmp)	Complete Genome	1380	2	5	14	0	3	9	0	11
+GCF_018610945.1	Rickettsia(cmp)	Complete Genome	1339	2	5	16	0	2	11	0	11
+GCF_051427245.1	Rickettsia(cmp)	Complete Genome	1238	1	3	11	2	3	10	0	10
+GCF_062101096.1	Rickettsia(cmp)	Complete Genome	1322	1	3	11	2	3	11	0	11
+GCF_000284195.1	Rickettsia(cmp)	Complete Genome	1350	1	4	12	2	2	9	0	11
+GCF_001273795.1	Rickettsia(cmp)	Complete Genome	1371	3	6	28	0	5	5	0	12
+GCF_002078335.1	Rickettsia(cmp)	Complete Genome	1411	2	7	21	0	4	7	0	12
+GCF_000284055.1	Rickettsia(cmp)	Complete Genome	1407	2	6	22	0	4	7	0	12
+GCF_001442475.1	Rickettsia(cmp)	Complete Genome	1387	2	8	37	1	4	6	0	12
+GCF_002078315.1	Rickettsia(cmp)	Complete Genome	1439	3	5	26	1	4	25	0	10
+GCF_000018245.1	Rickettsia(cmp)	Complete Genome	1411	4	6	25	0	5	27	0	11
+GCF_042758515.1	Rickettsia(cmp)	Complete Genome	1309	1	4	10	0	2	9	0	11
+GCF_042761265.1	Rickettsia(cmp)	Complete Genome	1304	1	4	10	0	2	9	0	11
+GCF_042760205.1	Rickettsia(cmp)	Complete Genome	1309	1	4	9	0	2	11	0	11
+GCF_042757375.1	Rickettsia(cmp)	Complete Genome	1313	1	4	10	0	2	9	0	11
+GCF_042761595.1	Rickettsia(cmp)	Complete Genome	1301	1	4	10	0	2	9	0	11
+GCF_042759655.1	Rickettsia(cmp)	Complete Genome	1303	1	4	10	0	2	9	0	11
+GCF_045348815.1	Rickettsia(cmp)	Complete Genome	1299	1	4	10	0	2	9	0	11
+GCF_042760475.1	Rickettsia(cmp)	Complete Genome	1313	1	4	10	0	2	9	0	11
+GCF_042759065.1	Rickettsia(cmp)	Complete Genome	1304	1	4	10	0	2	10	0	11
+GCF_002285905.1	Rickettsia(cmp)	Complete Genome	1241	0	7	117	0	0	10	0	8
+GCF_963854155.1	Rickettsia(cmp)	Complete Genome	1368	1	6	18	3	3	18	0	11
+GCF_000016625.1	Rickettsia(cmp)	Complete Genome	1336	3	6	22	0	3	7	0	12
+GCF_000284175.1	Rickettsia(cmp)	Complete Genome	1284	1	5	9	0	3	8	0	11
+GCF_000023005.1	Rickettsia(cmp)	Complete Genome	1338	1	5	10	0	2	10	0	11
+GCF_000252365.1	Rickettsia(cmp)	Complete Genome	1338	2	3	9	0	3	8	0	10
+GCF_000014345.1	Rickettsia(cmp)	Complete Genome	942	1	4	4	0	1	3	0	11
+GCF_000277305.1	Rickettsia(cmp)	Complete Genome	807	0	4	0	0	0	1	0	11
+GCF_000277285.1	Rickettsia(cmp)	Complete Genome	806	0	4	0	0	0	1	0	11
+GCF_900536895.1	Rickettsia(cmp)	Complete Genome	804	0	4	0	0	0	1	0	11
+GCF_000021525.1	Rickettsia(cmp)	Complete Genome	1279	1	4	25	0	2	8	0	11
+GCF_000283995.1	Rickettsia(cmp)	Complete Genome	1324	3	4	12	0	3	10	0	11
+GCF_964263195.1	Rickettsia(cmp)	Complete Genome	1336	4	7	31	0	6	16	0	13
+GCF_964028255.1	Rickettsia(cmp)	Complete Genome	1417	3	6	21	1	5	13	0	12
+GCF_964026485.1	Rickettsia(cmp)	Complete Genome	1348	1	5	149	2	1	6	0	13
+GCF_055791265.1	Rickettsia(cmp)	Complete Genome	1345	4	5	12	1	2	18	0	13
+GCF_049668125.1	Rickettsia(cmp)	Complete Genome	1234	1	5	9	0	2	5	0	13
+GCF_030295345.1	Rickettsia(cmp)	Complete Genome	1134	0	4	4	0	2	5	0	12
+GCF_030295365.1	Rickettsia(cmp)	Complete Genome	1134	0	4	4	0	2	5	0	12
+GCF_061237585.1	Rickettsia(cmp)	Complete Genome	1339	3	8	45	4	4	12	0	11
+GCF_061237875.1	Rickettsia(cmp)	Complete Genome	1338	3	8	45	4	4	12	0	11
+GCF_061237865.1	Rickettsia(cmp)	Complete Genome	1335	3	8	44	4	4	12	0	11
+GCF_061237695.1	Rickettsia(cmp)	Complete Genome	1337	3	8	52	4	4	12	0	10
+GCF_061237645.1	Rickettsia(cmp)	Complete Genome	1329	3	8	59	4	4	11	0	11
+GCF_061238745.1	Rickettsia(cmp)	Complete Genome	1357	1	8	58	4	3	9	0	11
+GCF_061237975.1	Rickettsia(cmp)	Complete Genome	1326	3	5	38	4	4	12	0	11
+GCF_061238765.1	Rickettsia(cmp)	Complete Genome	1251	1	6	23	1	2	11	0	12
+GCF_061238315.1	Rickettsia(cmp)	Complete Genome	1330	3	4	20	1	4	14	0	11
+GCF_061238015.1	Rickettsia(cmp)	Complete Genome	1329	3	5	21	1	4	13	0	11
+GCF_061237905.1	Rickettsia(cmp)	Complete Genome	1325	3	5	18	1	4	13	0	11
+GCF_061238585.1	Rickettsia(cmp)	Complete Genome	1321	3	4	17	1	4	14	0	11
+GCF_061238325.1	Rickettsia(cmp)	Complete Genome	1334	2	4	14	1	3	13	0	11
+GCF_061238415.1	Rickettsia(cmp)	Complete Genome	1331	2	4	14	1	3	13	0	11
+GCF_061238045.1	Rickettsia(cmp)	Complete Genome	1331	2	4	14	1	3	13	0	11
+GCF_061238065.1	Rickettsia(cmp)	Complete Genome	1331	2	4	14	1	3	13	0	11
+GCF_061237375.1	Rickettsia(cmp)	Complete Genome	1331	1	6	16	1	3	11	0	11
+GCF_061237555.1	Rickettsia(cmp)	Complete Genome	1297	2	4	14	1	3	13	0	11
+GCF_061238445.1	Rickettsia(cmp)	Complete Genome	1309	6	4	19	1	8	11	0	11
+GCF_061238715.1	Rickettsia(cmp)	Complete Genome	1322	3	4	20	1	4	14	0	11
+GCF_061238665.1	Rickettsia(cmp)	Complete Genome	1328	3	5	21	1	4	14	0	11
+GCF_061238635.1	Rickettsia(cmp)	Complete Genome	1331	3	4	22	1	4	14	0	11
+GCF_061238405.1	Rickettsia(cmp)	Complete Genome	1254	6	4	10	0	8	8	0	11
+GCF_061237825.1	Rickettsia(cmp)	Complete Genome	1263	1	5	10	0	3	9	0	11
+GCF_061237795.1	Rickettsia(cmp)	Complete Genome	1283	2	5	10	0	4	9	0	11
+GCF_026723685.1	Rickettsia(cmp)	Complete Genome	1348	2	8	108	3	2	6	0	11
+GCF_061237845.1	Rickettsia(cmp)	Complete Genome	1346	2	3	11	0	3	9	0	10
+GCF_061238485.1	Rickettsia(cmp)	Complete Genome	1339	2	3	11	0	3	9	0	9
+GCF_061237565.1	Rickettsia(cmp)	Complete Genome	1327	2	3	11	0	3	9	0	9
+GCF_061238475.1	Rickettsia(cmp)	Complete Genome	1330	2	3	11	0	3	8	0	9
+GCF_061238515.1	Rickettsia(cmp)	Complete Genome	1332	2	3	11	0	3	9	0	9
+GCF_061237575.1	Rickettsia(cmp)	Complete Genome	1330	2	3	11	0	3	9	0	9
+GCF_061237395.1	Rickettsia(cmp)	Complete Genome	1323	2	3	9	0	3	9	0	10
+GCF_028571405.1	Rickettsia(cmp)	Complete Genome	1315	1	5	115	0	1	9	0	10
+GCF_000005845.2	CONTROL+	Complete Genome	4300	9	16	26	0	27	2	0	35
+GCF_000006785.2	CONTROL+	Complete Genome	1706	16	10	9	0	25	0	0	10
+GCF_000007465.2	CONTROL+	Complete Genome	1857	0	6	8	0	1	0	1	10

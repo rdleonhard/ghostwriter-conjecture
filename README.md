@@ -46,6 +46,8 @@ If that is right, some of the large, coordinated leaps in animal evolution, the 
 | **4. Keep what works** | Mother-only inheritance retains the edits that help daughters | Mother-only inheritance is established. So far *Wolbachia* is known to use it to manipulate host reproduction in its own favour, not to improve the host | ⚪ **Unobserved** |
 | **Result** | Big coordinated innovations arrive through the mother's line more often than chance | Never measured | ⚪ **Untested** |
 
+Step 1 is solid. Steps 3 and 4 are the conjecture. **Nothing on this page is evidence that the conjecture is true.** Living things look designed whether or not anything directs their evolution, so the look of a coordinated leap proves nothing. Showing that direction exists at all has to come before any mechanism for it, and that is what the tests are for.
+
 ### The library curates itself. Nothing has to watch
 
 An earlier version of this conjecture supposed a sensor: something inside the bacterium that inspects genetic material and works out what it would build. No such thing exists in biology, and it would require a bacterium to run an animal's development forward in order to predict the result.
@@ -55,8 +57,6 @@ The aphid system shows the job being done without one. *Hamiltonella defensa*'s 
 The curation is done by consequence, across very many infections, not by inspection inside one cell. That is the version this conjecture adopts, and it is the same logic as the rest of it: a bias that paid off in the past, kept by selection, needing no foresight.
 
 **The honest cost.** Selection by consequence is slow and local. It accounts well for a toxin cassette, where one gene produces one effect within one generation. It accounts poorly for a large coordinated innovation, which is what the conjecture is actually about. That tension is unresolved and is the strongest internal objection to the collection step.
-
-Step 1 is solid. Steps 3 and 4 are the conjecture. **Nothing on this page is evidence that the conjecture is true.** Living things look designed whether or not anything directs their evolution, so the look of a coordinated leap proves nothing. Showing that direction exists at all has to come before any mechanism for it, and that is what the tests are for.
 
 ## What needs testing
 

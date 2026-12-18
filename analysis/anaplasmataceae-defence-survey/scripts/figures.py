@@ -202,6 +202,44 @@ def ladder(mode):
     plt.close(fig)
 
 
+def conjecture(mode):
+    """The conjecture as four steps and a result, each with its status (README). Not data: a diagram."""
+    from matplotlib.patches import FancyBboxPatch
+    t = THEMES[mode]
+    status = {'documented': ('#257de0', '#338ced'), 'split': ('#bf8700', '#d29922'), 'unobserved': ('#8c959f', '#6e7681')}
+    cards = [('STEP 1', 'Get in', 'The bacterium lives\nin the egg and\nreaches germline\nnuclei', 'Documented', 'documented'),
+             ('STEP 2', 'Collect', 'Its phage keeps\na library of\nuseful sequence', 'Parts documented,\nfunction untested', 'split'),
+             ('STEP 3', 'Write', 'It makes new DNA\nand places it in the\nhost germline', 'Unobserved', 'unobserved'),
+             ('STEP 4', 'Keep what works', 'Mother-only\ninheritance keeps\nedits that help\ndaughters', 'Unobserved', 'unobserved'),
+             ('RESULT', "The mother's side", 'Big innovations\narrive through the\nmaternal line\nabove chance', 'Never measured', 'unobserved')]
+    fig = plt.figure(figsize=(W, 2.78))
+    ax = fig.add_axes([0, 0, 1, 1])
+    fig.patch.set_facecolor(t['surface']); ax.set_facecolor(t['surface']); ax.axis('off')
+    ax.set_xlim(0, 100); ax.set_ylim(0, 32.3)
+    n, m, gap = len(cards), 1.8, 2.6
+    w = (100 - 2 * m - gap * (n - 1)) / n
+    y0, h = 2.2, 27.6
+    for i, (tag, head, body, stat, key) in enumerate(cards):
+        x = m + i * (w + gap)
+        c = status[key][0 if mode == 'light' else 1]
+        ax.add_patch(FancyBboxPatch((x, y0), w, h, boxstyle='round,pad=0,rounding_size=0.9', linewidth=1,
+                                    edgecolor=t['axis'], facecolor=t['surface'], zorder=2))
+        ax.add_patch(FancyBboxPatch((x, y0 + h - 1.1), w, 1.1, boxstyle='round,pad=0,rounding_size=0.5', linewidth=0,
+                                    facecolor=c, zorder=3))
+        ax.text(x + 1.3, y0 + h - 3.5, tag, color=t['ink2'], fontsize=8.6, fontweight='bold', va='center')
+        ax.text(x + 1.3, y0 + h - 6.7, head, color=t['ink'], fontsize=10.6, fontweight='bold', va='center')
+        ax.text(x + 1.3, y0 + h - 9.2, body, color=t['ink'], fontsize=9.2, va='top', linespacing=1.32)
+        two = '\n' in stat
+        ax.scatter([x + 1.95], [y0 + (4.55 if two else 3.2)], s=42, color=c, zorder=4)
+        ax.text(x + 3.5, y0 + (5.4 if two else 3.2), stat, color=t['ink'], fontsize=8.5, va='top' if two else 'center',
+                linespacing=1.25, fontweight='bold')
+        if i < n - 1:
+            ax.annotate('', xy=(x + w + gap - 0.25, y0 + h / 2), xytext=(x + w + 0.25, y0 + h / 2),
+                        arrowprops=dict(arrowstyle='-|>', color=t['ink2'], lw=1, mutation_scale=9))
+    fig.savefig(OUT / f'conjecture-{mode}.png', dpi=200, facecolor=t['surface'])
+    plt.close(fig)
+
+
 for m in THEMES:
-    defence(m); mobile(m); cas3(m); ladder(m)
+    defence(m); mobile(m); cas3(m); ladder(m); conjecture(m)
 print('wrote', sorted(p.name for p in OUT.glob('*.png')))

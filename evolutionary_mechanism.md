@@ -1,8 +1,10 @@
 # Complex Life as Constructed Substrate
 
-## A testable hypothesis of prokaryotic genome engineering and the Cambrian radiation
+## A conjecture of prokaryotic genome engineering and the Cambrian radiation, with the hypotheses that would test it
 
-Oct 3, 2026 · Revised Dec 13, 2026 · Robert Donald Leonhard
+Oct 3, 2026 · Revised Dec 18, 2026 · Robert Donald Leonhard
+
+> **A note on terms, added 18 December 2026.** The proposal in this paper is a conjecture: it is untested, and its author has no means of testing it. The text below was written before that word was settled on and calls it "the hypothesis" throughout. Read each such use as "the conjecture". The individual tests it would have to pass are now set out as nine separate hypotheses in [TESTS.md](TESTS.md), with a plain-language statement of the whole in the [README](README.md). Nothing else in the body has been changed with this revision.
 
 ## Abstract
 

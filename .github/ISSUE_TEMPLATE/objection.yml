@@ -1,0 +1,31 @@
+name: Objection or counter-evidence
+description: Something that weakens or sinks the conjecture, or a published result that already settles one of the hypotheses.
+title: "[Objection] "
+labels: ["objection"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Objections are as welcome as support. The paper lists seven it already accepts in [section 11](https://github.com/rdleonhard/papers/blob/main/evolutionary_mechanism.md#11-what-the-hypothesis-must-overcome).
+  - type: textarea
+    id: objection
+    attributes:
+      label: The objection
+      description: What is wrong, and which step or hypothesis it bears on.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: Papers, datasets or reasoning. A DOI or link for each, please.
+  - type: dropdown
+    id: scope
+    attributes:
+      label: How much does it sink?
+      options:
+        - One hypothesis
+        - One step of the mechanism
+        - The Cambrian application only
+        - The whole conjecture
+        - Not sure

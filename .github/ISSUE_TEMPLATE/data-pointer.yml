@@ -1,0 +1,18 @@
+name: Point to data, a study system or a paper
+description: A dataset, a population that could serve for the mother's-side test, or a source we missed.
+title: "[Pointer] "
+labels: ["pointer"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What is it?
+      description: A link or DOI, and a sentence on what it contains.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Which hypothesis does it help with, and how?
+    validations:
+      required: true

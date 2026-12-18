@@ -1,65 +1,102 @@
 # Complex Life as Constructed Substrate
 
-**A testable hypothesis of prokaryotic genome engineering and the Cambrian radiation**
+**The Ghostwriter conjecture: a proposal about where the big leaps in animal evolution came from, and an open call to test it**
 
-Robert Donald Leonhard, J.D., LL.M. · working paper · posted 3 October 2026, revised 13 December 2026
+Robert Donald Leonhard, J.D., LL.M. · working paper · posted 3 October 2026, revised 18 December 2026
 
+[![Status](https://img.shields.io/badge/status-conjecture%2C%20untested-8a8f98)](#what-would-prove-it-wrong)
+[![Help test it](https://img.shields.io/badge/help%20test%20it-9%20open%20hypotheses-f47230)](TESTS.md)
 [![Read the paper](https://img.shields.io/badge/paper-read%20the%20full%20text-257de0)](evolutionary_mechanism.md)
 [![Watch the explainer](https://img.shields.io/badge/explainer-2%20min%20on%20YouTube-e0392b?logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=Og4_N5kzqcw)
-[![Interactive models](https://img.shields.io/badge/interactive-run%20the%20models-6a4ce2)](https://rdleonhard.github.io/papers/)
+[![Interactive page](https://img.shields.io/badge/interactive-explore%20it-6a4ce2)](https://rdleonhard.github.io/papers/)
 [![Genomes surveyed](https://img.shields.io/badge/genomes%20surveyed-790-00a888)](analysis/anaplasmataceae-defence-survey/)
-[![Status](https://img.shields.io/badge/status-hypothesis%2C%20untested-8a8f98)](#what-would-prove-it-wrong)
 
 <p align="center"><a href="https://www.youtube.com/watch?v=Og4_N5kzqcw"><img src="media/ghostwriter-hypothesis-preview.webp" alt="The Ghostwriter Hypothesis: a two-minute animated explainer. Click to watch on YouTube." width="100%"></a></p>
 
-<p align="center"><b><a href="https://www.youtube.com/watch?v=Og4_N5kzqcw">▶ Watch "The Ghostwriter Hypothesis" with narration (1:51)</a></b><br><sub>The preview above is silent. Click it, or this link, for the full explainer on YouTube.</sub></p>
+<p align="center"><b><a href="https://www.youtube.com/watch?v=Og4_N5kzqcw">▶ Watch "The Ghostwriter Hypothesis" with narration (1:51)</a></b><br><sub>The preview above is silent. The video was made before the proposal was renamed a conjecture.</sub></p>
 
-> **This paper proposes a test, not a finding.**
+> **This is a conjecture. It has not been tested, and its author cannot test it.** This page says what it is, what is and is not known, and which tests would settle it. If you can run one, [we are asking for your help](#how-to-help).
 
-## Try it: two models that run in your browser
+## The conjecture in plain words
 
-<p align="center"><a href="https://rdleonhard.github.io/papers/"><img src="figures/model-ci.png" alt="A grid of 8,640 simulated hosts. Two green waves of Wolbachia-infected hosts are spreading outward through a blue uninfected population." width="100%"></a></p>
+Some bacteria live inside the egg cells of animals and pass from mother to offspring. The best known is *Wolbachia*, found in roughly half of all land-dwelling arthropod species: insects, spiders and their relatives.
 
-**[Open the interactive companion →](https://rdleonhard.github.io/papers/)**
+We conjecture that over many generations such bacteria do more than ride along. They collect genetic material, keep it in the viruses they carry, and now and then write new DNA into their host's eggs. Because they are inherited only through mothers, any change that helps a host's daughters helps the bacteria too.
 
-- **Model 1, established biology.** A live simulation of cytoplasmic incompatibility, the thing *Wolbachia* is documented to do. Release infected hosts with a click and watch the infection either sweep through the population or collapse below its invasion threshold. The simulation is checked against the published recursion.
-- **Model 2, the paper's own prediction.** An exact power calculator for the parent-of-origin test. Set the maternal share you expect and see how many traceable innovations a study would have to score before it could detect it.
+If that is right, some of the large, coordinated leaps in animal evolution, the kind seen when animal body plans appeared in the Cambrian, came in through the mother's side. The bacterium would be a ghostwriter: an unseen author of part of its host's genome.
 
-These are models, not evidence. A model shows what follows from its assumptions and cannot show that the assumptions hold.
+**What the conjecture does not say:**
 
-## The question
+- **It is not about most of evolution.** Ordinary mutation and natural selection explain the large majority of the relationship between microbes and animals, and the paper says so before it says anything else. The conjecture is reserved for one narrow class of events: large, coordinated, functional innovations.
+- **It does not say bacteria plan.** A bias in where changes land, kept by selection because it paid in the past, needs no goal and no foresight.
+- **It does not say this has been seen.** Nobody has observed a bacterium writing new sequence into an animal genome.
 
-Most of the relationship between microbes and animals needs no new mechanism. Random mutation and natural selection account for it, and the paper says so before it says anything else.
-
-The novel claim is reserved for a narrow class of events: the large, coordinated functional innovations of which Cambrian body-plan novelty is the type case. For those, and only those, the paper asks whether prokaryotes contribute directed genetic change.
-
-The mechanism proposed is not the transfer of bacterial genes into a host. It is the synthesis of bespoke DNA sequence by a prokaryote and its delivery into host germline DNA. Synthesised sequence need not resemble any bacterial gene, which makes it detectable in principle and makes the existing horizontal-transfer literature largely irrelevant as evidence either way.
-
-## Where the evidence stands
-
-The argument is three links, each labelled with what the evidence actually carries, so that no part of it can be read as established beyond that.
+## How it would work
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="figures/argument-dark.png">
-  <img src="figures/argument-light.png" alt="The argument as a chain of six cards. Link 1, prokaryotes write, edit and target DNA: strongly supported. 2a, sequence crosses into host genomes: documented, usually inert. 2b, a dedicated apparatus installs it: documented, in plants. 2c, installation is addressed: split. 2d, sequence is manufactured for the job: unobserved anywhere. Link 3, crossing is directed and builds adaptive structure: unobserved, the open frontier." width="860">
+  <source media="(prefers-color-scheme: dark)" srcset="figures/conjecture-dark.png">
+  <img src="figures/conjecture-light.png" alt="The conjecture as five cards. Step 1, get in: the bacterium lives in the egg and reaches germline nuclei. Documented. Step 2, collect: its phage keeps a library of useful sequence. Parts documented, function untested. Step 3, write: it makes new DNA and places it in the host germline. Unobserved. Step 4, keep what works: mother-only inheritance keeps edits that help daughters. Unobserved. Result: big innovations arrive on the mother's side above chance. Never measured." width="860">
 </picture>
 
-| Link | Proposition | Status |
-| --- | --- | --- |
-| 1 | Prokaryotes possess sophisticated, underappreciated machinery for writing, editing and targeting DNA | 🟢 **Strongly supported** |
-| 2a | Bacterial sequence crosses into eukaryotic host genomes and is sometimes heritable | 🔵 **Documented**, usually inert, occasionally decisive |
-| 2b | Sequence is installed by a dedicated, evolved delivery apparatus rather than by accident | 🔵 **Documented, in plants** |
-| 2c | Installation is addressed, meaning the insertion site is chosen | 🟡 **Split.** Symbiont access to the animal germline nucleus is documented. Insertion at a chosen site is documented bacterium into bacterium only |
-| 2d | The installed sequence is *manufactured* by the prokaryote rather than copied from its own genome | ⚪ **Unobserved anywhere** |
-| 3 | Such crossing is directional, targets host genomes, and produces adaptive structure | ⚪ **Unobserved. The open frontier** |
+| Step | The conjecture says | What is actually known | Status |
+| --- | --- | --- | --- |
+| **1. Get in** | The bacterium lives in the egg and can reach the DNA of the next generation | *Wolbachia* infects an estimated 52% of land arthropod species and is passed down through the egg. Proteins it supplies enter the nuclei of host germ cells and change how the father's DNA is packaged | 🔵 **Documented** |
+| **2. Collect** | Its phage builds up a library of useful sequence over generations | The phage carried by *Wolbachia* holds a module of animal-like genes, the commonest a spider-toxin domain. Reverse transcriptases, enzymes that write DNA from RNA, are annotated in 89% of *Wolbachia* genomes. Nobody has shown that the module holds sequence taken from the host, or that it grows | 🟡 **Parts documented, function untested** |
+| **3. Write** | It makes new sequence and places it in the host's germline DNA | *Wolbachia* DNA does turn up in host genomes, mostly as dead fragments. A *Wolbachia* enzyme cuts DNA in the host germline. Nothing has been seen supplying a template at the cut, and manufactured sequence has not been seen in any host | ⚪ **Unobserved** |
+| **4. Keep what works** | Mother-only inheritance retains the edits that help daughters | Mother-only inheritance is established. So far *Wolbachia* is known to use it to manipulate host reproduction in its own favour, not to improve the host | ⚪ **Unobserved** |
+| **Result** | Big coordinated innovations arrive through the mother's line more often than chance | Never measured | ⚪ **Untested** |
 
-The mechanism needs sequence that a prokaryote manufactured for the job, placed at a chosen address, in an animal. On that specific version, Link 2 stands where Link 3 stands, and the paper does not borrow credibility from the general version. Adaptation looks designed whether or not anything directs it, so the appearance of coordinated innovation is not evidence of direction. Establishing that directedness exists at all comes before proposing a mechanism for it.
+Step 1 is solid. Steps 3 and 4 are the conjecture. **Nothing on this page is evidence that the conjecture is true.** Living things look designed whether or not anything directs their evolution, so the look of a coordinated leap proves nothing. Showing that direction exists at all has to come before any mechanism for it, and that is what the tests are for.
 
-## The survey: 790 genomes, one prediction put at risk
+## What needs testing
 
-A hypothesis like this should name something that can be looked for. The paper does: an addressed editor should carry targeting modules, and published symbiont genomes can be searched for them. *Wolbachia* occupies the oocyte cytoplasm in roughly half of arthropod species, which makes it the best-placed candidate editor in nature. So the search was run on it.
+Nine hypotheses, each of which can fail on its own. Full specifications, with what a positive result would and would not show, are in **[TESTS.md](TESTS.md)**.
 
-DefenseFinder 3.0.0 (763 model definitions, including 45 Cas, 18 retron and 13 defence-associated reverse transcriptase models) was run over every RefSeq Anaplasmataceae proteome: 492 *Wolbachia*, 68 *Anaplasma*, 46 *Ehrlichia* and 17 others, with 164 complete *Rickettsia* genomes as a reduced-intracellular comparison group and three positive controls.
+| | Hypothesis | Would count against it | Needs | State |
+| --- | --- | --- | --- | --- |
+| [H1](TESTS.md#h1-the-mothers-side) | Large coordinated innovations enter through the mother's germline more often than chance | No maternal excess across several systems | Breeding colony, trio sequencing | Untested |
+| [H2](TESTS.md#h2-the-phage-is-a-library) | The phage accumulates sequence from its host lineage | One ancient acquisition, unrelated to current hosts, no turnover | Public genomes | Not run |
+| [H3](TESTS.md#h3-a-recording-enzyme) | Some *Wolbachia* reverse transcriptases write DNA at a chosen site | All are selfish elements or debris | Public genomes | **Partly run:** retron search negative |
+| [H4](TESTS.md#h4-aimed-at-the-host) | Symbiont targeting machinery matches host sequence, not phage | Absent, or aimed at phage only | Public genomes, binding assays | **Partly run:** no CRISPR-Cas to score |
+| [H5](TESTS.md#h5-a-template-at-the-cut) | Symbiont-made breaks in the germline are sometimes repaired from a template | Only error-prone repair | Fly genetics, sequencing | Not run |
+| [H6](TESTS.md#h6-where-insertions-land) | Symbiont DNA favours maternally inherited chromosomes beyond the usual bias | No enrichment over transposable elements | Public genomes | Not run |
+| [H7](TESTS.md#h7-germline-mutation-depends-on-microbes) | Heritable mutation differs between germ-free and colonised animals | Identical rate, type and location | Germ-free facility, sequencing | Not run |
+| [H8](TESTS.md#h8-symbiont-bearing-lineages-evolve-faster) | Lineages with ancient inherited symbionts adapt faster | No association after controls | Public genomes | Not run |
+| [H9](TESTS.md#h9-old-enough-for-the-cambrian) | Any machinery found predates the Cambrian | Recent origin in derived insects only | Public genomes | Blocked on H3, H4 |
+
+Five of the nine need only public data, and a sixth can start with it.
+
+### The headline test: the mother's side
+
+Ordinary point mutations are strongly paternal: roughly 80% of new ones arise in the father's germline. The conjecture predicts that large coordinated innovations run the other way. The reasoning is practical. A handful of large, long-lived eggs in a body the bacteria already occupy is a workable target, and a vast, constantly renewed supply of sperm is not.
+
+A maternal excess confined to coordinated innovations would run against the background trend, which makes it hard to dismiss as an artefact. We could find no study that has measured it. The obstacle is that parent of origin cannot be recovered for ancient traits, so the test needs a population acquiring a coordinated innovation now, in a cross that can be traced. No system proposed so far cleanly offers both. Suggesting one is the single most useful contribution a reader could make.
+
+## How to help
+
+The author is an independent researcher with no laboratory and no institutional affiliation. The one analysis within reach has been run and is reported below. The rest need a bench, a breeding colony, or resources open only to research institutions.
+
+- **Take on a test.** [Open an issue](https://github.com/rdleonhard/papers/issues/new/choose) naming the hypothesis, what you would do and what you would need. The work and the credit are yours.
+- **Break it.** Objections and counter-evidence are as welcome as support. If a published result already settles one of the nine, say so.
+- **Point to data.** A dataset, a study system for H1, or a paper we missed.
+
+Who is best placed: *Wolbachia* and phage WO genomics groups (H2 to H6), laboratories with germ-free flies, worms or mice (H7), comparative genomicists (H6, H8, H9), and anyone working on a population that is acquiring a complex trait in real time (H1).
+
+Results that go against the conjecture are recorded here with the same prominence as results that go for it.
+
+## Related work by others
+
+On 17 December 2026 Anthropic published [Claude Conjectures](https://conjectures.claude.com/), a catalog of candidate discoveries made by AI agents searching public genomic data. Three entries bear on this conjecture: that *Wolbachia* proteins may cause targeted, heritable changes in insect ribosomal RNA genes ([37](https://conjectures.claude.com/genome-gazing/37)), that *Wolbachia* repeat proteins may read host DNA one base at a time ([23](https://conjectures.claude.com/genome-gazing/23)), and that some bacteria may store fragments of their animal host's chromosomes ([131](https://conjectures.claude.com/genome-gazing/131)).
+
+They are independent of this project and untested, and entry 37 reports a check of its own that came out weak. Even if all three hold, they concern single-letter changes and stored fragments, not manufactured sequence or coordinated innovation. Details and what they would and would not show are in [TESTS.md](TESTS.md#related-work-by-others).
+
+## What we could check ourselves: a 790-genome survey
+
+A conjecture like this should name something that can be looked for. The paper does: an editor that places sequence at a chosen address should carry targeting machinery, and published symbiont genomes can be searched for it. So the search was run on the prime suspect.
+
+DefenseFinder 3.0.0 (763 model definitions, including 45 Cas, 18 retron and 13 defence-associated reverse transcriptase models) was run over every RefSeq Anaplasmataceae proteome: 492 *Wolbachia*, 68 *Anaplasma*, 46 *Ehrlichia* and 17 others, with 164 complete *Rickettsia* genomes as a comparison group and three positive controls.
+
+**The result went against the first thing we looked for.** *Wolbachia* has no CRISPR-Cas and no retron systems. It is, though, rich in other DNA-handling machinery.
 
 ### 1. No CRISPR-Cas, and almost no immunity of any kind
 
@@ -90,14 +127,14 @@ A census of annotated protein products in the same 492 *Wolbachia* proteomes fin
 
 ### What the survey does and does not show
 
-**A correction, kept on the record.** The first reading of the CRISPR negative was that the prime suspect carries no sequence-targeting apparatus. That reading was wrong, and it was corrected. DefenseFinder detects anti-phage *immunity*. It has no models for integrases, recombinases or transposases. *Wolbachia* is mobile-element rich; what it lacks is immunity. A lineage that used phage as a tool would be selected against carrying anti-phage immunity, so a sparse defence repertoire is as consistent with the hypothesis as with its denial. The negative is a statement about immunity, not about DNA-handling capacity.
+**A correction, kept on the record.** The first reading of the CRISPR negative was that the prime suspect carries no sequence-targeting apparatus. That reading was wrong, and it was corrected. DefenseFinder detects anti-phage *immunity*. It has no models for integrases, recombinases or transposases. *Wolbachia* is mobile-element rich; what it lacks is immunity. A lineage that used phage as a tool would be selected against carrying anti-phage immunity, so a sparse defence repertoire is as consistent with the conjecture as with its denial. The negative is a statement about immunity, not about DNA-handling capacity.
 
-The limits, none of which rescues the hypothesis:
+The limits, none of which rescues the conjecture:
 
-- **Negative for CRISPR-Cas, retrons and defence-associated reverse transcriptases only.** DefenseFinder carries no diversity-generating retroelement models (0 of 763), and DGRs target without an array. That search has not been run.
-- **Guide complementarity was not scored.** Whether any targeting module matches host sequence rather than phage sequence is the part that would discriminate, and it is still open.
+- **Negative for CRISPR-Cas, retrons and defence-associated reverse transcriptases only.** DefenseFinder carries no diversity-generating retroelement models (0 of 763), and DGRs target without an array. That search has not been run ([H3](TESTS.md#h3-a-recording-enzyme)).
+- **Guide complementarity was not scored.** Whether any targeting module matches host sequence rather than phage sequence is the part that would discriminate, and it is still open ([H4](TESTS.md#h4-aimed-at-the-host)).
 - **The mobile-element census is annotation keywords, not validated domain calls.** Counts include probable pseudogenes, which are abundant in this genus.
-- **Homology search cannot find genuinely novel machinery**, which is what the hypothesis actually posits.
+- **Homology search cannot find genuinely novel machinery**, which is what the conjecture actually posits.
 - **None of this is evidence for directed editing.** The census shows capacity. Capacity was never the missing step.
 
 | Group | Genomes | With ≥ 1 defence system | With CRISPR-Cas |
@@ -110,49 +147,56 @@ The limits, none of which rescues the hypothesis:
 
 Full methods, caveats and per-genome calls are in [`analysis/anaplasmataceae-defence-survey/`](analysis/anaplasmataceae-defence-survey/).
 
-## The primary prediction
-
-Ordinary point mutation is strongly paternally biased: roughly 80% of new point mutations arise in the paternal germline. The hypothesis predicts that large, coordinated, functional innovations should run the other way and enter lineages through the **maternal** germline at above-chance rates. The reasoning is tractability, not intent. A small number of large, long-lived oocytes, in a body that symbionts routinely occupy, is a feasible target. A vast and continuously renewed sperm pool is not.
-
-A maternal excess confined to coordinated innovations would run against the background trend rather than with it, which makes it hard to explain as an artefact of mutational opportunity.
-
-**Status: untested.** No literature measuring parent of origin for major coordinated innovations could be located. The paper sets out the confounds (mitochondrial inheritance, regulatory evo-devo, ordinary maternal effects), five candidate study systems with the weakness of each, and the problem it cannot yet solve: parent of origin cannot be recovered for ancient fixed traits, so the test is restricted to recent or still-segregating adaptations.
-
 ## What would prove it wrong
 
-1. Large coordinated innovations show no maternal excess in parent-of-origin tests across several independent systems, once the mitochondrial, regulatory and maternal-effect confounds are controlled.
-2. Host germline mutation rate, spectrum and genomic distribution prove invariant between axenic and colonised animals in mutation-accumulation and trio designs.
-3. Mining of vertically transmitted symbiont genomes finds no editing cassettes, or finds only phage-defence systems whose target specificity matches phage rather than host motifs.
-4. No insertion anywhere matches the manufactured-sequence signature: no host paralogue ancestry, no close bacterial match, and no transposable-element hallmarks. This is the weakest of the five, because an argument from the absence of a database match is exactly the argument that failed for the tardigrade and human horizontal-transfer claims.
-5. Candidate cassettes, where found, date to recent acquisitions in derived lineages rather than to the Proterozoic. This would falsify the Cambrian application while leaving the general mechanism open.
+1. Large coordinated innovations show no maternal excess in parent-of-origin tests across several independent systems, once the mitochondrial, regulatory and maternal-effect confounds are controlled (H1).
+2. Host germline mutation rate, spectrum and genomic distribution prove the same in germ-free and colonised animals (H7).
+3. Mining of inherited symbiont genomes finds no editing machinery, or finds only phage defence aimed at phage (H3, H4).
+4. No insertion anywhere matches the manufactured-sequence signature: no host ancestry, no close bacterial match, and no transposable-element hallmarks. This is the weakest of the five, because an argument from the absence of a database match is exactly the argument that failed for the tardigrade and human gene-transfer claims.
+5. Candidate machinery, where found, dates to recent acquisitions in derived lineages and not to before the Cambrian (H9). This would sink the Cambrian application while leaving the general mechanism open.
 
 ## The objections it has to survive
 
-The paper lists seven and engages each rather than routing around them.
+The paper lists seven and engages each.
 
 - **The blind watchmaker.** The appearance of coordinated design is an expected product of cumulative selection on undirected variation. No degree of apparent integration is evidence that anything directed it.
 - **Evolution built this device and kept it out of the germline.** The RAG recombinase is a domesticated transposase that cuts and rejoins DNA, and it is confined to somatic cells.
 - **The one bacterium with reliable germline access does not edit.** *Wolbachia*'s documented effects are reproductive manipulation, and its nuclear insertions are pseudogenised and silent.
 - **Microbe-free lineages are not evolutionarily impaired.** Caterpillars have no resident gut microbiome, and Lepidoptera is the second most diverse insect order.
-- **The information problem is only half-solved.** Positional bias produces faster search, not favourable mutation. That is a smaller claim than the hypothesis began with.
+- **The information problem is only half-solved.** Positional bias produces faster search, not favourable mutation. That is a smaller claim than the conjecture began with.
 - **The lag problem is unmodelled.** The benefit of an edit reaches the editing lineage only after host generations have elapsed, and no model of that dilution exists.
 - **Parsimony.** Standing variation, recombination and developmental architecture already account for the traced cases of rapid complex adaptation.
 
-## Tests still to run
+## The full argument, link by link
 
-Four of the paper's secondary tests need only public genomes, and the paper's decision rule is to run them first.
+The paper sets the argument out as three links and labels each with what the evidence carries. The four steps above are a plainer telling of the same chain.
 
-| Test | Needs | State |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="figures/argument-dark.png">
+  <img src="figures/argument-light.png" alt="The argument as a chain of six cards. Link 1, prokaryotes write, edit and target DNA: strongly supported. 2a, sequence crosses into host genomes: documented, usually inert. 2b, a dedicated apparatus installs it: documented, in plants. 2c, installation is addressed: split. 2d, sequence is manufactured for the job: unobserved anywhere. Link 3, crossing is directed and builds adaptive structure: unobserved, the open frontier." width="860">
+</picture>
+
+| Link | Proposition | Status |
 | --- | --- | --- |
-| Symbiont targeting-module survey | Public genomes | **Partly run here.** DGR and bridge-recombinase searches and guide-complementarity scoring remain |
-| Insertion-location comparison against a transposable-element baseline | Public genomes | Not run |
-| Comparative phylogenetics of symbiont-bearing against symbiont-free clades | Public genomes | Not run |
-| Dating of any targeting module found | Public genomes | Blocked on the first test |
-| Mutation-accumulation lines: axenic, gnotobiotic, conventional | *Drosophila* or *C. elegans* bench work | Not run |
-| Parent-offspring trio sequencing, axenic against conventional | Bench work, long-read sequencing | Not run |
-| Plant against animal asymmetry | Bench work | Not run |
+| 1 | Prokaryotes possess sophisticated, underappreciated machinery for writing, editing and targeting DNA | 🟢 **Strongly supported** |
+| 2a | Bacterial sequence crosses into eukaryotic host genomes and is sometimes heritable | 🔵 **Documented**, usually inert, occasionally decisive |
+| 2b | Sequence is installed by a dedicated, evolved delivery apparatus rather than by accident | 🔵 **Documented, in plants** |
+| 2c | Installation is addressed, meaning the insertion site is chosen | 🟡 **Split.** Symbiont access to the animal germline nucleus is documented. Insertion at a chosen site is documented bacterium into bacterium only |
+| 2d | The installed sequence is *manufactured* by the prokaryote rather than copied from its own genome | ⚪ **Unobserved anywhere** |
+| 3 | Such crossing is directional, targets host genomes, and produces adaptive structure | ⚪ **Unobserved. The open frontier** |
 
-If you work on symbiont genomics or germline mutation and can run one of these, or can show why one cannot work, please [open an issue](https://github.com/rdleonhard/papers/issues).
+The mechanism needs sequence that a prokaryote manufactured for the job, placed at a chosen address, in an animal. On that specific version, Link 2 stands where Link 3 stands, and the paper does not borrow credibility from the general version.
+
+## Try it in your browser
+
+<p align="center"><a href="https://rdleonhard.github.io/papers/"><img src="figures/model-ci.png" alt="A grid of 8,640 simulated hosts. Two green waves of Wolbachia-infected hosts are spreading outward through a blue uninfected population." width="100%"></a></p>
+
+**[Open the interactive page →](https://rdleonhard.github.io/papers/)** It walks through the conjecture and the nine hypotheses, then offers two models:
+
+- **What *Wolbachia* is documented to do.** A live simulation of cytoplasmic incompatibility. Release infected hosts with a click and watch the infection sweep through the population or collapse below its threshold.
+- **Sizing the headline test.** An exact calculator for H1. Set the maternal share you expect and see how many traceable innovations a study would have to score to detect it.
+
+These are models, not evidence. A model shows what follows from its assumptions and cannot show that the assumptions hold.
 
 ## Reproduce the survey
 
@@ -172,6 +216,8 @@ Requires Python 3.11+ and HMMER 3.4. `accessions.txt` and `targets.json` pin the
 ## What is in this repository
 
 ```
+README.md                                  the conjecture, in plain words
+TESTS.md                                   the nine hypotheses and how to test each
 evolutionary_mechanism.md                  the paper, 12 sections and references
 analysis/anaplasmataceae-defence-survey/
     README.md                              methods, caveats, composition of the 790
@@ -181,7 +227,7 @@ analysis/anaplasmataceae-defence-survey/
     cas3_hits.tsv                          every raw cas3 profile hit, with E-values
     accessions.txt, targets.json           the pinned assembly set
     scripts/                               download, sweep, aggregate, probe, figures
-docs/index.html                            the interactive companion, one file, no dependencies
+docs/index.html                            the interactive page, one file, no dependencies
 figures/                                   README figures, light and dark
 media/                                     explainer preview and share card
 CITATION.cff                               citation metadata
@@ -189,11 +235,11 @@ CITATION.cff                               citation metadata
 
 ## How this was made
 
-The hypothesis, the argument and every editorial decision are the author's. The genome survey, the citation audit and the figures were built with Claude (Anthropic) working as a research and coding assistant under the author's direction, which is why it appears in the commit history. The correction described above came from the author challenging the assistant's first reading of its own result. Every citation that had been flagged as unverified was pinned to a primary source, and claims that could not be verified were removed rather than softened.
+The conjecture, the argument and every editorial decision are the author's. The genome survey, the citation audit and the figures were built with Claude (Anthropic) working as a research and coding assistant under the author's direction, which is why it appears in the commit history. The correction described above came from the author challenging the assistant's first reading of its own result. Every citation that had been flagged as unverified was pinned to a primary source, and claims that could not be verified were removed rather than softened.
 
 ## Cite
 
-> Leonhard, R. D. (2026). *Complex Life as Constructed Substrate: A testable hypothesis of prokaryotic genome engineering and the Cambrian radiation.* Working paper, revised 13 December 2026. https://github.com/rdleonhard/papers
+> Leonhard, R. D. (2026). *Complex Life as Constructed Substrate: A conjecture of prokaryotic genome engineering and the Cambrian radiation, with the hypotheses that would test it.* Working paper, revised 18 December 2026. https://github.com/rdleonhard/papers
 
 GitHub's "Cite this repository" button reads the same details from [`CITATION.cff`](CITATION.cff).
 

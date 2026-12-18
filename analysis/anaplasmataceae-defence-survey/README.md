@@ -40,7 +40,7 @@ in none and transposases in one.
 - **No DGR models exist in DefenseFinder** (0 of 763 definitions), so the
   diversity-generating retroelement question is untouched by this survey.
 - **Proteome-based**, so a system present but unannotated would be missed.
-- Homology search cannot detect genuinely novel machinery, which is what the hypothesis
+- Homology search cannot detect genuinely novel machinery, which is what the conjecture
   actually posits.
 
 ## Reproducing

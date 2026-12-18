@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Interactive companion · Complex Life as Constructed Substrate</title>
-<meta name="description" content="Two interactive models for the working paper: a live simulation of Wolbachia's cytoplasmic incompatibility, and a calculator that sizes the paper's untested parent-of-origin test.">
-<meta property="og:title" content="Complex Life as Constructed Substrate: interactive companion">
-<meta property="og:description" content="Simulate what Wolbachia is documented to do, then size the test the paper proposes.">
+<title>The Ghostwriter conjecture · Complex Life as Constructed Substrate</title>
+<meta name="description" content="An untested conjecture that bacteria living in animal egg cells write DNA into their hosts, the nine hypotheses that would test it, and an open call for help testing them.">
+<meta property="og:title" content="The Ghostwriter conjecture: an open call to test it">
+<meta property="og:description" content="What the conjecture says, what is and is not known, and nine hypotheses that need testing.">
 <meta property="og:image" content="https://raw.githubusercontent.com/rdleonhard/papers/main/media/social-preview.png">
 <style>
 :root {
@@ -83,28 +83,233 @@ footer { margin-top: 56px; padding: 28px 0 56px; border-top: 1px solid var(--lin
 footer ol { padding-left: 20px; }
 footer li { margin-bottom: 6px; }
 .sr { position: absolute; left: -9999px; }
+section.block { padding: 52px 0 4px; }
+.plain p { font-size: 18px; line-height: 1.62; max-width: 44em; color: var(--ink); margin: 0 0 14px; }
+.nots { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 24px; }
+.nots .card { margin-top: 0; }
+.nots p { margin: 0; color: var(--ink-2); font-size: 14.5px; }
+@media (max-width: 880px) { .nots { grid-template-columns: 1fr; } }
+.st-doc { --st: #338ced; } .st-split { --st: #d29922; } .st-un { --st: #6e7681; }
+.steps { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; margin: 24px 0 0; padding: 0; list-style: none; }
+@media (max-width: 1020px) { .steps { grid-template-columns: 1fr; } }
+.step { background: var(--panel); border: 1px solid var(--line); border-top: 3px solid var(--st); border-radius: 12px; padding: 14px 14px 13px; display: flex; flex-direction: column; }
+.step .tag { font-size: 11.5px; letter-spacing: .12em; color: var(--ink-2); font-weight: 700; }
+.step h3 { font-size: 18px; margin: 4px 0 8px; }
+.step p { margin: 0 0 10px; font-size: 14.5px; line-height: 1.5; }
+.step p.known { color: var(--ink-2); font-size: 13.5px; }
+.chip { display: inline-flex; align-items: center; gap: 7px; font-size: 13px; font-weight: 650; color: var(--ink); }
+.chip::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--st); flex: none; }
+.step .chip { margin-top: auto; padding-top: 4px; }
+.after { color: var(--ink-2); max-width: 50em; margin-top: 22px; }
+.after strong { color: var(--ink); }
+.filters { margin-top: 20px; }
+.filters .count { color: var(--ink-3); font-size: 13.5px; margin-left: 6px; }
+.hyps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 16px; }
+@media (max-width: 880px) { .hyps { grid-template-columns: 1fr; } }
+.hyp { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; display: flex; flex-direction: column; }
+.hyp[hidden] { display: none; }
+.hyp .hid { color: #6aabf1; font-weight: 700; font-size: 12.5px; letter-spacing: .1em; }
+.hyp h3 { font-size: 17px; margin: 3px 0 6px; }
+.hyp p { margin: 0; color: var(--ink); font-size: 15px; line-height: 1.5; }
+.hyp dl { margin: 12px 0 12px; display: grid; grid-template-columns: max-content 1fr; gap: 5px 14px; font-size: 14px; line-height: 1.45; }
+.hyp dt { color: var(--ink-3); }
+.hyp dd { margin: 0; color: var(--ink-2); }
+.hyp .foot { margin-top: auto; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; }
+.cta { margin-top: 24px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+@media (max-width: 880px) { .cta { grid-template-columns: 1fr; } }
+.cta a { display: block; text-decoration: none; background: var(--panel); border: 1px solid var(--axis); border-radius: 12px; padding: 16px 18px; color: var(--ink-2); font-size: 14.5px; }
+.cta a:hover { border-color: #6aabf1; color: var(--ink-2); }
+.cta a b { display: block; color: var(--ink); font-size: 16.5px; margin-bottom: 4px; }
+.cta a.primary { background: var(--blue); border-color: var(--blue); color: #e8f1fd; }
+.cta a.primary b { color: #fff; }
+.divider { margin-top: 60px; padding-top: 36px; border-top: 1px solid var(--line); }
 </style>
 </head>
 <body>
 
 <header class="top">
   <div class="wrap">
-    <div class="eyebrow">Interactive companion to a working paper</div>
+    <div class="eyebrow">A conjecture · untested · an open call to test it</div>
     <h1>Complex Life as Constructed Substrate</h1>
-    <p class="sub">A testable hypothesis of prokaryotic genome engineering and the Cambrian radiation. Two models you can run in the browser: one of established biology, one of the test the paper proposes.</p>
-    <div class="byline">Robert Donald Leonhard, J.D., LL.M. <span>· revised December 2026</span></div>
-    <nav class="links" aria-label="Project links">
-      <a class="primary" href="https://github.com/rdleonhard/papers/blob/main/evolutionary_mechanism.md">Read the paper</a>
+    <p class="sub">The Ghostwriter conjecture: bacteria that live inside animal egg cells may have written part of their hosts' genomes, and the big leaps in animal evolution may have come in through the mother's side.</p>
+    <div class="byline">Robert Donald Leonhard, J.D., LL.M. <span>· working paper, revised December 2026</span></div>
+    <nav class="links" aria-label="On this page and elsewhere">
+      <a class="primary" href="#help">Help test it</a>
+      <a href="#conjecture">The conjecture</a>
+      <a href="#tests">What needs testing</a>
+      <a href="#model-1">Models</a>
+      <a href="https://github.com/rdleonhard/papers/blob/main/evolutionary_mechanism.md">Read the paper</a>
       <a href="https://www.youtube.com/watch?v=Og4_N5kzqcw">Watch the 2-minute explainer</a>
-      <a href="https://github.com/rdleonhard/papers">Repository and survey data</a>
-      <a href="#model-1">Model 1: the prime suspect</a>
-      <a href="#model-2">Model 2: size the test</a>
     </nav>
-    <p class="notice"><strong>These are models, not evidence.</strong> A model shows what follows from its assumptions. It cannot show that the assumptions hold. Model 1 simulates what <em>Wolbachia</em> is documented to do. Model 2 turns the paper's untested prediction into a study design. Neither shows that the hypothesis is true, and the paper does not claim it is.</p>
+    <p class="notice"><strong>This is a conjecture. It has not been tested, and its author cannot test it.</strong> This page says what it is, what is and is not known, and which tests would settle it. Nothing here is evidence that it is true.</p>
   </div>
 </header>
 
 <main class="wrap">
+
+<section class="block plain" id="conjecture" aria-labelledby="c1h">
+  <div class="eyebrow">The conjecture</div>
+  <h2 id="c1h">In plain words</h2>
+  <p>Some bacteria live inside the egg cells of animals and pass from mother to offspring. The best known is <em>Wolbachia</em>, found in roughly half of all land-dwelling arthropod species: insects, spiders and their relatives.</p>
+  <p>We conjecture that over many generations such bacteria do more than ride along. They collect genetic material, keep it in the viruses they carry, and now and then write new DNA into their host's eggs. Because they are inherited only through mothers, any change that helps a host's daughters helps the bacteria too.</p>
+  <p>If that is right, some of the large, coordinated leaps in animal evolution, the kind seen when animal body plans appeared in the Cambrian, came in through the mother's side. The bacterium would be a ghostwriter: an unseen author of part of its host's genome.</p>
+  <div class="nots">
+    <div class="card"><h3>It is not about most of evolution</h3><p>Ordinary mutation and natural selection explain the large majority of the relationship between microbes and animals. The conjecture is reserved for one narrow class of events: large, coordinated, functional innovations.</p></div>
+    <div class="card"><h3>It does not say bacteria plan</h3><p>A bias in where changes land, kept by selection because it paid in the past, needs no goal and no foresight.</p></div>
+    <div class="card"><h3>It does not say this has been seen</h3><p>Nobody has observed a bacterium writing new sequence into an animal genome.</p></div>
+  </div>
+</section>
+
+<section class="block" id="how" aria-labelledby="c2h">
+  <div class="eyebrow">The mechanism</div>
+  <h2 id="c2h">How it would work, and what is known about each step</h2>
+  <p class="lede">Four steps and a result. The first is documented. The third and fourth are the conjecture.</p>
+  <ol class="steps">
+    <li class="step st-doc"><div class="tag">STEP 1</div><h3>Get in</h3>
+      <p>The bacterium lives in the egg and can reach the DNA of the next generation.</p>
+      <p class="known"><em>Wolbachia</em> is passed down through the egg in about half of land arthropod species. Proteins it supplies enter the nuclei of germ cells and change how the father's DNA is packaged.</p>
+      <span class="chip">Documented</span></li>
+    <li class="step st-split"><div class="tag">STEP 2</div><h3>Collect</h3>
+      <p>Its phage builds up a library of useful sequence over generations.</p>
+      <p class="known">The phage holds animal-like genes, and 89% of <em>Wolbachia</em> genomes carry enzymes annotated as writing DNA from RNA. Nobody has shown that the phage stores host sequence, or that the store grows.</p>
+      <span class="chip">Parts documented, function untested</span></li>
+    <li class="step st-un"><div class="tag">STEP 3</div><h3>Write</h3>
+      <p>It makes new sequence and places it in the host's germline DNA.</p>
+      <p class="known"><em>Wolbachia</em> DNA turns up in host genomes, mostly as dead fragments. A <em>Wolbachia</em> enzyme cuts DNA in the germline. Nothing has been seen supplying a template at the cut.</p>
+      <span class="chip">Unobserved</span></li>
+    <li class="step st-un"><div class="tag">STEP 4</div><h3>Keep what works</h3>
+      <p>Mother-only inheritance retains the edits that help daughters.</p>
+      <p class="known">Mother-only inheritance is established. So far it is known to serve manipulation of the host's reproduction, not improvement of the host.</p>
+      <span class="chip">Unobserved</span></li>
+    <li class="step st-un"><div class="tag">RESULT</div><h3>The mother's side</h3>
+      <p>Big coordinated innovations arrive through the maternal line more often than chance.</p>
+      <p class="known">Nobody has measured which parent large innovations come through.</p>
+      <span class="chip">Never measured</span></li>
+  </ol>
+  <p class="after"><strong>Living things look designed whether or not anything directs their evolution</strong>, so the look of a coordinated leap proves nothing. Showing that direction exists at all has to come before any mechanism for it. That is what the tests below are for.</p>
+</section>
+
+<section class="block" id="tests" aria-labelledby="c3h">
+  <div class="eyebrow">Open hypotheses</div>
+  <h2 id="c3h">What needs testing</h2>
+  <p class="lede">Nine hypotheses, each of which can fail on its own. None has been confirmed. Two have been partly run, and both partial results went against the first thing we looked for.</p>
+  <div class="row filters" role="group" aria-label="Filter hypotheses by what they need">
+    <button type="button" class="on" data-filter="all" aria-pressed="true">All nine</button>
+    <button type="button" data-filter="data" aria-pressed="false">Can start with public data</button>
+    <button type="button" data-filter="lab" aria-pressed="false">Needs a laboratory</button>
+    <span class="count" id="hypCount" aria-live="polite"></span>
+  </div>
+  <div class="hyps" id="hyps">
+    <article class="hyp" data-needs="lab">
+      <div class="hid">H1</div>
+      <h3>The mother's side</h3>
+      <p>Large, coordinated innovations enter through the mother's germline more often than chance, against a background in which about 80% of ordinary new mutations come from the father.</p>
+      <dl>
+        <dt>Counts against it</dt><dd>No maternal excess across several independent systems.</dd>
+        <dt>Needs</dt><dd>A breeding colony and trio sequencing.</dd>
+      </dl>
+      <div class="foot"><span class="chip st-un">Untested. No suitable study system found yet</span><a href="https://github.com/rdleonhard/papers/blob/main/TESTS.md#h1-the-mothers-side">Full specification</a></div>
+    </article>
+    <article class="hyp" data-needs="data">
+      <div class="hid">H2</div>
+      <h3>The phage is a library</h3>
+      <p>The phage carried by <em>Wolbachia</em> accumulates sequence from the host lineage it lives in, and its contents change over time.</p>
+      <dl>
+        <dt>Counts against it</dt><dd>One ancient acquisition, unrelated to current hosts, with no turnover.</dd>
+        <dt>Needs</dt><dd>Public genomes.</dd>
+      </dl>
+      <div class="foot"><span class="chip st-un">Not run</span><a href="https://github.com/rdleonhard/papers/blob/main/TESTS.md#h2-the-phage-is-a-library">Full specification</a></div>
+    </article>
+    <article class="hyp" data-needs="data">
+      <div class="hid">H3</div>
+      <h3>A recording enzyme</h3>
+      <p>Some of the reverse transcriptases in <em>Wolbachia</em> are the kind that write new DNA at a chosen site, not just selfish elements copying themselves.</p>
+      <dl>
+        <dt>Counts against it</dt><dd>Every one is a selfish element, a fragment or a dead gene.</dd>
+        <dt>Needs</dt><dd>Public genomes and purpose-built search profiles.</dd>
+      </dl>
+      <div class="foot"><span class="chip st-split">Partly run. Retron search negative</span><a href="https://github.com/rdleonhard/papers/blob/main/TESTS.md#h3-a-recording-enzyme">Full specification</a></div>
+    </article>
+    <article class="hyp" data-needs="both">
+      <div class="hid">H4</div>
+      <h3>Aimed at the host</h3>
+      <p>Where inherited bacteria carry machinery that recognises specific DNA sequence, its targets match the host and not phage.</p>
+      <dl>
+        <dt>Counts against it</dt><dd>No such machinery, or machinery aimed only at phage.</dd>
+        <dt>Needs</dt><dd>Public genomes, then binding assays.</dd>
+      </dl>
+      <div class="foot"><span class="chip st-split">Partly run. No CRISPR-Cas to score</span><a href="https://github.com/rdleonhard/papers/blob/main/TESTS.md#h4-aimed-at-the-host">Full specification</a></div>
+    </article>
+    <article class="hyp" data-needs="lab">
+      <div class="hid">H5</div>
+      <h3>A template at the cut</h3>
+      <p>Breaks made by <em>Wolbachia</em> enzymes in the host germline are sometimes repaired by copying from a template, not only patched with errors.</p>
+      <dl>
+        <dt>Counts against it</dt><dd>Only error-prone repair, as in ordinary DNA damage.</dd>
+        <dt>Needs</dt><dd>Fly genetics and long-read sequencing.</dd>
+      </dl>
+      <div class="foot"><span class="chip st-un">Not run</span><a href="https://github.com/rdleonhard/papers/blob/main/TESTS.md#h5-a-template-at-the-cut">Full specification</a></div>
+    </article>
+    <article class="hyp" data-needs="data">
+      <div class="hid">H6</div>
+      <h3>Where insertions land</h3>
+      <p>Bacterial DNA in host genomes sits on maternally inherited chromosomes more often than jumping genes do in the same genomes.</p>
+      <dl>
+        <dt>Counts against it</dt><dd>No enrichment over the jumping-gene baseline.</dd>
+        <dt>Needs</dt><dd>Public genomes.</dd>
+      </dl>
+      <div class="foot"><span class="chip st-un">Not run</span><a href="https://github.com/rdleonhard/papers/blob/main/TESTS.md#h6-where-insertions-land">Full specification</a></div>
+    </article>
+    <article class="hyp" data-needs="lab">
+      <div class="hid">H7</div>
+      <h3>Germline mutation depends on microbes</h3>
+      <p>The rate, type or location of new heritable mutations differs between germ-free animals and animals carrying their microbes.</p>
+      <dl>
+        <dt>Counts against it</dt><dd>Identical rate, type and location.</dd>
+        <dt>Needs</dt><dd>A germ-free animal facility and sequencing.</dd>
+      </dl>
+      <div class="foot"><span class="chip st-un">Not run. Never measured, as far as we can find</span><a href="https://github.com/rdleonhard/papers/blob/main/TESTS.md#h7-germline-mutation-depends-on-microbes">Full specification</a></div>
+    </article>
+    <article class="hyp" data-needs="data">
+      <div class="hid">H8</div>
+      <h3>Symbiont-bearing lineages evolve faster</h3>
+      <p>Arthropod groups with ancient inherited bacteria show faster adaptive evolution and diversification than groups without.</p>
+      <dl>
+        <dt>Counts against it</dt><dd>No association once body size, generation time and population size are controlled.</dd>
+        <dt>Needs</dt><dd>Public genomes.</dd>
+      </dl>
+      <div class="foot"><span class="chip st-un">Not run</span><a href="https://github.com/rdleonhard/papers/blob/main/TESTS.md#h8-symbiont-bearing-lineages-evolve-faster">Full specification</a></div>
+    </article>
+    <article class="hyp" data-needs="data">
+      <div class="hid">H9</div>
+      <h3>Old enough for the Cambrian</h3>
+      <p>Any machinery found dates to before the Cambrian, more than 541 million years ago, and is present in the bacteria of early-branching animals.</p>
+      <dl>
+        <dt>Counts against it</dt><dd>A recent origin confined to derived insects.</dd>
+        <dt>Needs</dt><dd>Public genomes.</dd>
+      </dl>
+      <div class="foot"><span class="chip st-un">Blocked until H3 or H4 finds something</span><a href="https://github.com/rdleonhard/papers/blob/main/TESTS.md#h9-old-enough-for-the-cambrian">Full specification</a></div>
+    </article>
+  </div>
+</section>
+
+<section class="block" id="help" aria-labelledby="c4h">
+  <div class="eyebrow">An open call</div>
+  <h2 id="c4h">How to help</h2>
+  <p class="lede">The author is an independent researcher with no laboratory and no institutional affiliation. The one analysis within reach, a survey of 790 genomes, has been run and is <a href="https://github.com/rdleonhard/papers#what-we-could-check-ourselves-a-790-genome-survey">reported in the repository</a>. The rest need a bench, a breeding colony, or resources open only to research institutions. <strong>The work and the credit are yours, and results against the conjecture are recorded as prominently as results for it.</strong></p>
+  <div class="cta">
+    <a class="primary" href="https://github.com/rdleonhard/papers/issues/new?template=take-on-a-test.yml"><b>Take on a test</b>Say which hypothesis, what you would do and what you would need.</a>
+    <a href="https://github.com/rdleonhard/papers/issues/new?template=objection.yml"><b>Break it</b>Raise an objection, or point to a published result that already settles one of the nine.</a>
+    <a href="https://github.com/rdleonhard/papers/issues/new?template=data-pointer.yml"><b>Point to data</b>A dataset, a paper we missed, or a population that could serve for the mother's-side test.</a>
+  </div>
+  <p class="after">Best placed: <em>Wolbachia</em> and phage genomics groups (H2 to H6), laboratories with germ-free flies, worms or mice (H7), comparative genomicists (H6, H8, H9), and anyone studying a population that is acquiring a complex trait now (H1). Related, independent conjectures about <em>Wolbachia</em> editing host DNA were published by Anthropic on 17 December 2026 and are <a href="https://github.com/rdleonhard/papers/blob/main/TESTS.md#related-work-by-others">summarised here</a>.</p>
+</section>
+
+<section class="block divider" id="models" aria-labelledby="c5h">
+  <div class="eyebrow">Two models you can run</div>
+  <h2 id="c5h">Models, not evidence</h2>
+  <p class="lede">A model shows what follows from its assumptions. It cannot show that the assumptions hold. Model 1 simulates what <em>Wolbachia</em> is documented to do. Model 2 turns hypothesis H1 into a study design. Neither shows that the conjecture is true.</p>
+</section>
 
 <section class="model" id="model-1" aria-labelledby="m1h">
   <div class="eyebrow">Model 1 · established biology</div>
@@ -259,7 +464,7 @@ s_h              (embryo loss in incompatible crosses)
           <small>The null. About 20% for point mutations. For coordinated innovations it is unknown, which is why it is a slider.</small>
         </div>
         <div class="ctrl">
-          <label for="q1">Maternal share if the hypothesis is right <output id="q1O"></output></label>
+          <label for="q1">Maternal share if the conjecture is right <output id="q1O"></output></label>
           <input type="range" id="q1" min="0.06" max="0.95" step="0.01" value="0.45">
           <small>The paper predicts "above chance" and does not name a number. Try several.</small>
         </div>
@@ -283,7 +488,7 @@ s_h              (embryo loss in incompatible crosses)
 
       <div class="card">
         <h3>What a positive result would not show</h3>
-        <p style="color:var(--ink-2);font-size:14.5px;margin:0 0 10px">A maternal excess is necessary for the hypothesis and nowhere near sufficient. Mitochondria are maternally inherited. Maternal provisioning shapes offspring without changing their genomes. Regulatory changes to existing genes build wings and limbs with no editor involved.</p>
+        <p style="color:var(--ink-2);font-size:14.5px;margin:0 0 10px">A maternal excess is necessary for the conjecture and nowhere near sufficient. Mitochondria are maternally inherited. Maternal provisioning shapes offspring without changing their genomes. Regulatory changes to existing genes build wings and limbs with no editor involved.</p>
         <p style="color:var(--ink-2);font-size:14.5px;margin:0">The paper lists these confounds, and a harder problem this calculator cannot touch: parent of origin cannot be recovered for ancient fixed traits, so the events have to come from recent or still-segregating adaptations. Finding enough of those is the real constraint. See <a href="https://github.com/rdleonhard/papers/blob/main/evolutionary_mechanism.md#101-primary-prediction-parent-of-origin-asymmetry">section 10.1</a>.</p>
       </div>
     </div>
@@ -540,6 +745,17 @@ $('runStudy').onclick = () => {
 };
 
 syncInputs(); seed(); render(); renderPower(); requestAnimationFrame(loop);
+})();
+// hypothesis filter
+(() => {
+  const btns = [...document.querySelectorAll('.filters button')], cards = [...document.querySelectorAll('#hyps .hyp')], out = document.getElementById('hypCount');
+  const apply = f => {
+    let n = 0;
+    cards.forEach(c => { const k = c.dataset.needs, show = f === 'all' || k === f || k === 'both'; c.hidden = !show; if (show) n++; });
+    btns.forEach(b => { const on = b.dataset.filter === f; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); });
+    out.textContent = f === 'all' ? '' : n + ' of ' + cards.length + ' shown';
+  };
+  btns.forEach(b => b.addEventListener('click', () => apply(b.dataset.filter)));
 })();
 </script>
 </body>

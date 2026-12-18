@@ -1,14 +1,14 @@
 cff-version: 1.2.0
 message: "If you use this paper or the survey data, please cite it as below."
-title: "Complex Life as Constructed Substrate: A testable hypothesis of prokaryotic genome engineering and the Cambrian radiation"
+title: "Complex Life as Constructed Substrate: A conjecture of prokaryotic genome engineering and the Cambrian radiation, with the hypotheses that would test it"
 type: dataset
 authors:
   - family-names: Leonhard
     given-names: Robert Donald
-date-released: 2026-12-13
+date-released: 2026-12-18
 url: "https://github.com/rdleonhard/papers"
 repository-code: "https://github.com/rdleonhard/papers"
-abstract: "A working paper proposing a test, not a finding: whether prokaryotes contribute directed genetic change to large, coordinated functional innovations in animals, with a reproducible DefenseFinder and mobile-element survey of 790 RefSeq genomes (Wolbachia, the wider Anaplasmataceae, Rickettsia and positive controls)."
+abstract: "A working paper stating an untested conjecture: that inherited bacteria contribute directed genetic change to large, coordinated functional innovations in animals, through the maternal germline. It sets out nine hypotheses that would test the conjecture and what would count against each, with a reproducible DefenseFinder and mobile-element survey of 790 RefSeq genomes (Wolbachia, the wider Anaplasmataceae, Rickettsia and positive controls)."
 keywords:
   - evolutionary biology
   - symbiosis
@@ -16,13 +16,15 @@ keywords:
   - comparative genomics
   - horizontal gene transfer
   - Cambrian radiation
+  - conjecture
+  - open science
 preferred-citation:
   type: unpublished
-  title: "Complex Life as Constructed Substrate: A testable hypothesis of prokaryotic genome engineering and the Cambrian radiation"
+  title: "Complex Life as Constructed Substrate: A conjecture of prokaryotic genome engineering and the Cambrian radiation, with the hypotheses that would test it"
   authors:
     - family-names: Leonhard
       given-names: Robert Donald
   year: 2026
   month: 12
   url: "https://github.com/rdleonhard/papers"
-  notes: "Working paper, revised 13 December 2026"
+  notes: "Working paper, revised 18 December 2026"

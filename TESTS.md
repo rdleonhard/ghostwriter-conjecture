@@ -1,0 +1,202 @@
+# What needs testing
+
+The [Ghostwriter conjecture](README.md) is untested, and its author cannot test it. This page breaks it into nine hypotheses that can each be tested on their own, and says for each one what to do, what result would count against it, and what it takes.
+
+If you can run one of these, or can show why one cannot work, please [open an issue](https://github.com/rdleonhard/papers/issues/new/choose).
+
+## How to read this page
+
+- **Conjecture** means the whole proposal. It is a claim we think is worth testing and have no means to test.
+- **Hypothesis** means one piece of it, stated so that a specific result would count against it.
+- No hypothesis below has been confirmed. Where part of a test has been run, the result is given, including when it went against us.
+- Section numbers point to [the paper](evolutionary_mechanism.md), which calls the conjecture "the hypothesis" throughout because it was written before this page.
+
+## At a glance
+
+| | Hypothesis | Needs | State |
+| --- | --- | --- | --- |
+| [H1](#h1-the-mothers-side) | Large coordinated innovations enter through the mother's germline more often than chance | Breeding colony, trio sequencing | Untested. No suitable study system identified |
+| [H2](#h2-the-phage-is-a-library) | The phage carried by *Wolbachia* accumulates sequence from its host lineage | Public genomes | Not run |
+| [H3](#h3-a-recording-enzyme) | Some *Wolbachia* reverse transcriptases are the kind that write DNA at a chosen site | Public genomes, purpose-built search profiles | Partly run. Retron search negative; the rest open |
+| [H4](#h4-aimed-at-the-host) | Symbiont targeting machinery is matched to host sequence, not phage sequence | Public genomes; binding assays | Partly run. No CRISPR-Cas to score; other families open |
+| [H5](#h5-a-template-at-the-cut) | Breaks made by symbiont nucleases in the host germline are sometimes repaired from a template | *Drosophila* bench work, sequencing | Not run |
+| [H6](#h6-where-insertions-land) | Symbiont-derived insertions favour maternally inherited chromosomes beyond the usual bias | Public genomes | Not run |
+| [H7](#h7-germline-mutation-depends-on-microbes) | Host germline mutation differs between germ-free and colonised animals | Germ-free animal facility, sequencing | Not run. Never measured by anyone, as far as we can find |
+| [H8](#h8-symbiont-bearing-lineages-evolve-faster) | Lineages with ancient inherited symbionts show faster adaptive evolution | Public genomes | Not run |
+| [H9](#h9-old-enough-for-the-cambrian) | Any machinery found predates the Cambrian | Public genomes | Blocked until H3 or H4 finds something |
+
+The paper's own decision rule (section 10.2): run the tests that need only public data first. If all of them come back negative, the expensive bench work is hard to justify. If any comes back positive, it becomes urgent.
+
+---
+
+## H1. The mother's side
+
+**Claim.** Large, coordinated, functional innovations enter lineages through the maternal germline at above-chance rates.
+
+**Why it follows.** Ordinary point mutations are strongly paternal: roughly 80% of new ones arise in the father's germline. A bacterium living in the egg has a small number of large, long-lived cells to work on, where sperm are vast in number and constantly renewed. So if anything is editing, its fingerprints should be maternal, on exactly the class of events the conjecture is about, against a background that runs the other way.
+
+**The test.** Reciprocal crosses with parent-offspring trio sequencing in a population that is acquiring a coordinated innovation now, scoring each event for which parent it came through. The class of event must be defined before looking at the data. The paper's definition (section 1): a heritable change that needs coordinated alteration at multiple unlinked loci, produces a structure or capability the parents lacked, and cannot be produced by shifting the frequency of variants already present.
+
+**Counts against it.** No maternal excess across several independent systems, once the confounds below are controlled.
+
+**A positive result would not show** that bacteria did it. Three ordinary explanations must be excluded first: mitochondria are inherited from the mother; mothers shape offspring through provisioning without changing their DNA; and regulatory changes to existing genes build new structures with no editor involved.
+
+**How much data.** The [interactive calculator](https://rdleonhard.github.io/papers/#model-2) sizes the study. As an illustration, if the true maternal share were 45% against a 20% baseline, about 24 scored events would give 80% power at the 5% level. Both shares are assumptions. The 20% is borrowed from point mutations, because no baseline has been measured for this class of event.
+
+**The hard part.** Parent of origin cannot be recovered for ancient fixed traits. There is no cross to trace for a turtle shell or a Cambrian body plan. The test is confined to recent or still-segregating changes, which excludes every case that motivated the conjecture. The paper lists five candidate systems (stickleback, cichlids, pedigreed dogs and livestock, cnidarians or planarians, plants with endophytes) and the weakness of each. None cleanly gives both a truly coordinated innovation and a traceable cross. **Finding one is the most useful thing a reader could contribute.**
+
+**Needs.** A breeding colony, long-read trio sequencing, and a pre-registered scoring rule. Paper section 10.1.
+
+## H2. The phage is a library
+
+**Claim.** Phage WO, the virus carried in most *Wolbachia* genomes, accumulates sequence from the host lineage its *Wolbachia* lives in, and its contents change over time.
+
+**Why it follows.** If the bacterium collects useful material across generations, it needs somewhere to keep it that travels with it and can move between cells. Its phage is the obvious candidate.
+
+**What is already known.** Phage WO carries a module of genes with animal-like domains, found almost only in the phage and not on the bacterial chromosome. The commonest is a domain from black widow spider toxin. The authors who described it read the pattern as lateral transfer between phage and animal genomes ([Bordenstein & Bordenstein 2016](https://doi.org/10.1038/ncomms13155)). That establishes that animal-like sequence is in the phage. It does not establish where each piece came from, when, or that anything is being collected.
+
+**The test.** For every animal-like domain in every sequenced phage WO, find its closest relatives and date its arrival. Then ask two questions. Do the sources track the host that strain actually lives in, or its recent ancestors? And does the module gain and lose content along the *Wolbachia* tree, or was it acquired once long ago and carried unchanged?
+
+**Counts against it.** The animal-like domains trace to one or a few ancient acquisitions unrelated to current hosts, with no turnover since.
+
+**A positive result would not show** that anything is written back into a host. A phage that picks up host DNA is a phage that picks up host DNA. This hypothesis concerns collecting only.
+
+**Needs.** Public genomes and phage WO expertise. Analysis only. Added to the conjecture 18 December 2026; not in the paper.
+
+## H3. A recording enzyme
+
+**Claim.** Some of the reverse transcriptases in *Wolbachia* belong to families that write new DNA from an RNA template at a chosen place, and are not all selfish elements copying themselves.
+
+**Why it follows.** Making new sequence requires an enzyme that writes DNA. Reverse transcriptases do that, and two bacterial families (retrons and diversity-generating retroelements) do it in a controlled, site-specific way.
+
+**What we found.** Reverse transcriptases are annotated in 437 of 492 *Wolbachia* genomes (89%), about 5.6 per genome, and in none of 114 *Anaplasma* and *Ehrlichia* genomes. Those are annotation keywords, not verified calls, and the type of each enzyme is unknown. The retron and defence-associated reverse transcriptase models in DefenseFinder were run across all 623 Anaplasmataceae genomes and assembled into no complete system in any of them. That part of the test went against the hypothesis.
+
+**The test.** Classify every *Wolbachia* reverse transcriptase by family. Search specifically for diversity-generating retroelements, which DefenseFinder has no models for, and for bridge recombinases. Both need purpose-built profiles.
+
+**Counts against it.** Every reverse transcriptase is a group II intron enzyme, a fragment, or a pseudogene.
+
+**A positive result would not show** that the enzyme acts on host DNA. Every such system described so far acts on bacterial or phage DNA.
+
+**Needs.** Public genomes. Analysis only. Paper sections 4 and 5; survey in [`analysis/anaplasmataceae-defence-survey/`](analysis/anaplasmataceae-defence-survey/).
+
+## H4. Aimed at the host
+
+**Claim.** Where symbionts carry machinery that recognises specific DNA sequence, its targets match host sequence and not phage or plasmid sequence.
+
+**Why it follows.** An editor that places sequence at a chosen address must carry something that reads the address.
+
+**What we found.** The obvious candidate is CRISPR-Cas, and *Wolbachia* has none. No complete CRISPR-Cas system was found in any of 623 Anaplasmataceae genomes or 164 *Rickettsia* genomes, while three control genomes returned theirs. So there are no CRISPR guides to score. This is not a general negative: retrons, diversity-generating retroelements and bridge recombinases all target without a CRISPR array, and a lineage that uses phage as a tool would be selected against carrying anti-phage immunity.
+
+**The test.** Once H3 identifies candidate modules, score their guide or template sequences against host genomes and against phage and plasmid sequence. For protein-based readers, test binding to predicted host sites directly.
+
+**Counts against it.** Targeting modules are absent, or their specificity matches phage and plasmid sequence only.
+
+**A positive result would not show** that the target gets edited, only that it is recognised.
+
+**Needs.** Public genomes for the scoring; a molecular biology lab for binding assays. Paper sections 5 and 10.2. See also conjecture 23 under [related work](#related-work-by-others).
+
+## H5. A template at the cut
+
+**Claim.** In a host germline colonised by *Wolbachia*, DNA breaks made by symbiont nucleases are sometimes repaired using a template, not only patched with errors.
+
+**Why it follows.** Editing needs a cut and a template. The cut is documented: the *Wolbachia* protein CinB is a nuclease, it is delivered into the host germline, and it acts where paternal DNA is being repackaged ([Chen et al. 2019](https://doi.org/10.1073/pnas.1914571116)). What has been reported downstream of the cut is damage. Nothing has been seen supplying a template.
+
+**The test.** Sequence the repair junctions in developing sperm cells of flies expressing the *cif* genes and in controls, and look for repairs that copy from a template.
+
+**Counts against it.** Repair at these breaks is error-prone or absent in every case, as in ordinary DNA damage.
+
+**A positive result would not show** that the template came from the bacterium, or that the outcome helps the host. It would move one rung (manufactured sequence, 2d in the paper) from unobserved to possible.
+
+**Needs.** *Drosophila* genetics, germline dissection, long-read sequencing. Paper section 5. See also conjecture 37 under [related work](#related-work-by-others).
+
+## H6. Where insertions land
+
+**Claim.** Symbiont-derived DNA in host genomes falls on maternally inherited or female-biased chromosomes more often than transposable elements do in the same genomes.
+
+**Why it follows.** An edit pays the bacterium only if it travels with the bacterium, which means down the maternal line.
+
+**What is already known.** There are two hits and one clear miss. A *Wolbachia* insert became a female sex chromosome in the pillbug, and a fragment sits on the X of the adzuki bean beetle. The largest known insert, in *Drosophila ananassae*, is on chromosome 4. The hits are weaker than they look: X and W chromosomes collect inserted material of every kind, and the beetle insert is dead.
+
+**The test.** Compare the chromosomal distribution of symbiont-derived insertions with that of transposable elements genome by genome. The transposable-element baseline absorbs the general tendency of sex chromosomes to collect junk, which is why it is required and not optional.
+
+**Counts against it.** No enrichment over the transposable-element baseline.
+
+**A positive result would not show** direction. It would show a bias in where symbiont DNA ends up or survives.
+
+**Needs.** Public genomes. Analysis only. Paper section 5.
+
+## H7. Germline mutation depends on microbes
+
+**Claim.** The rate, type or genomic location of new heritable mutations in an animal differs depending on whether it carries its microbes.
+
+**Why it follows.** If microbes contribute anything to the heritable genome, removing them should change what appears in it.
+
+**What is already known.** As far as we can find, this has never been measured. There are germline mutation rates for many vertebrates and studies of microbial effects on mutations in body tissues, but no comparison of host germline mutation between germ-free and colonised animals.
+
+**The test.** Mutation-accumulation lines: 50 single-pair lines per arm (germ-free, a defined community, conventional), 30 generations, whole-genome sequencing of founders and endpoints. Or parent-offspring trios, germ-free against conventional. Or the same design in a plant with and without its endophytes, where the conjecture predicts a larger effect because plants have no sealed-off germline. All host DNA must come from dissected gonads or surface-sterilised embryos, never whole animals.
+
+**Counts against it.** Identical rate, identical spectrum, and uniform distribution across arms.
+
+**A positive result would not show** direction. Germ-free animals differ from normal ones in immunity, gut and metabolism, so a difference has many possible causes. It would be a significant finding on its own, and it would still fall short.
+
+**Needs.** A germ-free animal facility and sequencing. Paper section 10.2.
+
+## H8. Symbiont-bearing lineages evolve faster
+
+**Claim.** Arthropod groups with ancient, inherited symbionts show higher rates of adaptive molecular evolution and diversification than groups without.
+
+**The test.** Comparative phylogenetics across clades with and without such symbionts, controlling for body size, generation time and effective population size.
+
+**Counts against it.** No association once those are controlled.
+
+**A positive result would not show** a mechanism. Symbionts open new diets and habitats, which speeds diversification for ordinary ecological reasons.
+
+**Needs.** Public genomes. Analysis only. Paper section 10.2.
+
+## H9. Old enough for the Cambrian
+
+**Claim.** If H3 or H4 finds machinery, it dates to before the Cambrian (more than 541 million years ago) and is present in symbionts of early-branching animals.
+
+**The test.** Phylogenetic dating of whatever is found, across symbiont lineages.
+
+**Counts against it.** A recent origin confined to symbionts of derived insects. That would sink the Cambrian application of the conjecture while leaving the general mechanism open.
+
+**Needs.** Public genomes. Blocked until H3 or H4 turns something up. Paper section 9.
+
+---
+
+## What would sink the conjecture
+
+Taken from section 12 of the paper.
+
+1. H1 fails: no maternal excess across several independent systems with the confounds controlled.
+2. H7 fails: host germline mutation is the same with and without microbes.
+3. H3 and H4 fail: inherited symbionts carry no editing machinery, or only phage defence aimed at phage.
+4. No insertion anywhere looks manufactured: no host ancestry, no close bacterial match, no transposable-element hallmarks. This is the weakest of the five, because "no match in the database" is the same argument that failed for earlier claims of gene transfer into tardigrades and humans.
+5. H9 fails. This sinks the Cambrian application only.
+
+## Related work by others
+
+On 17 December 2026 Anthropic published [Claude Conjectures](https://conjectures.claude.com/), a catalog of candidate discoveries produced by AI agents searching public genomic data. Three entries bear on this conjecture. They are independent of this project, they are untested, and their authors list their own limitations.
+
+| Catalog entry | What it proposes | Bears on |
+| --- | --- | --- |
+| [37](https://conjectures.claude.com/genome-gazing/37) | *Wolbachia* proteins resembling TALE DNA-binding proteins may cause targeted, heritable C-to-T changes in insect ribosomal RNA genes | H5: a symbiont changing host germline sequence at chosen sites |
+| [23](https://conjectures.claude.com/genome-gazing/23) | Repeat proteins of *Wolbachia* and insects may recognise insect ribosomal RNA genes one base per repeat | H4: a symbiont protein that reads host sequence |
+| [131](https://conjectures.claude.com/genome-gazing/131) | Some bacteria of the mouth and nose may take CRISPR spacers from the chromosomes of their animal host | H4, in reverse: host sequence stored in a bacterial targeting array |
+
+What to keep in mind:
+
+- **Entry 37 reports its own failed check.** Across species, insects whose *Wolbachia* carries a given gene type show the matching change in 132 of 139 cases, against 6 of 91 in infected relatives without it. Within five species, carriers and non-carriers barely differ (0.96 to 1.54 times, where at least 5 times was expected). Its authors note the changes could be old variants inherited along with *Wolbachia*.
+- **Even if all three hold, they do not establish this conjecture.** Entry 37 concerns single-letter changes in one gene family. It says nothing about manufactured sequence, coordinated innovation, or benefit to the host.
+- **Our survey could not have found these proteins.** TALE-like repeat proteins are in neither DefenseFinder nor our annotation census.
+
+Anthropic is funding academic and nonprofit laboratories to test catalog entries. A laboratory testing entry 37 could add one readout at little extra cost: whether the changes arise on the maternally inherited copy. That would be the first direct measurement bearing on H1, for single-letter edits if not for coordinated innovations. If you are that laboratory, we would like to hear from you.
+
+## Taking one on
+
+1. [Open an issue](https://github.com/rdleonhard/papers/issues/new/choose) saying which hypothesis, what you would do, and what you would need.
+2. Fix your scoring rule before you look at the data, and post it. A test whose pass mark is set afterwards can absorb any result.
+3. Publish what you find wherever you choose. The work and the credit are yours.
+
+Results that go against the conjecture will be recorded on the front page of this repository with the same prominence as results that go for it. One already is.

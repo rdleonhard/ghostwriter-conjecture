@@ -21,6 +21,8 @@ body:
         - H7. Germline mutation depends on microbes
         - H8. Symbiont-bearing lineages evolve faster
         - H9. Old enough for the Cambrian
+        - H10. The phage travels between specialists
+        - H11. Voltage instead of sequence
         - Something not on the list
     validations:
       required: true

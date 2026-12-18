@@ -208,7 +208,7 @@ def conjecture(mode):
     t = THEMES[mode]
     status = {'documented': ('#257de0', '#338ced'), 'split': ('#bf8700', '#d29922'), 'unobserved': ('#8c959f', '#6e7681')}
     cards = [('STEP 1', 'Get in', 'The bacterium lives\nin the egg and\nreaches germline\nnuclei', 'Documented', 'documented'),
-             ('STEP 2', 'Collect', 'Its phage keeps\na library of\nuseful sequence', 'Parts documented,\nfunction untested', 'split'),
+             ('STEP 2', 'Collect', 'Its phage carries\na library whose\ncontents change', 'Seen elsewhere,\nuntested here', 'split'),
              ('STEP 3', 'Write', 'It makes new DNA\nand places it in the\nhost germline', 'Unobserved', 'unobserved'),
              ('STEP 4', 'Keep what works', 'Mother-only\ninheritance keeps\nedits that help\ndaughters', 'Unobserved', 'unobserved'),
              ('RESULT', "The mother's side", 'Big innovations\narrive through the\nmaternal line\nabove chance', 'Never measured', 'unobserved')]

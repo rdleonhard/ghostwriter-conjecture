@@ -1,6 +1,6 @@
 # What needs testing
 
-The [Ghostwriter conjecture](README.md) is untested, and its author cannot test it. This page breaks it into nine hypotheses that can each be tested on their own, and says for each one what to do, what result would count against it, and what it takes.
+The [Ghostwriter conjecture](README.md) is untested, and its author cannot test it. This page breaks it into eleven hypotheses that can each be tested on their own, and says for each one what to do, what result would count against it, and what it takes.
 
 If you can run one of these, or can show why one cannot work, please [open an issue](https://github.com/rdleonhard/papers/issues/new/choose).
 
@@ -16,7 +16,7 @@ If you can run one of these, or can show why one cannot work, please [open an is
 | | Hypothesis | Needs | State |
 | --- | --- | --- | --- |
 | [H1](#h1-the-mothers-side) | Large coordinated innovations enter through the mother's germline more often than chance | Breeding colony, trio sequencing | Untested. No suitable study system identified |
-| [H2](#h2-the-phage-is-a-library) | The phage carried by *Wolbachia* accumulates sequence from its host lineage | Public genomes | Not run |
+| [H2](#h2-the-phage-is-a-library) | The phage carried by *Wolbachia* accumulates sequence from its host lineage | Public genomes | Not run. The same architecture is documented in another symbiont |
 | [H3](#h3-a-recording-enzyme) | Some *Wolbachia* reverse transcriptases are the kind that write DNA at a chosen site | Public genomes, purpose-built search profiles | Partly run. Retron search negative; the rest open |
 | [H4](#h4-aimed-at-the-host) | Symbiont targeting machinery is matched to host sequence, not phage sequence | Public genomes; binding assays | Partly run. No CRISPR-Cas to score; other families open |
 | [H5](#h5-a-template-at-the-cut) | Breaks made by symbiont nucleases in the host germline are sometimes repaired from a template | *Drosophila* bench work, sequencing | Not run |
@@ -24,6 +24,8 @@ If you can run one of these, or can show why one cannot work, please [open an is
 | [H7](#h7-germline-mutation-depends-on-microbes) | Host germline mutation differs between germ-free and colonised animals | Germ-free animal facility, sequencing | Not run. Never measured by anyone, as far as we can find |
 | [H8](#h8-symbiont-bearing-lineages-evolve-faster) | Lineages with ancient inherited symbionts show faster adaptive evolution | Public genomes | Not run |
 | [H9](#h9-old-enough-for-the-cambrian) | Any machinery found predates the Cambrian | Public genomes | Blocked until H3 or H4 finds something |
+| [H10](#h10-the-phage-travels-between-specialists) | Phage WO or its relatives occur in inherited symbionts other than *Wolbachia* that share a host | Public genomes | Not run |
+| [H11](#h11-voltage-instead-of-sequence) | A symbiont changes host development by altering bioelectric state rather than by writing DNA | Voltage imaging, colonised and uncolonised animals | Partly run. *Wolbachia* ion-channel scan negative |
 
 The paper's own decision rule (section 10.2): run the tests that need only public data first. If all of them come back negative, the expensive bench work is hard to justify. If any comes back positive, it becomes urgent.
 
@@ -51,11 +53,19 @@ The paper's own decision rule (section 10.2): run the tests that need only publi
 
 **Claim.** Phage WO, the virus carried in most *Wolbachia* genomes, accumulates sequence from the host lineage its *Wolbachia* lives in, and its contents change over time.
 
-**Why it follows.** If the bacterium collects useful material across generations, it needs somewhere to keep it that travels with it and can move between cells. Its phage is the obvious candidate.
+**The architecture is documented, in a different symbiont.** *Hamiltonella defensa* is an inherited bacterium of aphids. It carries a phage, APSE, whose cargo of eukaryote-targeting toxins is what protects the aphid from parasitoid wasps: aphids carrying the bacterium without the phage are significantly less protected. The cargo slot is swappable. Sequencing seven further APSE strains found the lysis region to be a hot spot for non-homologous recombination, with four new toxins from three families dropped into the same position, and the authors concluded that "phage may act as a conduit for ongoing gene exchange among heritable endosymbionts" ([Degnan & Moran 2008](https://doi.org/10.1128/AEM.01285-08)). A later comparison of 16 APSE genomes found repeated recombination between lineages and mobile elements feeding new genes into the cassette ([Rouïl et al. 2020](https://doi.org/10.1093/gbe/evaa089)).
 
-**What is already known.** Phage WO carries a module of genes with animal-like domains, found almost only in the phage and not on the bacterial chromosome. The commonest is a domain from black widow spider toxin. The authors who described it read the pattern as lateral transfer between phage and animal genomes ([Bordenstein & Bordenstein 2016](https://doi.org/10.1038/ncomms13155)). That establishes that animal-like sequence is in the phage. It does not establish where each piece came from, when, or that anything is being collected.
+So an inherited symbiont carrying a phage with a variable cargo slot, whose contents determine a host trait and are exchanged among heritable endosymbionts, is a real thing and not a conjecture. Three differences keep it from doing the conjecture's work: the cargo is toxins, it acts as a protein rather than editing the host genome, and it defends rather than builds.
 
-**The test.** For every animal-like domain in every sequenced phage WO, find its closest relatives and date its arrival. Then ask two questions. Do the sources track the host that strain actually lives in, or its recent ancestors? And does the module gain and lose content along the *Wolbachia* tree, or was it acquired once long ago and carried unchanged?
+**What is known about WO specifically.** Phage WO carries a module of genes with animal-like domains, found almost only in the phage and not on the bacterial chromosome. The commonest is a domain from black widow spider toxin. The authors who described it read the pattern as lateral transfer between phage and animal genomes ([Bordenstein & Bordenstein 2016](https://doi.org/10.1038/ncomms13155)). That establishes that animal-like sequence is in the phage. It does not establish where each piece came from, when, or that anything is being accumulated.
+
+**Nothing has to know what the cargo does.** An earlier version of this conjecture supposed a sensor: something inside the bacterium that inspects genetic material and works out what it would build. No such thing exists in biology, and it would require a bacterium to run an animal's development forward in order to predict the result.
+
+The APSE system shows the job being done without one. Recombination drops new cassettes into the slot blindly. Aphids whose cassette happens to defeat the wasp survive and pass on both bacterium and phage; the rest do not. After enough rounds the library holds cargo that works, and nothing ever inspected anything. The curation is done by consequence, across very many infections, not by inspection inside one cell. That is the version this conjecture adopts, and it is the same logic as the rest of the argument: a bias that paid off in the past, kept by selection, needing no foresight.
+
+**The honest cost of that move.** Selection by consequence is slow and local. It accounts well for a toxin cassette, where one gene produces one effect within one generation. It accounts poorly for a large coordinated innovation, which is what the conjecture is actually about. That tension is unresolved, and it is the strongest internal objection to the collection step.
+
+**The test.** For every animal-like domain in every sequenced phage WO, find its closest relatives and date its arrival. Then ask two questions. Do the sources track the host that strain actually lives in, or its recent ancestors? And does the module gain and lose content along the *Wolbachia* tree, as APSE's cassette does along its own, or was it acquired once long ago and carried unchanged?
 
 **Counts against it.** The animal-like domains trace to one or a few ancient acquisitions unrelated to current hosts, with no turnover since.
 
@@ -163,6 +173,40 @@ The paper's own decision rule (section 10.2): run the tests that need only publi
 
 **Needs.** Public genomes. Blocked until H3 or H4 turns something up. Paper section 9.
 
+## H10. The phage travels between specialists
+
+**Claim.** Phage WO, or close relatives of it, occur in inherited symbionts other than *Wolbachia* that share a host: *Cardinium*, *Rickettsia*, *Spiroplasma* or others.
+
+**Why it follows.** The conjecture may need more than one specialist. If the bacterium that collects material is not the bacterium with germline access, something has to carry material between them, and a phage is the obvious courier. This also loosens a constraint the conjecture has carried from the start, that one lineage must do everything.
+
+**What is already known.** WO moves between *Wolbachia* strains co-infecting a single insect. That was verified in wild populations of field crickets and leaf beetles, with a conservative estimate of at least one transfer every 0 to 5.4 million years within a host species ([Chafee et al. 2010](https://doi.org/10.1093/molbev/msp275)). Because *Wolbachia* lives inside animal cells, a particle leaving one and entering another must cross host cytoplasm, which is the Bordensteins' own explanation for why WO carries animal-like genes. In the aphid system, APSE's conserved flanking genes cluster with phage sequences from two other heritable endosymbionts, so phage lineages do span symbiont species. Co-infection of one insect by *Wolbachia* alongside *Cardinium* or *Rickettsia* is common. What has not been documented is WO itself inside a non-*Wolbachia* symbiont.
+
+**The test.** Search sequenced genomes and insect metagenomes of *Cardinium*, *Rickettsia*, *Spiroplasma*, *Arsenophonus* and other inherited symbionts for WO structural genes and for the eukaryotic association module. Where one host carries two symbionts, compare their phage content directly, and check whether shared sequence is better explained by traffic between them than by common ancestry.
+
+**Counts against it.** WO and its close relatives are confined to *Wolbachia*, with nothing in co-occurring symbionts beyond what shared ancestry already explains.
+
+**A positive result would not show** that anything is collected or delivered. A phage with a broad host range is a phage with a broad host range.
+
+**Needs.** Public genomes. Analysis only. Added 18 December 2026; not in the paper.
+
+## H11. Voltage instead of sequence
+
+**Claim.** An inherited symbiont changes its host's development by altering bioelectric state rather than by writing DNA.
+
+**Why it follows.** Large-scale anatomy appears to be specified partly by patterns of membrane voltage, not by sequence alone. In frog embryos, voltage and pH patterns appear across the ectoderm before the face forms, the hyperpolarised regions mark the folding tissue, and blocking the proton pump that produces those patterns deforms both the voltage map and the resulting face ([Vandenberg, Morrie & Adams 2011](https://doi.org/10.1002/dvdy.22685)). A broader programme argues that such a pattern can act as a stored target shape toward which tissue regenerates ([Levin, Pietak & Bischof 2019](https://doi.org/10.1016/j.semcdb.2018.04.003)).
+
+If shape is partly bioelectric, a symbiont could change shape without touching the genome. That route needs no manufactured sequence, so it skips the step that has never been observed in any host, and it needs no foresight, because the pattern already encodes the target. This hypothesis is an alternative to step 3 of the conjecture, not a part of it. Its failure would not sink the conjecture, and its success would not establish the rest of it.
+
+**What we found, and it was negative.** A keyword scan of annotated proteins across 376 *Wolbachia* proteomes finds the ordinary bacterial complement and nothing specialised. Present: one potassium transporter per genome, the same as in *Anaplasma* and *Ehrlichia*; ATP synthase in all 376; a sodium or proton antiporter at 2.7 per genome against about 1.0 in those relatives. Effectively absent: voltage-gated channels (0 of 376), mechanosensitive channels (0 of 376), calcium transporters (1 of 376), and the V-type proton ATPase (3 of 376), which is the pump whose blockade deforms the frog face. *Wolbachia* has a membrane voltage, as every bacterium must, and no apparatus for imposing one on anything else. These are annotation keywords rather than verified calls, and no other inherited symbiont has been scanned.
+
+**The test.** In tissue colonised and uncolonised by an inherited symbiont, image membrane voltage during development with reporter dyes, and test whether removing the symbiont changes the pattern and the morphology that follows. The genome scan above should first be extended to symbionts other than *Wolbachia* to choose a candidate.
+
+**Counts against it.** Colonised and uncolonised tissue show the same bioelectric patterns, or differences that do not change morphology.
+
+**A positive result would not show heritability**, which is this route's weakest point. A voltage change alters an individual. For it to matter to the conjecture it has to persist into the next generation, and the claim that a bioelectric pattern can carry such a memory is contested.
+
+**Needs.** Voltage imaging and an animal system that can be reared with and without its symbiont. The genome scan runs on public data. Added 18 December 2026; not in the paper.
+
 ---
 
 ## What would sink the conjecture
@@ -191,7 +235,7 @@ What to keep in mind:
 - **Even if all three hold, they do not establish this conjecture.** Entry 37 concerns single-letter changes in one gene family. It says nothing about manufactured sequence, coordinated innovation, or benefit to the host.
 - **Our survey could not have found these proteins.** TALE-like repeat proteins are in neither DefenseFinder nor our annotation census.
 
-Anthropic is funding academic and nonprofit laboratories to test catalog entries. A laboratory testing entry 37 could add one readout at little extra cost: whether the changes arise on the maternally inherited copy. That would be the first direct measurement bearing on H1, for single-letter edits if not for coordinated innovations. If you are that laboratory, we would like to hear from you.
+Anthropic is funding academic and nonprofit laboratories to test catalog entries. A laboratory testing entry 37 could add one readout at little extra cost: whether the changes arise on the maternally inherited copy. That would be the first direct measurement bearing on H1, for single-letter edits if not for coordinated innovations. A laboratory already sequencing co-infected insects could also settle H10 from the same data. If you are that laboratory, we would like to hear from you.
 
 ## Taking one on
 

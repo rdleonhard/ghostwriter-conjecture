@@ -170,9 +170,9 @@ section.block { padding: 52px 0 4px; }
       <p class="known"><em>Wolbachia</em> is passed down through the egg in about half of land arthropod species. Proteins it supplies enter the nuclei of germ cells and change how the father's DNA is packaged.</p>
       <span class="chip">Documented</span></li>
     <li class="step st-split"><div class="tag">STEP 2</div><h3>Collect</h3>
-      <p>Its phage builds up a library of useful sequence over generations.</p>
-      <p class="known">The phage holds animal-like genes, and 89% of <em>Wolbachia</em> genomes carry enzymes annotated as writing DNA from RNA. Nobody has shown that the phage stores host sequence, or that the store grows.</p>
-      <span class="chip">Parts documented, function untested</span></li>
+      <p>Its phage carries a library of useful sequence, and the contents change over time.</p>
+      <p class="known">This architecture is documented in a different symbiont: the aphid bacterium <em>Hamiltonella defensa</em> carries a phage whose swappable cargo of toxins protects the aphid from wasps. In <em>Wolbachia</em>, the phage holds animal-like genes, but nobody has shown it stores host sequence or that the store grows.</p>
+      <span class="chip">Seen in another symbiont, untested here</span></li>
     <li class="step st-un"><div class="tag">STEP 3</div><h3>Write</h3>
       <p>It makes new sequence and places it in the host's germline DNA.</p>
       <p class="known"><em>Wolbachia</em> DNA turns up in host genomes, mostly as dead fragments. A <em>Wolbachia</em> enzyme cuts DNA in the germline. Nothing has been seen supplying a template at the cut.</p>
@@ -186,15 +186,21 @@ section.block { padding: 52px 0 4px; }
       <p class="known">Nobody has measured which parent large innovations come through.</p>
       <span class="chip">Never measured</span></li>
   </ol>
+  <div class="card" style="margin-top:24px">
+    <h3>The library curates itself. Nothing has to watch</h3>
+    <p style="color:var(--ink-2);font-size:14.5px;margin:0 0 10px">An earlier version of this conjecture supposed a sensor: something inside the bacterium that inspects genetic material and works out what it would build. No such thing exists in biology, and it would need a bacterium to run an animal's development forward to predict the result.</p>
+    <p style="color:var(--ink-2);font-size:14.5px;margin:0 0 10px">The aphid system shows the job done without one. New toxin cassettes drop into the phage's cargo slot blindly. Aphids whose cassette happens to defeat the wasp survive and pass on both bacterium and phage; the rest do not. After enough rounds the library holds cargo that works, and nothing ever inspected anything. The curation is done by consequence, not by inspection inside one cell (<a href="https://doi.org/10.1128/AEM.01285-08">Degnan &amp; Moran 2008</a>).</p>
+    <p style="color:var(--ink-2);font-size:14.5px;margin:0"><strong style="color:var(--ink)">The honest cost.</strong> Selection by consequence is slow and local. It accounts well for a toxin cassette, where one gene produces one effect in one generation. It accounts poorly for a large coordinated innovation, which is what the conjecture is about. That tension is unresolved.</p>
+  </div>
   <p class="after"><strong>Living things look designed whether or not anything directs their evolution</strong>, so the look of a coordinated leap proves nothing. Showing that direction exists at all has to come before any mechanism for it. That is what the tests below are for.</p>
 </section>
 
 <section class="block" id="tests" aria-labelledby="c3h">
   <div class="eyebrow">Open hypotheses</div>
   <h2 id="c3h">What needs testing</h2>
-  <p class="lede">Nine hypotheses, each of which can fail on its own. None has been confirmed. Two have been partly run, and both partial results went against the first thing we looked for.</p>
+  <p class="lede">Eleven hypotheses, each of which can fail on its own. None has been confirmed. Three have been partly run, and all three partial results went against the first thing we looked for.</p>
   <div class="row filters" role="group" aria-label="Filter hypotheses by what they need">
-    <button type="button" class="on" data-filter="all" aria-pressed="true">All nine</button>
+    <button type="button" class="on" data-filter="all" aria-pressed="true">All eleven</button>
     <button type="button" data-filter="data" aria-pressed="false">Can start with public data</button>
     <button type="button" data-filter="lab" aria-pressed="false">Needs a laboratory</button>
     <span class="count" id="hypCount" aria-live="polite"></span>
@@ -290,6 +296,26 @@ section.block { padding: 52px 0 4px; }
       </dl>
       <div class="foot"><span class="chip st-un">Blocked until H3 or H4 finds something</span><a href="https://github.com/rdleonhard/papers/blob/main/TESTS.md#h9-old-enough-for-the-cambrian">Full specification</a></div>
     </article>
+    <article class="hyp" data-needs="data">
+      <div class="hid">H10</div>
+      <h3>The phage travels between specialists</h3>
+      <p>Phage WO, or close relatives, occur in inherited symbionts other than <em>Wolbachia</em> that share a host: <em>Cardinium</em>, <em>Rickettsia</em>, <em>Spiroplasma</em>. If the collector is not the editor, something has to carry material between them.</p>
+      <dl>
+        <dt>Counts against it</dt><dd>WO confined to <em>Wolbachia</em>, beyond what shared ancestry explains.</dd>
+        <dt>Needs</dt><dd>Public genomes.</dd>
+      </dl>
+      <div class="foot"><span class="chip st-un">Not run</span><a href="https://github.com/rdleonhard/papers/blob/main/TESTS.md#h10-the-phage-travels-between-specialists">Full specification</a></div>
+    </article>
+    <article class="hyp" data-needs="both">
+      <div class="hid">H11</div>
+      <h3>Voltage instead of sequence</h3>
+      <p>A symbiont changes host development by altering bioelectric state rather than by writing DNA. Shape appears to be specified partly by membrane voltage, so this route would skip the step nobody has observed. It is an alternative to step 3, not a part of the conjecture.</p>
+      <dl>
+        <dt>Counts against it</dt><dd>The same bioelectric patterns with and without the symbiont.</dd>
+        <dt>Needs</dt><dd>Voltage imaging in a colonised and uncolonised animal.</dd>
+      </dl>
+      <div class="foot"><span class="chip st-split"><span>Partly run. <em>Wolbachia</em> lacks the channels</span></span><a href="https://github.com/rdleonhard/papers/blob/main/TESTS.md#h11-voltage-instead-of-sequence">Full specification</a></div>
+    </article>
   </div>
 </section>
 
@@ -302,7 +328,7 @@ section.block { padding: 52px 0 4px; }
     <a href="https://github.com/rdleonhard/papers/issues/new?template=objection.yml"><b>Break it</b>Raise an objection, or point to a published result that already settles one of the nine.</a>
     <a href="https://github.com/rdleonhard/papers/issues/new?template=data-pointer.yml"><b>Point to data</b>A dataset, a paper we missed, or a population that could serve for the mother's-side test.</a>
   </div>
-  <p class="after">Best placed: <em>Wolbachia</em> and phage genomics groups (H2 to H6), laboratories with germ-free flies, worms or mice (H7), comparative genomicists (H6, H8, H9), and anyone studying a population that is acquiring a complex trait now (H1). Related, independent conjectures about <em>Wolbachia</em> editing host DNA were published by Anthropic on 17 December 2026 and are <a href="https://github.com/rdleonhard/papers/blob/main/TESTS.md#related-work-by-others">summarised here</a>.</p>
+  <p class="after">Best placed: <em>Wolbachia</em> and phage genomics groups (H2 to H6, H10), laboratories with germ-free flies, worms or mice (H7), comparative genomicists (H6, H8 to H10), developmental bioelectricity labs (H11), and anyone studying a population that is acquiring a complex trait now (H1). Related, independent conjectures about <em>Wolbachia</em> editing host DNA were published by Anthropic on 17 December 2026 and are <a href="https://github.com/rdleonhard/papers/blob/main/TESTS.md#related-work-by-others">summarised here</a>.</p>
 </section>
 
 <section class="block divider" id="models" aria-labelledby="c5h">

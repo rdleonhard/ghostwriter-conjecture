@@ -5,7 +5,7 @@
 Robert Donald Leonhard, J.D., LL.M. · working paper · posted 3 October 2026, revised 18 December 2026
 
 [![Status](https://img.shields.io/badge/status-conjecture%2C%20untested-8a8f98)](#what-would-prove-it-wrong)
-[![Help test it](https://img.shields.io/badge/help%20test%20it-9%20open%20hypotheses-f47230)](TESTS.md)
+[![Help test it](https://img.shields.io/badge/help%20test%20it-11%20open%20hypotheses-f47230)](TESTS.md)
 [![Read the paper](https://img.shields.io/badge/paper-read%20the%20full%20text-257de0)](evolutionary_mechanism.md)
 [![Watch the explainer](https://img.shields.io/badge/explainer-2%20min%20on%20YouTube-e0392b?logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=Og4_N5kzqcw)
 [![Interactive page](https://img.shields.io/badge/interactive-explore%20it-6a4ce2)](https://rdleonhard.github.io/papers/)
@@ -35,22 +35,32 @@ If that is right, some of the large, coordinated leaps in animal evolution, the 
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="figures/conjecture-dark.png">
-  <img src="figures/conjecture-light.png" alt="The conjecture as five cards. Step 1, get in: the bacterium lives in the egg and reaches germline nuclei. Documented. Step 2, collect: its phage keeps a library of useful sequence. Parts documented, function untested. Step 3, write: it makes new DNA and places it in the host germline. Unobserved. Step 4, keep what works: mother-only inheritance keeps edits that help daughters. Unobserved. Result: big innovations arrive on the mother's side above chance. Never measured." width="860">
+  <img src="figures/conjecture-light.png" alt="The conjecture as five cards. Step 1, get in: the bacterium lives in the egg and reaches germline nuclei. Documented. Step 2, collect: its phage carries a library whose contents change. Seen in another symbiont, untested here. Step 3, write: it makes new DNA and places it in the host germline. Unobserved. Step 4, keep what works: mother-only inheritance keeps edits that help daughters. Unobserved. Result: big innovations arrive on the mother's side above chance. Never measured." width="860">
 </picture>
 
 | Step | The conjecture says | What is actually known | Status |
 | --- | --- | --- | --- |
 | **1. Get in** | The bacterium lives in the egg and can reach the DNA of the next generation | *Wolbachia* infects an estimated 52% of land arthropod species and is passed down through the egg. Proteins it supplies enter the nuclei of host germ cells and change how the father's DNA is packaged | 🔵 **Documented** |
-| **2. Collect** | Its phage builds up a library of useful sequence over generations | The phage carried by *Wolbachia* holds a module of animal-like genes, the commonest a spider-toxin domain. Reverse transcriptases, enzymes that write DNA from RNA, are annotated in 89% of *Wolbachia* genomes. Nobody has shown that the module holds sequence taken from the host, or that it grows | 🟡 **Parts documented, function untested** |
+| **2. Collect** | Its phage carries a library of useful sequence, and the contents change over time | **This architecture is documented, in a different symbiont.** The aphid bacterium *Hamiltonella defensa* carries a phage, APSE, whose swappable cargo of toxins is what protects the aphid from parasitoid wasps. In *Wolbachia*, phage WO holds a module of animal-like genes, the commonest a spider-toxin domain, and reverse transcriptases are annotated in 89% of genomes. Nobody has shown that WO's module holds sequence taken from the host, or that it grows | 🟡 **Seen in another symbiont, untested here** |
 | **3. Write** | It makes new sequence and places it in the host's germline DNA | *Wolbachia* DNA does turn up in host genomes, mostly as dead fragments. A *Wolbachia* enzyme cuts DNA in the host germline. Nothing has been seen supplying a template at the cut, and manufactured sequence has not been seen in any host | ⚪ **Unobserved** |
 | **4. Keep what works** | Mother-only inheritance retains the edits that help daughters | Mother-only inheritance is established. So far *Wolbachia* is known to use it to manipulate host reproduction in its own favour, not to improve the host | ⚪ **Unobserved** |
 | **Result** | Big coordinated innovations arrive through the mother's line more often than chance | Never measured | ⚪ **Untested** |
+
+### The library curates itself. Nothing has to watch
+
+An earlier version of this conjecture supposed a sensor: something inside the bacterium that inspects genetic material and works out what it would build. No such thing exists in biology, and it would require a bacterium to run an animal's development forward in order to predict the result.
+
+The aphid system shows the job being done without one. *Hamiltonella defensa*'s phage carries a slot full of toxins, and the slot is a recombination hot spot: new cassettes drop into it blindly. Aphids whose cassette happens to defeat the parasitoid wasp survive and pass on both the bacterium and its phage; the rest do not. After enough rounds the library holds cargo that works, and nothing ever inspected anything. The authors who sequenced it concluded that "phage may act as a conduit for ongoing gene exchange among heritable endosymbionts" ([Degnan & Moran 2008](https://doi.org/10.1128/AEM.01285-08); see also [Rouïl et al. 2020](https://doi.org/10.1093/gbe/evaa089)).
+
+The curation is done by consequence, across very many infections, not by inspection inside one cell. That is the version this conjecture adopts, and it is the same logic as the rest of it: a bias that paid off in the past, kept by selection, needing no foresight.
+
+**The honest cost.** Selection by consequence is slow and local. It accounts well for a toxin cassette, where one gene produces one effect within one generation. It accounts poorly for a large coordinated innovation, which is what the conjecture is actually about. That tension is unresolved and is the strongest internal objection to the collection step.
 
 Step 1 is solid. Steps 3 and 4 are the conjecture. **Nothing on this page is evidence that the conjecture is true.** Living things look designed whether or not anything directs their evolution, so the look of a coordinated leap proves nothing. Showing that direction exists at all has to come before any mechanism for it, and that is what the tests are for.
 
 ## What needs testing
 
-Nine hypotheses, each of which can fail on its own. Full specifications, with what a positive result would and would not show, are in **[TESTS.md](TESTS.md)**.
+Eleven hypotheses, each of which can fail on its own. Full specifications, with what a positive result would and would not show, are in **[TESTS.md](TESTS.md)**.
 
 | | Hypothesis | Would count against it | Needs | State |
 | --- | --- | --- | --- | --- |
@@ -63,8 +73,10 @@ Nine hypotheses, each of which can fail on its own. Full specifications, with wh
 | [H7](TESTS.md#h7-germline-mutation-depends-on-microbes) | Heritable mutation differs between germ-free and colonised animals | Identical rate, type and location | Germ-free facility, sequencing | Not run |
 | [H8](TESTS.md#h8-symbiont-bearing-lineages-evolve-faster) | Lineages with ancient inherited symbionts adapt faster | No association after controls | Public genomes | Not run |
 | [H9](TESTS.md#h9-old-enough-for-the-cambrian) | Any machinery found predates the Cambrian | Recent origin in derived insects only | Public genomes | Blocked on H3, H4 |
+| [H10](TESTS.md#h10-the-phage-travels-between-specialists) | Phage WO or its relatives occur in other inherited symbionts sharing a host | WO confined to *Wolbachia* beyond what ancestry explains | Public genomes | Not run |
+| [H11](TESTS.md#h11-voltage-instead-of-sequence) | A symbiont changes host development by voltage rather than by writing DNA | Same bioelectric patterns with and without the symbiont | Voltage imaging | **Partly run:** *Wolbachia* lacks the channels |
 
-Five of the nine need only public data, and a sixth can start with it.
+Six of the eleven need only public data, and two more can start with it. H11 is an alternative to step 3 rather than a part of the conjecture: its failure would not sink it.
 
 ### The headline test: the mother's side
 
@@ -80,7 +92,7 @@ The author is an independent researcher with no laboratory and no institutional 
 - **Break it.** Objections and counter-evidence are as welcome as support. If a published result already settles one of the nine, say so.
 - **Point to data.** A dataset, a study system for H1, or a paper we missed.
 
-Who is best placed: *Wolbachia* and phage WO genomics groups (H2 to H6), laboratories with germ-free flies, worms or mice (H7), comparative genomicists (H6, H8, H9), and anyone working on a population that is acquiring a complex trait in real time (H1).
+Who is best placed: *Wolbachia* and phage WO genomics groups (H2 to H6, H10), laboratories with germ-free flies, worms or mice (H7), comparative genomicists (H6, H8, H9, H10), developmental bioelectricity labs (H11), and anyone working on a population that is acquiring a complex trait in real time (H1).
 
 Results that go against the conjecture are recorded here with the same prominence as results that go for it.
 
@@ -217,7 +229,7 @@ Requires Python 3.11+ and HMMER 3.4. `accessions.txt` and `targets.json` pin the
 
 ```
 README.md                                  the conjecture, in plain words
-TESTS.md                                   the nine hypotheses and how to test each
+TESTS.md                                   the eleven hypotheses and how to test each
 evolutionary_mechanism.md                  the paper, 12 sections and references
 analysis/anaplasmataceae-defence-survey/
     README.md                              methods, caveats, composition of the 790

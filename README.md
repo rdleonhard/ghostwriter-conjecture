@@ -322,9 +322,16 @@ analysis/anaplasmataceae-defence-survey/
     scripts/                               download, sweep, aggregate, probe, figures
 docs/index.html                            the interactive page, one file, no dependencies
 figures/                                   README figures, light and dark
+journal/                                   dated personal notes and speculation, not part of the argument
 media/                                     explainer preview and share card
 CITATION.cff                               citation metadata
 ```
+
+## Journal
+
+Dated notes in the author's own voice: speculation, the conjecture as he pictures it, and disagreements left open. Nothing in the journal is a finding or part of the argument above.
+
+- 19 December 2026: [The jelly and the pirates](journal/2026-12-19-the-jelly-and-the-pirates.md)
 
 ## How this was made
 

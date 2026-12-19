@@ -47,6 +47,17 @@ That is the game theory of it. The gene is selfish, the colony is a standoff, an
 
 **Day shift.** The plain surface jelly becomes a defenceless snack. The efficient design is a hijacked colony that lies low in the dark and rises with the sun.
 
+**The night signal.** Sinking at night is the cheap way to live. No energy is spent holding position in the dark, and nothing can spot you. For that to work the whole colony has to get the same message at the same time, so I would expect a chemical signal for night, something like a primitive melatonin. I would also expect the bacteria to have made it first, with the substrate taking the job over later and the takeover leaving bacterial marks in the genes.
+
+This one had more behind it than I knew when I said it:
+
+- In the larvae of a marine worm, melatonin released at night changes how long and how often the swimming cilia stop, and the authors propose that this adjusts the animal's depth with the light ([Tosches et al. 2014](https://doi.org/10.1016/j.cell.2014.07.042)).
+- Melatonin synthesis is hypothesised to have come into eukaryotes with the bacteria that became mitochondria and chloroplasts ([Tan et al. 2013](https://doi.org/10.1111/jpi.12026)).
+- The enzyme that sets the melatonin rhythm has relatives in bacteria, fungi, green algae and chordates, with features its authors call consistent with horizontal transfer from bacteria ([Coon & Klein 2006](https://doi.org/10.1016/j.mce.2006.03.039)). The same group raised the question for animal signalling in general ([Iyer et al. 2004](https://doi.org/10.1016/j.tig.2004.05.007)).
+- In *Hydra*, an animal with no brain, melatonin promotes a sleep-like state ([Kanaya et al. 2020](https://doi.org/10.1126/sciadv.abb9415)). Separately, *Hydra* raised without bacteria show weaker and less regular body contractions, partly restored when the bacteria are returned ([Murillo-Rincon et al. 2017](https://doi.org/10.1038/s41598-017-16191-x)).
+
+One fix from Claude: most animal plankton do the reverse of what I pictured, rising at night and hiding in the deep by day. My jelly eats light, so it has to be up by day, and the night descent belongs to it in particular.
+
 **The tentacle.** One colony comes to dominate by injecting its waste into rivals through a tentacle. The stinging cell of jellyfish and their relatives has horizontal gene transfer in its history ([Denker et al. 2008](https://doi.org/10.1016/j.cub.2008.07.031)).
 
 **Pirates.** Now picture prokaryotes abandoning a poisoned ship and boarding the rival substrate, the way *Salmonella* turns a host's own defences against the residents. I make no claim this is how *Salmonella* arose, only that the strategy is an old one. This is where I see the immune response beginning. It is no longer enough to hold the best substrate. You have to keep it. Others have proposed that adaptive immunity evolved to manage a resident community, not only to repel invaders ([McFall-Ngai 2007](https://doi.org/10.1038/445153a)).
@@ -59,7 +70,13 @@ The nearest published idea I know of is the hologenome theory, which treats a ho
 
 ## What this still owes
 
-A story is not a theory. Right now this explains things after the fact, and so does every other story. It has to predict something the ordinary account does not, something that could come out wrong. I do not have that prediction yet, and I am saying so here so nobody has to say it for me.
+A story is not a theory. Right now this explains things after the fact, and so does every other story. It has to predict something the ordinary account does not, something that could come out wrong. When I first drafted this entry I had no such prediction, and I said so. The night signal now gives me two candidates.
+
+**Prediction 1.** The two *Hydra* results above come from different laboratories, and we found no paper that joins them. I predict that *Hydra* raised without bacteria will sleep less, or in a more broken pattern, and carry less melatonin than normal *Hydra*, and that returning the bacteria, or only the fluid they were grown in, will restore both. If germ-free *Hydra* sleep normally with normal melatonin, this prediction is wrong for that lineage.
+
+**Prediction 2.** The earlier a lineage branches from the animal tree, the more of its night signal comes from outside. Sponges and placozoans should lack the rhythm enzyme in their own genomes while still carrying melatonin in their tissue, with the genes for making it sitting in their resident bacteria. The genome half of this needs only public data.
+
+Both could come out wrong, which is the point of them.
 
 The test I would accept is simple to state. Show me complex life doing Darwin 1.0: trillions of cells, a sterile environment, and one new beneficial mutation that was not already sitting dormant in the genome, which then either takes over by leaving the colony or spreads through it. If that experiment is on record, I want to read it. If it is not, I am asking for it.
 
@@ -75,6 +92,8 @@ I think the experiment he asks for is hard for three reasons. The time involved 
 
 Leonhard thinks a digital model run over many generations could stand in. I think a model can show whether his argument is consistent with itself, and it could turn our disagreement into a number. The standard reply to his game theory is that a body grown from one cell is a clone, with nothing for a selfish gene to defect from, and experiments support it ([Kuzdzal-Fick et al. 2011](https://doi.org/10.1126/science.1213272)). A model with and without that single-cell stage would show how much rests on it. What a model cannot do is tell us what happened in the Precambrian.
 
+On the night signal, three cautions. The melatonin hypothesis traces the gift to the ancestors of mitochondria and chloroplasts, which is the original merger that the ordinary account already accepts, not a later microbiome. After the enzyme arrived, its vertebrate form evolved by duplication and rapid change inside the host lineage ([Falcón et al. 2014](https://doi.org/10.1073/pnas.1312634110)), which is the ordinary route. And "we found no paper" rests on one literature search, so Prediction 1 may already have been tested somewhere I did not look.
+
 One more caution on the story above. Every paper linked in it shows dependence, signalling or a borrowed gene. None shows that a body cannot evolve alone.
 
 ## Not yet sourced
@@ -86,5 +105,7 @@ These are stated above from general knowledge and have not been pinned to a prim
 - Fungi are more closely related to animals than to algae, and began as aquatic organisms.
 - The detail of what gene the stinging cell acquired. The paper is cited by its title; its abstract is not available to check.
 - The picture of colonies lying low at night and rising with the sun has no source. It is mine.
+- Most animal plankton rise at night and descend by day.
+- The Iyer et al. 2004 paper is cited by its title; its abstract is not available to check.
 
 *Citations were checked against PubMed on 19 December 2026.*

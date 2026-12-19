@@ -243,7 +243,7 @@ If shape is partly bioelectric, a symbiont could change shape without touching t
 
 Taken from section 12 of the paper.
 
-1. H1 fails: no maternal excess across several independent systems with the confounds controlled.
+1. H1 fails: the two classes of change do not split by parent in opposite directions, across several independent systems with the confounds controlled.
 2. H7 fails: host germline mutation is the same with and without microbes.
 3. H3 and H4 fail: inherited symbionts carry no editing machinery, or only phage defence aimed at phage.
 4. No insertion anywhere looks manufactured: no host ancestry, no close bacterial match, no transposable-element hallmarks. This is the weakest of the five, because "no match in the database" is the same argument that failed for earlier claims of gene transfer into tardigrades and humans.

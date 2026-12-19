@@ -181,7 +181,7 @@ Full methods, caveats and per-genome calls are in [`analysis/anaplasmataceae-def
 
 ## What would prove it wrong
 
-1. Large coordinated innovations show no maternal excess in parent-of-origin tests across several independent systems, once the mitochondrial, regulatory and maternal-effect confounds are controlled (H1).
+1. The two classes of change do not split by parent in opposite directions: no maternal excess in non-templated insertions set against the paternal excess in point mutations, across several independent systems, once the mitochondrial, regulatory and maternal-effect confounds are controlled (H1).
 2. Host germline mutation rate, spectrum and genomic distribution prove the same in germ-free and colonised animals (H7).
 3. Mining of inherited symbiont genomes finds no editing machinery, or finds only phage defence aimed at phage (H3, H4).
 4. No insertion anywhere matches the manufactured-sequence signature: no host ancestry, no close bacterial match, and no transposable-element hallmarks. This is the weakest of the five, because an argument from the absence of a database match is exactly the argument that failed for the tardigrade and human gene-transfer claims.

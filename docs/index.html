@@ -193,28 +193,35 @@ section.block { padding: 52px 0 4px; }
     <p style="color:var(--ink-2);font-size:14.5px;margin:0 0 10px">The aphid system shows the job done without one. New toxin cassettes drop into the phage's cargo slot blindly. Aphids whose cassette happens to defeat the wasp survive and pass on both bacterium and phage; the rest do not. After enough rounds the library holds cargo that works, and nothing ever inspected anything. The curation is done by consequence, not by inspection inside one cell (<a href="https://doi.org/10.1128/AEM.01285-08">Degnan &amp; Moran 2008</a>).</p>
     <p style="color:var(--ink-2);font-size:14.5px;margin:0"><strong style="color:var(--ink)">The honest cost.</strong> Selection by consequence is slow and local. It accounts well for a toxin cassette, where one gene produces one effect in one generation. It accounts poorly for a large coordinated innovation, which is what the conjecture is about. That tension is unresolved.</p>
   </div>
+  <div class="card" style="margin-top:18px">
+    <h3>The courier, not the organism</h3>
+    <p style="color:var(--ink-2);font-size:14.5px;margin:0 0 10px">Step 1 asks the bacterium to be inside the egg. That is true of <em>Wolbachia</em>, and it is why the conjecture was built around arthropods. It may not be necessary. Two requirements have been run together and they are not the same.</p>
+    <p style="color:var(--ink-2);font-size:14.5px;margin:0 0 10px"><strong style="color:var(--ink)">One: the symbiont is inherited from the mother.</strong> Many routes do this. In mammals, microbes pass to offspring through birth and through milk, shown at strain level and, for milk, with a marker strain fed to mothers and recovered from infants. <strong style="color:var(--ink)">Two: what the symbiont writes is inherited.</strong> No route above does this. A bacterium in the gut writes into gut tissue, and that DNA dies with the individual. The first gives the conjecture its mother's-side signature; only the second needs germline access. Satisfying one does nothing for the other, which is why milk and the birth canal are not by themselves a way around the access problem.</p>
+    <p style="color:var(--ink-2);font-size:14.5px;margin:0 0 10px"><strong style="color:var(--ink)">But the courier need not be the organism.</strong> The conjecture already makes the phage the library, and a phage particle travels where a bacterium cannot. Phages cross confluent epithelial layers from gut, lung, liver, kidney and brain, directionally and within minutes, and are recovered from blood, lymph and organs (<a href="https://doi.org/10.1128/mBio.01874-17">Nguyen et al. 2017</a>). If that holds for gonadal tissue, the bacterium can stay in the gut and only the cargo makes the journey.</p>
+    <p style="color:var(--ink-2);font-size:14.5px;margin:0"><strong style="color:var(--ink)">A possibility, not a finding.</strong> Gonad was not among the tissues tested. The published transport is broad and undirected across five unrelated tissue types, which is what passive absorption looks like, not delivery to an address: nothing here supports the idea that a phage carries instructions for where to go. And a particle arriving at a cell is a long way from sequence entering its genome. The claim is cheap to test, and is set out as H12 below.</p>
+  </div>
 </section>
 
 <section class="block" id="tests" aria-labelledby="c3h">
   <div class="eyebrow">Open hypotheses</div>
   <h2 id="c3h">What needs testing</h2>
-  <p class="lede">Eleven hypotheses, each of which can fail on its own. None has been confirmed. Three have been partly run, and all three partial results went against the first thing we looked for.</p>
+  <p class="lede">Twelve hypotheses, each of which can fail on its own. None has been confirmed. Three have been partly run, and all three partial results went against the first thing we looked for.</p>
   <div class="row filters" role="group" aria-label="Filter hypotheses by what they need">
-    <button type="button" class="on" data-filter="all" aria-pressed="true">All eleven</button>
+    <button type="button" class="on" data-filter="all" aria-pressed="true">All twelve</button>
     <button type="button" data-filter="data" aria-pressed="false">Can start with public data</button>
     <button type="button" data-filter="lab" aria-pressed="false">Needs a laboratory</button>
     <span class="count" id="hypCount" aria-live="polite"></span>
   </div>
   <div class="hyps" id="hyps">
-    <article class="hyp" data-needs="lab">
+    <article class="hyp" data-needs="both">
       <div class="hid">H1</div>
       <h3>The mother's side</h3>
-      <p>Large, coordinated innovations enter through the mother's germline more often than chance, against a background in which about 80% of ordinary new mutations come from the father.</p>
+      <p>Two classes of change split by parent in <em>opposite</em> directions: a maternal excess in insertions that had no local template to copy, against the paternal excess in point mutations, which supply about 80% of ordinary new mutations. The split is the signature, not a maternal shift on its own.</p>
       <dl>
-        <dt>Counts against it</dt><dd>No maternal excess across several independent systems.</dd>
-        <dt>Needs</dt><dd>A breeding colony and trio sequencing.</dd>
+        <dt>Counts against it</dt><dd>The two classes split the same way, or not at all. A maternal excess in both is a maternal-effect artefact.</dd>
+        <dt>Needs</dt><dd>Public trio data for the cheap version; a breeding colony for the real one.</dd>
       </dl>
-      <div class="foot"><span class="chip st-un">Untested. No suitable study system found yet</span><a href="https://github.com/rdleonhard/papers/blob/main/TESTS.md#h1-the-mothers-side">Full specification</a></div>
+      <div class="foot"><span class="chip st-un">Untested. The cheap version can run on released data</span><a href="https://github.com/rdleonhard/papers/blob/main/TESTS.md#h1-the-mothers-side">Full specification</a></div>
     </article>
     <article class="hyp" data-needs="data">
       <div class="hid">H2</div>
@@ -316,6 +323,16 @@ section.block { padding: 52px 0 4px; }
       </dl>
       <div class="foot"><span class="chip st-split"><span>Partly run. <em>Wolbachia</em> lacks the channels</span></span><a href="https://github.com/rdleonhard/papers/blob/main/TESTS.md#h11-voltage-instead-of-sequence">Full specification</a></div>
     </article>
+    <article class="hyp" data-needs="lab">
+      <div class="hid">H12</div>
+      <h3>The courier reaches the gonad</h3>
+      <p>Phage particles released by a symbiont cross epithelial barriers and reach gonadal tissue, without the bacterium going anywhere. Transcytosis across gut, lung, liver, kidney and brain layers is documented; gonad was not tested. If it holds there, the editor no longer has to live in the egg.</p>
+      <dl>
+        <dt>Counts against it</dt><dd>No transport across gonadal layers while the gut control transports normally.</dd>
+        <dt>Needs</dt><dd>Cell culture for stage one, using a published protocol; then an animal facility.</dd>
+      </dl>
+      <div class="foot"><span class="chip st-un">Not run</span><a href="https://github.com/rdleonhard/papers/blob/main/TESTS.md#h12-the-courier-reaches-the-gonad">Full specification</a></div>
+    </article>
   </div>
 </section>
 
@@ -325,10 +342,10 @@ section.block { padding: 52px 0 4px; }
   <p class="lede">The author is an independent researcher with no laboratory and no institutional affiliation. The one analysis within reach, a survey of 790 genomes, has been run and is <a href="https://github.com/rdleonhard/papers#what-we-could-check-ourselves-a-790-genome-survey">reported in the repository</a>. The rest need a bench, a breeding colony, or resources open only to research institutions. <strong>The work and the credit are yours, and results against the conjecture are recorded as prominently as results for it.</strong></p>
   <div class="cta">
     <a class="primary" href="https://github.com/rdleonhard/papers/issues/new?template=take-on-a-test.yml"><b>Take on a test</b>Say which hypothesis, what you would do and what you would need.</a>
-    <a href="https://github.com/rdleonhard/papers/issues/new?template=objection.yml"><b>Break it</b>Raise an objection, or point to a published result that already settles one of the nine.</a>
+    <a href="https://github.com/rdleonhard/papers/issues/new?template=objection.yml"><b>Break it</b>Raise an objection, or point to a published result that already settles one of the twelve.</a>
     <a href="https://github.com/rdleonhard/papers/issues/new?template=data-pointer.yml"><b>Point to data</b>A dataset, a paper we missed, or a population that could serve for the mother's-side test.</a>
   </div>
-  <p class="after">Best placed: <em>Wolbachia</em> and phage genomics groups (H2 to H6, H10), laboratories with germ-free flies, worms or mice (H7), comparative genomicists (H6, H8 to H10), developmental bioelectricity labs (H11), and anyone studying a population that is acquiring a complex trait now (H1). Related, independent conjectures about <em>Wolbachia</em> editing host DNA were published by Anthropic on 17 December 2026 and are <a href="https://github.com/rdleonhard/papers/blob/main/TESTS.md#related-work-by-others">summarised here</a>.</p>
+  <p class="after">Best placed: <em>Wolbachia</em> and phage genomics groups (H2 to H6, H10), laboratories with germ-free flies, worms or mice (H7), comparative genomicists (H6, H8 to H10), developmental bioelectricity labs (H11), phage biologists and anyone with an epithelial transcytosis assay (H12), and anyone studying a population that is acquiring a complex trait now (H1). Related, independent conjectures about <em>Wolbachia</em> editing host DNA were published by Anthropic on 17 December 2026 and are <a href="https://github.com/rdleonhard/papers/blob/main/TESTS.md#related-work-by-others">summarised here</a>.</p>
 </section>
 
 <section class="block divider" id="models" aria-labelledby="c5h">

@@ -8,7 +8,7 @@ authors:
 date-released: 2026-12-18
 url: "https://github.com/rdleonhard/papers"
 repository-code: "https://github.com/rdleonhard/papers"
-abstract: "A working paper stating an untested conjecture: that inherited bacteria contribute directed genetic change to large, coordinated functional innovations in animals, through the maternal germline. It sets out nine hypotheses that would test the conjecture and what would count against each, with a reproducible DefenseFinder and mobile-element survey of 790 RefSeq genomes (Wolbachia, the wider Anaplasmataceae, Rickettsia and positive controls)."
+abstract: "A working paper stating an untested conjecture: that inherited bacteria contribute directed genetic change to large, coordinated functional innovations in animals, through the maternal germline. It sets out twelve hypotheses that would test the conjecture and what would count against each, with a reproducible DefenseFinder and mobile-element survey of 790 RefSeq genomes (Wolbachia, the wider Anaplasmataceae, Rickettsia and positive controls)."
 keywords:
   - evolutionary biology
   - symbiosis

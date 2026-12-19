@@ -5,7 +5,7 @@
 Robert Donald Leonhard, J.D., LL.M. · working paper · posted 3 October 2026, revised 18 December 2026
 
 [![Status](https://img.shields.io/badge/status-conjecture%2C%20untested-8a8f98)](#what-would-prove-it-wrong)
-[![Help test it](https://img.shields.io/badge/help%20test%20it-11%20open%20hypotheses-f47230)](TESTS.md)
+[![Help test it](https://img.shields.io/badge/help%20test%20it-12%20open%20hypotheses-f47230)](TESTS.md)
 [![Read the paper](https://img.shields.io/badge/paper-read%20the%20full%20text-257de0)](evolutionary_mechanism.md)
 [![Watch the explainer](https://img.shields.io/badge/explainer-2%20min%20on%20YouTube-e0392b?logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=Og4_N5kzqcw)
 [![Interactive page](https://img.shields.io/badge/interactive-explore%20it-6a4ce2)](https://rdleonhard.github.io/papers/)
@@ -58,13 +58,30 @@ The curation is done by consequence, across very many infections, not by inspect
 
 **The honest cost.** Selection by consequence is slow and local. It accounts well for a toxin cassette, where one gene produces one effect within one generation. It accounts poorly for a large coordinated innovation, which is what the conjecture is actually about. That tension is unresolved and is the strongest internal objection to the collection step.
 
+### The courier, not the organism
+
+Step 1 asks the bacterium to be inside the egg. That is true of *Wolbachia* and it is the reason the conjecture was built around arthropods, but it is a severe restriction, and it is worth being clear that the conjecture may not need it.
+
+Two requirements have been run together, here and elsewhere, and they are not the same:
+
+1. **The symbiont is inherited from the mother.** Many routes satisfy this. In mammals, microbes pass to offspring through birth and through milk, demonstrated at strain level and, for milk, with a marker strain fed to mothers and recovered from infants ([Zhong et al. 2022](https://doi.org/10.1186/s40168-022-01398-6); [Asnicar et al. 2017](https://doi.org/10.1128/mSystems.00164-16)). Delivery mode shapes which maternal community a newborn receives ([Dominguez-Bello et al. 2010](https://doi.org/10.1073/pnas.1002601107)), though the strains that persist appear to come from the maternal gut rather than the vagina ([Shao et al. 2019](https://doi.org/10.1038/s41586-019-1560-1)).
+2. **What the symbiont writes is inherited.** No route above satisfies this. A bacterium in the gut writes into gut tissue, and that DNA dies with the individual.
+
+Requirement 1 is what gives the conjecture a mother's-side signature. Requirement 2 is what the mechanism needs, and it is the one that demands germline access. Satisfying the first does nothing for the second, which is why milk and the birth canal are not, by themselves, a way around the access problem.
+
+**But the courier need not be the organism.** [H2](TESTS.md#h2-the-phage-is-a-library) already makes the phage the library. A phage particle is not a bacterium, and it travels where a bacterium cannot. Phage transcytosis across epithelium is documented: diverse phages cross confluent cell layers derived from gut, lung, liver, kidney and brain, directionally and within minutes, and phages are recovered from blood, lymph and organs ([Nguyen et al. 2017](https://doi.org/10.1128/mBio.01874-17)). If that holds for gonadal tissue, the bacterium can stay in the gut — where birth and milk reliably put it — and only the cargo has to make the journey.
+
+**This is a possibility, not a finding, and the gap is specific.** Gonad was not among the tissues tested. The published transport is broad and undirected across five unrelated tissue types, which is what passive absorption looks like, not delivery to an address: **nothing here supports the idea that a phage carries instructions for where to go.** And a particle arriving at a cell is a long way from sequence entering that cell's genome. The claim is testable, cheaply, and it is set out as [H12](TESTS.md#h12-the-courier-reaches-the-gonad).
+
+**What this replaces.** An earlier draft of this section argued that mammals were ruled out, on the grounds that mammalian reproductive-tract tropism means placental tropism and the placenta transmits nothing to anyone. That argument holds against organisms and fails against particles, so it has been withdrawn rather than published. The search order still puts vertebrates last, but for want of a candidate, not because the route is closed.
+
 ## What needs testing
 
-Eleven hypotheses, each of which can fail on its own. Full specifications, with what a positive result would and would not show, are in **[TESTS.md](TESTS.md)**.
+Twelve hypotheses, each of which can fail on its own. Full specifications, with what a positive result would and would not show, are in **[TESTS.md](TESTS.md)**.
 
 | | Hypothesis | Would count against it | Needs | State |
 | --- | --- | --- | --- | --- |
-| [H1](TESTS.md#h1-the-mothers-side) | Large coordinated innovations enter through the mother's germline more often than chance | No maternal excess across several systems | Breeding colony, trio sequencing | Untested |
+| [H1](TESTS.md#h1-the-mothers-side) | Non-templated insertions show a maternal excess, against the paternal excess in point mutations | The two classes split the same way, or not at all | Public trio data; then a breeding colony | Untested |
 | [H2](TESTS.md#h2-the-phage-is-a-library) | The phage accumulates sequence from its host lineage | One ancient acquisition, unrelated to current hosts, no turnover | Public genomes | Not run |
 | [H3](TESTS.md#h3-a-recording-enzyme) | Some *Wolbachia* reverse transcriptases write DNA at a chosen site | All are selfish elements or debris | Public genomes | **Partly run:** retron search negative |
 | [H4](TESTS.md#h4-aimed-at-the-host) | Symbiont targeting machinery matches host sequence, not phage | Absent, or aimed at phage only | Public genomes, binding assays | **Partly run:** no CRISPR-Cas to score |
@@ -75,24 +92,27 @@ Eleven hypotheses, each of which can fail on its own. Full specifications, with 
 | [H9](TESTS.md#h9-old-enough-for-the-cambrian) | Any machinery found predates the Cambrian | Recent origin in derived insects only | Public genomes | Blocked on H3, H4 |
 | [H10](TESTS.md#h10-the-phage-travels-between-specialists) | Phage WO or its relatives occur in other inherited symbionts sharing a host | WO confined to *Wolbachia* beyond what ancestry explains | Public genomes | Not run |
 | [H11](TESTS.md#h11-voltage-instead-of-sequence) | A symbiont changes host development by voltage rather than by writing DNA | Same bioelectric patterns with and without the symbiont | Voltage imaging | **Partly run:** *Wolbachia* lacks the channels |
+| [H12](TESTS.md#h12-the-courier-reaches-the-gonad) | Phage particles cross epithelial barriers and reach gonadal tissue without the bacterium | No transport across gonadal layers while the gut control transports normally | Cell culture; then an animal facility | Not run |
 
-Six of the eleven need only public data, and two more can start with it. H11 is an alternative to step 3 rather than a part of the conjecture: its failure would not sink it.
+Six of the twelve need only public data, and three more can start with it. H11 is an alternative to step 3 rather than a part of the conjecture: its failure would not sink it.
 
 ### The headline test: the mother's side
 
 Ordinary point mutations are strongly paternal: roughly 80% of new ones arise in the father's germline. The conjecture predicts that large coordinated innovations run the other way. The reasoning is practical. A handful of large, long-lived eggs in a body the bacteria already occupy is a workable target, and a vast, constantly renewed supply of sperm is not.
 
-A maternal excess confined to coordinated innovations would run against the background trend, which makes it hard to dismiss as an artefact. We could find no study that has measured it. The obstacle is that parent of origin cannot be recovered for ancient traits, so the test needs a population acquiring a coordinated innovation now, in a cross that can be traced. No system proposed so far cleanly offers both. Suggesting one is the single most useful contribution a reader could make.
+So the prediction is not that mutation is maternal. It is that the two classes **split**: a paternal excess in point mutations and a maternal excess in insertions that had no local template to copy. Stated as a contrast it is harder to explain away, because an artefact of sequencing, phasing or parental age would have to push both classes in opposite directions at once. A maternal excess in *both* classes would count against the conjecture, not for it.
+
+Part of this can be asked on data that is already public. Large trio studies have assigned parent of origin to tens of thousands of new mutations, and the paternal excess in substitutions makes a ready-made internal control: if it does not reproduce in your hands, the pipeline is wrong and nothing else in the analysis means anything. What public human data cannot do is connect the answer to the conjecture, because humans acquire no coordinated innovations inside a pedigree, and because in a mammal every maternal effect — mitochondria, egg cytoplasm, placenta, milk, maternal care — loads onto the same parent and cannot be told apart. For that, the test still needs a population acquiring a coordinated innovation now, in a cross that can be traced. No system proposed so far cleanly offers both. Suggesting one is the single most useful contribution a reader could make.
 
 ## How to help
 
 The author is an independent researcher with no laboratory and no institutional affiliation. The one analysis within reach has been run and is reported below. The rest need a bench, a breeding colony, or resources open only to research institutions.
 
 - **Take on a test.** [Open an issue](https://github.com/rdleonhard/papers/issues/new/choose) naming the hypothesis, what you would do and what you would need. The work and the credit are yours.
-- **Break it.** Objections and counter-evidence are as welcome as support. If a published result already settles one of the nine, say so.
+- **Break it.** Objections and counter-evidence are as welcome as support. If a published result already settles one of the twelve, say so.
 - **Point to data.** A dataset, a study system for H1, or a paper we missed.
 
-Who is best placed: *Wolbachia* and phage WO genomics groups (H2 to H6, H10), laboratories with germ-free flies, worms or mice (H7), comparative genomicists (H6, H8, H9, H10), developmental bioelectricity labs (H11), and anyone working on a population that is acquiring a complex trait in real time (H1).
+Who is best placed: *Wolbachia* and phage WO genomics groups (H2 to H6, H10), laboratories with germ-free flies, worms or mice (H7), comparative genomicists (H6, H8, H9, H10), developmental bioelectricity labs (H11), phage biologists and anyone with an epithelial transcytosis assay (H12), and anyone working on a population that is acquiring a complex trait in real time (H1).
 
 Results that go against the conjecture are recorded here with the same prominence as results that go for it.
 
@@ -229,7 +249,7 @@ Requires Python 3.11+ and HMMER 3.4. `accessions.txt` and `targets.json` pin the
 
 ```
 README.md                                  the conjecture, in plain words
-TESTS.md                                   the eleven hypotheses and how to test each
+TESTS.md                                   the twelve hypotheses and how to test each
 evolutionary_mechanism.md                  the paper, 12 sections and references
 analysis/anaplasmataceae-defence-survey/
     README.md                              methods, caveats, composition of the 790

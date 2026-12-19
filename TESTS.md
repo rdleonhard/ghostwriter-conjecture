@@ -1,6 +1,6 @@
 # What needs testing
 
-The [Ghostwriter conjecture](README.md) is untested, and its author cannot test it. This page breaks it into eleven hypotheses that can each be tested on their own, and says for each one what to do, what result would count against it, and what it takes.
+The [Ghostwriter conjecture](README.md) is untested, and its author cannot test it. This page breaks it into twelve hypotheses that can each be tested on their own, and says for each one what to do, what result would count against it, and what it takes.
 
 If you can run one of these, or can show why one cannot work, please [open an issue](https://github.com/rdleonhard/papers/issues/new/choose).
 
@@ -15,7 +15,7 @@ If you can run one of these, or can show why one cannot work, please [open an is
 
 | | Hypothesis | Needs | State |
 | --- | --- | --- | --- |
-| [H1](#h1-the-mothers-side) | Large coordinated innovations enter through the mother's germline more often than chance | Breeding colony, trio sequencing | Untested. No suitable study system identified |
+| [H1](#h1-the-mothers-side) | Non-templated insertions show a maternal excess, against the paternal excess in point mutations | Public trio data; then a breeding colony | Untested. The cheap version can run on released data |
 | [H2](#h2-the-phage-is-a-library) | The phage carried by *Wolbachia* accumulates sequence from its host lineage | Public genomes | Not run. The same architecture is documented in another symbiont |
 | [H3](#h3-a-recording-enzyme) | Some *Wolbachia* reverse transcriptases are the kind that write DNA at a chosen site | Public genomes, purpose-built search profiles | Partly run. Retron search negative; the rest open |
 | [H4](#h4-aimed-at-the-host) | Symbiont targeting machinery is matched to host sequence, not phage sequence | Public genomes; binding assays | Partly run. No CRISPR-Cas to score; other families open |
@@ -26,6 +26,7 @@ If you can run one of these, or can show why one cannot work, please [open an is
 | [H9](#h9-old-enough-for-the-cambrian) | Any machinery found predates the Cambrian | Public genomes | Blocked until H3 or H4 finds something |
 | [H10](#h10-the-phage-travels-between-specialists) | Phage WO or its relatives occur in inherited symbionts other than *Wolbachia* that share a host | Public genomes | Not run |
 | [H11](#h11-voltage-instead-of-sequence) | A symbiont changes host development by altering bioelectric state rather than by writing DNA | Voltage imaging, colonised and uncolonised animals | Partly run. *Wolbachia* ion-channel scan negative |
+| [H12](#h12-the-courier-reaches-the-gonad) | Phage particles cross epithelial barriers and reach gonadal tissue without the bacterium | Cell culture; then an animal facility | Not run. Transcytosis is documented for five other tissues |
 
 The paper's own decision rule (section 10.2): run the tests that need only public data first. If all of them come back negative, the expensive bench work is hard to justify. If any comes back positive, it becomes urgent.
 
@@ -33,15 +34,23 @@ The paper's own decision rule (section 10.2): run the tests that need only publi
 
 ## H1. The mother's side
 
-**Claim.** Large, coordinated, functional innovations enter lineages through the maternal germline at above-chance rates.
+**Claim.** Two classes of heritable change split by parent in *opposite* directions. Insertions of sequence with no local homologous template — and especially insertions of sequence that does not look host-derived — show a maternal excess, against the documented paternal excess in single-nucleotide mutations.
 
-**Why it follows.** Ordinary point mutations are strongly paternal: roughly 80% of new ones arise in the father's germline. A bacterium living in the egg has a small number of large, long-lived cells to work on, where sperm are vast in number and constantly renewed. So if anything is editing, its fingerprints should be maternal, on exactly the class of events the conjecture is about, against a background that runs the other way.
+This is a contrast test, not a claim that "mutation is maternal." Stated as a contrast it is harder to explain away, because an artefact of sequencing, phasing or parental age would have to push the two classes in opposite directions at once.
 
-**The test.** Reciprocal crosses with parent-offspring trio sequencing in a population that is acquiring a coordinated innovation now, scoring each event for which parent it came through. The class of event must be defined before looking at the data. The paper's definition (section 1): a heritable change that needs coordinated alteration at multiple unlinked loci, produces a structure or capability the parents lacked, and cannot be produced by shifting the frequency of variants already present.
+**Why it follows.** Ordinary point mutations are strongly paternal: roughly 80% of new ones arise in the father's germline. A bacterium living in the egg has a small number of large, long-lived cells to work on, where sperm are vast in number and constantly renewed. So if anything is editing, its fingerprints should be maternal, on exactly the class of events the conjecture is about, against a background that runs the other way. The conjecture does not predict a uniform maternal shift; it predicts a *split*, and the split is the signature.
 
-**Counts against it.** No maternal excess across several independent systems, once the confounds below are controlled.
+**The test, cheap version — public trio data.** The parent-of-origin question can be asked today on data already released. deCODE assigned parent of origin to 42,961 de novo mutations in Icelandic trios ([Jónsson et al. 2017](https://doi.org/10.1038/sdata.2017.115)), and the follow-up work dates a fraction of maternal mutations to fetal oocytes before sister chromatid formation ([Arnadottir et al. 2025](https://doi.org/10.1038/s41586-025-09031-w)). Partition the parent-of-origin-assigned events by class — single-nucleotide substitutions against non-templated insertions — and test whether the maternal share differs between classes. The paternal excess in substitutions is the internal control: if it does not reproduce, the pipeline is broken and the insertion result means nothing.
+
+This version tests the *split*, not the conjecture. Humans acquire no coordinated innovations in a pedigree, so a positive result here would establish only that a parent-of-origin asymmetry in insertions exists and is worth explaining. That is still the cheapest informative thing anyone could do with this conjecture.
+
+**The test, full version.** Reciprocal crosses with parent-offspring trio sequencing in a population that is acquiring a coordinated innovation now, scoring each event for which parent it came through. The class of event must be defined before looking at the data. The paper's definition (section 1): a heritable change that needs coordinated alteration at multiple unlinked loci, produces a structure or capability the parents lacked, and cannot be produced by shifting the frequency of variants already present.
+
+**Counts against it.** The two classes split the same way, or not at all, across several independent systems once the confounds below are controlled. A maternal excess in *both* classes counts against it too: that is a maternal-effect artefact, not a signature.
 
 **A positive result would not show** that bacteria did it. Three ordinary explanations must be excluded first: mitochondria are inherited from the mother; mothers shape offspring through provisioning without changing their DNA; and regulatory changes to existing genes build new structures with no editor involved.
+
+**The mammal problem.** Mammals are the group with pedigrees and public trio data, which is why the cheap version is available at all. They are also the worst group for interpreting a positive result. In an insect the symbiont can be cleared and everything else maternal left intact; in a mammal, mitochondria, egg cytoplasm, placental environment, milk and maternal care all load onto the same parent and cannot be separated. A maternal excess in a mammal tells you a maternal effect exists, and nothing about which one. Treat the human trio result as a reason to look further, never as support.
 
 **How much data.** The [interactive calculator](https://rdleonhard.github.io/papers/#model-2) sizes the study. As an illustration, if the true maternal share were 45% against a 20% baseline, about 24 scored events would give 80% power at the 5% level. Both shares are assumptions. The 20% is borrowed from point mutations, because no baseline has been measured for this class of event.
 
@@ -206,6 +215,27 @@ If shape is partly bioelectric, a symbiont could change shape without touching t
 **A positive result would not show heritability**, which is this route's weakest point. A voltage change alters an individual. For it to matter to the conjecture it has to persist into the next generation, and the claim that a bioelectric pattern can carry such a memory is contested.
 
 **Needs.** Voltage imaging and an animal system that can be reared with and without its symbiont. The genome scan runs on public data. Added 18 December 2026; not in the paper.
+
+## H12. The courier reaches the gonad
+
+**Claim.** Phage particles released by a symbiont cross epithelial barriers into the body interior and reach gonadal tissue, without the bacterium going anywhere.
+
+**Why it follows.** The conjecture's hardest physical obstacle has always been access: the editor has to reach the germline, and in most hosts it cannot. This hypothesis removes the requirement. If the phage is the library and the courier — which is the architecture adopted in [H2](#h2-the-phage-is-a-library) — then the bacterium can stay where it is and only the cargo has to travel. The symbiont needs to be in the host and heritable; it does not need to be in the egg.
+
+**What is already known.** Phage transcytosis across epithelium is documented. Diverse phages cross confluent cell layers derived from gut, lung, liver, kidney and brain, with a significant directional preference for apical-to-basolateral transport, about 0.1% of applied phage moving over two hours and crossing within ten minutes, trafficking through the vesicular and cytosolic compartments ([Nguyen et al. 2017](https://doi.org/10.1128/mBio.01874-17)). Phages are recovered from blood, lymph and organs — compartments long treated as sterile. The authors extrapolate roughly 31 billion phage particles crossing the gut epithelium into the body each day.
+
+**Gonadal tissue was not among the layers tested.** That is the gap this hypothesis names.
+
+**The test.** Two stages, the first cheap.
+
+1. Repeat the transcytosis assay with gonadal and germ-cell-derived cell layers, run alongside a gut layer as positive control and a no-cell filter as negative control, using phage WO or an APSE-type phage rather than the laboratory coliphages. Score transport rate and direction.
+2. In an animal carrying a vertically transmitted symbiont, assay gonadal tissue for symbiont-derived phage sequence by qPCR and locate it by in situ hybridisation, against uncolonised or germ-free controls.
+
+**Counts against it.** No transport across gonadal layers above the no-cell control while the gut layer transports normally. Or, in the animal, no phage signal in gonad above the uncolonised background. Either result closes the courier route and sends the conjecture back to needing the organism itself in the egg.
+
+**A positive result would not show** anything about editing. A phage particle arriving in gonadal tissue is a very long way from sequence entering a germ cell's genome, and further still from that sequence doing something. It would establish delivery and nothing else. It also would not show targeting: the published transport is broad and non-specific across five unrelated tissue types, which is what passive absorption looks like. **Nothing here supports the idea that a phage carries instructions for where to go.** If anyone wants that claim, it needs its own hypothesis and its own test.
+
+**Needs.** Cell culture for stage 1 — no new method, and the protocol is published. An animal facility with a colonised and an uncolonised line for stage 2. Added 18 December 2026; not in the paper.
 
 ---
 

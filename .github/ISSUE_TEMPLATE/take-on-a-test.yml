@@ -1,5 +1,5 @@
 name: Take on a test
-description: You can run one of the twelve hypotheses, or part of one.
+description: You can run one of the thirteen hypotheses, or part of one.
 title: "[Test] H?: "
 labels: ["test"]
 body:
@@ -24,6 +24,7 @@ body:
         - H10. The phage travels between specialists
         - H11. Voltage instead of sequence
         - H12. The courier reaches the gonad
+        - H13. The threshold needs a partner
         - Something not on the list
     validations:
       required: true

@@ -1,6 +1,6 @@
 # What needs testing
 
-The [Ghostwriter conjecture](README.md) is untested, and its author cannot test it. This page breaks it into twelve hypotheses that can each be tested on their own, and says for each one what to do, what result would count against it, and what it takes.
+The [Ghostwriter conjecture](README.md) is untested, and its author cannot test it. This page breaks it into thirteen hypotheses that can each be tested on their own, and says for each one what to do, what result would count against it, and what it takes.
 
 If you can run one of these, or can show why one cannot work, please [open an issue](https://github.com/rdleonhard/papers/issues/new/choose).
 
@@ -27,6 +27,7 @@ If you can run one of these, or can show why one cannot work, please [open an is
 | [H10](#h10-the-phage-travels-between-specialists) | Phage WO or its relatives occur in inherited symbionts other than *Wolbachia* that share a host | Public genomes | Not run |
 | [H11](#h11-voltage-instead-of-sequence) | A symbiont changes host development by altering bioelectric state rather than by writing DNA | Voltage imaging, colonised and uncolonised animals | Partly run. *Wolbachia* ion-channel scan negative |
 | [H12](#h12-the-courier-reaches-the-gonad) | Phage particles cross epithelial barriers and reach gonadal tissue without the bacterium | Cell culture; then an animal facility | Not run. Transcytosis is documented for five other tissues |
+| [H13](#h13-the-threshold-needs-a-partner) | Eukaryotic lineages crossed the threshold to an organised body only with a prokaryotic partner | Culture collections, sequencing; then axenic culture | Not run. **Tests the conjecture's central claim** |
 
 The paper's own decision rule (section 10.2): run the tests that need only public data first. If all of them come back negative, the expensive bench work is hard to justify. If any comes back positive, it becomes urgent.
 
@@ -237,17 +238,40 @@ If shape is partly bioelectric, a symbiont could change shape without touching t
 
 **Needs.** Cell culture for stage 1 — no new method, and the protocol is published. An animal facility with a colonised and an uncolonised line for stage 2. Added 18 December 2026; not in the paper.
 
+## H13. The threshold needs a partner
+
+**Claim.** Eukaryotic lineages that crossed the threshold — from a mesh to an organised body with inherited division of labour, a maintained axis, or a germ–soma split — did so in the presence of a prokaryotic partner, and did not cross it without one.
+
+**Why it follows.** This is the necessity half of the conjecture stated as something checkable. It is the only hypothesis here that tests the conjecture's central claim rather than its mechanism, and it is the one most likely to end the whole thing quickly.
+
+**What is already known, on both sides.**
+
+*For.* Two independent lineages show bacterially induced transitions toward multicellularity. In the choanoflagellate *Salpingoeca rosetta*, closest living relative of animals, rosette development is induced by a bacterial sulfonolipid at femtomolar potency ([Alegado et al. 2012](https://doi.org/10.7554/eLife.00013)). In *Chlamydomonas reinhardtii*, the unicellular relative of the volvocine algae, bacterial marginolactones induce multicellular gloeocapsoids whose matrix the authors suggest may be ancestral to that of *Volvox* ([Krespach et al. 2021](https://doi.org/10.1073/pnas.2100892118)).
+
+*Against.* Both of those are chemical induction, not editing, so they say nothing about the authorship half. And the volvocine algae appear to have crossed the threshold with the transition explained by ordinary genetics and no prokaryote invoked ([Ferris et al. 2010](https://doi.org/10.1126/science.1186222)).
+
+**The test.** Independent origins of multicellularity are the sample. There are upward of twenty, across algae, fungi, amoebozoa and animals, many with sequenced genomes and culturable representatives. For each, ask two things: does the lineage carry an obligate or near-obligate prokaryotic associate, and can a laboratory strain be cleared of its prokaryotes and still cross the threshold?
+
+Start with the volvocine series, because it is the sharpest case and the material is already in culture collections: *Chlamydomonas*, *Gonium*, *Eudorina*, *Pleodorina*, *Volvox*. Sequence the associated bacterial community at each grade. Then take axenic *Volvox* — if axenic cultures exist, and establishing whether they do is step one — and ask whether somatic–germ differentiation still occurs.
+
+**Counts against it.** A lineage above the threshold that develops normally when axenic, through a full life cycle including the differentiation that puts it above the line. Axenic *Volvox* producing normal somatic and germ cells would do it on its own. **This would falsify the necessity half of the conjecture, and the conjecture should be recorded as failed rather than the threshold redrawn.**
+
+**A positive result would not show** authorship. An obligate associate, or a failure to differentiate when cleared, would establish that a prokaryote is required and leave entirely open whether it supplies a signal or a sequence. On the evidence so far, a signal is the more likely answer. It would also face an ordering problem: an associate found today may have arrived long after the transition, so a positive result needs the association to be ancestral, not merely present.
+
+**Needs.** Culture collections and 16S or shotgun sequencing for the survey — this part is cheap and largely public. Axenic culture work for the second stage. Added 18 December 2026; not in the paper.
+
 ---
 
 ## What would sink the conjecture
 
 Taken from section 12 of the paper.
 
-1. H1 fails: the two classes of change do not split by parent in opposite directions, across several independent systems with the confounds controlled.
-2. H7 fails: host germline mutation is the same with and without microbes.
-3. H3 and H4 fail: inherited symbionts carry no editing machinery, or only phage defence aimed at phage.
-4. No insertion anywhere looks manufactured: no host ancestry, no close bacterial match, no transposable-element hallmarks. This is the weakest of the five, because "no match in the database" is the same argument that failed for earlier claims of gene transfer into tardigrades and humans.
-5. H9 fails. This sinks the Cambrian application only.
+1. H13 fails: a lineage above the threshold develops normally when axenic, through the differentiation that puts it above the line. This sinks the necessity half, and with it the conjecture's central claim.
+2. H1 fails: the two classes of change do not split by parent in opposite directions, across several independent systems with the confounds controlled.
+3. H7 fails: host germline mutation is the same with and without microbes.
+4. H3 and H4 fail: inherited symbionts carry no editing machinery, or only phage defence aimed at phage.
+5. No insertion anywhere looks manufactured: no host ancestry, no close bacterial match, no transposable-element hallmarks. This is the weakest of the five, because "no match in the database" is the same argument that failed for earlier claims of gene transfer into tardigrades and humans.
+6. H9 fails. This sinks the Cambrian application only.
 
 ## Related work by others
 

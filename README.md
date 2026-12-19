@@ -1,11 +1,11 @@
 # Complex Life as Constructed Substrate
 
-**The Ghostwriter conjecture: a proposal about where the big leaps in animal evolution came from, and an open call to test it**
+**The Ghostwriter conjecture: that a colony of eukaryotic cells cannot organise itself into a body, and that everything above that threshold is the work of prokaryotes. An open call to test it.**
 
 Robert Donald Leonhard, J.D., LL.M. · working paper · posted 3 October 2026, revised 18 December 2026
 
 [![Status](https://img.shields.io/badge/status-conjecture%2C%20untested-8a8f98)](#what-would-prove-it-wrong)
-[![Help test it](https://img.shields.io/badge/help%20test%20it-12%20open%20hypotheses-f47230)](TESTS.md)
+[![Help test it](https://img.shields.io/badge/help%20test%20it-13%20open%20hypotheses-f47230)](TESTS.md)
 [![Read the paper](https://img.shields.io/badge/paper-read%20the%20full%20text-257de0)](evolutionary_mechanism.md)
 [![Watch the explainer](https://img.shields.io/badge/explainer-2%20min%20on%20YouTube-e0392b?logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=Og4_N5kzqcw)
 [![Interactive page](https://img.shields.io/badge/interactive-explore%20it-6a4ce2)](https://rdleonhard.github.io/papers/)
@@ -19,19 +19,78 @@ Robert Donald Leonhard, J.D., LL.M. · working paper · posted 3 October 2026, r
 
 ## The conjecture in plain words
 
-Some bacteria live inside the egg cells of animals and pass from mother to offspring. The best known is *Wolbachia*, found in roughly half of all land-dwelling arthropod species: insects, spiders and their relatives.
+**A eukaryotic cell can evolve on its own. A colony of them cannot get past being a colony.**
 
-We conjecture that over many generations such bacteria do more than ride along. They collect genetic material, keep it in the viruses they carry, and now and then write new DNA into their host's eggs. Because they are inherited only through mothers, any change that helps a host's daughters helps the bacteria too.
+That is the claim, and everything else follows from it.
 
-If that is right, some of the large, coordinated leaps in animal evolution, the kind seen when animal body plans appeared in the Cambrian, came in through the mother's side. The bacterium would be a ghostwriter: an unseen author of part of its host's genome.
+A eukaryotic cell is not one organism but a standing truce between two genomes — the archaeal host lineage and the mitochondrion it took in. We conjecture that this truce is also a constraint. A single such cell can adapt perfectly well by random mutation and natural selection. But a large, coordinated change has to be negotiated across both genomes at once, and most ways of attempting it break the balance that keeps the cell alive.
+
+So eukaryotic cells can clump. We conjecture they cannot, unaided, get beyond clumping — cannot coordinate into something that acts as one body rather than a crowd. **Everything above that ceiling is the work of prokaryotes.**
+
+The conjecture says this happened in two phases:
+
+1. **Coordination.** Prokaryotes first supplied the signal that organises a mesh — direction, polarity, the cue to become a group rather than a crowd.
+2. **Authorship.** Sometime in the Precambrian, some of them acquired the ability to write novel and collected sequence into their hosts.
+
+After that, selection does not stop — it changes what it is acting on. The lineage that outcompetes the rest is the one carrying the better editors, so fitness accrues to the host-and-editor composite rather than to the host alone. Darwinism continues; the thing being selected shifts.
+
+The bacterium is a ghostwriter: an unseen author of part of its host's genome.
+
+### The threshold, fixed in advance
+
+A conjecture of this shape is worthless unless it says beforehand what would break it. **The line is set here, on 18 December 2026, and is not to be moved to accommodate a counterexample.**
+
+> **Below the line — not a problem for the conjecture.** A single eukaryotic cell adapting by ordinary means. Cells aggregating, clumping, forming a mesh, or sticking together under stress. A lineage re-acquiring an aggregation its ancestors already had.
+>
+> **Above the line — the conjecture claims prokaryotes were required.** Any organisation that persists beyond adhesion: a division of labour that is inherited rather than facultative, an axis or polarity the group maintains, a germ–soma split, a body.
+
+If something above that line is shown to have arisen in a lineage with no prokaryotic partner, the conjecture is wrong. **That case exists and is named below — it is the volvocine algae — and it has not been resolved.**
 
 **What the conjecture does not say:**
 
-- **It is not about most of evolution.** Ordinary mutation and natural selection explain the large majority of the relationship between microbes and animals, and the paper says so before it says anything else. The conjecture is reserved for one narrow class of events: large, coordinated, functional innovations.
+- **It does not deny natural selection.** Mutation and selection run throughout, and are the whole story within a single cell. The conjecture concerns what selection has to work *on*, and claims that above the threshold the substrate was written rather than stumbled into.
 - **It does not say bacteria plan.** A bias in where changes land, kept by selection because it paid in the past, needs no goal and no foresight.
-- **It does not say this has been seen.** Nobody has observed a bacterium writing new sequence into an animal genome.
+- **It does not say this has been seen.** Nobody has observed a bacterium writing new sequence into an animal genome. The authorship phase is entirely unobserved. The coordination phase is not — see below.
 
-## How it would work
+### Two claims, not one
+
+The conjecture is easier to judge, and harder to fudge, split in two:
+
+| | Claim | Standing |
+| --- | --- | --- |
+| **(a) Necessity** | Eukaryotes do not cross the threshold without prokaryotes | 🟡 **Supported in two independent lineages**, by chemical induction rather than editing |
+| **(b) Authorship** | The mechanism is prokaryotes writing sequence into the host germline | ⚪ **Unobserved.** This is the conjecture proper |
+
+(a) could be true while (b) is false — bacteria might supply only signals and never a single base of DNA. That would leave a real and interesting result and would sink the thing this paper is actually about. The two are kept apart throughout so that one cannot borrow credibility from the other.
+
+### What supports the necessity half
+
+Two independent cases, both published, both in lineages that matter:
+
+- **Animals' closest relatives.** In the choanoflagellate *Salpingoeca rosetta*, rosette colony development is induced by a bacterium. The inducing factor, a sulfonolipid from *Algoriphagus machipongonensis*, is active at femtomolar concentration across nine orders of magnitude ([Alegado et al. 2012](https://doi.org/10.7554/eLife.00013)). The transition to a colony, in the organism closest to the animal ancestor, does not happen without a prokaryote.
+- **The lineage that produced *Volvox*.** *Chlamydomonas reinhardtii* forms multicellular "gloeocapsoids" when exposed to bacterial marginolactones from *Streptomyces*. The authors note the structure may be ancestral to the mucilage of multicellular Chlamydomonadales including *Volvox*, and conclude that multicellularity may have evolved to endure competing bacteria ([Krespach et al. 2021](https://doi.org/10.1073/pnas.2100892118)).
+
+**Read these honestly, because they are weaker than they look.** Both are *induction by a small molecule* — a bacterium flipping a switch the eukaryote already carries. Neither involves writing DNA, so neither supports claim (b) at all. And in the *Chlamydomonas* case the bacterium is an antagonist: the compound is toxic and the alga aggregates to survive it. That is prokaryotes *causing* multicellularity, not authoring it. It is support for necessity and for nothing else.
+
+### The case that could kill it
+
+**The volvocine algae.** *Volvox carteri* descends from a unicellular *Chlamydomonas*-like ancestor and has crossed the line as drawn above: somatic and germ cells, a maintained anterior–posterior axis, coordinated flagellar beating. The transition is being explained by ordinary genetics — an expanded mating locus, cooption of a retinoblastoma homolog ([Ferris et al. 2010](https://doi.org/10.1126/science.1186222)). No prokaryotic partner has been invoked by anyone working on it.
+
+The conjecture has one honest answer available and it is an empirical bet, not an argument: **that an obligate prokaryotic association exists in the volvocine line and nobody has looked.** The *Chlamydomonas* result above makes that bet less absurd than it sounds. It is set out as [H13](TESTS.md#h13-the-threshold-needs-a-partner), and it is the test most likely to end this quickly in either direction.
+
+**Snowflake yeast are not such a case**, and the reason is worth stating because it is the first objection anyone raises. Clonal multicellularity with group-level selection evolved in axenic laboratory culture, no bacteria present ([Pentz et al. 2023](https://doi.org/10.7554/eLife.84336)). But *Saccharomyces* is a secondarily simplified yeast descended from filamentous, multicellular fungal ancestry. A lineage recovering an aggregation its ancestors already had is below the line as drawn, and was below it before this result was considered.
+
+### How this conjecture could fool us
+
+The author is not a biologist and has been building this against repeated pushback, resolving each objection and moving on. That process has a failure mode, and naming it is more useful than pretending it does not apply.
+
+The first version of this idea predicted that complex life with high variance would carry microbes doing the work. The counterexample offered was the caterpillar: an alkaline gut with few resident microbes. **That objection was never answered.** What happened instead is that the claim moved — from gut microbes to egg-borne symbionts, from digestion to the germline. *Wolbachia* is a better candidate than gut flora, and the move was an improvement. It was not the original prediction surviving a test, and it was recorded at the time as though it were.
+
+A conjecture that absorbs every disconfirmation by relocating is unfalsifiable, which is worse than being wrong. The threshold above is fixed in writing and dated for that reason. **If a case above the line turns up with no prokaryote, the right response is to record that the conjecture failed, not to redraw the line.**
+
+## How the authorship half would work
+
+The mechanism below is claim (b) — prokaryotes writing sequence into a host germline. It is the part of the conjecture that has never been observed. Claim (a), that the threshold needs a prokaryote at all, is tested separately by [H13](TESTS.md#h13-the-threshold-needs-a-partner) and does not depend on any of this being right.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="figures/conjecture-dark.png">
@@ -77,7 +136,7 @@ Requirement 1 is what gives the conjecture a mother's-side signature. Requiremen
 
 ## What needs testing
 
-Twelve hypotheses, each of which can fail on its own. Full specifications, with what a positive result would and would not show, are in **[TESTS.md](TESTS.md)**.
+Thirteen hypotheses, each of which can fail on its own. Full specifications, with what a positive result would and would not show, are in **[TESTS.md](TESTS.md)**.
 
 | | Hypothesis | Would count against it | Needs | State |
 | --- | --- | --- | --- | --- |
@@ -93,8 +152,9 @@ Twelve hypotheses, each of which can fail on its own. Full specifications, with 
 | [H10](TESTS.md#h10-the-phage-travels-between-specialists) | Phage WO or its relatives occur in other inherited symbionts sharing a host | WO confined to *Wolbachia* beyond what ancestry explains | Public genomes | Not run |
 | [H11](TESTS.md#h11-voltage-instead-of-sequence) | A symbiont changes host development by voltage rather than by writing DNA | Same bioelectric patterns with and without the symbiont | Voltage imaging | **Partly run:** *Wolbachia* lacks the channels |
 | [H12](TESTS.md#h12-the-courier-reaches-the-gonad) | Phage particles cross epithelial barriers and reach gonadal tissue without the bacterium | No transport across gonadal layers while the gut control transports normally | Cell culture; then an animal facility | Not run |
+| **[H13](TESTS.md#h13-the-threshold-needs-a-partner)** | **Eukaryotic lineages crossed the threshold to an organised body only with a prokaryotic partner** | **An axenic lineage differentiating normally above the line** | **Culture collections, sequencing; then axenic culture** | **Not run** |
 
-Six of the twelve need only public data, and three more can start with it. H11 is an alternative to step 3 rather than a part of the conjecture: its failure would not sink it.
+Six of the thirteen need only public data, and four more can start with it. H11 is an alternative to the authorship step rather than a part of the conjecture: its failure would not sink it. **H13 is the one that tests the central claim**, and it is the place to start.
 
 ### The headline test: the mother's side
 
@@ -109,10 +169,10 @@ Part of this can be asked on data that is already public. Large trio studies hav
 The author is an independent researcher with no laboratory and no institutional affiliation. The one analysis within reach has been run and is reported below. The rest need a bench, a breeding colony, or resources open only to research institutions.
 
 - **Take on a test.** [Open an issue](https://github.com/rdleonhard/papers/issues/new/choose) naming the hypothesis, what you would do and what you would need. The work and the credit are yours.
-- **Break it.** Objections and counter-evidence are as welcome as support. If a published result already settles one of the twelve, say so.
+- **Break it.** Objections and counter-evidence are as welcome as support. If a published result already settles one of the thirteen, say so.
 - **Point to data.** A dataset, a study system for H1, or a paper we missed.
 
-Who is best placed: *Wolbachia* and phage WO genomics groups (H2 to H6, H10), laboratories with germ-free flies, worms or mice (H7), comparative genomicists (H6, H8, H9, H10), developmental bioelectricity labs (H11), phage biologists and anyone with an epithelial transcytosis assay (H12), and anyone working on a population that is acquiring a complex trait in real time (H1).
+Who is best placed: *Wolbachia* and phage WO genomics groups (H2 to H6, H10), laboratories with germ-free flies, worms or mice (H7), comparative genomicists (H6, H8, H9, H10), developmental bioelectricity labs (H11), phage biologists and anyone with an epithelial transcytosis assay (H12), **algal culture collections and anyone working on the volvocine series or other independent origins of multicellularity (H13)**, and anyone working on a population that is acquiring a complex trait in real time (H1).
 
 Results that go against the conjecture are recorded here with the same prominence as results that go for it.
 
@@ -181,6 +241,7 @@ Full methods, caveats and per-genome calls are in [`analysis/anaplasmataceae-def
 
 ## What would prove it wrong
 
+1. A eukaryotic lineage above the threshold develops normally when cleared of its prokaryotes, through the differentiation that puts it above the line (H13). This sinks the central claim.
 1. The two classes of change do not split by parent in opposite directions: no maternal excess in non-templated insertions set against the paternal excess in point mutations, across several independent systems, once the mitochondrial, regulatory and maternal-effect confounds are controlled (H1).
 2. Host germline mutation rate, spectrum and genomic distribution prove the same in germ-free and colonised animals (H7).
 3. Mining of inherited symbiont genomes finds no editing machinery, or finds only phage defence aimed at phage (H3, H4).
@@ -249,7 +310,7 @@ Requires Python 3.11+ and HMMER 3.4. `accessions.txt` and `targets.json` pin the
 
 ```
 README.md                                  the conjecture, in plain words
-TESTS.md                                   the twelve hypotheses and how to test each
+TESTS.md                                   the thirteen hypotheses and how to test each
 evolutionary_mechanism.md                  the paper, 12 sections and references
 analysis/anaplasmataceae-defence-survey/
     README.md                              methods, caveats, composition of the 790

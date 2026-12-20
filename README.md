@@ -377,6 +377,7 @@ CITATION.cff                               citation metadata
 Dated notes in the author's own voice: speculation, the conjecture as he pictures it, and disagreements left open. Nothing in the journal is a finding or part of the argument above.
 
 - 19 December 2026: [The jelly and the pirates](journal/2026-12-19-the-jelly-and-the-pirates.md)
+- 20 December 2026: [Claims register](journal/2026-12-20-claims-register.md), a dated list of predictions made under the conjecture. Its sections on early multicellular life and on red algae are developed in a companion paper, [The Great Tumor](https://github.com/rdleonhard/great-tumor).
 
 ## How this was made
 

@@ -1,6 +1,6 @@
 # Complex Life as Constructed Substrate
 
-**The Ghostwriter conjecture: that a colony of eukaryotic cells cannot organise itself into a body, and that everything above that threshold is the work of prokaryotes. An open call to test it.**
+**The Ghostwriter conjecture: that complex life is a substrate for prokaryotic life. A eukaryotic cell can evolve by itself; a colony of them cannot evolve past a mesh without prokaryotes. An open call to test it.**
 
 Robert Donald Leonhard, J.D., LL.M. · working paper · posted 3 October 2026, revised 18 December 2026
 

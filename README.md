@@ -271,6 +271,8 @@ Full methods, caveats and per-genome calls are in [`analysis/anaplasmataceae-def
 3. Mining of inherited symbiont genomes finds no editing machinery, or finds only phage defence aimed at phage (H3, H4).
 4. No insertion anywhere matches the manufactured-sequence signature: no host ancestry, no close bacterial match, and no transposable-element hallmarks. This is the weakest of the five, because an argument from the absence of a database match is exactly the argument that failed for the tardigrade and human gene-transfer claims.
 5. Candidate machinery, where found, dates to recent acquisitions in derived lineages and not to before the Cambrian (H9). This would sink the Cambrian application while leaving the general mechanism open.
+6. Cod are shown to have no bacteria that pass from mother to offspring. This is the author's own stake on the cod antifreeze gene.
+7. A host is shown to have evolved an adaptation that rids it of its inherited microbe. On the conjecture every adaptation of a body serves its inherited microbes, so this should never be found.
 
 ## The objections it has to survive
 
@@ -279,7 +281,7 @@ The paper lists eleven and engages each. Four are aimed at the central claim and
 - **A body grown from one cell is a clone.** With one genome in every cell there is nothing for a selfish gene to defect from. Theory, an experiment in a social amoeba and this project's own [model](analysis/colony-model/) support that. The author's reply is that reproduction through one cell is the thing to be explained.
 - **Sterile *Volvox* builds a body.** Set out [above](#the-hardest-case-put-to-it), with the author's reply.
 - **Yeast evolve as multicellular groups in the laboratory.** The strongest experimental objection. Set out [above](#the-hardest-case-put-to-it), with the author's reply and his prediction.
-- **New genes arise inside animal lineages.** Cod antifreeze was assembled from the fish's own non-coding DNA, with a step-by-step origin and no prokaryote in the account.
+- **New genes arise inside animal lineages.** Cod antifreeze was assembled from the fish's own non-coding DNA, with a step-by-step origin and no prokaryote in the account ([Zhuang et al. 2019](https://doi.org/10.1073/pnas.1817138116)). The author says this appears to count against the conjecture. His stake: a new gene like this either jumped in from another animal or was put there by bacteria, so cod must carry bacteria with editing hardware that ride with the eggs. If cod have no microbiome that passes from mother to daughter, the conjecture is disproven. That has not been checked.
 - **The blind watchmaker.** The appearance of coordinated design is an expected product of cumulative selection on undirected variation. No degree of apparent integration is evidence that anything directed it.
 - **Evolution built this device and kept it out of the germline.** The RAG recombinase is a domesticated transposase that cuts and rejoins DNA, and it is confined to somatic cells.
 - **The one bacterium with reliable germline access does not edit.** *Wolbachia*'s documented effects are reproductive manipulation, and its nuclear insertions are pseudogenised and silent.

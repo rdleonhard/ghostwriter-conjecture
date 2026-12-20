@@ -301,6 +301,8 @@ Taken from section 12 of the paper.
 4. H3 and H4 fail: inherited symbionts carry no editing machinery, or only phage defence aimed at phage.
 5. No insertion anywhere looks manufactured: no host ancestry, no close bacterial match, no transposable-element hallmarks. This is the weakest of the five, because "no match in the database" is the same argument that failed for earlier claims of gene transfer into tardigrades and humans.
 6. H9 fails. This sinks the Cambrian application only.
+7. Cod are shown to have no bacteria that pass from mother to offspring. The author's own stake, added 20 December 2026: the cod antifreeze gene was built from the fish's own non-coding DNA, and the conjecture allows a new gene only two sources, another animal or bacteria. Not yet written up as a hypothesis. Paper section 11.
+8. A host is shown to have evolved an adaptation that rids it of its inherited microbe. Also the author's stake, added 20 December 2026. Paper section 7.
 
 ## Related work by others
 

@@ -92,13 +92,13 @@ Two independent cases, both published, both in lineages that matter:
 
 **Laboratory yeast.** This is the first objection anyone raises, and the strongest from experiment. Single-celled yeast kept in laboratory culture, with no bacteria added, evolved into clusters, then a simple division of labour ([Ratcliff et al. 2012](https://doi.org/10.1073/pnas.1115323109)), then clusters about 20,000 times larger ([Bozdag et al. 2023](https://doi.org/10.1038/s41586-023-06052-1)), with selection shifting from cells to groups ([Pentz et al. 2023](https://doi.org/10.7554/eLife.84336)).
 
-**Leonhard's reply.** Any change in a line like this comes from what the genome already held or from bacteria. Yeast forms arose repeatedly in fungi that could already grow as filaments ([Nagy et al. 2014](https://doi.org/10.1038/ncomms5471)), and he predicts these yeast descend from a lineage that could already, in principle, grow to that size. Mitochondria and chloroplasts do not count as bacteria here. He sets out three steps:
+**Leonhard's reply.** Any change in a line like this comes from what the genome already held or from bacteria. Yeast forms arose repeatedly in fungi that could already grow as filaments ([Nagy et al. 2014](https://doi.org/10.1038/ncomms5471)), and he predicts these yeast descend from a lineage that could already, in principle, grow to that size. Mitochondria and chloroplasts do not count as bacteria here. A dormant gene switched on, whether by a chemical signal or by a slight mutation, is not what he is talking about. It has to be a major adaptation. He sets out three steps:
 
 1. Look in the evolved lines for the genes that were switched on. If the gain traces to genes the lineage already carried, it is below the line.
 2. If no such genes are found, run the experiment again with the culture shown to be sterile.
 3. If the genes are absent, a genuinely new adaptation still arises, and no editor was present, the conjecture "dies in humiliation."
 
-**Where that leaves it.** Open, with a stated order of checks and a stated point of failure, on lines that already exist. None of the three steps has been taken. Claude's view is that one term has to be fixed first: what separates switching on an inherited programme from building a new trait by mutating old genes, since almost every mutation alters a gene that already exists. The paper proposes a rule in section 11.
+**Where that leaves it.** Open, with a stated order of checks and a stated point of failure, on lines that already exist. None of the three steps has been taken. Claude's view is that a rule is needed first for telling a switch from a major adaptation, since almost every mutation alters a gene that already exists. The paper proposes a rule in section 11.
 
 ### How this conjecture could fool us
 

@@ -27,7 +27,7 @@ If you can run one of these, or can show why one cannot work, please [open an is
 | [H10](#h10-the-phage-travels-between-specialists) | Phage WO or its relatives occur in inherited symbionts other than *Wolbachia* that share a host | Public genomes | Not run |
 | [H11](#h11-voltage-instead-of-sequence) | A symbiont changes host development by altering bioelectric state rather than by writing DNA | Voltage imaging, colonised and uncolonised animals | Partly run. *Wolbachia* ion-channel scan negative |
 | [H12](#h12-the-courier-reaches-the-gonad) | Phage particles cross epithelial barriers and reach gonadal tissue without the bacterium | Cell culture; then an animal facility | Not run. Transcytosis is documented for five other tissues |
-| [H13](#h13-the-threshold-needs-a-partner) | Eukaryotic lineages crossed the threshold to an organised body only with a prokaryotic partner | Culture collections, sequencing; then axenic culture | Not run. **Tests the conjecture's central claim** |
+| [H13](#h13-the-threshold-needs-a-partner) | A body of many eukaryotic cells does not gain a new adaptation of the whole without a prokaryotic partner | Culture collections, sequencing; then long-term axenic culture | Not run. **Tests the conjecture's central claim** |
 
 The paper's own decision rule (section 10.2): run the tests that need only public data first. If all of them come back negative, the expensive bench work is hard to justify. If any comes back positive, it becomes urgent.
 
@@ -240,25 +240,54 @@ If shape is partly bioelectric, a symbiont could change shape without touching t
 
 ## H13. The threshold needs a partner
 
-**Claim.** Eukaryotic lineages that crossed the threshold — from a mesh to an organised body with inherited division of labour, a maintained axis, or a germ–soma split — did so in the presence of a prokaryotic partner, and did not cross it without one.
+> **Revised 20 December 2026.** H13 was first posted on 18 December on a different wording of the threshold. That version, and what became of it, is kept at the [end of this section](#h13-as-first-posted).
 
-**Why it follows.** This is the necessity half of the conjecture stated as something checkable. It is the only hypothesis here that tests the conjecture's central claim rather than its mechanism, and it is the one most likely to end the whole thing quickly.
+**Claim.** A body of many eukaryotic cells does not gain a new adaptation of the body as a whole without a prokaryotic partner. Kept sterile, such a lineage can go on using and rearranging what its genome already holds. It does not evolve something new at the level of the body.
+
+**Why it follows.** This is the conjecture's central claim stated as something checkable. The reasoning is that a mutation arises in one cell and is selected for what it does for that cell, while the colony as a whole is an equilibrium that selects against variance. It is the only hypothesis here that tests the central claim rather than its mechanism.
 
 **What is already known, on both sides.**
 
-*For.* Two independent lineages show bacterially induced transitions toward multicellularity. In the choanoflagellate *Salpingoeca rosetta*, closest living relative of animals, rosette development is induced by a bacterial sulfonolipid at femtomolar potency ([Alegado et al. 2012](https://doi.org/10.7554/eLife.00013)). In *Chlamydomonas reinhardtii*, the unicellular relative of the volvocine algae, bacterial marginolactones induce multicellular gloeocapsoids whose matrix the authors suggest may be ancestral to that of *Volvox* ([Krespach et al. 2021](https://doi.org/10.1073/pnas.2100892118)).
+*For.* Two independent lineages show bacterially induced transitions toward multicellularity. In the choanoflagellate *Salpingoeca rosetta*, closest living relative of animals, rosette development is induced by a bacterial sulfonolipid at femtomolar potency ([Alegado et al. 2012](https://doi.org/10.7554/eLife.00013)). In *Chlamydomonas reinhardtii*, the unicellular relative of the volvocine algae, bacterial marginolactones induce multicellular gloeocapsoids whose matrix the authors suggest may be ancestral to that of *Volvox* ([Krespach et al. 2021](https://doi.org/10.1073/pnas.2100892118)). The genes behind *Volvox*'s body cells are found in relatives that have no body cells, and are estimated to be about 200 million years older than the trait ([Grochau-Wright et al. 2017](https://doi.org/10.1111/jeb.13100)). As far as we have found, nobody has watched a new division of labour arise from scratch in a sterile flask.
 
-*Against.* Both of those are chemical induction, not editing, so they say nothing about the authorship half. And the volvocine algae appear to have crossed the threshold with the transition explained by ordinary genetics and no prokaryote invoked ([Ferris et al. 2010](https://doi.org/10.1126/science.1186222)).
+*Against.* Both induction cases are chemical signalling, not editing, so they say nothing about the authorship half. The volvocine transition is being explained by ordinary genetics with no prokaryote invoked ([Ferris et al. 2010](https://doi.org/10.1126/science.1186222)). *Volvox carteri* builds its body normally in sterile culture ([Kochert 1968](https://doi.org/10.1111/j.1550-7408.1968.tb02154.x)), so a body does not need bacteria present to make itself. The standard reply to the game-theory argument is that a body grown from one cell is a clone, with nothing for a selfish gene to defect from, and experiments support it ([Kuzdzal-Fick et al. 2011](https://doi.org/10.1126/science.1213272)). The author's answer to that reply is set out with the [colony model](analysis/colony-model/).
 
-**The test.** Independent origins of multicellularity are the sample. There are upward of twenty, across algae, fungi, amoebozoa and animals, many with sequenced genomes and culturable representatives. For each, ask two things: does the lineage carry an obligate or near-obligate prokaryotic associate, and can a laboratory strain be cleared of its prokaryotes and still cross the threshold?
+**The test.** Two stages.
 
-Start with the volvocine series, because it is the sharpest case and the material is already in culture collections: *Chlamydomonas*, *Gonium*, *Eudorina*, *Pleodorina*, *Volvox*. Sequence the associated bacterial community at each grade. Then take axenic *Volvox* — if axenic cultures exist, and establishing whether they do is step one — and ask whether somatic–germ differentiation still occurs.
+1. **Survey.** Independent origins of multicellularity are the sample. There are upward of twenty, across algae, fungi, amoebozoa and animals, many with sequenced genomes and culturable representatives. For each, ask whether the lineage carries an obligate or near-obligate prokaryotic associate. Start with the volvocine series, already in culture collections: *Chlamydomonas*, *Gonium*, *Eudorina*, *Pleodorina*, *Volvox*. Sequence the associated bacterial community at each grade.
+2. **Experiment.** Take a sterile lineage that already has a differentiated body. Axenic *Volvox carteri* is the obvious material. Keep it sterile and under sustained selection for a new trait of the body as a whole, beside the same lineage carrying its normal bacteria. Sequence the founders and the endpoints.
 
-**Counts against it.** A lineage above the threshold that develops normally when axenic, through a full life cycle including the differentiation that puts it above the line. Axenic *Volvox* producing normal somatic and germ cells would do it on its own. **This would falsify the necessity half of the conjecture, and the conjecture should be recorded as failed rather than the threshold redrawn.**
+Three things have to be fixed before the experiment starts, or the result will be arguable whichever way it goes:
 
-**A positive result would not show** authorship. An obligate associate, or a failure to differentiate when cleared, would establish that a prokaryote is required and leave entirely open whether it supplies a signal or a sequence. On the evidence so far, a signal is the more likely answer. It would also face an ordering problem: an associate found today may have arrived long after the transition, so a positive result needs the association to be ancestral, not merely present.
+- **How long and how large.** Number of generations and population size.
+- **How sterility is checked,** and how often, for the whole run.
+- **What counts as new.** The causal change must be a mutation that arose during the experiment and is absent from the founder's genome. Sorting of variation already present does not count. Re-expression of a programme the lineage's ancestors already had does not count.
 
-**Needs.** Culture collections and 16S or shotgun sequencing for the survey — this part is cheap and largely public. Axenic culture work for the second stage. Added 18 December 2026; not in the paper.
+**Counts against it.** The sterile line evolves a new, heritable adaptation of the body as a whole, and the mutation behind it arose during the experiment. One clean case is enough.
+
+**Counts for neither side.** Normal development in sterile culture. A sterile line losing a trait, or regaining an ancestral one. Adaptation by sorting variation the founders already carried. A sterile line that evolves nothing, unless the colonised line beside it does evolve something new under the same conditions.
+
+**Known difficulties.** The time involved is geological and laboratory runs last hundreds of generations. Sterility has to be proven for years. And "not already written" is hard to rule on, because nearly all evolution reuses existing sequence, in bacteria as much as in bodies.
+
+**A positive result would not show** authorship. A sterile line that stalls while its colonised twin innovates would establish that a prokaryote is required and leave entirely open whether it supplies a signal or a sequence. On the evidence so far, a signal is the more likely answer. The survey faces an ordering problem of its own: an associate found today may have arrived long after the transition, so the association has to be ancestral, not merely present.
+
+**Needs.** Culture collections and 16S or shotgun sequencing for the survey, which is cheap and largely public. Long-term axenic culture and whole-genome sequencing for the experiment. Added 18 December 2026, revised 20 December 2026; not in the paper.
+
+### H13 as first posted
+
+The 18 December version read:
+
+> **Claim.** Eukaryotic lineages that crossed the threshold — from a mesh to an organised body with inherited division of labour, a maintained axis, or a germ–soma split — did so in the presence of a prokaryotic partner, and did not cross it without one.
+>
+> **Counts against it.** A lineage above the threshold that develops normally when axenic, through a full life cycle including the differentiation that puts it above the line. Axenic *Volvox* producing normal somatic and germ cells would do it on its own. This would falsify the necessity half of the conjecture, and the conjecture should be recorded as failed rather than the threshold redrawn.
+
+**What happened.** Within a day it was established that *Volvox carteri* has been kept in sterile culture since the 1960s and builds its two cell types normally there ([Kochert 1968](https://doi.org/10.1111/j.1550-7408.1968.tb02154.x)). On the wording above, the "counts against" condition is met.
+
+**Claude's reading.** On the 18 December wording, the necessity half failed this test.
+
+**Leonhard's position.** The 18 December wording was the assistant's and misstated his claim. The claim has been the same since at least August 2026, and it is about evolving a body, not about building one from genes already present. Sterile *Volvox* shows development without bacteria. It does not show a sterile body gaining anything new.
+
+The first version is kept here so that a reader can judge the revision for themselves.
 
 ---
 
@@ -266,7 +295,7 @@ Start with the volvocine series, because it is the sharpest case and the materia
 
 Taken from section 12 of the paper.
 
-1. H13 fails: a lineage above the threshold develops normally when axenic, through the differentiation that puts it above the line. This sinks the necessity half, and with it the conjecture's central claim.
+1. H13 fails: a body of many eukaryotic cells, kept free of prokaryotes, evolves a new adaptation of the whole from a mutation that arose while it was sterile. This sinks the necessity half, and with it the conjecture's central claim. (Revised 20 December 2026; the first wording is kept under [H13](#h13-as-first-posted).)
 2. H1 fails: the two classes of change do not split by parent in opposite directions, across several independent systems with the confounds controlled.
 3. H7 fails: host germline mutation is the same with and without microbes.
 4. H3 and H4 fail: inherited symbionts carry no editing machinery, or only phage defence aimed at phage.

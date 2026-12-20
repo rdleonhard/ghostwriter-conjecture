@@ -2,9 +2,11 @@
 
 ## A conjecture of prokaryotic genome engineering and the Cambrian radiation, with the hypotheses that would test it
 
-Oct 3, 2026 · Revised Dec 18, 2026 · Robert Donald Leonhard
+Oct 3, 2026 · Revised Dec 18, 2026 · Notes added Dec 20, 2026 · Robert Donald Leonhard
 
 > **A note on terms, added 18 December 2026.** The proposal in this paper is a conjecture: it is untested, and its author has no means of testing it. The text below was written before that word was settled on and calls it "the hypothesis" throughout. Read each such use as "the conjecture". The individual tests it would have to pass are now set out as nine separate hypotheses in [TESTS.md](TESTS.md), with a plain-language statement of the whole in the [README](README.md). Nothing else in the body has been changed with this revision.
+
+> **A note on the claim, added 20 December 2026.** The body of this paper argues one half of the conjecture: the mechanism by which prokaryotes might write sequence into a host germline. It reserves that claim for large coordinated innovations. The author's conjecture is broader than the body states. It is that complex life is a substrate for prokaryotic life: a eukaryotic cell can evolve by itself, and a colony of them cannot evolve past a mesh without prokaryotes. That central claim, the reasoning behind it and the test that would break it are set out in the [README](README.md) and as [H13](TESTS.md#h13-the-threshold-needs-a-partner). Neither the claim in that form nor H13 appears in the body below. [TESTS.md](TESTS.md) now lists thirteen hypotheses, not nine. Where this note and the body differ, the note is the author's current position. One dated reply has been added to the objections in section 11. Nothing else in the body has been changed.
 
 ## Abstract
 
@@ -263,6 +265,8 @@ Seven objections stand, and a proponent should engage them rather than route aro
 
 **Microbe-free lineages are not evolutionarily impaired.** Caterpillars have no resident gut microbiome and Lepidoptera is nonetheless the second most diverse insect order. Axenic flies continue responding to selection across 57 generations. A field population of *Drosophila* evolved insecticide resistance in three generations, and when the evolved populations were reared axenically and had their microbiomes swapped, resistance tracked the host genotype rather than the microbiome.
 
+*Author's reply, added 20 December 2026.* The caterpillar finding concerns the gut. The microbes this conjecture depends on live in reproductive tissue, and around 80% of Lepidoptera species are estimated to carry *Wolbachia*, in roughly a quarter to a third of individuals ([Ahmed et al. 2015](https://doi.org/10.1186/s12983-015-0107-z)). The fly results stand as stated: a host can respond to selection for tens of generations without its microbes. The author's position is that responding to selection on variation already present is not the same as gaining a new adaptation, and that the second is what the conjecture denies. That test is set out as [H13](TESTS.md#h13-the-threshold-needs-a-partner).
+
 **The information problem is only half-solved.** Positional bias escapes the need for foresight, but it also weakens the claim. A mechanism that concentrates mutation where mutation has historically paid produces faster search, not favourable mutation. That is a real and interesting claim, and it is a smaller one than the hypothesis began with.
 
 **The lag problem is unmodelled.** The benefit of an edit reaches the editing lineage only after host generations have elapsed, which dilutes the selection coefficient on the editing trait by a factor that depends on host generation time and transmission fidelity. No model of this exists. Until one does, claim 5 is an assertion that the trait is evolvable rather than a demonstration.
@@ -373,6 +377,7 @@ Peer-reviewed literature and preprints, consulted 3 and 4 October 2026, with the
 
 **Microbe-free and germ-free animals**
 
+- Ahmed MZ, Araujo-Jnr EV, Welch JJ, Kawahara AY (2015). *Wolbachia* in butterflies and moths: geographic structure in infection frequency. *Frontiers in Zoology* 12:16. [DOI](https://doi.org/10.1186/s12983-015-0107-z)
 - Hammer TJ, Janzen DH, Hallwachs W, Jaffe SP, Fierer N (2017). Caterpillars lack a resident gut microbiome. *PNAS* 114:9641–9646. [PMC](https://pmc.ncbi.nlm.nih.gov/articles/5594680)
 - Hammer TJ, Sanders JG, Fierer N (2019). Not all animals need a microbiome. *FEMS Microbiology Letters* 366:fnz117. [PDF](https://www.fiererlab.org/s/Hammer_etal_2019_FEMSMicro.pdf)
 - Malwade S, et al. (2024). Experimental evolution of *Drosophila* without its microbiome. [bioRxiv](https://biorxiv.org/cgi/content/short/2024.10.25.620247v1)

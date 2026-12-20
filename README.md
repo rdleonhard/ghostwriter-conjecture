@@ -2,7 +2,7 @@
 
 **The Ghostwriter conjecture: that complex life is a substrate for prokaryotic life. A eukaryotic cell can evolve by itself; a colony of them cannot evolve past a mesh without prokaryotes. An open call to test it.**
 
-Robert Donald Leonhard, J.D., LL.M. · working paper · posted 3 October 2026, revised 18 December 2026 · this page updated 19 December 2026
+Robert Donald Leonhard, J.D., LL.M. · working paper · posted 3 October 2026, revised 18 December 2026, notes added 20 December 2026 · this page updated 20 December 2026
 
 [![Status](https://img.shields.io/badge/status-conjecture%2C%20untested-8a8f98)](#what-would-prove-it-wrong)
 [![Help test it](https://img.shields.io/badge/help%20test%20it-13%20open%20hypotheses-f47230)](TESTS.md)
@@ -88,7 +88,7 @@ Two independent cases, both published, both in lineages that matter:
 
 **Leonhard's reply.** Building a body from genes already present is development, not evolution. The genes behind *Volvox*'s body cells are found in relatives that have no body cells, and are estimated to be about 200 million years older than the trait ([Grochau-Wright et al. 2017](https://doi.org/10.1111/jeb.13100)). The conjecture asks whether a sterile line can gain a new adaptation, and sterile *Volvox* has not been shown to do that.
 
-**Where that leaves it.** Open. What would settle it is the test above, run on a line like this one, or evidence of how the volvocine genes were first acquired. [H13](TESTS.md#h13-the-threshold-needs-a-partner) was specified on the earlier wording and is due for revision to match.
+**Where that leaves it.** Open. What would settle it is the test above, run on a line like this one, or evidence of how the volvocine genes were first acquired. [H13](TESTS.md#h13-the-threshold-needs-a-partner) now specifies that test. Its first wording, and what became of it, is kept there.
 
 **Snowflake yeast are not a counterexample**, and the reason is worth stating because it is the first objection anyone raises. Clonal multicellularity with group-level selection evolved in axenic laboratory culture, no bacteria present ([Pentz et al. 2023](https://doi.org/10.7554/eLife.84336)). But *Saccharomyces* is a secondarily simplified yeast descended from filamentous, multicellular fungal ancestry. A lineage recovering an aggregation its ancestors already had is below the line.
 
@@ -98,7 +98,7 @@ The author is not a biologist and has been building this against repeated pushba
 
 The first version of this idea predicted that complex life with high variance would carry microbes doing the work. The counterexample offered was the caterpillar: an alkaline gut with few resident microbes. **That objection was never answered.** What happened instead is that the claim moved — from gut microbes to egg-borne symbionts, from digestion to the germline. *Wolbachia* is a better candidate than gut flora, and the move was an improvement. It was not the original prediction surviving a test, and it was recorded at the time as though it were.
 
-On 19 December the author answered the caterpillar directly. The study behind the objection examined guts ([Hammer et al. 2017](https://doi.org/10.1073/pnas.1707186114)), and *Wolbachia* lives in reproductive tissue. An estimated 80% of Lepidoptera species carry it ([Ahmed et al. 2015](https://doi.org/10.1186/s12983-015-0107-z)). Claude withdrew the caterpillar as a counterexample on that ground.
+On 19 December the author answered the caterpillar directly. The study behind the objection examined guts ([Hammer et al. 2017](https://doi.org/10.1073/pnas.1707186114)), and *Wolbachia* lives in reproductive tissue. An estimated 80% of Lepidoptera species carry it, in roughly a quarter to a third of individuals ([Ahmed et al. 2015](https://doi.org/10.1186/s12983-015-0107-z)). Claude withdrew the caterpillar as a counterexample on that ground.
 
 A conjecture that absorbs every disconfirmation by relocating is unfalsifiable, which is worse than being wrong. The test above is stated in advance for that reason. **If a sterile line of complex life is shown to evolve a new adaptation, the conjecture has failed.**
 
@@ -168,9 +168,9 @@ Thirteen hypotheses, each of which can fail on its own. Full specifications, wit
 | [H10](TESTS.md#h10-the-phage-travels-between-specialists) | Phage WO or its relatives occur in other inherited symbionts sharing a host | WO confined to *Wolbachia* beyond what ancestry explains | Public genomes | Not run |
 | [H11](TESTS.md#h11-voltage-instead-of-sequence) | A symbiont changes host development by voltage rather than by writing DNA | Same bioelectric patterns with and without the symbiont | Voltage imaging | **Partly run:** *Wolbachia* lacks the channels |
 | [H12](TESTS.md#h12-the-courier-reaches-the-gonad) | Phage particles cross epithelial barriers and reach gonadal tissue without the bacterium | No transport across gonadal layers while the gut control transports normally | Cell culture; then an animal facility | Not run |
-| **[H13](TESTS.md#h13-the-threshold-needs-a-partner)** | **Eukaryotic lineages crossed the threshold to an organised body only with a prokaryotic partner** | **An axenic lineage differentiating normally above the line** | **Culture collections, sequencing; then axenic culture** | **Not run** |
+| **[H13](TESTS.md#h13-the-threshold-needs-a-partner)** | **A body of many eukaryotic cells does not gain a new adaptation of the whole without a prokaryotic partner** | **A sterile line evolving a new body-level adaptation from a mutation that arose while it was sterile** | **Culture collections, sequencing; then long-term axenic culture** | **Not run** |
 
-Six of the thirteen need only public data, and four more can start with it. H11 is an alternative to the authorship step rather than a part of the conjecture: its failure would not sink it. **H13 is the one that tests the central claim**, and it is the place to start. It was specified on the earlier wording of the threshold: sterile *Volvox* already meets its "against" condition as written, and the author's answer is [above](#the-hardest-case-put-to-it). It is due for revision into the test this page now states.
+Six of the thirteen need only public data, and four more can start with it. H11 is an alternative to the authorship step rather than a part of the conjecture: its failure would not sink it. **H13 is the one that tests the central claim**, and it is the place to start. It was revised on 20 December to the test this page states. On its first wording, sterile *Volvox* already met the "against" condition; that version and the author's answer are kept [with it](TESTS.md#h13-as-first-posted).
 
 ### The headline test: the mother's side
 
@@ -300,7 +300,7 @@ The mechanism needs sequence that a prokaryote manufactured for the job, placed 
 
 <p align="center"><a href="https://rdleonhard.github.io/ghostwriter-conjecture/"><img src="figures/model-ci.png" alt="A grid of 8,640 simulated hosts. Two green waves of Wolbachia-infected hosts are spreading outward through a blue uninfected population." width="100%"></a></p>
 
-**[Open the interactive page →](https://rdleonhard.github.io/ghostwriter-conjecture/)** It walks through the conjecture and the nine hypotheses, then offers two models:
+**[Open the interactive page →](https://rdleonhard.github.io/ghostwriter-conjecture/)** It walks through the conjecture and the thirteen hypotheses, then offers two models:
 
 - **What *Wolbachia* is documented to do.** A live simulation of cytoplasmic incompatibility. Release infected hosts with a click and watch the infection sweep through the population or collapse below its threshold.
 - **Sizing the headline test.** An exact calculator for H1. Set the maternal share you expect and see how many traceable innovations a study would have to score to detect it.

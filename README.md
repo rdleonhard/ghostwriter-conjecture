@@ -2,7 +2,7 @@
 
 **The Ghostwriter conjecture: that complex life is a substrate for prokaryotic life. A eukaryotic cell can evolve by itself; a colony of them cannot evolve past a mesh without prokaryotes. An open call to test it.**
 
-Robert Donald Leonhard, J.D., LL.M. · working paper · posted 3 October 2026, revised 18 December 2026
+Robert Donald Leonhard, J.D., LL.M. · working paper · posted 3 October 2026, revised 18 December 2026 · this page updated 19 December 2026
 
 [![Status](https://img.shields.io/badge/status-conjecture%2C%20untested-8a8f98)](#what-would-prove-it-wrong)
 [![Help test it](https://img.shields.io/badge/help%20test%20it-13%20open%20hypotheses-f47230)](TESTS.md)
@@ -19,13 +19,17 @@ Robert Donald Leonhard, J.D., LL.M. · working paper · posted 3 October 2026, r
 
 ## The conjecture in plain words
 
-**A eukaryotic cell can evolve on its own. A colony of them cannot get past being a colony.**
+**Complex life is a substrate for prokaryotic life.** It is a place where microbes live, and it does not and cannot evolve without them.
 
-That is the claim, and everything else follows from it.
+**A eukaryotic cell can evolve on its own. A colony of them cannot evolve past a mesh.**
 
-A eukaryotic cell is not one organism but a standing truce between two genomes — the archaeal host lineage and the mitochondrion it took in. We conjecture that this truce is also a constraint. A single such cell can adapt perfectly well by random mutation and natural selection. But a large, coordinated change has to be negotiated across both genomes at once, and most ways of attempting it break the balance that keeps the cell alive.
+That is the claim, and everything else follows from it. The reasoning is evolution and game theory, and it has two parts.
 
-So eukaryotic cells can clump. We conjecture they cannot, unaided, get beyond clumping — cannot coordinate into something that acts as one body rather than a crowd. **Everything above that ceiling is the work of prokaryotes.**
+**Inside the cell.** A eukaryotic cell is not one organism but a standing truce between two genomes — the archaeal host lineage and the mitochondrion it took in. We conjecture that this truce is also a constraint. A single such cell can adapt perfectly well by random mutation and natural selection. But a large, coordinated change has to be negotiated across both genomes at once, and most ways of attempting it break the balance that keeps the cell alive.
+
+**Across the colony.** A mesh of cells cannot evolve for the same reason group selection does not work: the gene is selfish. A mutation arises in one cell and is selected for what it does for that cell. A mesh is cells that failed to separate, not a body with interests of its own, and as a whole it is an equilibrium that selects against variance. For the mesh to gain a new adaptation, a mutation would have to arise at random, be beneficial, and then either carry its cell out of the colony to out-compete it or somehow be adopted by every other cell. The conjecture holds that this does not happen unaided. In that sense it is a stronger version of the selfish gene, not a softening of it.
+
+So eukaryotic cells can clump. We conjecture they cannot, unaided, evolve beyond the clump. **Every new adaptation above that ceiling is the work of prokaryotes.** On this view the prokaryote is the one evolving, and complex life is the environment it is getting better at shaping.
 
 The conjecture says this happened in two phases:
 
@@ -36,15 +40,19 @@ After that, selection does not stop — it changes what it is acting on. The lin
 
 The bacterium is a ghostwriter: an unseen author of part of its host's genome.
 
-### The threshold, fixed in advance
+### The threshold, stated in advance
 
-A conjecture of this shape is worthless unless it says beforehand what would break it. **The line is set here, on 18 December 2026, and is not to be moved to accommodate a counterexample.**
+A conjecture of this shape is worthless unless it says beforehand what would break it. The author's test is this:
 
-> **Below the line — not a problem for the conjecture.** A single eukaryotic cell adapting by ordinary means. Cells aggregating, clumping, forming a mesh, or sticking together under stress. A lineage re-acquiring an aggregation its ancestors already had.
+> **Complex life doing Darwinism on its own.** A body of many eukaryotic cells, kept free of prokaryotes, gains one new beneficial mutation that it did not already carry dormant, and that mutation comes to be shared by the whole.
+
+If that is shown, the conjecture is wrong. As far as we have found, that experiment is not in the record. This page asks for it.
+
+> **Below the line — not a problem for the conjecture.** A single eukaryotic cell adapting by ordinary means. Cells aggregating, clumping, forming a mesh, or sticking together under stress. A lineage re-acquiring something its ancestors already had. A body built, or rebuilt, from genes the lineage already carried.
 >
-> **Above the line — the conjecture claims prokaryotes were required.** Any organisation that persists beyond adhesion: a division of labour that is inherited rather than facultative, an axis or polarity the group maintains, a germ–soma split, a body.
+> **Above the line — the conjecture claims prokaryotes were required.** A new adaptation of the body as a whole that was not already written in its genome.
 
-If something above that line is shown to have arisen in a lineage with no prokaryotic partner, the conjecture is wrong. **That case exists and is named below — it is the volvocine algae — and it has not been resolved.**
+**A note on the wording.** The version of this section posted on 18 December drew the line at organisation: an inherited division of labour, a maintained axis, a germ–soma split. It also said the line was "not to be moved to accommodate a counterexample." That wording was the assistant's. The author's position is that his claim has been the same since at least August 2026, and that it has always been about evolving a body, not about building one from genes already present. The earlier wording remains in this repository's history, and the difference matters for [the hardest case](#the-hardest-case-put-to-it) below.
 
 **What the conjecture does not say:**
 
@@ -72,13 +80,17 @@ Two independent cases, both published, both in lineages that matter:
 
 **Read these honestly, because they are weaker than they look.** Both are *induction by a small molecule* — a bacterium flipping a switch the eukaryote already carries. Neither involves writing DNA, so neither supports claim (b) at all. And in the *Chlamydomonas* case the bacterium is an antagonist: the compound is toxic and the alga aggregates to survive it. That is prokaryotes *causing* multicellularity, not authoring it. It is support for necessity and for nothing else.
 
-### The case that could kill it
+### The hardest case put to it
 
-**The volvocine algae.** *Volvox carteri* descends from a unicellular *Chlamydomonas*-like ancestor and has crossed the line as drawn above: somatic and germ cells, a maintained anterior–posterior axis, coordinated flagellar beating. The transition is being explained by ordinary genetics — an expanded mating locus, cooption of a retinoblastoma homolog ([Ferris et al. 2010](https://doi.org/10.1126/science.1186222)). No prokaryotic partner has been invoked by anyone working on it.
+**The volvocine algae.** *Volvox carteri* descends from a unicellular *Chlamydomonas*-like ancestor and has somatic and germ cells, a maintained anterior–posterior axis and coordinated flagellar beating. The transition is being explained by ordinary genetics — an expanded mating locus, cooption of a retinoblastoma homolog ([Ferris et al. 2010](https://doi.org/10.1126/science.1186222)). No prokaryotic partner has been invoked by anyone working on it.
 
-The conjecture has one honest answer available and it is an empirical bet, not an argument: **that an obligate prokaryotic association exists in the volvocine line and nobody has looked.** The *Chlamydomonas* result above makes that bet less absurd than it sounds. It is set out as [H13](TESTS.md#h13-the-threshold-needs-a-partner), and it is the test most likely to end this quickly in either direction.
+**Claude's pushback.** *Volvox carteri* has been grown free of bacteria since the 1960s, and in sterile culture it builds its two cell types normally ([Kochert 1968](https://doi.org/10.1111/j.1550-7408.1968.tb02154.x)). On the line as first worded here, that counts against the conjecture.
 
-**Snowflake yeast are not such a case**, and the reason is worth stating because it is the first objection anyone raises. Clonal multicellularity with group-level selection evolved in axenic laboratory culture, no bacteria present ([Pentz et al. 2023](https://doi.org/10.7554/eLife.84336)). But *Saccharomyces* is a secondarily simplified yeast descended from filamentous, multicellular fungal ancestry. A lineage recovering an aggregation its ancestors already had is below the line as drawn, and was below it before this result was considered.
+**Leonhard's reply.** Building a body from genes already present is development, not evolution. The genes behind *Volvox*'s body cells are found in relatives that have no body cells, and are estimated to be about 200 million years older than the trait ([Grochau-Wright et al. 2017](https://doi.org/10.1111/jeb.13100)). The conjecture asks whether a sterile line can gain a new adaptation, and sterile *Volvox* has not been shown to do that.
+
+**Where that leaves it.** Open. What would settle it is the test above, run on a line like this one, or evidence of how the volvocine genes were first acquired. [H13](TESTS.md#h13-the-threshold-needs-a-partner) was specified on the earlier wording and is due for revision to match.
+
+**Snowflake yeast are not a counterexample**, and the reason is worth stating because it is the first objection anyone raises. Clonal multicellularity with group-level selection evolved in axenic laboratory culture, no bacteria present ([Pentz et al. 2023](https://doi.org/10.7554/eLife.84336)). But *Saccharomyces* is a secondarily simplified yeast descended from filamentous, multicellular fungal ancestry. A lineage recovering an aggregation its ancestors already had is below the line.
 
 ### How this conjecture could fool us
 
@@ -86,7 +98,11 @@ The author is not a biologist and has been building this against repeated pushba
 
 The first version of this idea predicted that complex life with high variance would carry microbes doing the work. The counterexample offered was the caterpillar: an alkaline gut with few resident microbes. **That objection was never answered.** What happened instead is that the claim moved — from gut microbes to egg-borne symbionts, from digestion to the germline. *Wolbachia* is a better candidate than gut flora, and the move was an improvement. It was not the original prediction surviving a test, and it was recorded at the time as though it were.
 
-A conjecture that absorbs every disconfirmation by relocating is unfalsifiable, which is worse than being wrong. The threshold above is fixed in writing and dated for that reason. **If a case above the line turns up with no prokaryote, the right response is to record that the conjecture failed, not to redraw the line.**
+On 19 December the author answered the caterpillar directly. The study behind the objection examined guts ([Hammer et al. 2017](https://doi.org/10.1073/pnas.1707186114)), and *Wolbachia* lives in reproductive tissue. An estimated 80% of Lepidoptera species carry it ([Ahmed et al. 2015](https://doi.org/10.1186/s12983-015-0107-z)). Claude withdrew the caterpillar as a counterexample on that ground.
+
+A conjecture that absorbs every disconfirmation by relocating is unfalsifiable, which is worse than being wrong. The test above is stated in advance for that reason. **If a sterile line of complex life is shown to evolve a new adaptation, the conjecture has failed.**
+
+The threshold on this page was itself reworded on 19 December, a day after it was posted and after the sterile *Volvox* result had been put to the author. His account is that the earlier wording was never his claim. Claude's view is that on the earlier wording the result counts against. Both are set out under [the hardest case](#the-hardest-case-put-to-it), and a reader should weigh the rewording for themselves.
 
 ## How the authorship half would work
 
@@ -154,7 +170,7 @@ Thirteen hypotheses, each of which can fail on its own. Full specifications, wit
 | [H12](TESTS.md#h12-the-courier-reaches-the-gonad) | Phage particles cross epithelial barriers and reach gonadal tissue without the bacterium | No transport across gonadal layers while the gut control transports normally | Cell culture; then an animal facility | Not run |
 | **[H13](TESTS.md#h13-the-threshold-needs-a-partner)** | **Eukaryotic lineages crossed the threshold to an organised body only with a prokaryotic partner** | **An axenic lineage differentiating normally above the line** | **Culture collections, sequencing; then axenic culture** | **Not run** |
 
-Six of the thirteen need only public data, and four more can start with it. H11 is an alternative to the authorship step rather than a part of the conjecture: its failure would not sink it. **H13 is the one that tests the central claim**, and it is the place to start.
+Six of the thirteen need only public data, and four more can start with it. H11 is an alternative to the authorship step rather than a part of the conjecture: its failure would not sink it. **H13 is the one that tests the central claim**, and it is the place to start. It was specified on the earlier wording of the threshold: sterile *Volvox* already meets its "against" condition as written, and the author's answer is [above](#the-hardest-case-put-to-it). It is due for revision into the test this page now states.
 
 ### The headline test: the mother's side
 
@@ -241,7 +257,7 @@ Full methods, caveats and per-genome calls are in [`analysis/anaplasmataceae-def
 
 ## What would prove it wrong
 
-1. A eukaryotic lineage above the threshold develops normally when cleared of its prokaryotes, through the differentiation that puts it above the line (H13). This sinks the central claim.
+1. A body of many eukaryotic cells, kept free of prokaryotes, evolves a new beneficial adaptation that was not already written in its genome. This sinks the central claim.
 1. The two classes of change do not split by parent in opposite directions: no maternal excess in non-templated insertions set against the paternal excess in point mutations, across several independent systems, once the mitochondrial, regulatory and maternal-effect confounds are controlled (H1).
 2. Host germline mutation rate, spectrum and genomic distribution prove the same in germ-free and colonised animals (H7).
 3. Mining of inherited symbiont genomes finds no editing machinery, or finds only phage defence aimed at phage (H3, H4).
@@ -255,7 +271,7 @@ The paper lists seven and engages each.
 - **The blind watchmaker.** The appearance of coordinated design is an expected product of cumulative selection on undirected variation. No degree of apparent integration is evidence that anything directed it.
 - **Evolution built this device and kept it out of the germline.** The RAG recombinase is a domesticated transposase that cuts and rejoins DNA, and it is confined to somatic cells.
 - **The one bacterium with reliable germline access does not edit.** *Wolbachia*'s documented effects are reproductive manipulation, and its nuclear insertions are pseudogenised and silent.
-- **Microbe-free lineages are not evolutionarily impaired.** Caterpillars have no resident gut microbiome, and Lepidoptera is the second most diverse insect order.
+- **Microbe-free lineages are not evolutionarily impaired.** Caterpillars have no resident gut microbiome, and Lepidoptera is the second most diverse insect order. The author's answer, that most Lepidoptera carry *Wolbachia* in their reproductive tissue, is [above](#how-this-conjecture-could-fool-us).
 - **The information problem is only half-solved.** Positional bias produces faster search, not favourable mutation. That is a smaller claim than the conjecture began with.
 - **The lag problem is unmodelled.** The benefit of an edit reaches the editing lineage only after host generations have elapsed, and no model of that dilution exists.
 - **Parsimony.** Standing variation, recombination and developmental architecture already account for the traced cases of rapid complex adaptation.
@@ -350,7 +366,7 @@ Dated notes in the author's own voice: speculation, the conjecture as he picture
 
 ## How this was made
 
-The conjecture, the argument and every editorial decision are the author's. The genome survey, the citation audit and the figures were built with Claude (Anthropic) working as a research and coding assistant under the author's direction, which is why it appears in the commit history. The correction described above came from the author challenging the assistant's first reading of its own result. Every citation that had been flagged as unverified was pinned to a primary source, and claims that could not be verified were removed rather than softened.
+The conjecture, the argument and every editorial decision are the author's. The genome survey, the colony model, the citation audit and the figures were built with Claude (Anthropic) working as a research and coding assistant under the author's direction, which is why it appears in the commit history. The correction described above came from the author challenging the assistant's first reading of its own result. The wording of the threshold posted on 18 December was the assistant's and was corrected by the author the next day. Every citation that had been flagged as unverified was pinned to a primary source, and claims that could not be verified were removed rather than softened.
 
 ## Cite
 

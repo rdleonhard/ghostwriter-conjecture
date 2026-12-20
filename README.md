@@ -19,7 +19,7 @@ Robert Donald Leonhard, J.D., LL.M. · working paper · posted 3 October 2026, r
 
 ## The conjecture in plain words
 
-> **In one sentence, for scientists:** "What we observe as the evolution of complex life is really the evolution of the life's microbiome to manipulate its substrate." (Leonhard, 20 December 2026. This states the conjecture. It is not a finding.)
+> **In one sentence, for scientists:** "What we observe as the evolution of complex life is really the evolution of its inherited bacteria to manipulate their substrate." (Leonhard, 20 December 2026. This states the conjecture. It is not a finding.)
 
 **Complex life is a substrate for prokaryotic life.** It is a place where microbes live, and it does not and cannot evolve without them.
 

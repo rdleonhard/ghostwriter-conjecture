@@ -2,7 +2,7 @@
 
 The [Ghostwriter conjecture](README.md) is untested, and its author cannot test it. This page breaks it into thirteen hypotheses that can each be tested on their own, and says for each one what to do, what result would count against it, and what it takes.
 
-If you can run one of these, or can show why one cannot work, please [open an issue](https://github.com/rdleonhard/papers/issues/new/choose).
+If you can run one of these, or can show why one cannot work, please [open an issue](https://github.com/rdleonhard/ghostwriter-conjecture/issues/new/choose).
 
 ## How to read this page
 
@@ -53,7 +53,7 @@ This version tests the *split*, not the conjecture. Humans acquire no coordinate
 
 **The mammal problem.** Mammals are the group with pedigrees and public trio data, which is why the cheap version is available at all. They are also the worst group for interpreting a positive result. In an insect the symbiont can be cleared and everything else maternal left intact; in a mammal, mitochondria, egg cytoplasm, placental environment, milk and maternal care all load onto the same parent and cannot be separated. A maternal excess in a mammal tells you a maternal effect exists, and nothing about which one. Treat the human trio result as a reason to look further, never as support.
 
-**How much data.** The [interactive calculator](https://rdleonhard.github.io/papers/#model-2) sizes the study. As an illustration, if the true maternal share were 45% against a 20% baseline, about 24 scored events would give 80% power at the 5% level. Both shares are assumptions. The 20% is borrowed from point mutations, because no baseline has been measured for this class of event.
+**How much data.** The [interactive calculator](https://rdleonhard.github.io/ghostwriter-conjecture/#model-2) sizes the study. As an illustration, if the true maternal share were 45% against a 20% baseline, about 24 scored events would give 80% power at the 5% level. Both shares are assumptions. The 20% is borrowed from point mutations, because no baseline has been measured for this class of event.
 
 **The hard part.** Parent of origin cannot be recovered for ancient fixed traits. There is no cross to trace for a turtle shell or a Cambrian body plan. The test is confined to recent or still-segregating changes, which excludes every case that motivated the conjecture. The paper lists five candidate systems (stickleback, cichlids, pedigreed dogs and livestock, cnidarians or planarians, plants with endophytes) and the weakness of each. None cleanly gives both a truly coordinated innovation and a traceable cross. **Finding one is the most useful thing a reader could contribute.**
 
@@ -293,7 +293,7 @@ Anthropic is funding academic and nonprofit laboratories to test catalog entries
 
 ## Taking one on
 
-1. [Open an issue](https://github.com/rdleonhard/papers/issues/new/choose) saying which hypothesis, what you would do, and what you would need.
+1. [Open an issue](https://github.com/rdleonhard/ghostwriter-conjecture/issues/new/choose) saying which hypothesis, what you would do, and what you would need.
 2. Fix your scoring rule before you look at the data, and post it. A test whose pass mark is set afterwards can absorb any result.
 3. Publish what you find wherever you choose. The work and the credit are yours.
 

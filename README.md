@@ -8,7 +8,7 @@ Robert Donald Leonhard, J.D., LL.M. · working paper · posted 3 October 2026, r
 [![Help test it](https://img.shields.io/badge/help%20test%20it-13%20open%20hypotheses-f47230)](TESTS.md)
 [![Read the paper](https://img.shields.io/badge/paper-read%20the%20full%20text-257de0)](evolutionary_mechanism.md)
 [![Watch the explainer](https://img.shields.io/badge/explainer-2%20min%20on%20YouTube-e0392b?logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=Og4_N5kzqcw)
-[![Interactive page](https://img.shields.io/badge/interactive-explore%20it-6a4ce2)](https://rdleonhard.github.io/papers/)
+[![Interactive page](https://img.shields.io/badge/interactive-explore%20it-6a4ce2)](https://rdleonhard.github.io/ghostwriter-conjecture/)
 [![Genomes surveyed](https://img.shields.io/badge/genomes%20surveyed-790-00a888)](analysis/anaplasmataceae-defence-survey/)
 
 <p align="center"><a href="https://www.youtube.com/watch?v=Og4_N5kzqcw"><img src="media/ghostwriter-hypothesis-preview.webp" alt="The Ghostwriter Hypothesis: a two-minute animated explainer. Click to watch on YouTube." width="100%"></a></p>
@@ -168,7 +168,7 @@ Part of this can be asked on data that is already public. Large trio studies hav
 
 The author is an independent researcher with no laboratory and no institutional affiliation. The one analysis within reach has been run and is reported below. The rest need a bench, a breeding colony, or resources open only to research institutions.
 
-- **Take on a test.** [Open an issue](https://github.com/rdleonhard/papers/issues/new/choose) naming the hypothesis, what you would do and what you would need. The work and the credit are yours.
+- **Take on a test.** [Open an issue](https://github.com/rdleonhard/ghostwriter-conjecture/issues/new/choose) naming the hypothesis, what you would do and what you would need. The work and the credit are yours.
 - **Break it.** Objections and counter-evidence are as welcome as support. If a published result already settles one of the thirteen, say so.
 - **Point to data.** A dataset, a study system for H1, or a paper we missed.
 
@@ -282,9 +282,9 @@ The mechanism needs sequence that a prokaryote manufactured for the job, placed 
 
 ## Try it in your browser
 
-<p align="center"><a href="https://rdleonhard.github.io/papers/"><img src="figures/model-ci.png" alt="A grid of 8,640 simulated hosts. Two green waves of Wolbachia-infected hosts are spreading outward through a blue uninfected population." width="100%"></a></p>
+<p align="center"><a href="https://rdleonhard.github.io/ghostwriter-conjecture/"><img src="figures/model-ci.png" alt="A grid of 8,640 simulated hosts. Two green waves of Wolbachia-infected hosts are spreading outward through a blue uninfected population." width="100%"></a></p>
 
-**[Open the interactive page →](https://rdleonhard.github.io/papers/)** It walks through the conjecture and the nine hypotheses, then offers two models:
+**[Open the interactive page →](https://rdleonhard.github.io/ghostwriter-conjecture/)** It walks through the conjecture and the nine hypotheses, then offers two models:
 
 - **What *Wolbachia* is documented to do.** A live simulation of cytoplasmic incompatibility. Release infected hosts with a click and watch the infection sweep through the population or collapse below its threshold.
 - **Sizing the headline test.** An exact calculator for H1. Set the maternal share you expect and see how many traceable innovations a study would have to score to detect it.
@@ -354,7 +354,7 @@ The conjecture, the argument and every editorial decision are the author's. The 
 
 ## Cite
 
-> Leonhard, R. D. (2026). *Complex Life as Constructed Substrate: A conjecture of prokaryotic genome engineering and the Cambrian radiation, with the hypotheses that would test it.* Working paper, revised 18 December 2026. https://github.com/rdleonhard/papers
+> Leonhard, R. D. (2026). *Complex Life as Constructed Substrate: A conjecture of prokaryotic genome engineering and the Cambrian radiation, with the hypotheses that would test it.* Working paper, revised 18 December 2026. https://github.com/rdleonhard/ghostwriter-conjecture
 
 GitHub's "Cite this repository" button reads the same details from [`CITATION.cff`](CITATION.cff).
 

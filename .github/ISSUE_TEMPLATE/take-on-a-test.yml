@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thank you. The hypotheses are specified in [TESTS.md](https://github.com/rdleonhard/papers/blob/main/TESTS.md). The work and the credit are yours, and results against the conjecture are recorded as prominently as results for it.
+        Thank you. The hypotheses are specified in [TESTS.md](https://github.com/rdleonhard/ghostwriter-conjecture/blob/main/TESTS.md). The work and the credit are yours, and results against the conjecture are recorded as prominently as results for it.
   - type: dropdown
     id: hypothesis
     attributes:

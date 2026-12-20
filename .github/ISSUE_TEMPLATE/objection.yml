@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Objections are as welcome as support. The paper lists seven it already accepts in [section 11](https://github.com/rdleonhard/papers/blob/main/evolutionary_mechanism.md#11-what-the-hypothesis-must-overcome).
+        Objections are as welcome as support. The paper lists seven it already accepts in [section 11](https://github.com/rdleonhard/ghostwriter-conjecture/blob/main/evolutionary_mechanism.md#11-what-the-hypothesis-must-overcome).
   - type: textarea
     id: objection
     attributes:

@@ -272,7 +272,7 @@ Full methods, caveats and per-genome calls are in [`analysis/anaplasmataceae-def
 4. No insertion anywhere matches the manufactured-sequence signature: no host ancestry, no close bacterial match, and no transposable-element hallmarks. This is the weakest of the five, because an argument from the absence of a database match is exactly the argument that failed for the tardigrade and human gene-transfer claims.
 5. Candidate machinery, where found, dates to recent acquisitions in derived lineages and not to before the Cambrian (H9). This would sink the Cambrian application while leaving the general mechanism open.
 6. Cod are shown to have no bacteria that pass from mother to offspring. This is the author's own stake on the cod antifreeze gene.
-7. A host is shown to have evolved an adaptation that rids it of its inherited microbe. On the conjecture every adaptation of a body serves its inherited microbes, so this should never be found.
+7. A host is shown to have evolved an adaptation that rids it of its editor. On the conjecture every adaptation of a body serves the microbe that wrote it, and the editor gains only through a new host for itself or its direct descendants, so this should never be found. The editor has to be named beforehand, as the bacterium the host passes on with the egg.
 
 ## The objections it has to survive
 

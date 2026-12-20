@@ -291,6 +291,16 @@ The mechanism needs sequence that a prokaryote manufactured for the job, placed 
 
 These are models, not evidence. A model shows what follows from its assumptions and cannot show that the assumptions hold.
 
+## A model of the sterile colony
+
+The test the conjecture asks for is a bacteria-free line, watched for a new adaptation. [`analysis/colony-model/`](analysis/colony-model/) is a computer model of that test, written and run on 19 December 2026.
+
+- **Where it agrees with the conjecture:** a colony that grows and breaks apart does not fix a new gene that costs the cell and pays the body, and it does worse the bigger it gets.
+- **Claude's pushback:** a colony that reproduces through a single cell fixes the same gene every time, with no microbes in the model.
+- **Leonhard's reply:** the single-cell case assumes what the conjecture denies. A cell stuck to its progeny is carrying a harmful mutation and would stay free if it could, and the model gives it no way to leave.
+
+The conjecture is untested, and this model neither proves it nor disproves it. It is a model, not evidence. [Read the results and the disagreement →](analysis/colony-model/)
+
 ## Reproduce the survey
 
 ```bash
@@ -320,6 +330,11 @@ analysis/anaplasmataceae-defence-survey/
     cas3_hits.tsv                          every raw cas3 profile hit, with E-values
     accessions.txt, targets.json           the pinned assembly set
     scripts/                               download, sweep, aggregate, probe, figures
+analysis/colony-model/
+    README.md                              what the model assumes, what it shows, what it leaves out
+    colony_model.py                        the simulation, five experiments
+    figures.py                             redraws the figure from results/
+    results/                               one table per experiment
 docs/index.html                            the interactive page, one file, no dependencies
 figures/                                   README figures, light and dark
 journal/                                   dated personal notes and speculation, not part of the argument

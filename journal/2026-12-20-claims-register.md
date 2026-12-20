@@ -4,7 +4,7 @@
 
 > **Read this first.** This page is a dated list of predictions I am making under the Ghostwriter conjecture. I am putting them on the record now so the date is clear. Every item is conjecture. None has been tested and none is a finding. Where something already counts against a claim, I say so. Tests marked † were worked out in discussion with Claude, Anthropic's AI model. The claims are mine. Linked papers show only what those papers show.
 
-> Sections A and B are taken further, with objections printed beside each claim, in a companion paper: [The Great Tumor](https://github.com/rdleonhard/great-tumor).
+> Sections A and B are taken further, with objections printed beside each claim, in two companion papers: section A in [The Great Tumor](https://github.com/rdleonhard/great-tumor) and section B in [The Red Dread](https://github.com/rdleonhard/red-dread).
 
 ## The conjecture these follow from
 

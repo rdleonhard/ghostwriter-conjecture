@@ -90,7 +90,11 @@ Two independent cases, both published, both in lineages that matter:
 
 **Where that leaves it.** Open. What would settle it is the test above, run on a line like this one, or evidence of how the volvocine genes were first acquired. [H13](TESTS.md#h13-the-threshold-needs-a-partner) now specifies that test. Its first wording, and what became of it, is kept there.
 
-**Snowflake yeast are not a counterexample**, and the reason is worth stating because it is the first objection anyone raises. Clonal multicellularity with group-level selection evolved in axenic laboratory culture, no bacteria present ([Pentz et al. 2023](https://doi.org/10.7554/eLife.84336)). But *Saccharomyces* is a secondarily simplified yeast descended from filamentous, multicellular fungal ancestry. A lineage recovering an aggregation its ancestors already had is below the line.
+**Laboratory yeast.** This is the first objection anyone raises, and the strongest from experiment. Single-celled yeast kept in laboratory culture, with no bacteria added, evolved into clusters, then a simple division of labour ([Ratcliff et al. 2012](https://doi.org/10.1073/pnas.1115323109)), then clusters about 20,000 times larger ([Bozdag et al. 2023](https://doi.org/10.1038/s41586-023-06052-1)), with selection shifting from cells to groups ([Pentz et al. 2023](https://doi.org/10.7554/eLife.84336)).
+
+**Leonhard's reply.** Any change in a line like this comes from what the genome already held or from bacteria. Yeast forms arose repeatedly in fungi that could already grow as filaments ([Nagy et al. 2014](https://doi.org/10.1038/ncomms5471)), so a clumping yeast may be recovering something its ancestors had, which is below the line. His prediction for these lines: "either the genes were already inherent or, if there's a major novel adaption, it was bacterially caused." Mitochondria and chloroplasts do not count as bacteria here.
+
+**Where that leaves it.** Open. The prediction can be checked on lines that already exist, by sequencing them against their founders and confirming the cultures were sterile. Claude's view is that two terms have to be fixed first, "already inherent" and "major", or the prediction cannot fail. The paper sets this out in section 11.
 
 ### How this conjecture could fool us
 
@@ -270,7 +274,7 @@ The paper lists eleven and engages each. Four are aimed at the central claim and
 
 - **A body grown from one cell is a clone.** With one genome in every cell there is nothing for a selfish gene to defect from. Theory, an experiment in a social amoeba and this project's own [model](analysis/colony-model/) support that. The author's reply is that reproduction through one cell is the thing to be explained.
 - **Sterile *Volvox* builds a body.** Set out [above](#the-hardest-case-put-to-it), with the author's reply.
-- **Yeast evolve as multicellular groups in the laboratory.** The strongest experimental objection. The author's reply on record covers the clumping and not the changes that came after, and the paper says so.
+- **Yeast evolve as multicellular groups in the laboratory.** The strongest experimental objection. Set out [above](#the-hardest-case-put-to-it), with the author's reply and his prediction.
 - **New genes arise inside animal lineages.** Cod antifreeze was assembled from the fish's own non-coding DNA, with a step-by-step origin and no prokaryote in the account.
 - **The blind watchmaker.** The appearance of coordinated design is an expected product of cumulative selection on undirected variation. No degree of apparent integration is evidence that anything directed it.
 - **Evolution built this device and kept it out of the germline.** The RAG recombinase is a domesticated transposase that cuts and rejoins DNA, and it is confined to somatic cells.

@@ -29,7 +29,7 @@ If you can run one of these, or can show why one cannot work, please [open an is
 | [H12](#h12-the-courier-reaches-the-gonad) | Phage particles cross epithelial barriers and reach gonadal tissue without the bacterium | Cell culture; then an animal facility | Not run. Transcytosis is documented for five other tissues |
 | [H13](#h13-the-threshold-needs-a-partner) | A body of many eukaryotic cells does not gain a new adaptation of the whole without a prokaryotic partner | Culture collections, sequencing; then long-term axenic culture | Not run. **Tests the conjecture's central claim** |
 
-The paper's own decision rule (section 10.2): run the tests that need only public data first. If all of them come back negative, the expensive bench work is hard to justify. If any comes back positive, it becomes urgent.
+The paper's own decision rule (section 10.3): run the tests that need only public data first. If all of them come back negative, the expensive bench work is hard to justify. If any comes back positive, it becomes urgent.
 
 ---
 
@@ -57,7 +57,7 @@ This version tests the *split*, not the conjecture. Humans acquire no coordinate
 
 **The hard part.** Parent of origin cannot be recovered for ancient fixed traits. There is no cross to trace for a turtle shell or a Cambrian body plan. The test is confined to recent or still-segregating changes, which excludes every case that motivated the conjecture. The paper lists five candidate systems (stickleback, cichlids, pedigreed dogs and livestock, cnidarians or planarians, plants with endophytes) and the weakness of each. None cleanly gives both a truly coordinated innovation and a traceable cross. **Finding one is the most useful thing a reader could contribute.**
 
-**Needs.** A breeding colony, long-read trio sequencing, and a pre-registered scoring rule. Paper section 10.1.
+**Needs.** A breeding colony, long-read trio sequencing, and a pre-registered scoring rule. Paper section 10.2.
 
 ## H2. The phage is a library
 
@@ -113,7 +113,7 @@ The APSE system shows the job being done without one. Recombination drops new ca
 
 **A positive result would not show** that the target gets edited, only that it is recognised.
 
-**Needs.** Public genomes for the scoring; a molecular biology lab for binding assays. Paper sections 5 and 10.2. See also conjecture 23 under [related work](#related-work-by-others).
+**Needs.** Public genomes for the scoring; a molecular biology lab for binding assays. Paper sections 5 and 10.3. See also conjecture 23 under [related work](#related-work-by-others).
 
 ## H5. A template at the cut
 
@@ -159,7 +159,7 @@ The APSE system shows the job being done without one. Recombination drops new ca
 
 **A positive result would not show** direction. Germ-free animals differ from normal ones in immunity, gut and metabolism, so a difference has many possible causes. It would be a significant finding on its own, and it would still fall short.
 
-**Needs.** A germ-free animal facility and sequencing. Paper section 10.2.
+**Needs.** A germ-free animal facility and sequencing. Paper section 10.3.
 
 ## H8. Symbiont-bearing lineages evolve faster
 
@@ -171,7 +171,7 @@ The APSE system shows the job being done without one. Recombination drops new ca
 
 **A positive result would not show** a mechanism. Symbionts open new diets and habitats, which speeds diversification for ordinary ecological reasons.
 
-**Needs.** Public genomes. Analysis only. Paper section 10.2.
+**Needs.** Public genomes. Analysis only. Paper section 10.3.
 
 ## H9. Old enough for the Cambrian
 
@@ -271,7 +271,7 @@ Three things have to be fixed before the experiment starts, or the result will b
 
 **A positive result would not show** authorship. A sterile line that stalls while its colonised twin innovates would establish that a prokaryote is required and leave entirely open whether it supplies a signal or a sequence. On the evidence so far, a signal is the more likely answer. The survey faces an ordering problem of its own: an associate found today may have arrived long after the transition, so the association has to be ancestral, not merely present.
 
-**Needs.** Culture collections and 16S or shotgun sequencing for the survey, which is cheap and largely public. Long-term axenic culture and whole-genome sequencing for the experiment. Added 18 December 2026, revised 20 December 2026; not in the paper.
+**Needs.** Culture collections and 16S or shotgun sequencing for the survey, which is cheap and largely public. Long-term axenic culture and whole-genome sequencing for the experiment. Added 18 December 2026, revised 20 December 2026. Paper section 10.1.
 
 ### H13 as first posted
 

@@ -5,7 +5,7 @@ type: dataset
 authors:
   - family-names: Leonhard
     given-names: Robert Donald
-date-released: 2026-12-18
+date-released: 2026-12-20
 url: "https://github.com/rdleonhard/ghostwriter-conjecture"
 repository-code: "https://github.com/rdleonhard/ghostwriter-conjecture"
 abstract: "A working paper stating an untested conjecture: that complex life is a substrate for prokaryotic life; that a eukaryotic cell can evolve by itself but a colony of them cannot evolve past a mesh without prokaryotes; and that inherited bacteria contribute directed genetic change to large coordinated innovations through the maternal germline. It sets out thirteen hypotheses that would test the conjecture and what would count against each, with a reproducible DefenseFinder and mobile-element survey of 790 RefSeq genomes (Wolbachia, the wider Anaplasmataceae, Rickettsia and positive controls)."
@@ -27,4 +27,4 @@ preferred-citation:
   year: 2026
   month: 12
   url: "https://github.com/rdleonhard/ghostwriter-conjecture"
-  notes: "Working paper, revised 18 December 2026"
+  notes: "Working paper, revised 20 December 2026"

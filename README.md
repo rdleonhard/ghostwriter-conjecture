@@ -2,7 +2,7 @@
 
 **The Ghostwriter conjecture: that complex life is a substrate for prokaryotic life. A eukaryotic cell can evolve by itself; a colony of them cannot evolve past a mesh without prokaryotes. An open call to test it.**
 
-Robert Donald Leonhard, J.D., LL.M. · working paper · posted 3 October 2026, revised 18 December 2026, notes added 20 December 2026 · this page updated 20 December 2026
+Robert Donald Leonhard, J.D., LL.M. · working paper · posted 3 October 2026, revised 18 and 20 December 2026 · this page updated 20 December 2026
 
 [![Status](https://img.shields.io/badge/status-conjecture%2C%20untested-8a8f98)](#what-would-prove-it-wrong)
 [![Help test it](https://img.shields.io/badge/help%20test%20it-13%20open%20hypotheses-f47230)](TESTS.md)
@@ -66,7 +66,7 @@ The conjecture is easier to judge, and harder to fudge, split in two:
 
 | | Claim | Standing |
 | --- | --- | --- |
-| **(a) Necessity** | Eukaryotes do not cross the threshold without prokaryotes | 🟡 **Supported in two independent lineages**, by chemical induction rather than editing |
+| **(a) Necessity** | Eukaryotes do not cross the threshold without prokaryotes | 🟡 **Untested.** Two independent cases of bacterial induction point the same way, by signalling rather than editing |
 | **(b) Authorship** | The mechanism is prokaryotes writing sequence into the host germline | ⚪ **Unobserved.** This is the conjecture proper |
 
 (a) could be true while (b) is false — bacteria might supply only signals and never a single base of DNA. That would leave a real and interesting result and would sink the thing this paper is actually about. The two are kept apart throughout so that one cannot borrow credibility from the other.
@@ -266,8 +266,12 @@ Full methods, caveats and per-genome calls are in [`analysis/anaplasmataceae-def
 
 ## The objections it has to survive
 
-The paper lists seven and engages each.
+The paper lists eleven and engages each. Four are aimed at the central claim and seven at the mechanism.
 
+- **A body grown from one cell is a clone.** With one genome in every cell there is nothing for a selfish gene to defect from. Theory, an experiment in a social amoeba and this project's own [model](analysis/colony-model/) support that. The author's reply is that reproduction through one cell is the thing to be explained.
+- **Sterile *Volvox* builds a body.** Set out [above](#the-hardest-case-put-to-it), with the author's reply.
+- **Yeast evolve as multicellular groups in the laboratory.** The strongest experimental objection. The author's reply on record covers the clumping and not the changes that came after, and the paper says so.
+- **New genes arise inside animal lineages.** Cod antifreeze was assembled from the fish's own non-coding DNA, with a step-by-step origin and no prokaryote in the account.
 - **The blind watchmaker.** The appearance of coordinated design is an expected product of cumulative selection on undirected variation. No degree of apparent integration is evidence that anything directed it.
 - **Evolution built this device and kept it out of the germline.** The RAG recombinase is a domesticated transposase that cuts and rejoins DNA, and it is confined to somatic cells.
 - **The one bacterium with reliable germline access does not edit.** *Wolbachia*'s documented effects are reproductive manipulation, and its nuclear insertions are pseudogenised and silent.

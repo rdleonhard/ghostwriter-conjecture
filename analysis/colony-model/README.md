@@ -88,11 +88,105 @@ That leaves one question, and it is the conjecture's question: **can a mesh get 
 | 46% | 0 of 20 | 0 of 20 |
 | 114% | 0 of 20 | 0 of 20 |
 
-Selfish cells push a mesh toward smaller propagules, as [Roze and Michod (2001)](https://doi.org/10.1086/323590) found in their own model. A next version of this model should let a cell leave the colony, which is the missing piece the reply points to.
+Selfish cells push a mesh toward smaller propagules, as [Roze and Michod (2001)](https://doi.org/10.1086/323590) found in their own model. A version that lets a cell leave the colony, the missing piece the reply points to, was run on 21 December 2026 and is reported below.
+
+## The calculation from a mesh with no single-cell stage
+
+*Added 21 December 2026. The author asked for a calculation that starts where he starts: a mesh that has never passed through a single cell. Code: [`mesh_calculation.py`](mesh_calculation.py). It took about 20 minutes on eight cores.*
+
+Everything in this section is a mesh of cells that reproduces only by tearing in half. The gene is the same as above: it helps the whole mesh (50% more offspring when every cell carries it) and costs the cell that carries it. Unless stated, there are 300 meshes, 20 runs per setting, and "took over" means the gene ended in more than half of all cells.
+
+### Part 1. One mutation, by chance alone
+
+One cell in one mesh gains the gene. Nothing selects between meshes. What is the chance the gene ends up in every cell of the mesh's descendants?
+
+For small meshes this was simulated, 20 million mutations per setting, and compared with the standard formula for a harmful mutation drifting to fixation (Kimura 1962), which here is (e^c − 1) / (e^(Nc) − 1) for N cells and cost c. The two agree within a factor of three wherever both could be computed, and the formula errs in the mesh's favour ([`results/mesh1_one_mutation_check.csv`](results/mesh1_one_mutation_check.csv)). The formula then gives the number of mutations that must be tried, on average, for one to succeed:
+
+| Cells in the mesh | No cost | Cost 0.0001% | Cost 0.01% | Cost 0.1% | Cost 1% |
+| ---: | ---: | ---: | ---: | ---: | ---: |
+| 64 | 64 | 64 | 64 | 66 | 89 |
+| 1,024 | 1,024 | 1,024 | 1,100 | 1,800 | 2.8 million |
+| 4,096 | 4,096 | 4,100 | 5,000 | 59,000 | 6 × 10^19 |
+| 1 million | 1 million | 1.7 million | 10^47 | 10^437 | 10^4,345 |
+| 1 billion | 1 billion | 10^440 | 10^43,433 | 10^434,297 | 10^4,342,947 |
+| 1 trillion | 1 trillion | 10^434,300 | 10^43 million | 10^434 million | 10^4.3 billion |
+
+For scale, the number of cell divisions in the whole history of life is very roughly 10^40. That figure is Claude's from general knowledge and is not sourced.
+
+A mutation in an egg, by contrast, is in every cell of the body with a chance of 1.
+
+### Part 2. Many meshes competing
+
+Chance alone is not the only route. Meshes with more carriers leave more offspring, so selection between meshes can work on partial carriers. This is the route most favourable to the mesh. The table gives runs in which the gene took over, out of 20, within 6,000 generations ([`results/mesh2_largest_cost.csv`](results/mesh2_largest_cost.csv)).
+
+| Cells in the mesh | Cost 0.05% | 0.1% | 0.2% | 0.5% | 1% | 2% | 5% | 10% |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 64 | 20 | 20 | 20 | 20 | 20 | 20 | 20 | 19 |
+| 256 | 20 | 20 | 20 | 20 | 20 | 20 | 19 | 0 |
+| 1,024 | 20 | 20 | 20 | 20 | 20 | 20 | 0 | 0 |
+| 4,096 | 20 | 20 | 20 | 20 | 20 | 0 | 0 | 0 |
+| 16,384 | 20 | 20 | 20 | 0 | 0 | 0 | 0 | 0 |
+| 65,536 | 19 | 3 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 262,144 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+
+- **The largest cost a mesh can carry falls in step with its size.** From 4,096 cells up, the limit is roughly 50 divided by the number of cells: about 1% at 4,096 cells, 0.3% at 16,384, 0.07% at 65,536.
+- **At 262,144 cells nothing took over,** at any cost tried, down to 0.05%. The earlier experiment 5 found the same for a gene with no cost at all.
+- **Where the gene does take over, it takes longer in a bigger mesh.** At a cost of 0.05% the median was 222 generations at 64 cells, 593 at 4,096 and 4,092 at 65,536.
+- **Ten times as many meshes did not move the limit.** With 3,000 meshes, a 4,096-cell mesh still carried 1% and failed at 2%, and a 65,536-cell mesh still failed at 0.5%.
+- **The model's mutation rate is generous.** With the gene arising 100 times less often, the tearing mesh took over in 0 to 4 of 20 runs at every size and cost tried. An egg at the same low rate took over in 12 to 17 of 20, whatever the size or cost ([`results/mesh4a_egg_low_mutation.csv`](results/mesh4a_egg_low_mutation.csv)).
+
+*Extrapolation, not a result.* If the limit of 50 divided by the number of cells held beyond the sizes simulated, a mesh of a million cells could carry a gene costing its cell no more than about 0.005%, and a mesh of a billion cells no more than about 0.000005%. The largest mesh simulated has 262,144 cells.
+
+### Part 3. The way out
+
+This is the piece the author's reply said was missing: a cell can leave ([`results/mesh3_way_out.csv`](results/mesh3_way_out.csv)). Two kinds of leaving were tried, at a cost of 2%, which a 4,096-cell tearing mesh cannot carry.
+
+**A cell mutates to live free, and its descendants stay free.**
+
+| Fitness of a free cell against a cell in a mesh | Runs where the gene took over | Runs where free cells replaced the meshes |
+| ---: | ---: | ---: |
+| 10% lower | 1 of 80 | 0 of 80 |
+| 2% lower | 0 of 80 | 0 of 80 |
+| equal | 0 of 80 | 1 of 80 |
+| 2% higher | 0 of 80 | 3 of 80 |
+| 10% higher | 0 of 80 | 12 of 80 |
+
+Leaving to live free never helped the gene. Where living free paid, the meshes began to be replaced by free cells, and the replacement was still spreading when the runs ended at 3,000 generations. (The one success in the first row came from a run that also had shed single cells, below.)
+
+**A single cell is shed that still sticks to its daughters.** It regrows a whole mesh, which is therefore a clone. This is a single-cell start by accident. It is not inherited: the new mesh goes back to tearing in half.
+
+| Chance per cell per generation of being shed | Meshes started from one cell, per generation, out of 300 | Runs where the gene took over, 4,096 cells | 65,536 cells |
+| ---: | ---: | ---: | ---: |
+| none | 0 | 0 of 20 | 0 of 20 |
+| 1 in a million | 0.0002 | 0 of 20 | 0 of 20 |
+| 1 in 100,000 | 0.003 | 1 of 20 | 0 of 20 |
+| 1 in 10,000 | 0.03 | 1 of 20 | 0 of 20 |
+| 1 in 1,000 | 0.3 | 8 of 20 | 4 of 20 |
+
+- **Rare accidents do not rescue the gene in a small world.** With 300 meshes, the gene began to take over only when about one mesh in a thousand, each generation, started from a single cell.
+- **A head start for large fragments makes it harder.** When a half-mesh did 46% better than a single cell, the last row fell from 8 of 20 to 4 of 20.
+- **At a cost of 10% no rate of shedding tried was enough.**
+- **A bigger world shortens the wait.** What limits the rescue is how often a shed cell happens to be a carrier, and that grows with the number of meshes. With 10,000 meshes and shedding of 1 in 100,000, the gene took over in 6 of 12 runs; with 300 meshes at the same rate, 1 of 20 ([`results/mesh4b_more_meshes.csv`](results/mesh4b_more_meshes.csv)). These runs are few and the counts are noisy.
+
+### Where the calculation agrees with the conjecture
+
+- **In a mesh that only ever tears in half, the author's claim of scale holds in this model.** By chance alone the numbers pass any physical limit at a million cells. With selection between meshes, the cost a mesh can carry shrinks in proportion to its size, and at a quarter of a million cells nothing took over.
+- **The way out the author describes does not help the mesh.** A cell that leaves to live free takes nothing back to the mesh, and where freedom pays the mesh dissolves.
+
+### Claude's pushback
+
+- **The result is conditional on the premise.** It shows what follows if a mesh has no single-cell start. It does not show that real meshes have none. Filaments and clusters break at random places, and a break that frees one cell is a single-cell start.
+- **Very rare single-cell starts are enough in a large world.** The wait depends on the number of meshes multiplied by the rate of shedding. Three hundred meshes needed shedding of about 1 in 1,000. By the same arithmetic a billion meshes would need about 1 in a billion. That is an extrapolation from the trend in part 3, and the runs behind it are few.
+- **Genes that cost the cell almost nothing are slowed, not stopped.** Part 1's first column is the size of the mesh, not an impossible number.
+- **Everything here inherits the model's limits:** one gene, complete in one mutation, with its benefit assumed.
+
+### Leonhard's reply
+
+*[Not yet written.]*
 
 ## What the model leaves out
 
-- **A way out.** A cell cannot leave its colony. This is the gap Leonhard's reply turns on.
+- **A way out.** In experiments 1 to 5 a cell cannot leave its colony. The calculation of 21 December 2026, above, adds two ways of leaving.
 - **Size.** The largest colony here has 262,144 cells. An animal has trillions.
 - **Only one gene, in one step.** The gene appears complete by a single mutation.
 - **The benefit is assumed.** The model does not say where a body-level benefit comes from.
@@ -108,6 +202,8 @@ cd analysis/colony-model
 python3 colony_model.py --selftest   # two checks against results known in advance
 python3 colony_model.py              # all five experiments, about 10 minutes on eight cores
 python3 figures.py                   # redraws the figure from results/
+python3 mesh_calculation.py --selftest   # checks the mesh calculation against the earlier model
+python3 mesh_calculation.py          # the calculation of 21 December 2026, about 20 minutes
 ```
 
 Requires Python 3.9+ and numpy. The figure also needs matplotlib. Seeds are fixed in the script, so the tables in `results/` reproduce.

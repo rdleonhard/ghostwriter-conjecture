@@ -21,7 +21,7 @@ Robert Donald Leonhard, J.D., LL.M. · working paper · posted 3 October 2026, r
 
 ## The sequence
 
-Leonhard sets out the history of complex life as six stages. The conjecture on this page is the engine for all of them, and each later stage has a paper of its own.
+Leonhard sets out the history of complex life as seven stages. The conjecture on this page is the engine for all of them, and each later stage has a paper of its own.
 
 | Stage | What happens | Where it is argued |
 |---|---|---|
@@ -31,6 +31,7 @@ Leonhard sets out the history of complex life as six stages. The conjecture on t
 | 4 | Prokaryotes expand and adapt on the new food source | [The Great Flourishing](https://github.com/rdleonhard/great-flourishing) |
 | 5 | Two lineages break off the first one | [The Jelly Trees and the Algae](https://github.com/rdleonhard/jelly-trees) |
 | 6 | Red algae become a universal pressure: an explosion of adaptations, two freezes (the Cryogenian glaciations), and the death of the first lineage | [The Red Dread](https://github.com/rdleonhard/red-dread) |
+| 7 | A virus destroys the red algae's inherited bacteria; the gut, the immune response and the first grazing and swimming animals follow | [After the Red Dread](https://github.com/rdleonhard/after-the-red-dread) |
 
 ## The conjecture in plain words
 

@@ -4,7 +4,7 @@
 
 > **Read this first.** This page is a dated list of predictions I am making under the Ghostwriter conjecture. I am putting them on the record now so the date is clear. Every item is conjecture. None has been tested and none is a finding. Where something already counts against a claim, I say so. Tests marked † were worked out in discussion with Claude, Anthropic's AI model. The claims are mine. Linked papers show only what those papers show.
 
-> Sections A and B are taken further, with objections printed beside each claim, in four companion papers: items A1, A2 and A5 in [The Great Tumor](https://github.com/rdleonhard/great-tumor), item A3 in [The Great Flourishing](https://github.com/rdleonhard/great-flourishing), item A4 in [The Jelly Trees and the Algae](https://github.com/rdleonhard/jelly-trees), and section B in [The Red Dread](https://github.com/rdleonhard/red-dread).
+> Sections A and B are taken further, with objections printed beside each claim, in four companion papers: items A1, A2 and A5 in [The Great Tumor](https://github.com/rdleonhard/great-tumor), item A3 in [The Great Flourishing](https://github.com/rdleonhard/great-flourishing), item A4 in [The Jelly Trees and the Algae](https://github.com/rdleonhard/jelly-trees), and section B in [The Red Dread](https://github.com/rdleonhard/red-dread). A later paper, [After the Red Dread](https://github.com/rdleonhard/after-the-red-dread), takes up how that period ended; its claims date from 20 and 21 December 2026 and are not in this register.
 
 ## The conjecture these follow from
 

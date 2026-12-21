@@ -182,7 +182,13 @@ Leaving to live free never helped the gene. Where living free paid, the meshes b
 
 ### Leonhard's reply
 
-*[Not yet written.]*
+*21 December 2026. The wording is Claude's, set down at the author's direction from his statement of that date; the sentence in quotation marks is his. The full reply is in [section 1 of the paper](../../evolutionary_mechanism.md).*
+
+- **A single cell can regrow a mesh, and selection works against it.** The author accepts the accident happens. He holds that the regrown mesh loses to cells that stay free, as conjoined twins would lose to a single body, and that a cell which breaks off carries the mutations that served it as a cell, not ones that serve a colony.
+- **The calculation shifts the burden.** An account that begins with an egg has not said how a mesh came to have one. He asks any competing account to say how a mesh first reproduced through a single cell, with the little variation a eukaryotic cell tolerates, against the competing interests of its cells, and without assuming a colony-level individual in advance.
+- **He wants it tested.** "I want my model to die so I can move on to other things, or survive so that I may move on to other things."
+
+*Claude's note.* The first point is the free-living case of part 3: where living free paid, the meshes were replaced. The model cannot show that other accounts are wrong. It puts a number on what they must explain.
 
 ## What the model leaves out
 

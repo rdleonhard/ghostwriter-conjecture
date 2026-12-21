@@ -17,6 +17,21 @@ Robert Donald Leonhard, J.D., LL.M. · working paper · posted 3 October 2026, r
 
 > **This is a conjecture. It has not been tested, and its author cannot test it.** This page says what it is, what is and is not known, and which tests would settle it. If you can run one, [we are asking for your help](#how-to-help).
 
+> **About the pushback.** The author asks Claude, Anthropic's AI model, to give rigorous pushback so that he has to defend his conjectures scientifically. The pushback is Claude's. It is not the author's view, and printing it does not mean he accepts it or the standard explanations it relies on.
+
+## The sequence
+
+Leonhard sets out the history of complex life as six stages. The conjecture on this page is the engine for all of them, and each later stage has a paper of its own.
+
+| Stage | What happens | Where it is argued |
+|---|---|---|
+| 1 | Prokaryotes | Background to all of these papers |
+| **2** | **Eukaryotes: single cells that can evolve on their own** | **The Ghostwriter conjecture (here)** |
+| 3 | The first multicellular eukaryote | [The Great Tumor](https://github.com/rdleonhard/great-tumor) |
+| 4 | Prokaryotes expand and adapt on the new food source | [The Great Flourishing](https://github.com/rdleonhard/great-flourishing) |
+| 5 | Two lineages break off the first one | [The Jelly Trees and the Algae](https://github.com/rdleonhard/jelly-trees) |
+| 6 | Red algae become a universal pressure: an explosion of adaptations, two freezes, and the death of the first lineage | [The Red Dread](https://github.com/rdleonhard/red-dread) |
+
 ## The conjecture in plain words
 
 > **In one sentence, for scientists:** "What we observe as the evolution of complex life is really the evolution of its inherited bacteria to manipulate their substrate." (Leonhard, 20 December 2026. This states the conjecture. It is not a finding.)

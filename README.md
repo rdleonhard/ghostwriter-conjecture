@@ -124,7 +124,7 @@ Two independent cases, both published, both in lineages that matter:
 
 ### How this conjecture could fool us
 
-*This section is Claude's. An earlier version of it, written by Claude and posted on 19 December 2026, described the caterpillar episode wrongly: it said the author never answered the objection and that his claim had moved. The record of the exchange shows otherwise. The section was corrected on 22 December 2026 after the author pointed out the error.*
+*This section is Claude's. An earlier version of it, written by Claude and posted on 18 December 2026, described the caterpillar episode wrongly: it said the author never answered the objection and that his claim had moved. The record of the exchange shows otherwise. The section was corrected on 22 December 2026 after the author pointed out the error.*
 
 **What the record shows.** On 3 October 2026 the author stated the hypothesis as a mechanism "found in the complex life's microbiome", and in the same message named what would falsify it: "finding complex life evolving suddenly and improving absent any microbiome." He asked Claude to look for such a case. Claude offered the caterpillar, whose gut has no resident microbiome ([Hammer et al. 2017](https://doi.org/10.1073/pnas.1707186114)), and reported the strong form of the hypothesis falsified. The author answered within the hour: "SEH wasn't falsified because bacteria was present in the Caterpillars." (SEH was the working name of the hypothesis at the time.) Claude accepted the point the same day: the study reports no resident microbiome in the gut, and it does not report an animal without bacteria.
 

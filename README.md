@@ -7,7 +7,7 @@ Robert Donald Leonhard, J.D., LL.M. · working paper · posted 3 October 2026, r
 [![Status](https://img.shields.io/badge/status-conjecture%2C%20untested-8a8f98)](#what-would-prove-it-wrong)
 [![Help test it](https://img.shields.io/badge/help%20test%20it-13%20open%20hypotheses-f47230)](TESTS.md)
 [![Read the paper](https://img.shields.io/badge/paper-read%20the%20full%20text-257de0)](evolutionary_mechanism.md)
-[![Watch the explainer](https://img.shields.io/badge/explainer-2%20min%20on%20YouTube-e0392b?logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=Og4_N5kzqcw)
+[![Watch the explainer](https://img.shields.io/badge/explainer-4%20min%20on%20YouTube-e0392b?logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=X0TY-Jby2uc)
 [![Interactive page](https://img.shields.io/badge/interactive-explore%20it-6a4ce2)](https://rdleonhard.github.io/ghostwriter-conjecture/)
 [![Genomes surveyed](https://img.shields.io/badge/genomes%20surveyed-790-00a888)](analysis/anaplasmataceae-defence-survey/)
 

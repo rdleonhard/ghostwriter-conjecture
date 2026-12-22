@@ -11,6 +11,10 @@ Robert Donald Leonhard, J.D., LL.M. · working paper · posted 3 October 2026, r
 [![Interactive page](https://img.shields.io/badge/interactive-explore%20it-6a4ce2)](https://rdleonhard.github.io/ghostwriter-conjecture/)
 [![Genomes surveyed](https://img.shields.io/badge/genomes%20surveyed-790-00a888)](analysis/anaplasmataceae-defence-survey/)
 
+<p align="center"><a href="https://www.youtube.com/watch?v=X0TY-Jby2uc"><img src="media/ghostwriter-conjecture-preview.webp" alt="The Ghostwriter Conjecture: a four-minute animated explainer. Click to watch on YouTube." width="100%"></a></p>
+
+<p align="center"><b><a href="https://www.youtube.com/watch?v=X0TY-Jby2uc">▶ Watch "The Ghostwriter Conjecture" with narration and captions (4:19)</a></b><br><sub>The preview above is a silent selection of scenes. The video labels what is published, what is conjecture and what is untested, and includes Claude's pushback with the author's replies.</sub></p>
+
 <p align="center"><a href="https://www.youtube.com/watch?v=Og4_N5kzqcw"><img src="media/ghostwriter-hypothesis-preview.webp" alt="The Ghostwriter Hypothesis: a two-minute animated explainer. Click to watch on YouTube." width="100%"></a></p>
 
 <p align="center"><b><a href="https://www.youtube.com/watch?v=Og4_N5kzqcw">▶ Watch "The Ghostwriter Hypothesis" with narration (1:51)</a></b><br><sub>The preview above is silent. The video was made before the proposal was renamed a conjecture.</sub></p>
@@ -386,7 +390,7 @@ analysis/colony-model/
 docs/index.html                            the interactive page, one file, no dependencies
 figures/                                   README figures, light and dark
 journal/                                   dated personal notes and speculation, not part of the argument
-media/                                     explainer preview and share card
+media/                                     explainer previews and share card
 CITATION.cff                               citation metadata
 ```
 

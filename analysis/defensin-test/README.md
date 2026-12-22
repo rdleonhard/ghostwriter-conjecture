@@ -36,6 +36,19 @@ Where the mother's mutations are:
 
 *CSMD1* is a tenth of the stretch and carries 31% of the mother's mutations. Between 2.9 and 6.0 million bases lie 112 of the 282.
 
+## The other two chromosomes
+
+Run the same day at the author's request. The study marks the same excess on chromosome 9 (roughly its first 31 million bases) and at both ends of chromosome 16. What they hold, and where the mother's mutations sit:
+
+| Stretch | Protein-coding genes | Gene holding most of the mother's mutations | Its length | Its share of the mother's mutations |
+| --- | ---: | --- | ---: | ---: |
+| Chromosome 8, 0 to 20 million | 127 | *CSMD1* | 2.06 million bases | 88 of 282 |
+| Chromosome 16, 2 to 14 million | 141 | *RBFOX1* | 2.47 million bases | 58 of 138 |
+| Chromosome 9, 0 to 32 million | 100 | *PTPRD* | 2.30 million bases | 34 of 240 |
+| Chromosome 16, 71 to 90 million | 162 | *CDH13* | 1.17 million bases | 18 of 188 |
+
+In every stretch the gene at the top is the longest or nearly the longest gene there, and the three strongest are each over two million bases, among the longest genes in the genome. Their functions have nothing obvious in common: a complement inhibitor, a regulator of RNA splicing, a receptor at nerve junctions, a cell-adhesion protein. Chromosome 9 also holds the cluster of 17 interferon genes, at about 21 million bases, and the mother's mutations show no excess there (5 from the mother, 17 from the father in that million bases). Output in [results_9_16.txt](results_9_16.txt); script [regions_9_16.py](regions_9_16.py).
+
 ## Limits
 
 - **The test cannot see inside the defensin blocks.** About four fifths of the defensin sequence is duplicated, and the study reports few mutations of any kind there: 17 in the million bases that hold 17 of the genes, 2 from the mother and 9 from the father. The study's own list of enriched windows leaves that window out. So the result covers the unique sequence at and beside the genes, not the duplicated genes themselves.

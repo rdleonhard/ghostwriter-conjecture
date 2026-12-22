@@ -1,0 +1,47 @@
+0-based mean maternal C>G per window: enriched 1.05, other 0.21
+1-based mean maternal C>G per window: enriched 1.09, other 0.18
+
+=== chr9 0-32 Mb: protein-coding genes 100; new mutations 1552, maternal 240, paternal 445, maternal C>G 37
+ gene families with 4+ members: [('IFNA', 13)]
+ genes with most maternal mutations:
+   PTPRD       8.31 Mb, 2.30 Mb long: maternal 34, paternal 39, all 134 | protein tyrosine phosphatase receptor type D
+   ADAMTSL1   17.91 Mb, 1.00 Mb long: maternal 7, paternal 13, all 56 | ADAMTS like 1
+   GLIS3       3.82 Mb, 0.52 Mb long: maternal 7, paternal 7, all 33 | GLIS family zinc finger 3
+   SMARCA2     1.98 Mb, 0.21 Mb long: maternal 7, paternal 2, all 12 | SWI/SNF related BAF chromatin remodeling complex subunit ATP
+   KANK1       0.47 Mb, 0.28 Mb long: maternal 5, paternal 2, all 16 | KN motif and ankyrin repeat domains 1
+   SLC24A2    19.51 Mb, 0.28 Mb long: maternal 5, paternal 1, all 13 | solute carrier family 24 member 2
+   TYRP1      12.33 Mb, 0.38 Mb long: maternal 4, paternal 2, all 19 | tyrosinase related protein 1
+   SAXO1      18.86 Mb, 0.19 Mb long: maternal 4, paternal 2, all 12 | stabilizer of axonemal microtubules 1
+ genes of 1 Mb or longer: ['ADAMTSL1', 'PTPRD', 'LINGO2']; they hold 41 of 240 maternal mutations, and 14% of the stretch
+ per Mb (maternal/paternal): 0:9/12 1:11/20 2:12/16 3:4/13 4:8/15 5:3/19 6:7/13 7:9/15 8:16/13 9:15/14 10:14/14 11:10/16 12:8/12 13:8/11 14:8/13 15:4/18 16:6/17 17:6/15 18:7/15 19:11/11 20:6/14 21:5/17 22:6/12 23:5/9 24:10/11 25:12/7 26:5/7 27:9/17 28:0/10 29:1/19 30:2/12 31:3/18
+
+=== chr16 2-14 Mb: protein-coding genes 141; new mutations 664, maternal 138, paternal 178, maternal C>G 27
+ gene families with 4+ members: [('ZNF', 9), ('?', 5), ('PRSS', 5)]
+ genes with most maternal mutations:
+   RBFOX1      5.24 Mb, 2.47 Mb long: maternal 58, paternal 36, all 176 | RNA binding fox-1 homolog 1
+   SNX29      11.98 Mb, 0.60 Mb long: maternal 10, paternal 8, all 40 | sorting nexin 29
+   GRIN2A      9.75 Mb, 0.43 Mb long: maternal 6, paternal 10, all 29 | glutamate ionotropic receptor NMDA type subunit 2A
+   SHISA9     12.90 Mb, 0.34 Mb long: maternal 3, paternal 8, all 16 | shisa family member 9
+   CLEC16A    10.94 Mb, 0.25 Mb long: maternal 3, paternal 2, all 13 | C-type lectin domain containing 16A
+   NPIPB2     11.93 Mb, 0.05 Mb long: maternal 2, paternal 0, all 4 | nuclear pore complex interacting protein family member B2
+   DNAJA3      4.43 Mb, 0.03 Mb long: maternal 2, paternal 1, all 3 | DnaJ heat shock protein family (Hsp40) member A3
+   MMP25       3.05 Mb, 0.01 Mb long: maternal 2, paternal 0, all 3 | matrix metallopeptidase 25
+ genes of 1 Mb or longer: ['RBFOX1']; they hold 58 of 138 maternal mutations, and 21% of the stretch
+ per Mb (maternal/paternal): 2:6/15 3:4/16 4:9/17 5:24/16 6:30/13 7:15/16 8:9/11 9:6/17 10:11/23 11:7/5 12:13/13 13:4/16
+
+=== chr16 71-90 Mb: protein-coding genes 162; new mutations 1030, maternal 188, paternal 287, maternal C>G 28
+ gene families with 4+ members: [('?', 12), ('ZNF', 6)]
+ genes with most maternal mutations:
+   CDH13      82.63 Mb, 1.17 Mb long: maternal 18, paternal 22, all 63 | cadherin 13
+   ADAMTS18   77.25 Mb, 0.19 Mb long: maternal 12, paternal 5, all 20 | ADAM metallopeptidase with thrombospondin type 1 motif 18
+   WWOX       78.10 Mb, 1.11 Mb long: maternal 8, paternal 17, all 69 | WW domain containing oxidoreductase
+   PLCG2      81.74 Mb, 0.22 Mb long: maternal 6, paternal 3, all 19 | phospholipase C gamma 2
+   ZFHX3      72.78 Mb, 1.11 Mb long: maternal 4, paternal 11, all 55 | zinc finger homeobox 3
+   GSE1       85.17 Mb, 0.51 Mb long: maternal 4, paternal 7, all 25 | Gse1 coiled-coil protein
+   C16orf95   87.08 Mb, 0.23 Mb long: maternal 4, paternal 8, all 16 | chromosome 16 open reading frame 95
+   C16orf74   85.69 Mb, 0.06 Mb long: maternal 4, paternal 1, all 7 | chromosome 16 open reading frame 74
+ genes of 1 Mb or longer: ['CDH13', 'WWOX', 'ZFHX3']; they hold 30 of 188 maternal mutations, and 18% of the stretch
+ per Mb (maternal/paternal): 71:4/6 72:3/8 73:4/11 74:6/14 75:16/10 76:3/13 77:29/21 78:9/13 79:6/16 80:12/17 81:9/13 82:12/19 83:14/18 84:7/15 85:10/17 86:16/15 87:19/31 88:6/18 89:3/12
+chr9 immune-named genes: ['IFNA1', 'IFNA10', 'IFNA13', 'IFNA14', 'IFNA16', 'IFNA17', 'IFNA2', 'IFNA21', 'IFNA4', 'IFNA5', 'IFNA6', 'IFNA7', 'IFNA8', 'IFNB1', 'IFNE', 'IFNK', 'IFNW1']
+chr16 start immune-named genes: []
+chr16 end immune-named genes: ['DEF8']

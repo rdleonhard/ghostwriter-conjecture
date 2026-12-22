@@ -232,6 +232,8 @@ Rennet does not fit. Its active enzyme, chymosin, is made in the stomach lining 
 
 *Claude's pushback.* A gene with a bacterial relative has two possible histories: it came down from the common ancestor of all cells, or it crossed over later. The reviews above discuss both and do not settle every case. Neither history is a crew member writing itself in, which would need the transfer to be the bacterium's doing and to its benefit. The larger cost is to the test. If the crew can be indistinguishable from the host's own genes, then a body kept free of bacteria still carries the crew, and the sterile-body test of section 10.1 no longer separates the conjecture from the standard account. The author named that test as the one that would prove him wrong. If he adopts this version he needs to say what replaces it.
 
+*The author's ruling, 21 December 2026, in his words.* "Your pushback is noted and warranted, but I'm not changing the conjecture unless and until it's been falsified. If my test finds it has been, then we can start a new one." He added that he is "not entirely sure the crew is replaced". The conjecture therefore stands as stated in section 1, and the test of section 10.1 stands as its falsifier. The question above is recorded as a question and is not part of the claim.
+
 ## 6. Link 3: directedness. Unobserved, and the burden the paper accepts
 
 Link 3 is the authorship half of the conjecture and it has never been observed. Before proposing a mechanism for directed genetic change, the paper has to establish that there is directed genetic change to explain, and it cannot currently do that. This section states the problem rather than disguising it.

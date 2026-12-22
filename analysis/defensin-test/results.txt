@@ -1,0 +1,90 @@
+defensin genes: 28; protein-coding genes in region: 127
+new mutations in region: 1152; maternal 282, paternal 312, maternal C>G 63
+sequence: 19.84 Mb without gaps; 17.43 Mb also without duplicated sequence
+
+== ALL SEQUENCE
+ flank       0: target    118.0 kb =  0.59% of sequence
+    all             1 of 1152; expected   6.85; P(>= observed) 0.999; P(<= observed) 0.00816
+    maternal        0 of  282; expected   1.68; P(>= observed) 1; P(<= observed) 0.186
+    paternal        0 of  312; expected   1.86; P(>= observed) 1; P(<= observed) 0.155
+    maternal C>G    0 of   63; expected   0.37; P(>= observed) 1; P(<= observed) 0.687
+    maternal:paternal at genes 0:0; elsewhere 282:312; Fisher two-sided p = 1
+ flank  10,000: target    530.3 kb =  2.67% of sequence
+    all            10 of 1152; expected  30.79; P(>= observed) 1; P(<= observed) 1.07e-05
+    maternal        1 of  282; expected   7.54; P(>= observed) 1; P(<= observed) 0.0042
+    paternal        5 of  312; expected   8.34; P(>= observed) 0.921; P(<= observed) 0.158
+    maternal C>G    0 of   63; expected   1.68; P(>= observed) 1; P(<= observed) 0.181
+    maternal:paternal at genes 1:5; elsewhere 281:307; Fisher two-sided p = 0.22
+ flank  50,000: target   1236.7 kb =  6.23% of sequence
+    all            28 of 1152; expected  71.81; P(>= observed) 1; P(<= observed) 1.33e-09
+    maternal        6 of  282; expected  17.58; P(>= observed) 1; P(<= observed) 0.00108
+    paternal       11 of  312; expected  19.45; P(>= observed) 0.988; P(<= observed) 0.0245
+    maternal C>G    1 of   63; expected   3.93; P(>= observed) 0.983; P(<= observed) 0.09
+    maternal:paternal at genes 6:11; elsewhere 276:301; Fisher two-sided p = 0.336
+ flank 100,000: target   1663.0 kb =  8.38% of sequence
+    all            40 of 1152; expected  96.56; P(>= observed) 1; P(<= observed) 1.31e-11
+    maternal        7 of  282; expected  23.64; P(>= observed) 1; P(<= observed) 3.61e-05
+    paternal       17 of  312; expected  26.15; P(>= observed) 0.981; P(<= observed) 0.0328
+    maternal C>G    1 of   63; expected   5.28; P(>= observed) 0.996; P(<= observed) 0.0272
+    maternal:paternal at genes 7:17; elsewhere 275:295; Fisher two-sided p = 0.0935
+
+== DUPLICATED SEQUENCE REMOVED
+ flank       0: target     25.8 kb =  0.15% of sequence
+    all             1 of 1096; expected   1.62; P(>= observed) 0.803; P(<= observed) 0.518
+    maternal        0 of  272; expected   0.40; P(>= observed) 1; P(<= observed) 0.668
+    paternal        0 of  294; expected   0.44; P(>= observed) 1; P(<= observed) 0.647
+    maternal C>G    0 of   59; expected   0.09; P(>= observed) 1; P(<= observed) 0.916
+    maternal:paternal at genes 0:0; elsewhere 272:294; Fisher two-sided p = 1
+ flank  10,000: target    142.4 kb =  0.82% of sequence
+    all             7 of 1096; expected   8.96; P(>= observed) 0.79; P(<= observed) 0.328
+    maternal        1 of  272; expected   2.22; P(>= observed) 0.893; P(<= observed) 0.348
+    paternal        3 of  294; expected   2.40; P(>= observed) 0.432; P(<= observed) 0.779
+    maternal C>G    0 of   59; expected   0.48; P(>= observed) 1; P(<= observed) 0.616
+    maternal:paternal at genes 1:3; elsewhere 271:291; Fisher two-sided p = 0.625
+ flank  50,000: target    270.7 kb =  1.55% of sequence
+    all            13 of 1096; expected  17.03; P(>= observed) 0.868; P(<= observed) 0.197
+    maternal        2 of  272; expected   4.23; P(>= observed) 0.925; P(<= observed) 0.205
+    paternal        6 of  294; expected   4.57; P(>= observed) 0.308; P(<= observed) 0.824
+    maternal C>G    0 of   59; expected   0.92; P(>= observed) 1; P(<= observed) 0.397
+    maternal:paternal at genes 2:6; elsewhere 270:288; Fisher two-sided p = 0.289
+ flank 100,000: target    356.7 kb =  2.05% of sequence
+    all            20 of 1096; expected  22.43; P(>= observed) 0.727; P(<= observed) 0.351
+    maternal        2 of  272; expected   5.57; P(>= observed) 0.976; P(<= observed) 0.0822
+    paternal        9 of  294; expected   6.02; P(>= observed) 0.152; P(<= observed) 0.917
+    maternal C>G    0 of   59; expected   1.21; P(>= observed) 1; P(<= observed) 0.295
+    maternal:paternal at genes 2:9; elsewhere 270:285; Fisher two-sided p = 0.0651
+
+== WHERE THE MATERNAL MUTATIONS ARE: genes by count (gene body, all sequence)
+   CSMD1      at  2.94 Mb, 2.06 Mb long: maternal 88, paternal 40, all 221
+   DLGAP2     at  0.74 Mb, 0.97 Mb long: maternal 16, paternal 30, all 76
+   SGCZ       at 14.08 Mb, 1.15 Mb long: maternal 8, paternal 22, all 62
+   TUSC3      at 15.42 Mb, 0.37 Mb long: maternal 8, paternal 4, all 18
+   PSD3       at 18.53 Mb, 0.56 Mb long: maternal 8, paternal 3, all 23
+   MSRA       at 10.05 Mb, 0.39 Mb long: maternal 7, paternal 6, all 24
+   TNKS       at  9.56 Mb, 0.23 Mb long: maternal 7, paternal 3, all 13
+   DLC1       at 13.08 Mb, 0.52 Mb long: maternal 5, paternal 7, all 27
+   MCPH1      at  6.41 Mb, 0.24 Mb long: maternal 4, paternal 4, all 15
+   XKR6       at 10.90 Mb, 0.31 Mb long: maternal 3, paternal 5, all 12
+   maternal mutations between 2.9 and 6.0 Mb: 112 of 282
+
+== PER MILLION BASES: all, maternal, paternal, maternal C>G, duplicated fraction
+    0-1    63  11  14   5  dup 0.28  defensin genes 0
+    1-2    71  14  28   2  dup 0.03  defensin genes 0
+    2-3    69  16  17   4  dup 0.18  defensin genes 0
+    3-4    94  40  19   9  dup 0.00  defensin genes 0
+    4-5   121  46  20  11  dup 0.00  defensin genes 0
+    5-6    81  24  21  12  dup 0.00  defensin genes 0
+    6-7    60  13  19   4  dup 0.02  defensin genes 5
+    7-8    17   2   9   0  dup 0.90  defensin genes 17
+    8-9    39   9  17   2  dup 0.24  defensin genes 0
+    9-10   55  11  14   0  dup 0.00  defensin genes 0
+   10-11   55  15  11   1  dup 0.00  defensin genes 0
+   11-12   59  11  17   3  dup 0.07  defensin genes 3
+   12-13   32   4  12   1  dup 0.67  defensin genes 3
+   13-14   57  11  14   0  dup 0.00  defensin genes 0
+   14-15   52   9  15   2  dup 0.00  defensin genes 0
+   15-16   47  16  14   4  dup 0.00  defensin genes 0
+   16-17   41   7  11   1  dup 0.00  defensin genes 0
+   17-18   49   5  16   0  dup 0.00  defensin genes 0
+   18-19   51  12  13   2  dup 0.00  defensin genes 0
+   19-20   39   6  11   0  dup 0.00  defensin genes 0

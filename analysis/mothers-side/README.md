@@ -57,4 +57,4 @@ The full version of H1, on long-read sequencing of a lineage that is gaining a n
 python3 -I h1_test.py decode_DNMs.tsv cache_dir --fetch
 ```
 
-`decode_DNMs.tsv` is in the supplementary archive of the 2017 paper and is not copied here. `--fetch` downloads the reference sequence beside each insertion into `cache_dir`.
+`decode_DNMs.tsv` is in the supplementary archive of the 2017 paper and is not copied here. `--fetch` downloads the reference sequence beside each insertion into `cache_dir`. The sequence fetched for this run is kept in [`flanks.json`](flanks.json); put it in `cache_dir` and leave off `--fetch` to reproduce the table without the download.

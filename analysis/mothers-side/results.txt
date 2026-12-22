@@ -1,10 +1,16 @@
+flanks cached: 2063 of 2063
 class                                  all  phased  maternal   share  95% interval   P vs SNV
 SNV                                 101377   41899      8630   20.6%  20.2 to 21.0%   
 deletion                              5330     776       167   21.5%  18.8 to 24.5%   0.531
 insertion                             2071     286        49   17.1%  13.2 to 21.9%   0.163
+  insertion, templated                1717     240        45   18.8%  14.3 to 24.2%   0.522
   insertion, 1 base                   1385     202        35   17.3%  12.7 to 23.1%   0.295
   insertion, 2 to 9 bases              603      72        12   16.7%   9.8 to 26.9%   0.468
+  insertion, non-templated             269      39         3    7.7%   2.7 to 20.3%   0.047
+  non-templated, 2 bases or more       162      24         2    8.3%   2.3 to 25.8%   0.204
   insertion, 10 bases or more           83      12         2   16.7%   4.7 to 44.8%   1.000
+  insertion, not classified (reference allele longer than one base)      85       7         1   14.3%   2.6 to 51.3%   1.000
 
 control: all phased mutations 8846 maternal, 34115 paternal (sum 42961; published total with a parent assigned: 42,961)
 phasing rate: SNV 41.3%, insertion 13.8%, deletion 14.6%
+with 39 phased non-templated insertions, a maternal count of 14 or more (36%) would have been a significant excess over the SNV share of 20.6%

@@ -37,6 +37,10 @@ Leonhard sets out the history of complex life as seven stages. The conjecture on
 | 6 | Red algae become a universal pressure: an explosion of adaptations, two freezes (the Cryogenian glaciations), and the death of the first lineage | [The Red Dread](https://github.com/rdleonhard/red-dread) |
 | 7 | An early animal lineage parasitises the red algae and ends their dominance; the gut, the immune response and the first grazing and swimming animals follow | [After the Red Dread](https://github.com/rdleonhard/after-the-red-dread) |
 
+**How the author weighs the stages.** *22 December 2026, in his words, speaking of stages 3 to 7. One sentence is omitted where marked; GWC is his abbreviation for the Ghostwriter conjecture:* "The other stuff is offering explanations for what could've happened, but I would judge some of those separately. The Great Tumor explains why and how complex life ended up with a mesh, the Dread explains how animal life ended up bottlenecked so that it all sleeps. From there, I'm less certain as things get more complex leading into the Cambrian. The reason I'm delving into those is because I'm going to be asked 'how?' and I want to say 'here's a scenario'. … The real meat of this is GWC. If it's able to make predictions on my way to explaining 'how', then I think that helps."
+
+*Note by Claude:* the later stages are scenarios, and the claim to be tested is the one on this page. If a scenario turns out wrong, the conjecture here is untouched. If a scenario turns out right, that counts for the conjecture only where the prediction followed from it and from nothing else.
+
 ## The conjecture in plain words
 
 > **In one sentence, for scientists:** "What we observe as the evolution of complex life is really the evolution of its inherited bacteria to manipulate their substrate." (Leonhard, 20 December 2026. This states the conjecture. It is not a finding.)

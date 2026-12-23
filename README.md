@@ -194,7 +194,7 @@ Thirteen hypotheses, each of which can fail on its own. Full specifications, wit
 
 | | Hypothesis | Would count against it | Needs | State |
 | --- | --- | --- | --- | --- |
-| [H1](TESTS.md#h1-the-mothers-side) | Non-templated insertions show a maternal excess, against the paternal excess in point mutations | The two classes split the same way, or not at all | Public trio data; then a breeding colony | Untested |
+| [H1](TESTS.md#h1-the-mothers-side) | Non-templated insertions show a maternal excess, against the paternal excess in point mutations | The two classes split the same way, or not at all | Public trio data; then a breeding colony | **Partly run:** twice negative, and the template search has never been run by anyone |
 | [H2](TESTS.md#h2-the-phage-is-a-library) | The phage accumulates sequence from its host lineage | One ancient acquisition, unrelated to current hosts, no turnover | Public genomes | Not run |
 | [H3](TESTS.md#h3-a-recording-enzyme) | Some *Wolbachia* reverse transcriptases write DNA at a chosen site | All are selfish elements or debris | Public genomes | **Partly run:** retron search negative |
 | [H4](TESTS.md#h4-aimed-at-the-host) | Symbiont targeting machinery matches host sequence, not phage | Absent, or aimed at phage only | Public genomes, binding assays | **Partly run:** no CRISPR-Cas to score |
@@ -244,6 +244,13 @@ The author is an independent researcher with no laboratory and no institutional 
 Who is best placed: *Wolbachia* and phage WO genomics groups (H2 to H6, H10), laboratories with germ-free flies, worms or mice (H7), comparative genomicists (H6, H8, H9, H10), developmental bioelectricity labs (H11), phage biologists and anyone with an epithelial transcytosis assay (H12), **algal culture collections and anyone working on the volvocine series or other independent origins of multicellularity (H13)**, and anyone working on a population that is acquiring a complex trait in real time (H1).
 
 Results that go against the conjecture are recorded here with the same prominence as results that go for it.
+
+**Two results that went against it, both on the headline test.** *22 and 23 December 2026.*
+
+- **The Icelandic short-read check.** In the parent-of-origin table published with [Jónsson et al. 2017](https://doi.org/10.1038/nature24018), the predicted split was not found: 20.6% of point mutations came from the mother against 17.1% of insertions, the wrong way round for the prediction and nowhere near significance. Only 39 non-templated insertions could be phased at all, of which 3 were maternal. Write-up and code: [analysis/mothers-side](analysis/mothers-side/).
+- **The long-read check.** Four generations of CEPH 1463, sequenced five ways and over 95% phased, give 68% of de novo structural variants to the father, and 8 paternal against 2 maternal among euchromatic de novo insertions ([Porubsky et al. 2025](https://doi.org/10.1038/s41586-025-08922-2)). The largest non-tandem-repeat de novo insertion is 27 bases, against the 28-base ceiling the short-read data gave: long reads closed the detection gap for structural variants and the ceiling did not move. Cattle pedigrees point the same way.
+
+Neither is enough data to settle the matter, and neither is the test H1 actually specifies. **What survives is sharper than what fell.** Across every one of these studies, de novo insertions are classified by whether they match a known mobile element, never by whether their sequence exists anywhere else in that individual's genome. The one donor search ever performed was run on a single insertion and found the donor, about 23 megabases upstream. The signature this conjecture predicts, an insertion with no source in the host genome at all, **has never been looked for, in any species, by anyone**. The methods to look are demonstrated; the scale and the question are missing. Details under [H1](TESTS.md#h1-the-mothers-side).
 
 ## Related work by others
 

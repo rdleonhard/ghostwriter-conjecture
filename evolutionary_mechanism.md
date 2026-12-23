@@ -400,6 +400,20 @@ The search order that follows is specific. Look first in plants and their endoph
 - **Humans.** Bacterial RNA was reported in every human brain sample examined, including tissue removed in surgery, with one class, the alpha-proteobacteria, making up over 70% of it. It was located in the brain's support cells, and it persisted when brain material was placed in the brains of mice ([Branton et al. 2013](https://doi.org/10.1371/journal.pone.0054673)). *Wolbachia* belongs to that class; that last statement is from general knowledge and is not sourced.
 - **This is contested.** Another group reports that the method used in such studies can give false signals of bacteria in brain tissue ([Bedarf et al. 2021](https://doi.org/10.1186/s40168-021-01012-1)).
 
+*The author on the male's colony, 22 December 2026, in his words. One typo is corrected.* "Seems weird that the colony in the male brain wouldn't be added to the crew to be passed on through the mother. Maybe it is somehow. How? Ejaculate? I mean, the most efficient would be through kissing, maybe the better innovation as a permanent home of the male's colony, going to a progenitor you are more keen to stay around, spend resources on, and invest in the offspring. There would be some chemical signal in kissing couples that would release something from the brain with traces of a proteobacterium."
+
+**A check the author asked for: are the fish brain bacteria passed through the egg?** *Read by Claude from the full text of [Mani et al. 2024](https://doi.org/10.1126/sciadv.ado0277). The check did not find it.*
+
+- **The paper does not address eggs or inheritance.** Its authors name the blood as the likely source of the brain bacteria, and report that the brain community shares more than half its diversity with the gut and blood.
+- **The brain holds its own variant of one bacterium.** Every *Agrobacterium* grown from the brain carried the same change in one gene, and every one grown from the gut and blood lacked it. *Agrobacterium* is the genus that section 5 cites for installing DNA in plant hosts; nothing in this paper shows it doing so in fish.
+- **One kind appears to sit inside cells.** A *Mycoplasma* was seen in brain tissue close to cell nuclei, which the authors take to suggest it lives inside the cells.
+
+**Bacteria passed on by the male.** *Gathered by Claude at the author's direction and offered in support.*
+
+- **Inside the sperm.** In a leafhopper, most sperm heads carried several cells of an inherited bacterium, *Rickettsia*, inside the nucleus, and mating experiments showed it passing down from fathers as well as mothers ([Watanabe et al. 2014](https://doi.org/10.1073/pnas.1402476111)). *Rickettsia* is a close relative of *Wolbachia*; that statement is from general knowledge and is not sourced.
+- **At mating.** Paternal transmission of a symbiotic bacterium is reported in malaria mosquitoes ([Damiani et al. 2008](https://doi.org/10.1016/j.cub.2008.10.040)), and aphids acquire beneficial inherited bacteria through sex ([Moran & Dunbar 2006](https://doi.org/10.1073/pnas.0605772103)).
+- **By kissing.** A study of 21 couples measured the bacteria exchanged in a kiss and the effect of kissing on the partners' mouth bacteria ([Kort et al. 2014](https://doi.org/10.1186/2049-2618-2-41)). It concerns the mouth, not the brain.
+
 ## 9. The Cambrian radiation, and what the established accounts already explain
 
 The motivating case is the appearance of animal body plans in the Early Cambrian, concentrated around 530 to 520 million years ago within a window of roughly 541 to 514. The conjecture was built to address it. Honesty requires beginning with how much of it is already accounted for.
@@ -600,6 +614,7 @@ Peer-reviewed literature and preprints, consulted 3 and 4 October 2026, with the
 - Bozdag GO, Zamani-Dahaj SA, Day TC, et al. (2023). De novo evolution of macroscopic multicellularity. *Nature* 617(7962):747–754. [DOI](https://doi.org/10.1038/s41586-023-06052-1)
 - Branton WG, Ellestad KK, Maingat F, Wheatley BM, Rud E, Warren RL, Holt RA, Surette MG, Power C (2013). Brain microbial populations in HIV/AIDS: α-proteobacteria predominate independent of host immune status. *PLoS One* 8:e54673. [doi](https://doi.org/10.1371/journal.pone.0054673)
 - Butterfield NJ (2000). *Bangiomorpha pubescens* n. gen., n. sp.: implications for the evolution of sex, multicellularity, and the Mesoproterozoic/Neoproterozoic radiation of eukaryotes. *Paleobiology* 26:386–404. [doi](https://doi.org/10.1666/0094-8373(2000)026%3C0386:BPNGNS%3E2.0.CO;2)
+- Damiani C et al. (2008). Paternal transmission of symbiotic bacteria in malaria vectors. *Curr Biol* 18:R1087–R1088. [doi](https://doi.org/10.1016/j.cub.2008.10.040)
 - Dawkins R (1976). *The Selfish Gene*. Oxford University Press. Book.
 - Dedeine F, Vavre F, Fleury F, Loppin B, Hochberg ME, Bouletreau M (2001). Removing symbiotic *Wolbachia* bacteria specifically inhibits oogenesis in a parasitic wasp. *PNAS* 98:6247–6252. [doi](https://doi.org/10.1073/pnas.101304298)
 - Dillon RJ, Vennard CT, Charnley AK (2000). Exploitation of gut bacteria in the locust. *Nature* 403:851. [doi](https://doi.org/10.1038/35002669)
@@ -620,11 +635,13 @@ Peer-reviewed literature and preprints, consulted 3 and 4 October 2026, with the
 - Hosokawa T, Koga R, Kikuchi Y, Meng XY, Fukatsu T (2010). *Wolbachia* as a bacteriocyte-associated nutritional mutualist. *PNAS* 107:769–774. [doi](https://doi.org/10.1073/pnas.0911476107)
 - Janicke T, Häderer IK, Lajeunesse MJ, Anthes N (2016). Darwinian sex roles confirmed across the animal kingdom. *Sci Adv* 2:e1500983. [doi](https://doi.org/10.1126/sciadv.1500983)
 - Kochert G (1968). Differentiation of reproductive cells in *Volvox carteri*. *Journal of Protozoology* 15(3):438–452. [DOI](https://doi.org/10.1111/j.1550-7408.1968.tb02154.x) PubMed holds no abstract for this paper.
+- Kort R, Caspers M, van de Graaf A, van Egmond W, Keijser B, Roeselers G (2014). Shaping the oral microbiota through intimate kissing. *Microbiome* 2:41. [doi](https://doi.org/10.1186/2049-2618-2-41)
 - Krespach MKC, Stroe MC, Flak M, Komor AJ, Nietzsche S, Sasso S, Hertweck C, Brakhage AA (2021). Bacterial marginolactones trigger formation of algal gloeocapsoids, protective aggregates on the verge of multicellularity. *PNAS* 118(45):e2100892118. [DOI](https://doi.org/10.1073/pnas.2100892118)
 - Kuzdzal-Fick JJ, Fox SA, Strassmann JE, Queller DC (2011). High relatedness is necessary and sufficient to maintain multicellularity in *Dictyostelium*. *Science* 334(6062):1548–1551. [DOI](https://doi.org/10.1126/science.1213272)
 - Li Q, Korzan WJ, Ferrero DM, Chang RB, Roy DS, Buchi M, Lemon JK, Kaur AW et al. (2013). Synchronous evolution of an odor biosynthesis pathway and behavioral response. *Curr Biol* 23:11–20. [doi](https://doi.org/10.1016/j.cub.2012.10.047)
 - Lumley AJ, Michalczyk Ł, Kitson JJ, Spurgin LG, Morrison CA, Godwin JL, Dickinson ME, Martin OY et al. (2015). Sexual selection protects against extinction. *Nature* 522:470–3. [doi](https://doi.org/10.1038/nature14419)
 - Mani A, Henn C, Couch C, Patel S, Lieke T, Chan JTH, Korytar T, Salinas I (2024). A brain microbiome in salmonids at homeostasis. *Sci Adv* 10:eado0277. [doi](https://doi.org/10.1126/sciadv.ado0277)
+- Moran NA, Dunbar HE (2006). Sexual acquisition of beneficial symbionts in aphids. *PNAS* 103:12803–12806. [doi](https://doi.org/10.1073/pnas.0605772103)
 - Nagy LG, Ohm RA, Kovács GM, et al. (2014). Latent homology and convergent regulatory evolution underlies the repeated emergence of yeasts. *Nature Communications* 5:4471. [DOI](https://doi.org/10.1038/ncomms5471)
 - Nilsson DE, Pelger S (1994). A pessimistic estimate of the time required for an eye to evolve. *Proceedings of the Royal Society B* 256(1345):53–58. [doi:10.1098/rspb.1994.0048](https://doi.org/10.1098/rspb.1994.0048)
 - Pentz JT, MacGillivray K, DuBose JG, Conlin PL, Reinhardt E, Libby E, Ratcliff WC (2023). Evolutionary consequences of nascent multicellular life cycles. *eLife* 12:e84336. [DOI](https://doi.org/10.7554/eLife.84336)
@@ -644,6 +661,7 @@ Peer-reviewed literature and preprints, consulted 3 and 4 October 2026, with the
 - Stensmyr MC, Dweck HK, Farhan A, Ibba I, Strutz A, Mukunda L, Linz J, Grabe V et al. (2012). A conserved dedicated olfactory circuit for detecting harmful microbes in Drosophila. *Cell* 151:1345–57. [doi](https://doi.org/10.1016/j.cell.2012.09.046)
 - Stouthamer R, Luck RF, Hamilton WD (1990). Antibiotics cause parthenogenetic *Trichogramma* (Hymenoptera/Trichogrammatidae) to revert to sex. *PNAS* 87:2424–2427. [doi](https://doi.org/10.1073/pnas.87.7.2424)
 - Theis KR, Venkataraman A, Dycus JA, Koonter KD, Schmitt-Matzen EN, Wagner AP, Holekamp KE, Schmidt TM (2013). Symbiotic bacteria appear to mediate hyena social odors. *Proc Natl Acad Sci U S A* 110:19832–7. [doi](https://doi.org/10.1073/pnas.1306477110)
+- Watanabe K, Yukuhiro F, Matsuura Y, Fukatsu T, Noda H (2014). Intrasperm vertical symbiont transmission. *PNAS* 111:7433–7437. [doi](https://doi.org/10.1073/pnas.1402476111)
 - Wein T, Sorek R (2022). Bacterial origins of human cell-autonomous innate immune mechanisms. *Nature Reviews Immunology* 22:629–638. [DOI](https://doi.org/10.1038/s41577-022-00705-4)
 - Abegglen LM, Caulin AF, Chan A, et al. (2015). Potential mechanisms for cancer resistance in elephants and comparative cellular response to DNA damage in humans. *JAMA* 314:1850–1860. [DOI](https://doi.org/10.1001/jama.2015.13134)
 - Gordon HA, Bruckner-Kardoss E, Wostmann BS (1966). Aging in germ-free mice: life tables and lesions observed at natural death. *Journal of Gerontology* 21:380–387. [DOI](https://doi.org/10.1093/geronj/21.3.380) Cited by title only; no abstract in PubMed.

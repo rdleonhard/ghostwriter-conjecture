@@ -347,6 +347,29 @@ Three considerations turn this obstacle into a set of directions for where to se
 
 The search order that follows is specific. Look first in plants and their endophytes, then in cnidarians, placozoans and sponges, then in arthropods with ancient vertically transmitted symbionts, and last in vertebrates. If a microbially dependent mutational signature is found in vertebrates but not in plants, the conjecture is in difficulty on its own reasoning, because vertebrates present the harder barrier.
 
+### The two sexes, and smell
+
+*The author's view, 22 December 2026, in his words. "Egregore" is his term for the body taken as a single individual.* He holds that "sexual distinction between male and female egregores is a method to test a mutation for fitness. And the act of sex is the method of bringing the fit males back. This is the reason for higher variance of mutation in males. The maternal line is more protected. Likely an ideal strategy is the ant colony where the queen is protected underground without competitors. Early in the development of male / female distinction, we'd see the simple test of sending the males outward, then meeting the females after their 'test'. The ones that made this arduous journey may breed. This is also likely the reason males will develop a detrimental adaption that signals his fitness to survive regardless of being saddled with such, like the peacock and antlers of various animals that are otherwise useless. I'm also curious about the sense of smell. This seems like it'd be entirely bacterial communications, where the crew decides if the egregore engages with something, from eating to breeding. It's likely how the crew gets its input conveyed to the egregore proper as either a 'gross' or 'yummy'."
+
+*Published work that bears on this, gathered by Claude at the author's direction and offered in support. The author stated the view above before Claude looked any of it up. None of these papers proposes that bacteria are responsible for the two sexes. Claude's pushback on this passage has not been written yet.*
+
+**Males as the tested sex.**
+
+- New point mutations come mostly through the father, as section 10.2 sets out.
+- Across animals, sexual selection acts more strongly on males ([Janicke et al. 2016](https://doi.org/10.1126/sciadv.1500983)).
+- Selection on males has been proposed as the way a population clears harmful mutations at little cost to the number of offspring ([Whitlock & Agrawal 2009](https://doi.org/10.1111/j.1558-5646.2008.00558.x)). In seed beetles, variation in male fitness tracked the load of harmful mutations and variation in female fitness did not ([Grieshop et al. 2021](https://doi.org/10.1002/evl3.239)).
+- Flour beetles kept for six to seven years under strong sexual selection survived twenty generations of inbreeding. Lines kept under weak or no sexual selection were all extinct by the tenth ([Lumley et al. 2015](https://doi.org/10.1038/nature14419)).
+- The costly ornament was proposed as a signal of heritable resistance to parasites ([Hamilton & Zuk 1982](https://doi.org/10.1126/science.7123238)).
+
+**Smell.**
+
+- Rats raised without bacteria lose the individual odour of their urine and regain it when recolonised ([Singh et al. 1990](https://doi.org/10.1007/BF01014099)).
+- The scent that attracts mice to their own species, trimethylamine, is made in two steps, one by gut bacteria and one by a liver enzyme, and is read by one olfactory receptor ([Li et al. 2013](https://doi.org/10.1016/j.cub.2012.10.047)).
+- In hyenas, the bacteria of the scent glands vary with the odour profile, and both vary with sex and reproductive state ([Theis et al. 2013](https://doi.org/10.1073/pnas.1306477110)).
+- Locusts use their gut bacteria to make a component of the pheromone that draws them together ([Dillon et al. 2000](https://doi.org/10.1038/35002669)).
+- Flies have a dedicated olfactory circuit for detecting harmful microbes ([Stensmyr et al. 2012](https://doi.org/10.1016/j.cell.2012.09.046)), and a family of receptors in the mammalian nose belongs to a class that detects bacterial peptides ([Rivière et al. 2009](https://doi.org/10.1038/nature08029)).
+- Gut bacteria were reported to set mating preference in flies ([Sharon et al. 2011](https://doi.org/10.4161/gmic.2.3.16103)). A later attempt to repeat that result did not succeed; that statement is from Claude's general knowledge and is not sourced here.
+
 ## 9. The Cambrian radiation, and what the established accounts already explain
 
 The motivating case is the appearance of animal body plans in the Early Cambrian, concentrated around 530 to 520 million years ago within a window of roughly 541 to 514. The conjecture was built to address it. Honesty requires beginning with how much of it is already accounted for.
@@ -544,17 +567,23 @@ Peer-reviewed literature and preprints, consulted 3 and 4 October 2026, with the
 - Aktipis CA, Boddy AM, Jansen G, Hibner U, Hochberg ME, Maley CC, Wilkinson GS (2015). Cancer across the tree of life: cooperation and cheating in multicellularity. *Philosophical Transactions of the Royal Society B* 370(1673):20140219. [DOI](https://doi.org/10.1098/rstb.2014.0219)
 - Bozdag GO, Zamani-Dahaj SA, Day TC, et al. (2023). De novo evolution of macroscopic multicellularity. *Nature* 617(7962):747–754. [DOI](https://doi.org/10.1038/s41586-023-06052-1)
 - Dawkins R (1976). *The Selfish Gene*. Oxford University Press. Book.
+- Dillon RJ, Vennard CT, Charnley AK (2000). Exploitation of gut bacteria in the locust. *Nature* 403:851. [doi](https://doi.org/10.1038/35002669)
 - Ferris P, Olson BJSC, De Hoff PL, et al. (2010). Evolution of an expanded sex-determining locus in *Volvox*. *Science* 328(5976):351–354. [DOI](https://doi.org/10.1126/science.1186222)
 - Graham LA, Davies PL (2021). Horizontal gene transfer in vertebrates: a fishy tale. *Trends in Genetics* 37(6):501–503. [DOI](https://doi.org/10.1016/j.tig.2021.02.006)
 - Graham LA, Lougheed SC, Ewart KV, Davies PL (2008). Lateral transfer of a lectin-like antifreeze protein gene in fishes. *PLoS ONE* 3(7):e2616. [DOI](https://doi.org/10.1371/journal.pone.0002616)
+- Grieshop K, Maurizio PL, Arnqvist G, Berger D (2021). Selection in males purges the mutation load on female fitness. *Evol Lett* 5:328–343. [doi](https://doi.org/10.1002/evl3.239)
 - Grochau-Wright ZI, Hanschen ER, Ferris PJ, Hamaji T, Nozaki H, Olson BJSC, Michod RE (2017). Genetic basis for soma is present in undifferentiated volvocine green algae. *Journal of Evolutionary Biology* 30(6):1205–1218. [DOI](https://doi.org/10.1111/jeb.13100)
+- Hamilton WD, Zuk M (1982). Heritable true fitness and bright birds: a role for parasites?. *Science* 218:384–7. [doi](https://doi.org/10.1126/science.7123238)
 - Havird JC, Forsythe ES, Williams AM, Werren JH, Dowling DK, Sloan DB (2019). Selfish mitonuclear conflict. *Current Biology* 29(11):R496–R511. [DOI](https://doi.org/10.1016/j.cub.2019.03.020)
 - Hehemann JH, Correc G, Barbeyron T, et al. (2010). Transfer of carbohydrate-active enzymes from marine bacteria to Japanese gut microbiota. *Nature* 464(7290):908–912. [doi:10.1038/nature08937](https://doi.org/10.1038/nature08937)
 - Hornett EA, Charlat S, Duplouy AMR, Davies N, Roderick GK, Wedell N, Hurst GDD (2006). Evolution of male-killer suppression in a natural population. *PLoS Biology* 4(9):e283. [DOI](https://doi.org/10.1371/journal.pbio.0040283)
 - Hornett EA, Duplouy AMR, Davies N, Roderick GK, Wedell N, Hurst GDD, Charlat S (2008). You can't keep a good parasite down: evolution of a male-killer suppressor uncovers cytoplasmic incompatibility. *Evolution* 62(5):1258–1263. [DOI](https://doi.org/10.1111/j.1558-5646.2008.00353.x)
+- Janicke T, Häderer IK, Lajeunesse MJ, Anthes N (2016). Darwinian sex roles confirmed across the animal kingdom. *Sci Adv* 2:e1500983. [doi](https://doi.org/10.1126/sciadv.1500983)
 - Kochert G (1968). Differentiation of reproductive cells in *Volvox carteri*. *Journal of Protozoology* 15(3):438–452. [DOI](https://doi.org/10.1111/j.1550-7408.1968.tb02154.x) PubMed holds no abstract for this paper.
 - Krespach MKC, Stroe MC, Flak M, Komor AJ, Nietzsche S, Sasso S, Hertweck C, Brakhage AA (2021). Bacterial marginolactones trigger formation of algal gloeocapsoids, protective aggregates on the verge of multicellularity. *PNAS* 118(45):e2100892118. [DOI](https://doi.org/10.1073/pnas.2100892118)
 - Kuzdzal-Fick JJ, Fox SA, Strassmann JE, Queller DC (2011). High relatedness is necessary and sufficient to maintain multicellularity in *Dictyostelium*. *Science* 334(6062):1548–1551. [DOI](https://doi.org/10.1126/science.1213272)
+- Li Q, Korzan WJ, Ferrero DM, Chang RB, Roy DS, Buchi M, Lemon JK, Kaur AW et al. (2013). Synchronous evolution of an odor biosynthesis pathway and behavioral response. *Curr Biol* 23:11–20. [doi](https://doi.org/10.1016/j.cub.2012.10.047)
+- Lumley AJ, Michalczyk Ł, Kitson JJ, Spurgin LG, Morrison CA, Godwin JL, Dickinson ME, Martin OY et al. (2015). Sexual selection protects against extinction. *Nature* 522:470–3. [doi](https://doi.org/10.1038/nature14419)
 - Nagy LG, Ohm RA, Kovács GM, et al. (2014). Latent homology and convergent regulatory evolution underlies the repeated emergence of yeasts. *Nature Communications* 5:4471. [DOI](https://doi.org/10.1038/ncomms5471)
 - Nilsson DE, Pelger S (1994). A pessimistic estimate of the time required for an eye to evolve. *Proceedings of the Royal Society B* 256(1345):53–58. [doi:10.1098/rspb.1994.0048](https://doi.org/10.1098/rspb.1994.0048)
 - Pentz JT, MacGillivray K, DuBose JG, Conlin PL, Reinhardt E, Libby E, Ratcliff WC (2023). Evolutionary consequences of nascent multicellular life cycles. *eLife* 12:e84336. [DOI](https://doi.org/10.7554/eLife.84336)
@@ -565,7 +594,12 @@ Peer-reviewed literature and preprints, consulted 3 and 4 October 2026, with the
 - Kapitonov VV, Jurka J (2005). RAG1 core and V(D)J recombination signal sequences were derived from Transib transposons. *PLoS Biology* 3:e181. [DOI](https://doi.org/10.1371/journal.pbio.0030181)
 - Kranzusch PJ (2026). Shared principles of human and bacterial antiviral immunity. *Nature* 656:307–319. [DOI](https://doi.org/10.1038/s41586-026-10756-5)
 - Morehouse BR, Govande AA, Millman A, et al. (2020). STING cyclic dinucleotide sensing originated in bacteria. *Nature* 586:429–433. [DOI](https://doi.org/10.1038/s41586-020-2719-5)
+- Rivière S, Challet L, Fluegge D, Spehr M, Rodriguez I (2009). Formyl peptide receptor-like proteins are a novel family of vomeronasal chemosensors. *Nature* 459:574–7. [doi](https://doi.org/10.1038/nature08029)
 - Rosado CJ, Buckle AM, Law RHP, et al. (2007). A common fold mediates vertebrate defense and bacterial attack. *Science* 317:1548–1551. [DOI](https://doi.org/10.1126/science.1144706)
+- Sharon G, Segal D, Zilber-Rosenberg I, Rosenberg E (2011). Symbiotic bacteria are responsible for diet-induced mating preference in Drosophila melanogaster, providing support for the hologenome concept of evolution. *Gut Microbes* 2:190–2. [doi](https://doi.org/10.4161/gmic.2.3.16103)
+- Singh PB, Herbert J, Roser B, Arnott L, Tucker DK, Brown RE (1990). Rearing rats in a germ-free environment eliminates their odors of individuality. *J Chem Ecol* 16:1667–82. [doi](https://doi.org/10.1007/BF01014099)
+- Stensmyr MC, Dweck HK, Farhan A, Ibba I, Strutz A, Mukunda L, Linz J, Grabe V et al. (2012). A conserved dedicated olfactory circuit for detecting harmful microbes in Drosophila. *Cell* 151:1345–57. [doi](https://doi.org/10.1016/j.cell.2012.09.046)
+- Theis KR, Venkataraman A, Dycus JA, Koonter KD, Schmitt-Matzen EN, Wagner AP, Holekamp KE, Schmidt TM (2013). Symbiotic bacteria appear to mediate hyena social odors. *Proc Natl Acad Sci U S A* 110:19832–7. [doi](https://doi.org/10.1073/pnas.1306477110)
 - Wein T, Sorek R (2022). Bacterial origins of human cell-autonomous innate immune mechanisms. *Nature Reviews Immunology* 22:629–638. [DOI](https://doi.org/10.1038/s41577-022-00705-4)
 - Abegglen LM, Caulin AF, Chan A, et al. (2015). Potential mechanisms for cancer resistance in elephants and comparative cellular response to DNA damage in humans. *JAMA* 314:1850–1860. [DOI](https://doi.org/10.1001/jama.2015.13134)
 - Gordon HA, Bruckner-Kardoss E, Wostmann BS (1966). Aging in germ-free mice: life tables and lesions observed at natural death. *Journal of Gerontology* 21:380–387. [DOI](https://doi.org/10.1093/geronj/21.3.380) Cited by title only; no abstract in PubMed.
@@ -573,6 +607,7 @@ Peer-reviewed literature and preprints, consulted 3 and 4 October 2026, with the
 - Jaillard S, Akloul L, Beaumont M, et al. (2016). Array-CGH diagnosis in ovarian failure: identification of new molecular actors for ovarian physiology. *Journal of Ovarian Research* 9:63. [DOI](https://doi.org/10.1186/s13048-016-0272-5)
 - Metzger MJ, Villalba A, Carballal MJ, et al. (2016). Widespread transmission of independent cancer lineages within multiple bivalve species. *Nature* 534:705–709. [DOI](https://doi.org/10.1038/nature18599)
 - Dapito DH, Mencin A, Gwak GY, et al. (2012). Promotion of hepatocellular carcinoma by the intestinal microbiota and TLR4. *Cancer Cell* 21:504–516. [DOI](https://doi.org/10.1016/j.ccr.2012.02.007)
+- Whitlock MC, Agrawal AF (2009). Purging the genome with sexual selection: reducing mutation load through selection on males. *Evolution* 63:569–82. [doi](https://doi.org/10.1111/j.1558-5646.2008.00558.x)
 - Zhan Y, Chen PJ, Sadler WD, et al. (2013). Gut microbiota protects against gastrointestinal tumorigenesis caused by epithelial injury. *Cancer Research* 73:7199–7210. [DOI](https://doi.org/10.1158/0008-5472.CAN-13-0827)
 - Rathje K, Mortzfeld B, Hoeppner MP, Taubenheim J, Bosch TCG, Klimovich A (2020). Dynamic interactions within the host-associated microbiota cause tumor formation in the basal metazoan Hydra. *PLoS Pathogens* 16:e1008375. [DOI](https://doi.org/10.1371/journal.ppat.1008375)
 - Weiland-Bräuer N, Pinnow N, Langfeldt D, et al. (2020). The native microbiome is crucial for offspring generation and fitness of *Aurelia aurita*. *mBio* 11:e02336-20. [DOI](https://doi.org/10.1128/mBio.02336-20)

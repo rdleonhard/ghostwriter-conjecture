@@ -194,6 +194,78 @@ Leaving to live free never helped the gene. Where living free paid, the meshes b
 
 *Claude's pushback on this, which is not the author's view.* The standard reply turns on who "you" is. In a body regrown from one cell, every other cell carries the same genes. Selection counts copies of a gene wherever they sit, so a gene can gain while the cell it sits in loses, provided the other cells are its copies. On that account the gene needs no idea of a colony. Claude also notes where the author and the standard account agree: the cells of bodies alive today are held in exactly this way, and most never reproduce on their own. The disagreement is over what first held them. The model's part 3 sides with the author on one point: wherever living free paid better than staying, free cells replaced the meshes.
 
+## The single-cell case with a rarer mutation, and with cancer
+
+*Added 22 December 2026 at the author's request. Code: [`rare_mutation.py`](rare_mutation.py). It took about 17 minutes on eight cores.*
+
+**The author's objection,** in his words of that date: "my understanding is that you ran it with impossible logic where the single cell had a random mutation that either would or wouldn't help the colony, then applied natural selection. If that's true, I'd add the actual statistical chance a mutation would benefit the colony (which, if you do it right, is Boltzmann Brain levels of improbable)." He also asked for the cost of a body that carries the mutation, grows, and then dies of cancer.
+
+**He is right about what was assumed.** Every run above gave each cell division a 1 in 100,000 chance of producing a gene that helps the whole colony, or 1 in 10 million in one set of runs. Neither figure was measured. This section makes that chance the variable.
+
+Everything here is a colony that regrows from one cell to 4,096 cells. The gene costs its cell 2%. There are 20 runs per setting.
+
+### Part A. Making the mutation rarer
+
+| Chance per cell division of gaining the gene | 300 colonies, 50% benefit | 3,000 colonies, 50% benefit | 300 colonies, 5% benefit |
+| ---: | ---: | ---: | ---: |
+| 1 in 10,000 | 18 | | 100 |
+| 1 in 100,000 | 36 | | 398 |
+| 1 in a million | 498 | 46 | 2,292 |
+| 1 in 10 million | 4,876 | 338 | 28,731 |
+| 1 in 100 million | 17,397 | 3,275 | |
+
+The figures are the median number of colony generations before the gene was in more than half of all cells. The gene took over in 20 of 20 runs at every setting; the slowest single run took 239,208 generations ([`results/egg1_rare_mutation.csv`](results/egg1_rare_mutation.csv)).
+
+- **A rarer mutation is slower in proportion, and is never stopped.** Ten times rarer means about ten times the wait. Ten times as many colonies means about a tenth of the wait.
+- **The rule that fits these runs.** Count one colony living for one generation as one colony lifetime. With a 50% benefit the gene took over after roughly 0.1 colony lifetimes divided by the chance per division. With a 5% benefit it was roughly 1 divided by the chance.
+
+### What the rule gives for a real mutation
+
+*This is an extrapolation by Claude, not a result. The rarest mutation simulated is 1 in 100 million.* The chance of a change at any one base of DNA in one cell division is taken as 1 in 10 billion. That is Claude's figure from general knowledge of the measurements in yeast and in a single-celled green alga ([Zhu et al. 2014](https://doi.org/10.1073/pnas.1323011111); [Ness et al. 2015](https://doi.org/10.1101/gr.191494.115)); the abstracts of those papers do not state it, and it has not been checked against their full text.
+
+| What has to happen in one cell division | Chance | Colony lifetimes needed |
+| --- | ---: | ---: |
+| Any one of about 1,000 changes that would break one gene (the number 1,000 is an assumption) | 1 in 10 million | 1 million to 10 million |
+| One particular base change | 1 in 10^10 | 10^9 to 10^10 |
+| Two particular changes at once | 1 in 10^20 | 10^19 to 10^20 |
+| Three at once | 1 in 10^30 | 10^29 to 10^30 |
+| Five at once | 1 in 10^50 | 10^49 to 10^50 |
+| Ten at once | 1 in 10^100 | 10^99 to 10^100 |
+
+For scale, a billion colonies kept for a billion generations is 10^18 colony lifetimes. The roughly 10^40 cell divisions in the history of life, the unsourced figure used above, would make at most about 10^36 colonies of this size.
+
+- **A benefit that takes one change is within reach.**
+- **A benefit that needs three or more particular changes at once is out of reach of any population,** and five at once is beyond every cell division there has ever been. For anything of that kind the author's description holds in this model.
+- **The model cannot say which kind a real body-level adaptation is.** That is the question the two accounts divide on. The standard account holds that such adaptations are reached one change at a time, each kept because it helps or does no harm. The author holds that a major adaptation is not reachable that way.
+
+### Part B. Cancer
+
+A cell can turn selfish at any division. A selfish cell divides faster, and a body leaves fewer offspring in proportion to its share of selfish cells; a body made entirely of them leaves none. The gene arises at 1 in 100,000 per division ([`results/egg2_cancer.csv`](results/egg2_cancer.csv)).
+
+| Chance per cell division of turning selfish | Selfish cells divide 10% faster | Twice as fast | With the rule that a body dies if more than 1% of its cells are selfish |
+| ---: | ---: | ---: | ---: |
+| none | 20 of 20 | 20 of 20 | 20 of 20 |
+| 1 in a million | 20 of 20 | 20 of 20 | 20 of 20 |
+| 1 in 100,000 | 20 of 20 | 20 of 20 | 20 of 20 |
+| 1 in 10,000 | 20 of 20 | 20 of 20 | 20 of 20 |
+| 1 in 1,000 | 20 of 20 | 20 of 20 | 20 of 20 |
+| 1 in 100 | 20 of 20 | 20 of 20 | every body died, in 20 of 20 runs |
+
+- **Cancer did not hold the gene back.** The wait stayed between about 30 and 80 generations at every rate. A body that starts from one cell starts clean, so selfish cells are not handed on unless the founding cell is one, and that body leaves nothing.
+- **When cancer is common enough to kill, it kills every body,** with the gene or without it. At 1 in 100 a body grown from a healthy cell was about 16% selfish, and none stayed under the 1% limit.
+- **These bodies are small.** A body of 4,096 cells is 12 rounds of division from its founding cell. A body of trillions is about 40 rounds, with far more divisions in which a selfish cell can arise. The model does not reach that size, so it cannot say what cancer does to a large body.
+
+### Where this agrees with the conjecture
+
+- **The supply of helpful mutations was assumed, as the author said.**
+- **If a body-level adaptation needs several particular changes to arrive together in one cell, no number of bodies is enough,** egg or no egg.
+
+### Claude's pushback
+
+- **The improbability comes from requiring the changes at once.** One change at a time, the same rule gives waits a large population can meet. Nothing in the model shows that the changes must come together.
+- **A single change that makes cells stay together has been reported.** In yeast, breaking one gene (*ACE2*) leaves daughter cells attached to their mothers ([Ratcliff et al. 2015](https://doi.org/10.1038/ncomms7102)). The author's position on the yeast experiments is in [the paper](../../evolutionary_mechanism.md).
+- **The benefit is still assumed.** The model says how long a helpful gene takes to arrive and spread. It does not say that any single change helps a colony.
+
 ## What the model leaves out
 
 - **A way out.** In experiments 1 to 5 a cell cannot leave its colony. The calculation of 21 December 2026, above, adds two ways of leaving.

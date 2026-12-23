@@ -423,6 +423,16 @@ The search order that follows is specific. Look first in plants and their endoph
 - **The hippocampus keeps a brood.** It is one of the few places in the adult brain where new neurons are born. That statement is from general knowledge and is not sourced.
 - **Bacteria affect that brood.** Adult mice given antibiotics made fewer new neurons in the hippocampus and retained memories less well, and probiotics or exercise brought both back ([Möhle et al. 2016](https://doi.org/10.1016/j.celrep.2016.04.074)). The bacteria in that study are those of the gut.
 
+*The author on whether the editor outlives its host, 23 December 2026, in his words. One phrase is corrected, and a passage on another subject is omitted where marked.* "Can the ghostwriter survive after the egregore dies? I'd think he'd be a robust beast in and of himself. Certainly the most dominant species on the planet. Will he pack up his bags and bail if things get too tough? …"
+
+**The inherited bacterium outside its host, and moving between hosts.** *Gathered by Claude in answer to the author's question and offered in support.*
+
+- **It survives outside a cell.** Purified *Wolbachia* stayed alive in cell-free liquid for up to a week with no loss of viability. It did not multiply there, and at every time point it could re-enter cells and set up a stable infection ([Rasgon et al. 2006](https://doi.org/10.1128/AEM.01673-06)).
+- **It passes to whatever eats its host.** Woodlice free of *Wolbachia* carried it in several organs after eating infected woodlice ([Le Clec'h et al. 2013](https://doi.org/10.1371/journal.pone.0060232)).
+- **It waits in a plant.** After infected whiteflies fed on cotton leaves, *Wolbachia* persisted in the leaves for at least 50 days. Most uninfected whiteflies that then fed there became infected and passed it to their offspring ([Li et al. 2017](https://doi.org/10.1038/ismej.2016.164)).
+- **Its family tree does not follow its hosts'.** Both of the last two papers give this as the reason to think it changes hosts often.
+- **A relative of an insect's inherited bacterium lives free.** A bacterium isolated from a human wound is a close relative of the inherited bacterium of the tsetse fly, and the authors take its ancestors to be the stock from which several such insect bacteria descend ([Clayton et al. 2012](https://doi.org/10.1371/journal.pgen.1002990)).
+
 ## 9. The Cambrian radiation, and what the established accounts already explain
 
 The motivating case is the appearance of animal body plans in the Early Cambrian, concentrated around 530 to 520 million years ago within a window of roughly 541 to 514. The conjecture was built to address it. Honesty requires beginning with how much of it is already accounted for.
@@ -625,6 +635,7 @@ Peer-reviewed literature and preprints, consulted 3 and 4 October 2026, with the
 - Branton WG, Ellestad KK, Maingat F, Wheatley BM, Rud E, Warren RL, Holt RA, Surette MG, Power C (2013). Brain microbial populations in HIV/AIDS: α-proteobacteria predominate independent of host immune status. *PLoS One* 8:e54673. [doi](https://doi.org/10.1371/journal.pone.0054673)
 - Butterfield NJ (2000). *Bangiomorpha pubescens* n. gen., n. sp.: implications for the evolution of sex, multicellularity, and the Mesoproterozoic/Neoproterozoic radiation of eukaryotes. *Paleobiology* 26:386–404. [doi](https://doi.org/10.1666/0094-8373(2000)026%3C0386:BPNGNS%3E2.0.CO;2)
 - Caragata EP, Rancès E, Hedges LM, Gofton AW, Johnson KN, O'Neill SL, McGraw EA (2013). Dietary cholesterol modulates pathogen blocking by *Wolbachia*. *PLoS Pathog* 9:e1003459. [doi](https://doi.org/10.1371/journal.ppat.1003459)
+- Clayton AL, Oakeson KF, Gutin M, Pontes A, Dunn DM, von Niederhausern AC, Weiss RB, Fisher M, Dale C (2012). A novel human-infection-derived bacterium provides insights into the evolutionary origins of mutualistic insect-bacterial symbioses. *PLoS Genet* 8:e1002990. [doi](https://doi.org/10.1371/journal.pgen.1002990)
 - Damiani C et al. (2008). Paternal transmission of symbiotic bacteria in malaria vectors. *Curr Biol* 18:R1087–R1088. [doi](https://doi.org/10.1016/j.cub.2008.10.040)
 - Dawkins R (1976). *The Selfish Gene*. Oxford University Press. Book.
 - Dedeine F, Vavre F, Fleury F, Loppin B, Hochberg ME, Bouletreau M (2001). Removing symbiotic *Wolbachia* bacteria specifically inhibits oogenesis in a parasitic wasp. *PNAS* 98:6247–6252. [doi](https://doi.org/10.1073/pnas.101304298)
@@ -649,7 +660,9 @@ Peer-reviewed literature and preprints, consulted 3 and 4 October 2026, with the
 - Kort R, Caspers M, van de Graaf A, van Egmond W, Keijser B, Roeselers G (2014). Shaping the oral microbiota through intimate kissing. *Microbiome* 2:41. [doi](https://doi.org/10.1186/2049-2618-2-41)
 - Krespach MKC, Stroe MC, Flak M, Komor AJ, Nietzsche S, Sasso S, Hertweck C, Brakhage AA (2021). Bacterial marginolactones trigger formation of algal gloeocapsoids, protective aggregates on the verge of multicellularity. *PNAS* 118(45):e2100892118. [DOI](https://doi.org/10.1073/pnas.2100892118)
 - Kuzdzal-Fick JJ, Fox SA, Strassmann JE, Queller DC (2011). High relatedness is necessary and sufficient to maintain multicellularity in *Dictyostelium*. *Science* 334(6062):1548–1551. [DOI](https://doi.org/10.1126/science.1213272)
+- Le Clec'h W, Chevalier FD, Genty L, Bertaux J, Bouchon D, Sicard M (2013). Cannibalism and predation as paths for horizontal passage of *Wolbachia* between terrestrial isopods. *PLoS One* 8:e60232. [doi](https://doi.org/10.1371/journal.pone.0060232)
 - Li Q, Korzan WJ, Ferrero DM, Chang RB, Roy DS, Buchi M, Lemon JK, Kaur AW et al. (2013). Synchronous evolution of an odor biosynthesis pathway and behavioral response. *Curr Biol* 23:11–20. [doi](https://doi.org/10.1016/j.cub.2012.10.047)
+- Li SJ, Ahmed MZ, Lv N, Shi PQ, Wang XM, Huang JL, Qiu BL (2017). Plant-mediated horizontal transmission of *Wolbachia* between whiteflies. *ISME J* 11:1019–1028. [doi](https://doi.org/10.1038/ismej.2016.164)
 - Lumley AJ, Michalczyk Ł, Kitson JJ, Spurgin LG, Morrison CA, Godwin JL, Dickinson ME, Martin OY et al. (2015). Sexual selection protects against extinction. *Nature* 522:470–3. [doi](https://doi.org/10.1038/nature14419)
 - Mani A, Henn C, Couch C, Patel S, Lieke T, Chan JTH, Korytar T, Salinas I (2024). A brain microbiome in salmonids at homeostasis. *Sci Adv* 10:eado0277. [doi](https://doi.org/10.1126/sciadv.ado0277)
 - Moran NA, Dunbar HE (2006). Sexual acquisition of beneficial symbionts in aphids. *PNAS* 103:12803–12806. [doi](https://doi.org/10.1073/pnas.0605772103)
@@ -657,6 +670,7 @@ Peer-reviewed literature and preprints, consulted 3 and 4 October 2026, with the
 - Nagy LG, Ohm RA, Kovács GM, et al. (2014). Latent homology and convergent regulatory evolution underlies the repeated emergence of yeasts. *Nature Communications* 5:4471. [DOI](https://doi.org/10.1038/ncomms5471)
 - Nilsson DE, Pelger S (1994). A pessimistic estimate of the time required for an eye to evolve. *Proceedings of the Royal Society B* 256(1345):53–58. [doi:10.1098/rspb.1994.0048](https://doi.org/10.1098/rspb.1994.0048)
 - Pentz JT, MacGillivray K, DuBose JG, Conlin PL, Reinhardt E, Libby E, Ratcliff WC (2023). Evolutionary consequences of nascent multicellular life cycles. *eLife* 12:e84336. [DOI](https://doi.org/10.7554/eLife.84336)
+- Rasgon JL, Gamston CE, Ren X (2006). Survival of *Wolbachia pipientis* in cell-free medium. *Appl Environ Microbiol* 72:6934–6937. [doi](https://doi.org/10.1128/AEM.01673-06)
 - Ratcliff WC, Denison RF, Borrello M, Travisano M (2012). Experimental evolution of multicellularity. *PNAS* 109(5):1595–1600. [DOI](https://doi.org/10.1073/pnas.1115323109)
 - Ratcliff WC, Herron MD, Howell K, Pentz JT, Rosenzweig F, Travisano M (2013). Experimental evolution of an alternating uni- and multicellular life cycle in *Chlamydomonas reinhardtii*. *Nature Communications* 4:2742. [DOI](https://doi.org/10.1038/ncomms3742)
 - Huang S, Tao X, Yuan S, et al. (2016). Discovery of an active RAG transposon illuminates the origins of V(D)J recombination. *Cell* 166:102–114. [DOI](https://doi.org/10.1016/j.cell.2016.05.032)

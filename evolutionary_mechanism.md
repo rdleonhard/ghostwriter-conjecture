@@ -564,6 +564,12 @@ So on the author's reading: the body's only licensed gene-editing workshop sits 
 3. Semen bacteria being present says nothing about any of them reaching the embryo or the germline.
 4. Germinal-centre hypermutation is a library of antibody variants in somatic cells that die with the body. Nothing in the cited work shows material moving from it into the germline, and nothing shows any bacterium directing it. The convergence of address — waste pipe, editing shop, transposon-derived tool — is real; the ownership is the author's inference.
 
+### The picture in one piece
+
+*The author, 23 December 2026, in his words, summarising the section above.* "Complex life is some jelly-bean shaped geneticist, and his clones, broods, and crew. He currently resides in his command center of our hippocampus. He has the workshop in the lymph nodes. We are alien spaceships made out of an ancient tumor."
+
+*Claude's note on what that summary does and does not rest on, at the author's direction.* Each clause names something argued above or in another paper in the sequence, and each carries a different standing. The "ancient tumor" is stage 3 of the author's sequence and is argued in [The Great Tumor](https://github.com/rdleonhard/great-tumor); it is a conjecture about the Francevillian fossils and is not established. The "crew" is the inherited-bacterium claim of this paper, which is untested. The "command center" in the hippocampus is the author's prediction of 22 December 2026, recorded above; no resident bacterium has been reported in a mammalian hippocampus, and the brain-microbiome reports it would rest on are contested as contamination. The "workshop in the lymph nodes" is his proposal of 23 December 2026; what is established there is that the brain drains to the cervical lymph nodes and that the germinal centre rewrites immunoglobulin genes with a DNA-modifying enzyme and a transposon-derived recombinase. Nothing published connects the two, and no material has been shown moving from a germinal centre into a germline. The single word doing the most work is "geneticist", which is Link 3 of this paper, and Link 3 has never been observed.
+
 ## 9. The Cambrian radiation, and what the established accounts already explain
 
 The motivating case is the appearance of animal body plans in the Early Cambrian, concentrated around 530 to 520 million years ago within a window of roughly 541 to 514. The conjecture was built to address it. Honesty requires beginning with how much of it is already accounted for.

@@ -26,6 +26,25 @@ The paper also accepts a burden it cannot yet discharge. Adaptation looks design
 
 Two tests carry the weight. The first tests necessity: a body of many eukaryotic cells, kept free of prokaryotes and under selection, either gains a new adaptation from a mutation that arose while it was sterile, or it does not. If it does, the conjecture is wrong. The second tests authorship: because editing a small number of high-investment oocytes is tractable where editing a vast sperm pool is not, large coordinated innovations should enter lineages maternally at above-chance rates, against a background in which ordinary point mutation is strongly paternally biased. Neither test has been run as specified here. Laboratory yeast that evolve as multicellular groups in culture are the nearest thing in the record to the first. Section 11 sets them out as what Claude regards as the strongest experimental objection, with the author's reply, which is that they are weak, and the prediction he makes about them.
 
+## Contents
+
+| | |
+| --- | --- |
+| **1** | [The claim: what a cell can do and a colony cannot](#1-the-claim-what-a-cell-can-do-and-a-colony-cannot) — the argument, the standard answer, the author's reply |
+| **2** | [The argument in two halves, with evidentiary status](#2-the-argument-in-two-halves-with-evidentiary-status) — necessity and authorship, kept apart |
+| **3** | [The endosymbiotic precedent](#3-the-endosymbiotic-precedent) |
+| **4** | [Link 1: prokaryotes write and edit DNA](#4-link-1-prokaryotes-write-and-edit-dna-strongly-supported) — strongly supported |
+| **5** | [Link 2: material crosses into hosts](#5-link-2-material-crosses-into-hosts-crossing-is-documented-installation-is-documented-in-plants-germline-access-is-documented-in-animals-addressed-insertion-and-synthesis-are-not) — four rungs, with a survey of the prime suspect's genomes |
+| **6** | [Link 3: directedness](#6-link-3-directedness-unobserved-and-the-burden-the-paper-accepts) — unobserved, and the burden the paper accepts |
+| **7** | [The dependence observation](#7-the-dependence-observation-and-why-it-does-not-discriminate) — and why it does not discriminate |
+| **8** | [Where the editor would have to live](#8-where-the-editor-would-have-to-live-germline-access-the-two-sexes-the-brain-and-the-lymph) — germline access, the two sexes, the brain, the lymph |
+| **9** | [The Cambrian radiation](#9-the-cambrian-radiation-and-what-the-established-accounts-already-explain) |
+| **10** | [Predictions and tests](#10-predictions-and-tests) — the sterile body, parent-of-origin, and the secondary tests |
+| **11** | [What the conjecture must overcome](#11-what-the-conjecture-must-overcome) — eleven objections, with replies |
+| **12** | [Status and falsification](#12-status-and-falsification) |
+
+Sections 1, 2, 11 and 12 carry the argument. Sections 4 to 6 carry the mechanism and its evidentiary status. Section 8 is the longest and is partly a dated record of work in progress; its own map is at its head.
+
 ## 1. The claim: what a cell can do and a colony cannot
 
 The claim is that complex life is a substrate for prokaryotic life. It is a place where microbes live, and it does not and cannot evolve without them. This section states that precisely enough to be wrong.
@@ -333,9 +352,14 @@ Narrowing the prediction to the editor makes it sharper and adds a duty. The edi
 
 The nearest published case fits the prediction in that form. In the butterfly *Hypolimnas bolina* a strain of *Wolbachia* kills male embryos, and the host evolved complete suppression of the killing ([Hornett et al. 2006](https://doi.org/10.1371/journal.pbio.0040283)). That is a host adaptation against what the microbe was doing. Suppression did not lower the frequency of the bacterium. It stayed, and it expressed a second manipulation, cytoplasmic incompatibility, as soon as infected males survived ([Hornett et al. 2008](https://doi.org/10.1111/j.1558-5646.2008.00353.x)). The host stopped the killing and did not get rid of the microbe, and the microbe's line went on reaching new hosts. Whether this *Wolbachia* is an editor is not known. Whether any host has cleared an egg-borne symbiont by an adaptation of its own has not been searched for this paper, and that search is the test.
 
-## 8. Germline access, egg proximity, and where to look
+## 8. Where the editor would have to live: germline access, the two sexes, the brain, and the lymph
+
+*This section is in four parts. The first asks which lineages leave the germline open to a resident bacterium at all, and gives a search order. The second holds the author's case that the two sexes are a test of fitness and that smell is bacterial signalling. The third follows his question about where a mammal would keep its engineer, through the brain, the brood, sleep and the amyloid bodies. The fourth takes his proposal that the lymph node is the workshop. From the second part on, the material is a dated record, in the order it happened, of statements the author made and of what Claude found on looking them up. The headings are signposts, not conclusions, and each block says who it comes from.*
+
 
 The conjecture's hardest physical obstacle is access. In bilaterian animals the germline is set aside early in development and defended immunologically, so that somatic events do not reach the heritable genome. Weismann's separation of germline from soma is not a wall, and transgenerational epigenetic effects have eroded the strict version of it, but it remains the reason that a gut bacterium has no route to an animal's gametes.
+
+### Which lineages leave the germline open, and the order to search
 
 Three considerations turn this obstacle into a set of directions for where to search.
 
@@ -370,6 +394,8 @@ The search order that follows is specific. Look first in plants and their endoph
 - Flies have a dedicated olfactory circuit for detecting harmful microbes ([Stensmyr et al. 2012](https://doi.org/10.1016/j.cell.2012.09.046)), and a family of receptors in the mammalian nose belongs to a class that detects bacterial peptides ([Rivière et al. 2009](https://doi.org/10.1038/nature08029)).
 - Gut bacteria were reported to set mating preference in flies ([Sharon et al. 2011](https://doi.org/10.4161/gmic.2.3.16103)). A later attempt to repeat that result did not succeed; that statement is from Claude's general knowledge and is not sourced here.
 
+#### The mating dance, and when the two sexes arose
+
 *The author, later the same day, in his words. One typo is corrected.* "So this 'mating dance' would have certain parameters, starting with 'go over there, then come back,' and would end up being 'swim upstream to show what you can do.' With a lot of other variation. … The parasites test is a good one, a lady dropping her glove in the lion's den is a good one, if whomever got it out procreated with her. War, as traditionally fought is a great one, the Gallipoli charge is terrible for selection, taking out courageous men who answered the call to arms and followed orders without hesitation. I want to know when the male/female distinction is first created. What type of creature, and what time period? What part of the world? Ocean, I'd assume?"
 
 **When the two sexes arose.** *Gathered by Claude in answer to the author's question.*
@@ -379,6 +405,8 @@ The search order that follows is specific. Look first in plants and their endoph
 - **In red algae the egg stays and the male cell travels.** The male cells have no means of swimming and drift to an egg that remains on the parent. This is from general knowledge and is not sourced.
 - **In one living group, the two sexes appear with the body.** Among the volvocine green algae, small sperm and large eggs evolved repeatedly from ancestors that were already multicellular, and the more complex species have more sexual traits ([Hanschen et al. 2018](https://doi.org/10.1086/698301)). The sexes there grew out of an older system of mating types ([Geng et al. 2014](https://doi.org/10.1371/journal.pbio.1001904)).
 - **Animals.** Every main animal group, sponges included, makes sperm and eggs, so their common ancestor is taken to have done so, in the sea, before the groups diverged. This is from general knowledge and is not sourced.
+
+#### Reproduction as the work of the crew
 
 *The author on reproduction, 22 December 2026, in his words. One typo is corrected.* "Yeah, I'm thinking the entire reproductive process in animals is the work of the Pros. Can the equipment still function without the engineer? In some cases obviously not, with some species going sterile when losing their bacteria. Anything not happening naturally with the yuke mesh is the work of pros. None of that is a process of Darwinism, other than the ability of the pros to adapt, create and ultimately thrive due to its ability to engineer its substrate. Its lineage lives on and comes to dominate."
 
@@ -391,6 +419,10 @@ The search order that follows is specific. Look first in plants and their endoph
 - **It can switch sex off.** Wasps that reproduce without males went back to sexual reproduction when given antibiotics ([Stouthamer et al. 1990](https://doi.org/10.1073/pnas.87.7.2424)).
 - **Where the equipment runs without the engineer.** Mice and rats raised without bacteria still breed. That is from general knowledge and is not sourced. On the conjecture this is the case in which the work has already been written into the host.
 
+### Where the engineer is kept
+
+#### The question, and what has been reported in the brain
+
 *The author on where the engineer would be kept in a mammal, 22 December 2026, in his words. Typos are corrected.* "I don't know if the egregore can breed without it. We don't know where it is in mammals. I've been envisioning adaptation strategies regarding protecting the engineer. We look at the strategy of the queen ant, how she is buried underground surrounded by her warriors, each willing to die and kill for her. Where would we find the highly evolved engineer's lineage? Somewhere the immune system would go absolutely nuts if it found an invasive species. Where is that? What would provoke the immune response to go absolutely nuts, even evolving all different kinds of mechanism to kill it, as if you are going towards the hull's queen? The brain? We'd have the barrier that just straight up shuts stuff out. We're encased in solid bone, we have access to light, sound, smell, taste, food decisions, etc. Have we dissected the mammal brain and found a brain microbiome?"
 
 **Bacteria reported in the brain.** *Gathered by Claude in answer to the author's question and offered in support. None of these papers proposes an inherited engineer.*
@@ -399,6 +431,8 @@ The search order that follows is specific. Look first in plants and their endoph
 - **Healthy fish.** A living community of bacteria was reported in the brains of healthy trout and salmon, at loads like those of the spleen, and 54 kinds were grown from it. In wild salmon the community changed between juveniles and reproductively mature adults ([Mani et al. 2024](https://doi.org/10.1126/sciadv.ado0277)).
 - **Humans.** Bacterial RNA was reported in every human brain sample examined, including tissue removed in surgery, with one class, the alpha-proteobacteria, making up over 70% of it. It was located in the brain's support cells, and it persisted when brain material was placed in the brains of mice ([Branton et al. 2013](https://doi.org/10.1371/journal.pone.0054673)). *Wolbachia* belongs to that class; that last statement is from general knowledge and is not sourced.
 - **This is contested.** Another group reports that the method used in such studies can give false signals of bacteria in brain tissue ([Bedarf et al. 2021](https://doi.org/10.1186/s40168-021-01012-1)).
+
+#### Whether the male's colony is passed on
 
 *The author on the male's colony, 22 December 2026, in his words. One typo is corrected.* "Seems weird that the colony in the male brain wouldn't be added to the crew to be passed on through the mother. Maybe it is somehow. How? Ejaculate? I mean, the most efficient would be through kissing, maybe the better innovation as a permanent home of the male's colony, going to a progenitor you are more keen to stay around, spend resources on, and invest in the offspring. There would be some chemical signal in kissing couples that would release something from the brain with traces of a proteobacterium."
 
@@ -414,6 +448,8 @@ The search order that follows is specific. Look first in plants and their endoph
 - **At mating.** Paternal transmission of a symbiotic bacterium is reported in malaria mosquitoes ([Damiani et al. 2008](https://doi.org/10.1016/j.cub.2008.10.040)), and aphids acquire beneficial inherited bacteria through sex ([Moran & Dunbar 2006](https://doi.org/10.1073/pnas.0605772103)).
 - **By kissing.** A study of 21 couples measured the bacteria exchanged in a kiss and the effect of kissing on the partners' mouth bacteria ([Kort et al. 2014](https://doi.org/10.1186/2049-2618-2-41)). It concerns the mouth, not the brain.
 
+#### The hippocampus prediction
+
 *The author's prediction of where the engineer sits, 22 December 2026, in his words. Passages on cognition and on surgery are omitted where marked, and one typo is corrected.* "Okay, I'd assume likely candidates for the 'queen' / engineer to be at the hippocampus. I'd imagine a similar setup to a queen bee, where there are many 'eggs' but one queen. … You can probably find the engineer near dead center as a single bacterium in the hippocampus. That'd be my prediction. … What is the hippocampus made out of? Cholesterol? What else? I bet a lot of tasty snacks similar to what it got out of the Dread, huh?"
 
 **What the brain is made of, and what bacteria do to the hippocampus.** *Gathered by Claude in answer to the author's question and offered in support. No paper here reports a resident bacterium in the hippocampus.*
@@ -422,6 +458,8 @@ The search order that follows is specific. Look first in plants and their endoph
 - **Host cholesterol matters to the inherited bacterium.** In fruit flies, raising cholesterol in the diet weakened the protection against a virus that *Wolbachia* gives its host, and the authors conclude that cholesterol is part of how that protection works ([Caragata et al. 2013](https://doi.org/10.1371/journal.ppat.1003459)).
 - **The hippocampus keeps a brood.** It is one of the few places in the adult brain where new neurons are born. That statement is from general knowledge and is not sourced.
 - **Bacteria affect that brood.** Adult mice given antibiotics made fewer new neurons in the hippocampus and retained memories less well, and probiotics or exercise brought both back ([Möhle et al. 2016](https://doi.org/10.1016/j.celrep.2016.04.074)). The bacteria in that study are those of the gut.
+
+#### Whether the editor outlives its host
 
 *The author on whether the editor outlives its host, 23 December 2026, in his words. One phrase is corrected, and a passage on another subject is omitted where marked.* "Can the ghostwriter survive after the egregore dies? I'd think he'd be a robust beast in and of himself. Certainly the most dominant species on the planet. Will he pack up his bags and bail if things get too tough? …"
 
@@ -432,6 +470,8 @@ The search order that follows is specific. Look first in plants and their endoph
 - **It waits in a plant.** After infected whiteflies fed on cotton leaves, *Wolbachia* persisted in the leaves for at least 50 days. Most uninfected whiteflies that then fed there became infected and passed it to their offspring ([Li et al. 2017](https://doi.org/10.1038/ismej.2016.164)).
 - **Its family tree does not follow its hosts'.** Both of the last two papers give this as the reason to think it changes hosts often.
 - **A relative of an insect's inherited bacterium lives free.** A bacterium isolated from a human wound is a close relative of the inherited bacterium of the tsetse fly, and the authors take its ancestors to be the stock from which several such insect bacteria descend ([Clayton et al. 2012](https://doi.org/10.1371/journal.pgen.1002990)).
+
+#### The brood, the larder and sleep
 
 *The author on the brood, the larder and sleep, 23 December 2026, in his words. Typos are corrected.* "We also don't know if the Ghostwriter is dead and or gone. Can we find its brood? They seem robustly protected somehow. Are there eggs somewhere in or around the hippocampus? Can we find traces of the Ghostwriter's favorite snacks? Whatever it used to eat off the Red Alga. What is the composition of the hippocampus? It's gotta be like the most Gucci luxury pad for a bacterium to dwell. Maybe even during sleep it's doing something really strange, some kind of eating or other self care."
 
@@ -456,6 +496,8 @@ The search order that follows is specific. Look first in plants and their endoph
 - **The plumbing opens during sleep.** Clearance of metabolites from the spaces between brain cells rises sharply in sleep ([Xie et al. 2013](https://doi.org/10.1126/science.1241224)).
 - Taken together these are a nightly window of high energy supply and flushed waste, which is the window the author's account would predict for a resident that feeds and tidies. Nothing published tests that.
 
+#### Whether the brood could be the brain's own cells
+
 *The author on whether the brood could be the brain's own cells, 23 December 2026, in his words.* "Wait, like the brood could actually live in the brain cells? Like brain cells are Ghostwriter broods? Or that they just live there? Is the brain just one big happy family? Any idea how long mycoplasma lives?"
 
 **What is documented.** *Gathered by Claude in answer to the author's questions and offered in support. No paper here reports a resident bacterium inside a mammalian brain cell.*
@@ -467,6 +509,8 @@ The search order that follows is specific. Look first in plants and their endoph
 - **A neuron can outlive the animal it was made for.** Mouse neurons grafted into the brains of longer-living rats did not die at the mouse's maximum age but survived up to 36 months, about twice the donor's average lifespan ([Magrassi et al. 2013](https://doi.org/10.1073/pnas.1217505110)). The authors state that the lifespan of neurons is not set by the lifespan of the organism.
 
 *Claude's note, at the author's direction.* The strong form of the author's question, that brain cells are themselves the brood, is not what any of this shows. What it shows is weaker and still unusual: the cells of the brain are long-lived vessels that carry and exchange the descendants of bacteria, and a wall-free bacterium is capable of living inside such a cell. Whether anything beyond mitochondria does so in a healthy mammalian brain is unreported either way.
+
+#### Whether the amyloid bodies are egg cases
 
 *The author on whether the amyloid bodies are the eggs, 23 December 2026, in his words.* "The amyloid is a strange one for sure. Because here I am looking for some kind of robust protection for the brood in the form of some sort of shell that would protect it from alcohol, even, and especially when the Ghost dies. I wonder if those amyloids are eggs. They seem like it. We could crack one open and see if viable brood survive."
 

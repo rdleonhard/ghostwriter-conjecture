@@ -2,13 +2,15 @@
 
 ## A conjecture of prokaryotic genome engineering and the Cambrian radiation, with the hypotheses that would test it
 
-Oct 3, 2026 · Revised Dec 18 and Dec 20, 2026 · Robert Donald Leonhard
+Oct 3, 2026 · Revised Dec 18, Dec 20 and Dec 23, 2026 · Robert Donald Leonhard
 
 > **A note on this revision, 20 December 2026.** The proposal in this paper is a conjecture. It is untested, and its author has no means of testing it. Earlier versions called it "the hypothesis". The body now says "the conjecture" throughout and keeps "hypothesis" for the thirteen individual tests set out in [TESTS.md](TESTS.md).
 >
 > This revision restates the claim. Versions up to 18 December argued only the mechanism, reserved it for large coordinated innovations, and conceded the rest of animal evolution to mutation and selection acting on the host. That was narrower than the author's position. The body now argues the claim he holds: that complex life is a substrate for prokaryotic life, that a eukaryotic cell can evolve by itself, and that a colony of them cannot evolve past a mesh without prokaryotes.
 >
 > The abstract and sections 1, 2, 6, 7, 9, 11 and 12 are rewritten, and section 10.1 is new. Sections 3, 4, 5 and 8 and the tests in sections 10.2 and 10.3 carry the evidence on the mechanism. They are unchanged apart from terms, cross-references and one added case in section 3. No new result is reported. The previous text is kept in the [repository history](https://github.com/rdleonhard/ghostwriter-conjecture/blob/3d8ec24/evolutionary_mechanism.md).
+>
+> **Added since then, to 23 December 2026.** Sections 5, 6 and 8 have grown. They now carry a dated record of statements the author made between 21 and 23 December, each followed by what Claude found on looking it up, and a survey of 492 *Wolbachia* proteomes run for this paper (section 5). Section 8 is the largest of these and has its own map at its head. The sentence above saying that section 8 was unchanged described the revision of 20 December and no longer holds. One passage in section 7 was corrected on 22 December, with the correction and the record it rests on set out in the [README](https://github.com/rdleonhard/ghostwriter-conjecture#how-this-conjecture-could-fool-us). No new result is reported anywhere in the paper except the *Wolbachia* survey in section 5 and the test of maternal mutation classes recorded in [TESTS.md](TESTS.md), and both came out against the conjecture.
 
 ## Abstract
 

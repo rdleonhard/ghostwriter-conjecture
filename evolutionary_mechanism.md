@@ -380,6 +380,17 @@ The search order that follows is specific. Look first in plants and their endoph
 - **In one living group, the two sexes appear with the body.** Among the volvocine green algae, small sperm and large eggs evolved repeatedly from ancestors that were already multicellular, and the more complex species have more sexual traits ([Hanschen et al. 2018](https://doi.org/10.1086/698301)). The sexes there grew out of an older system of mating types ([Geng et al. 2014](https://doi.org/10.1371/journal.pbio.1001904)).
 - **Animals.** Every main animal group, sponges included, makes sperm and eggs, so their common ancestor is taken to have done so, in the sea, before the groups diverged. This is from general knowledge and is not sourced.
 
+*The author on reproduction, 22 December 2026, in his words. One typo is corrected.* "Yeah, I'm thinking the entire reproductive process in animals is the work of the Pros. Can the equipment still function without the engineer? In some cases obviously not, with some species going sterile when losing their bacteria. Anything not happening naturally with the yuke mesh is the work of pros. None of that is a process of Darwinism, other than the ability of the pros to adapt, create and ultimately thrive due to its ability to engineer its substrate. Its lineage lives on and comes to dominate."
+
+**Reproduction that stops, or changes, when the inherited bacterium is removed.** *Gathered by Claude at the author's direction and offered in support.*
+
+- **No eggs without it.** In a parasitic wasp in which every individual carries *Wolbachia*, females cleared of it with antibiotics could not produce mature eggs at all. A closely related wasp that does not carry it was unaffected by the same treatment ([Dedeine et al. 2001](https://doi.org/10.1073/pnas.101304298)).
+- **Sterile without it.** Bedbugs cleared of their *Wolbachia* grew slowly and were sterile, and B vitamins in the diet restored them ([Hosokawa et al. 2010](https://doi.org/10.1073/pnas.0911476107)).
+- **Four times the eggs with it.** A fruit fly carrying its native *Wolbachia* laid about four times as many eggs as the same fly without it. The bacterium sits in the niche that supports the stem cells of the germline, and those cells divide more often ([Fast et al. 2011](https://doi.org/10.1126/science.1209609)).
+- **It can stand in for a broken host gene.** In fruit flies, infection restored egg production in a mutant that could not make eggs ([Starr & Cline 2002](https://doi.org/10.1038/nature00843)).
+- **It can switch sex off.** Wasps that reproduce without males went back to sexual reproduction when given antibiotics ([Stouthamer et al. 1990](https://doi.org/10.1073/pnas.87.7.2424)).
+- **Where the equipment runs without the engineer.** Mice and rats raised without bacteria still breed. That is from general knowledge and is not sourced. On the conjecture this is the case in which the work has already been written into the host.
+
 ## 9. The Cambrian radiation, and what the established accounts already explain
 
 The motivating case is the appearance of animal body plans in the Early Cambrian, concentrated around 530 to 520 million years ago within a window of roughly 541 to 514. The conjecture was built to address it. Honesty requires beginning with how much of it is already accounted for.
@@ -578,7 +589,9 @@ Peer-reviewed literature and preprints, consulted 3 and 4 October 2026, with the
 - Bozdag GO, Zamani-Dahaj SA, Day TC, et al. (2023). De novo evolution of macroscopic multicellularity. *Nature* 617(7962):747–754. [DOI](https://doi.org/10.1038/s41586-023-06052-1)
 - Butterfield NJ (2000). *Bangiomorpha pubescens* n. gen., n. sp.: implications for the evolution of sex, multicellularity, and the Mesoproterozoic/Neoproterozoic radiation of eukaryotes. *Paleobiology* 26:386–404. [doi](https://doi.org/10.1666/0094-8373(2000)026%3C0386:BPNGNS%3E2.0.CO;2)
 - Dawkins R (1976). *The Selfish Gene*. Oxford University Press. Book.
+- Dedeine F, Vavre F, Fleury F, Loppin B, Hochberg ME, Bouletreau M (2001). Removing symbiotic *Wolbachia* bacteria specifically inhibits oogenesis in a parasitic wasp. *PNAS* 98:6247–6252. [doi](https://doi.org/10.1073/pnas.101304298)
 - Dillon RJ, Vennard CT, Charnley AK (2000). Exploitation of gut bacteria in the locust. *Nature* 403:851. [doi](https://doi.org/10.1038/35002669)
+- Fast EM, Toomey ME, Panaram K, Desjardins D, Kolaczyk ED, Frydman HM (2011). *Wolbachia* enhance *Drosophila* stem cell proliferation and target the germline stem cell niche. *Science* 334:990–992. [doi](https://doi.org/10.1126/science.1209609)
 - Ferris P, Olson BJSC, De Hoff PL, et al. (2010). Evolution of an expanded sex-determining locus in *Volvox*. *Science* 328(5976):351–354. [DOI](https://doi.org/10.1126/science.1186222)
 - Geng S, De Hoff P, Umen JG (2014). Evolution of sexes from an ancestral mating-type specification pathway. *PLoS Biol* 12:e1001904. [doi](https://doi.org/10.1371/journal.pbio.1001904)
 - Gibson TM, Shih PM, Cumming VM, Fischer WW, Crockford PW, Hodgskiss MSW et al. (2018). Precise age of *Bangiomorpha pubescens* dates the origin of eukaryotic photosynthesis. *Geology* 46:135–138. [doi](https://doi.org/10.1130/G39829.1)
@@ -592,6 +605,7 @@ Peer-reviewed literature and preprints, consulted 3 and 4 October 2026, with the
 - Hehemann JH, Correc G, Barbeyron T, et al. (2010). Transfer of carbohydrate-active enzymes from marine bacteria to Japanese gut microbiota. *Nature* 464(7290):908–912. [doi:10.1038/nature08937](https://doi.org/10.1038/nature08937)
 - Hornett EA, Charlat S, Duplouy AMR, Davies N, Roderick GK, Wedell N, Hurst GDD (2006). Evolution of male-killer suppression in a natural population. *PLoS Biology* 4(9):e283. [DOI](https://doi.org/10.1371/journal.pbio.0040283)
 - Hornett EA, Duplouy AMR, Davies N, Roderick GK, Wedell N, Hurst GDD, Charlat S (2008). You can't keep a good parasite down: evolution of a male-killer suppressor uncovers cytoplasmic incompatibility. *Evolution* 62(5):1258–1263. [DOI](https://doi.org/10.1111/j.1558-5646.2008.00353.x)
+- Hosokawa T, Koga R, Kikuchi Y, Meng XY, Fukatsu T (2010). *Wolbachia* as a bacteriocyte-associated nutritional mutualist. *PNAS* 107:769–774. [doi](https://doi.org/10.1073/pnas.0911476107)
 - Janicke T, Häderer IK, Lajeunesse MJ, Anthes N (2016). Darwinian sex roles confirmed across the animal kingdom. *Sci Adv* 2:e1500983. [doi](https://doi.org/10.1126/sciadv.1500983)
 - Kochert G (1968). Differentiation of reproductive cells in *Volvox carteri*. *Journal of Protozoology* 15(3):438–452. [DOI](https://doi.org/10.1111/j.1550-7408.1968.tb02154.x) PubMed holds no abstract for this paper.
 - Krespach MKC, Stroe MC, Flak M, Komor AJ, Nietzsche S, Sasso S, Hertweck C, Brakhage AA (2021). Bacterial marginolactones trigger formation of algal gloeocapsoids, protective aggregates on the verge of multicellularity. *PNAS* 118(45):e2100892118. [DOI](https://doi.org/10.1073/pnas.2100892118)
@@ -613,7 +627,9 @@ Peer-reviewed literature and preprints, consulted 3 and 4 October 2026, with the
 - Sharon G, Segal D, Zilber-Rosenberg I, Rosenberg E (2011). Symbiotic bacteria are responsible for diet-induced mating preference in Drosophila melanogaster, providing support for the hologenome concept of evolution. *Gut Microbes* 2:190–2. [doi](https://doi.org/10.4161/gmic.2.3.16103)
 - Singh PB, Herbert J, Roser B, Arnott L, Tucker DK, Brown RE (1990). Rearing rats in a germ-free environment eliminates their odors of individuality. *J Chem Ecol* 16:1667–82. [doi](https://doi.org/10.1007/BF01014099)
 - Speijer D, Lukeš J, Eliáš M (2015). Sex is a ubiquitous, ancient, and inherent attribute of eukaryotic life. *PNAS* 112:8827–8834. [doi](https://doi.org/10.1073/pnas.1501725112)
+- Starr DJ, Cline TW (2002). A host parasite interaction rescues *Drosophila* oogenesis defects. *Nature* 418:76–79. [doi](https://doi.org/10.1038/nature00843)
 - Stensmyr MC, Dweck HK, Farhan A, Ibba I, Strutz A, Mukunda L, Linz J, Grabe V et al. (2012). A conserved dedicated olfactory circuit for detecting harmful microbes in Drosophila. *Cell* 151:1345–57. [doi](https://doi.org/10.1016/j.cell.2012.09.046)
+- Stouthamer R, Luck RF, Hamilton WD (1990). Antibiotics cause parthenogenetic *Trichogramma* (Hymenoptera/Trichogrammatidae) to revert to sex. *PNAS* 87:2424–2427. [doi](https://doi.org/10.1073/pnas.87.7.2424)
 - Theis KR, Venkataraman A, Dycus JA, Koonter KD, Schmitt-Matzen EN, Wagner AP, Holekamp KE, Schmidt TM (2013). Symbiotic bacteria appear to mediate hyena social odors. *Proc Natl Acad Sci U S A* 110:19832–7. [doi](https://doi.org/10.1073/pnas.1306477110)
 - Wein T, Sorek R (2022). Bacterial origins of human cell-autonomous innate immune mechanisms. *Nature Reviews Immunology* 22:629–638. [DOI](https://doi.org/10.1038/s41577-022-00705-4)
 - Abegglen LM, Caulin AF, Chan A, et al. (2015). Potential mechanisms for cancer resistance in elephants and comparative cellular response to DNA damage in humans. *JAMA* 314:1850–1860. [DOI](https://doi.org/10.1001/jama.2015.13134)

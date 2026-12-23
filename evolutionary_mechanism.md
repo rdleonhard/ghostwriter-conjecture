@@ -433,6 +433,29 @@ The search order that follows is specific. Look first in plants and their endoph
 - **Its family tree does not follow its hosts'.** Both of the last two papers give this as the reason to think it changes hosts often.
 - **A relative of an insect's inherited bacterium lives free.** A bacterium isolated from a human wound is a close relative of the inherited bacterium of the tsetse fly, and the authors take its ancestors to be the stock from which several such insect bacteria descend ([Clayton et al. 2012](https://doi.org/10.1371/journal.pgen.1002990)).
 
+*The author on the brood, the larder and sleep, 23 December 2026, in his words. Typos are corrected.* "We also don't know if the Ghostwriter is dead and or gone. Can we find its brood? They seem robustly protected somehow. Are there eggs somewhere in or around the hippocampus? Can we find traces of the Ghostwriter's favorite snacks? Whatever it used to eat off the Red Alga. What is the composition of the hippocampus? It's gotta be like the most Gucci luxury pad for a bacterium to dwell. Maybe even during sleep it's doing something really strange, some kind of eating or other self care."
+
+**The larder: what the brain holds, set against what red algae supply.** *Gathered by Claude at the author's direction and offered in support. None of these papers connects the two.*
+
+- **Bromine is required by animals.** Bromide is the cofactor that peroxidasin needs to make the sulfilimine crosslinks of collagen IV, without which basement membranes do not assemble. Flies deprived of bromine die and recover when it is restored, and the authors conclude that bromine is an essential trace element for all animals ([McCall et al. 2014](https://doi.org/10.1016/j.cell.2014.05.009)). Red algae are the group that makes brominated compounds in quantity, as set out in [After the Red Dread](https://github.com/rdleonhard/after-the-red-dread), section 5.
+- **Taurine.** It is abundant in red algae, as that paper records, and it is abundant in brain. Taurine falls with age across species, and restoring it extended life in mice ([Singh et al. 2023](https://doi.org/10.1126/science.abn9257)).
+- **Polyamines, and who makes them.** The bacteria grown from healthy fish brains carry genes for polyamine synthesis, which the authors give as one of the adaptations that fit them to that niche ([Mani et al. 2024](https://doi.org/10.1126/sciadv.ado0277)). In flies, feeding spermidine, a polyamine, prevented the loss of memory with age ([Gupta et al. 2016](https://doi.org/10.1371/journal.pbio.1002563)). On the conjecture this is the direction of service to look for: the resident makes what the host's memory needs.
+- **Cholesterol,** as above, is made in the brain and kept behind the barrier.
+
+**The brood's protection.** *Also gathered by Claude.*
+
+- **The brain has its own antimicrobial trap.** Amyloid-beta, the protein of Alzheimer's plaques, protects mice and worms against bacterial and fungal infection, and infecting a mouse brain with *Salmonella* seeded amyloid that formed around the bacteria within days ([Kumar et al. 2016](https://doi.org/10.1126/scitranslmed.aaf1059)). This is a defence that answers the author's question of where an invader would meet the fiercest response, and it is specific to the organ he named.
+
+**Where a brood could sit without being seen.** *Claude's suggestion, at the author's direction, not a finding.*
+
+- The one organism seen inside brain cells in the fish study was a *Mycoplasma* ([Mani et al. 2024](https://doi.org/10.1126/sciadv.ado0277)). Mycoplasmas have no cell wall. Bacteria of other kinds can also drop their walls and persist as L-forms, which are hard to grow and are missed by methods that key on the wall ([Emami et al. 2023](https://doi.org/10.3389/fmicb.2023.1097413)). A wall-free resident would be the hardest thing to find by any of the methods used so far, including the electron-microscope search reported in the analysis folder, which looked for a bounded envelope.
+
+**Sleep.** *Also gathered by Claude. Neither paper mentions bacteria.*
+
+- **The brain's energy currency surges when sleep begins.** ATP rises in the first hours of sleep in the regions that were active while awake, the energy sensor AMPK falls, and the authors read this as the brain setting up for building rather than spending ([Dworak et al. 2010](https://doi.org/10.1523/JNEUROSCI.1423-10.2010)).
+- **The plumbing opens during sleep.** Clearance of metabolites from the spaces between brain cells rises sharply in sleep ([Xie et al. 2013](https://doi.org/10.1126/science.1241224)).
+- Taken together these are a nightly window of high energy supply and flushed waste, which is the window the author's account would predict for a resident that feeds and tidies. Nothing published tests that.
+
 ## 9. The Cambrian radiation, and what the established accounts already explain
 
 The motivating case is the appearance of animal body plans in the Early Cambrian, concentrated around 530 to 520 million years ago within a window of roughly 541 to 514. The conjecture was built to address it. Honesty requires beginning with how much of it is already accounted for.
@@ -640,6 +663,8 @@ Peer-reviewed literature and preprints, consulted 3 and 4 October 2026, with the
 - Dawkins R (1976). *The Selfish Gene*. Oxford University Press. Book.
 - Dedeine F, Vavre F, Fleury F, Loppin B, Hochberg ME, Bouletreau M (2001). Removing symbiotic *Wolbachia* bacteria specifically inhibits oogenesis in a parasitic wasp. *PNAS* 98:6247–6252. [doi](https://doi.org/10.1073/pnas.101304298)
 - Dillon RJ, Vennard CT, Charnley AK (2000). Exploitation of gut bacteria in the locust. *Nature* 403:851. [doi](https://doi.org/10.1038/35002669)
+- Dworak M, McCarley RW, Kim T, Kalinchuk AV, Basheer R (2010). Sleep and brain energy levels: ATP changes during sleep. *J Neurosci* 30:9007–9016. [doi](https://doi.org/10.1523/JNEUROSCI.1423-10.2010)
+- Emami K et al. (2023). Repurposing drugs with specific activity against L-form bacteria. *Front Microbiol* 14:1097413. [doi](https://doi.org/10.3389/fmicb.2023.1097413)
 - Fast EM, Toomey ME, Panaram K, Desjardins D, Kolaczyk ED, Frydman HM (2011). *Wolbachia* enhance *Drosophila* stem cell proliferation and target the germline stem cell niche. *Science* 334:990–992. [doi](https://doi.org/10.1126/science.1209609)
 - Ferris P, Olson BJSC, De Hoff PL, et al. (2010). Evolution of an expanded sex-determining locus in *Volvox*. *Science* 328(5976):351–354. [DOI](https://doi.org/10.1126/science.1186222)
 - Geng S, De Hoff P, Umen JG (2014). Evolution of sexes from an ancestral mating-type specification pathway. *PLoS Biol* 12:e1001904. [doi](https://doi.org/10.1371/journal.pbio.1001904)
@@ -648,6 +673,7 @@ Peer-reviewed literature and preprints, consulted 3 and 4 October 2026, with the
 - Graham LA, Lougheed SC, Ewart KV, Davies PL (2008). Lateral transfer of a lectin-like antifreeze protein gene in fishes. *PLoS ONE* 3(7):e2616. [DOI](https://doi.org/10.1371/journal.pone.0002616)
 - Grieshop K, Maurizio PL, Arnqvist G, Berger D (2021). Selection in males purges the mutation load on female fitness. *Evol Lett* 5:328–343. [doi](https://doi.org/10.1002/evl3.239)
 - Grochau-Wright ZI, Hanschen ER, Ferris PJ, Hamaji T, Nozaki H, Olson BJSC, Michod RE (2017). Genetic basis for soma is present in undifferentiated volvocine green algae. *Journal of Evolutionary Biology* 30(6):1205–1218. [DOI](https://doi.org/10.1111/jeb.13100)
+- Gupta VK et al. (2016). Spermidine suppresses age-associated memory impairment by preventing adverse increase of presynaptic active zone size and release. *PLoS Biol* 14:e1002563. [doi](https://doi.org/10.1371/journal.pbio.1002563)
 - Hamilton WD, Zuk M (1982). Heritable true fitness and bright birds: a role for parasites?. *Science* 218:384–7. [doi](https://doi.org/10.1126/science.7123238)
 - Hanschen ER, Herron MD, Wiens JJ, Nozaki H, Michod RE (2018). Multicellularity drives the evolution of sexual traits. *Am Nat* 192:E93–E105. [doi](https://doi.org/10.1086/698301)
 - Havird JC, Forsythe ES, Williams AM, Werren JH, Dowling DK, Sloan DB (2019). Selfish mitonuclear conflict. *Current Biology* 29(11):R496–R511. [DOI](https://doi.org/10.1016/j.cub.2019.03.020)
@@ -659,12 +685,14 @@ Peer-reviewed literature and preprints, consulted 3 and 4 October 2026, with the
 - Kochert G (1968). Differentiation of reproductive cells in *Volvox carteri*. *Journal of Protozoology* 15(3):438–452. [DOI](https://doi.org/10.1111/j.1550-7408.1968.tb02154.x) PubMed holds no abstract for this paper.
 - Kort R, Caspers M, van de Graaf A, van Egmond W, Keijser B, Roeselers G (2014). Shaping the oral microbiota through intimate kissing. *Microbiome* 2:41. [doi](https://doi.org/10.1186/2049-2618-2-41)
 - Krespach MKC, Stroe MC, Flak M, Komor AJ, Nietzsche S, Sasso S, Hertweck C, Brakhage AA (2021). Bacterial marginolactones trigger formation of algal gloeocapsoids, protective aggregates on the verge of multicellularity. *PNAS* 118(45):e2100892118. [DOI](https://doi.org/10.1073/pnas.2100892118)
+- Kumar DK, Choi SH, Washicosky KJ, Eimer WA, Tucker S, Ghofrani J, Lefkowitz A, McColl G, Goldstein LE, Tanzi RE, Moir RD (2016). Amyloid-β peptide protects against microbial infection in mouse and worm models of Alzheimer's disease. *Sci Transl Med* 8:340ra72. [doi](https://doi.org/10.1126/scitranslmed.aaf1059)
 - Kuzdzal-Fick JJ, Fox SA, Strassmann JE, Queller DC (2011). High relatedness is necessary and sufficient to maintain multicellularity in *Dictyostelium*. *Science* 334(6062):1548–1551. [DOI](https://doi.org/10.1126/science.1213272)
 - Le Clec'h W, Chevalier FD, Genty L, Bertaux J, Bouchon D, Sicard M (2013). Cannibalism and predation as paths for horizontal passage of *Wolbachia* between terrestrial isopods. *PLoS One* 8:e60232. [doi](https://doi.org/10.1371/journal.pone.0060232)
 - Li Q, Korzan WJ, Ferrero DM, Chang RB, Roy DS, Buchi M, Lemon JK, Kaur AW et al. (2013). Synchronous evolution of an odor biosynthesis pathway and behavioral response. *Curr Biol* 23:11–20. [doi](https://doi.org/10.1016/j.cub.2012.10.047)
 - Li SJ, Ahmed MZ, Lv N, Shi PQ, Wang XM, Huang JL, Qiu BL (2017). Plant-mediated horizontal transmission of *Wolbachia* between whiteflies. *ISME J* 11:1019–1028. [doi](https://doi.org/10.1038/ismej.2016.164)
 - Lumley AJ, Michalczyk Ł, Kitson JJ, Spurgin LG, Morrison CA, Godwin JL, Dickinson ME, Martin OY et al. (2015). Sexual selection protects against extinction. *Nature* 522:470–3. [doi](https://doi.org/10.1038/nature14419)
 - Mani A, Henn C, Couch C, Patel S, Lieke T, Chan JTH, Korytar T, Salinas I (2024). A brain microbiome in salmonids at homeostasis. *Sci Adv* 10:eado0277. [doi](https://doi.org/10.1126/sciadv.ado0277)
+- McCall AS, Cummings CF, Bhave G, Vanacore R, Page-McCaw A, Hudson BG (2014). Bromine is an essential trace element for assembly of collagen IV scaffolds in tissue development and architecture. *Cell* 157:1380–1392. [doi](https://doi.org/10.1016/j.cell.2014.05.009)
 - Moran NA, Dunbar HE (2006). Sexual acquisition of beneficial symbionts in aphids. *PNAS* 103:12803–12806. [doi](https://doi.org/10.1073/pnas.0605772103)
 - Möhle L et al. (2016). Ly6C(hi) monocytes provide a link between antibiotic-induced changes in gut microbiota and adult hippocampal neurogenesis. *Cell Rep* 15:1945–1956. [doi](https://doi.org/10.1016/j.celrep.2016.04.074)
 - Nagy LG, Ohm RA, Kovács GM, et al. (2014). Latent homology and convergent regulatory evolution underlies the repeated emergence of yeasts. *Nature Communications* 5:4471. [DOI](https://doi.org/10.1038/ncomms5471)
@@ -681,6 +709,7 @@ Peer-reviewed literature and preprints, consulted 3 and 4 October 2026, with the
 - Rivière S, Challet L, Fluegge D, Spehr M, Rodriguez I (2009). Formyl peptide receptor-like proteins are a novel family of vomeronasal chemosensors. *Nature* 459:574–7. [doi](https://doi.org/10.1038/nature08029)
 - Rosado CJ, Buckle AM, Law RHP, et al. (2007). A common fold mediates vertebrate defense and bacterial attack. *Science* 317:1548–1551. [DOI](https://doi.org/10.1126/science.1144706)
 - Sharon G, Segal D, Zilber-Rosenberg I, Rosenberg E (2011). Symbiotic bacteria are responsible for diet-induced mating preference in Drosophila melanogaster, providing support for the hologenome concept of evolution. *Gut Microbes* 2:190–2. [doi](https://doi.org/10.4161/gmic.2.3.16103)
+- Singh P et al. (2023). Taurine deficiency as a driver of aging. *Science* 380:eabn9257. [doi](https://doi.org/10.1126/science.abn9257)
 - Singh PB, Herbert J, Roser B, Arnott L, Tucker DK, Brown RE (1990). Rearing rats in a germ-free environment eliminates their odors of individuality. *J Chem Ecol* 16:1667–82. [doi](https://doi.org/10.1007/BF01014099)
 - Speijer D, Lukeš J, Eliáš M (2015). Sex is a ubiquitous, ancient, and inherent attribute of eukaryotic life. *PNAS* 112:8827–8834. [doi](https://doi.org/10.1073/pnas.1501725112)
 - Starr DJ, Cline TW (2002). A host parasite interaction rescues *Drosophila* oogenesis defects. *Nature* 418:76–79. [doi](https://doi.org/10.1038/nature00843)
@@ -696,6 +725,7 @@ Peer-reviewed literature and preprints, consulted 3 and 4 October 2026, with the
 - Metzger MJ, Villalba A, Carballal MJ, et al. (2016). Widespread transmission of independent cancer lineages within multiple bivalve species. *Nature* 534:705–709. [DOI](https://doi.org/10.1038/nature18599)
 - Dapito DH, Mencin A, Gwak GY, et al. (2012). Promotion of hepatocellular carcinoma by the intestinal microbiota and TLR4. *Cancer Cell* 21:504–516. [DOI](https://doi.org/10.1016/j.ccr.2012.02.007)
 - Whitlock MC, Agrawal AF (2009). Purging the genome with sexual selection: reducing mutation load through selection on males. *Evolution* 63:569–82. [doi](https://doi.org/10.1111/j.1558-5646.2008.00558.x)
+- Xie L et al. (2013). Sleep drives metabolite clearance from the adult brain. *Science* 342:373–377. [doi](https://doi.org/10.1126/science.1241224)
 - Zhan Y, Chen PJ, Sadler WD, et al. (2013). Gut microbiota protects against gastrointestinal tumorigenesis caused by epithelial injury. *Cancer Research* 73:7199–7210. [DOI](https://doi.org/10.1158/0008-5472.CAN-13-0827)
 - Rathje K, Mortzfeld B, Hoeppner MP, Taubenheim J, Bosch TCG, Klimovich A (2020). Dynamic interactions within the host-associated microbiota cause tumor formation in the basal metazoan Hydra. *PLoS Pathogens* 16:e1008375. [DOI](https://doi.org/10.1371/journal.ppat.1008375)
 - Weiland-Bräuer N, Pinnow N, Langfeldt D, et al. (2020). The native microbiome is crucial for offspring generation and fitness of *Aurelia aurita*. *mBio* 11:e02336-20. [DOI](https://doi.org/10.1128/mBio.02336-20)

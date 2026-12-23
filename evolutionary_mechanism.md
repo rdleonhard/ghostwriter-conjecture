@@ -414,6 +414,15 @@ The search order that follows is specific. Look first in plants and their endoph
 - **At mating.** Paternal transmission of a symbiotic bacterium is reported in malaria mosquitoes ([Damiani et al. 2008](https://doi.org/10.1016/j.cub.2008.10.040)), and aphids acquire beneficial inherited bacteria through sex ([Moran & Dunbar 2006](https://doi.org/10.1073/pnas.0605772103)).
 - **By kissing.** A study of 21 couples measured the bacteria exchanged in a kiss and the effect of kissing on the partners' mouth bacteria ([Kort et al. 2014](https://doi.org/10.1186/2049-2618-2-41)). It concerns the mouth, not the brain.
 
+*The author's prediction of where the engineer sits, 22 December 2026, in his words. Passages on cognition and on surgery are omitted where marked, and one typo is corrected.* "Okay, I'd assume likely candidates for the 'queen' / engineer to be at the hippocampus. I'd imagine a similar setup to a queen bee, where there are many 'eggs' but one queen. … You can probably find the engineer near dead center as a single bacterium in the hippocampus. That'd be my prediction. … What is the hippocampus made out of? Cholesterol? What else? I bet a lot of tasty snacks similar to what it got out of the Dread, huh?"
+
+**What the brain is made of, and what bacteria do to the hippocampus.** *Gathered by Claude in answer to the author's question and offered in support. No paper here reports a resident bacterium in the hippocampus.*
+
+- **A quarter of the body's cholesterol is in the brain,** most of it in the insulation around nerve fibres. Almost all of it is made in the brain itself, and the blood-brain barrier keeps it from mixing with the cholesterol in the blood ([Björkhem & Meaney 2004](https://doi.org/10.1161/01.ATV.0000120374.59826.1b)).
+- **Host cholesterol matters to the inherited bacterium.** In fruit flies, raising cholesterol in the diet weakened the protection against a virus that *Wolbachia* gives its host, and the authors conclude that cholesterol is part of how that protection works ([Caragata et al. 2013](https://doi.org/10.1371/journal.ppat.1003459)).
+- **The hippocampus keeps a brood.** It is one of the few places in the adult brain where new neurons are born. That statement is from general knowledge and is not sourced.
+- **Bacteria affect that brood.** Adult mice given antibiotics made fewer new neurons in the hippocampus and retained memories less well, and probiotics or exercise brought both back ([Möhle et al. 2016](https://doi.org/10.1016/j.celrep.2016.04.074)). The bacteria in that study are those of the gut.
+
 ## 9. The Cambrian radiation, and what the established accounts already explain
 
 The motivating case is the appearance of animal body plans in the Early Cambrian, concentrated around 530 to 520 million years ago within a window of roughly 541 to 514. The conjecture was built to address it. Honesty requires beginning with how much of it is already accounted for.
@@ -611,9 +620,11 @@ Peer-reviewed literature and preprints, consulted 3 and 4 October 2026, with the
 - Aktipis CA, Boddy AM, Jansen G, Hibner U, Hochberg ME, Maley CC, Wilkinson GS (2015). Cancer across the tree of life: cooperation and cheating in multicellularity. *Philosophical Transactions of the Royal Society B* 370(1673):20140219. [DOI](https://doi.org/10.1098/rstb.2014.0219)
 - Albertson R, Tan V, Leads RR, Reyes M, Sullivan W, Casper-Lindley C (2013). Mapping *Wolbachia* distributions in the adult *Drosophila* brain. *Cell Microbiol* 15:1527–1544. [doi](https://doi.org/10.1111/cmi.12136)
 - Bedarf JR et al. (2021). Much ado about nothing? Off-target amplification can lead to false-positive bacterial brain microbiome detection in healthy and Parkinson's disease individuals. *Microbiome* 9:75. [doi](https://doi.org/10.1186/s40168-021-01012-1)
+- Björkhem I, Meaney S (2004). Brain cholesterol: long secret life behind a barrier. *Arterioscler Thromb Vasc Biol* 24:806–815. [doi](https://doi.org/10.1161/01.ATV.0000120374.59826.1b)
 - Bozdag GO, Zamani-Dahaj SA, Day TC, et al. (2023). De novo evolution of macroscopic multicellularity. *Nature* 617(7962):747–754. [DOI](https://doi.org/10.1038/s41586-023-06052-1)
 - Branton WG, Ellestad KK, Maingat F, Wheatley BM, Rud E, Warren RL, Holt RA, Surette MG, Power C (2013). Brain microbial populations in HIV/AIDS: α-proteobacteria predominate independent of host immune status. *PLoS One* 8:e54673. [doi](https://doi.org/10.1371/journal.pone.0054673)
 - Butterfield NJ (2000). *Bangiomorpha pubescens* n. gen., n. sp.: implications for the evolution of sex, multicellularity, and the Mesoproterozoic/Neoproterozoic radiation of eukaryotes. *Paleobiology* 26:386–404. [doi](https://doi.org/10.1666/0094-8373(2000)026%3C0386:BPNGNS%3E2.0.CO;2)
+- Caragata EP, Rancès E, Hedges LM, Gofton AW, Johnson KN, O'Neill SL, McGraw EA (2013). Dietary cholesterol modulates pathogen blocking by *Wolbachia*. *PLoS Pathog* 9:e1003459. [doi](https://doi.org/10.1371/journal.ppat.1003459)
 - Damiani C et al. (2008). Paternal transmission of symbiotic bacteria in malaria vectors. *Curr Biol* 18:R1087–R1088. [doi](https://doi.org/10.1016/j.cub.2008.10.040)
 - Dawkins R (1976). *The Selfish Gene*. Oxford University Press. Book.
 - Dedeine F, Vavre F, Fleury F, Loppin B, Hochberg ME, Bouletreau M (2001). Removing symbiotic *Wolbachia* bacteria specifically inhibits oogenesis in a parasitic wasp. *PNAS* 98:6247–6252. [doi](https://doi.org/10.1073/pnas.101304298)
@@ -642,6 +653,7 @@ Peer-reviewed literature and preprints, consulted 3 and 4 October 2026, with the
 - Lumley AJ, Michalczyk Ł, Kitson JJ, Spurgin LG, Morrison CA, Godwin JL, Dickinson ME, Martin OY et al. (2015). Sexual selection protects against extinction. *Nature* 522:470–3. [doi](https://doi.org/10.1038/nature14419)
 - Mani A, Henn C, Couch C, Patel S, Lieke T, Chan JTH, Korytar T, Salinas I (2024). A brain microbiome in salmonids at homeostasis. *Sci Adv* 10:eado0277. [doi](https://doi.org/10.1126/sciadv.ado0277)
 - Moran NA, Dunbar HE (2006). Sexual acquisition of beneficial symbionts in aphids. *PNAS* 103:12803–12806. [doi](https://doi.org/10.1073/pnas.0605772103)
+- Möhle L et al. (2016). Ly6C(hi) monocytes provide a link between antibiotic-induced changes in gut microbiota and adult hippocampal neurogenesis. *Cell Rep* 15:1945–1956. [doi](https://doi.org/10.1016/j.celrep.2016.04.074)
 - Nagy LG, Ohm RA, Kovács GM, et al. (2014). Latent homology and convergent regulatory evolution underlies the repeated emergence of yeasts. *Nature Communications* 5:4471. [DOI](https://doi.org/10.1038/ncomms5471)
 - Nilsson DE, Pelger S (1994). A pessimistic estimate of the time required for an eye to evolve. *Proceedings of the Royal Society B* 256(1345):53–58. [doi:10.1098/rspb.1994.0048](https://doi.org/10.1098/rspb.1994.0048)
 - Pentz JT, MacGillivray K, DuBose JG, Conlin PL, Reinhardt E, Libby E, Ratcliff WC (2023). Evolutionary consequences of nascent multicellular life cycles. *eLife* 12:e84336. [DOI](https://doi.org/10.7554/eLife.84336)

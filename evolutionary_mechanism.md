@@ -679,6 +679,25 @@ The source is a review of the CA3 region, which opens by placing the hippocampus
 
 **A test this suggests.** † *Proposed by Claude, not the author.* There is one documented exception to the mammalian dentate gyrus: in Cetacea, dentate size, convolution and adult neurogenesis have all undergone evolutionary regression ([Hevner 2016](https://doi.org/10.1002/cne.23851)). If the author's brood is housed in the dentate–CA3 complex and depends on the dividing tissue there, then whales, dolphins and porpoises should differ measurably from other mammals in wasteosome density or content in that region. Cetacean brain tissue is obtainable from stranding programmes. A null result would not refute the conjecture, but a difference would be a prediction met that nothing else in the literature anticipates.
 
+**What the cetacean literature actually shows, checked at the author's request.** *Gathered by Claude, 23 December 2026.*
+
+The exception is larger than the single sentence in Hevner suggested, and it points at sleep.
+
+- **The cetacean hippocampus is small, and its nursery is shut.** Across a survey of hippocampal volume in 375 mammal species, and doublecortin immunohistochemistry in 71 of them, the cetacean hippocampus was found to be both absolutely and relatively small for overall brain size, and the cetacean dentate gyrus showed **no doublecortin staining at all**, that is, no clear sign of adult hippocampal neurogenesis. The authors note the same relative reduction in the amygdala ([Patzke et al. 2015](https://doi.org/10.1007/s00429-013-0660-1)).
+- **And those authors propose sleep as the cause, on their own account.** Their closing suggestion is that these features of the cetacean hippocampus may be related to the lack of postnatal sleep, causing a postnatal cessation of hippocampal neurogenesis ([Patzke et al. 2015](https://doi.org/10.1007/s00429-013-0660-1)).
+
+That is the one mammalian group that broke the sleep pattern, and it is the same group whose hippocampus shrank and whose nursery closed. The causal direction from sleep to the hippocampus is proposed in the cited paper by its own authors, not by the present work. For the author's model, in which the engineer resides in the hippocampus and sleep is when it does its housekeeping, this is the predicted shape of the exception. See also the sleep bottleneck in the companion paper on the Red Dread.
+
+**Has anyone looked for the bodies there?** No. Claude searched PubMed for corpora amylacea or wasteosomes in cetacean, dolphin and whale brain and found nothing. The test proposed above is unperformed.
+
+**The tissue exists and is already being sectioned.** Twenty-two stranded odontocetes of five species were examined immunohistochemically for amyloid-beta plaques, phospho-tau and gliosis; all the aged animals had accumulated amyloid plaque pathology, and three animals of three species showed the full co-occurrence of plaques, intraneuronal hyperphosphorylated tau, neuropil threads and neuritic plaques, which the authors describe as spontaneous Alzheimer's-like neuropathology ([Vacher et al. 2023](https://doi.org/10.1111/ejn.15900)). A second study screened 43 cetaceans, found plaques in five aged animals, and reported a significant correlation between plaque presence and **viral infection** — and, incidentally, that **protozoan cysts cross-reacted with the amyloid-beta antibody** ([Orekhova et al. 2024](https://doi.org/10.1371/journal.pone.0314085)). The cyst of a parasite staining as amyloid is of obvious interest to the author's egg-case reading.
+
+*Claude's qualifications.*
+
+1. Both cetacean studies examined **parietal cortex**, which the second describes as its most consistently archived cerebral tissue. Neither looked at the hippocampus. So the existing material does not yet cover the region the test needs, and whether hippocampus is archived in those collections has not been checked here.
+2. **This runs against one version of the author's reading.** Aged cetaceans accumulate amyloid plaques abundantly despite the closed nursery. If plaques were the egg cases, the cetacean result would argue against the author. The prediction survives only on the wasteosome version — polyglucosan bodies with a mineral core, a different structure from a fibrillar plaque — and that version is untested in cetaceans.
+3. Cetaceans do sleep, unihemispherically. The claim in Patzke et al. is specifically about the **postnatal** period, and it is offered by those authors as a suggestion. Claude has not surveyed the replies to the doublecortin result or to the postnatal-sleep hypothesis.
+
 **Claude's qualifications.**
 
 1. "One of the oldest parts of the brain" in that review means the oldest **cortex**. The hippocampus is archicortex, and within the forebrain it is ancient. The brainstem, hypothalamus and cerebellum are older still. The sentence does not say the hippocampus is the oldest structure in the brain.
@@ -959,6 +978,8 @@ Peer-reviewed literature and preprints, consulted 3 and 4 October 2026, with the
 - Möhle L et al. (2016). Ly6C(hi) monocytes provide a link between antibiotic-induced changes in gut microbiota and adult hippocampal neurogenesis. *Cell Rep* 15:1945–1956. [doi](https://doi.org/10.1016/j.celrep.2016.04.074)
 - Nagy LG, Ohm RA, Kovács GM, et al. (2014). Latent homology and convergent regulatory evolution underlies the repeated emergence of yeasts. *Nature Communications* 5:4471. [DOI](https://doi.org/10.1038/ncomms5471)
 - Nilsson DE, Pelger S (1994). A pessimistic estimate of the time required for an eye to evolve. *Proceedings of the Royal Society B* 256(1345):53–58. [doi:10.1098/rspb.1994.0048](https://doi.org/10.1098/rspb.1994.0048)
+- Orekhova K et al. (2024). Amyloid-beta and phosphorylated tau screening in bottlenose dolphin and striped dolphin brains from Italy reveals distinct immunohistochemical patterns correlating with age and co-morbidity. *PLoS One* 19:e0314085. [doi](https://doi.org/10.1371/journal.pone.0314085)
+- Patzke N et al. (2015). In contrast to many other mammals, cetaceans have relatively small hippocampi that appear to lack adult neurogenesis. *Brain Struct Funct* 220:361-83. [doi](https://doi.org/10.1007/s00429-013-0660-1)
 - Pentz JT, MacGillivray K, DuBose JG, Conlin PL, Reinhardt E, Libby E, Ratcliff WC (2023). Evolutionary consequences of nascent multicellular life cycles. *eLife* 12:e84336. [DOI](https://doi.org/10.7554/eLife.84336)
 - Pisa D, Alonso R, Rábano A, Horst MN, Carrasco L (2016). Corpora amylacea of brain tissue from neurodegenerative diseases are stained with specific antifungal antibodies. *Front Neurosci* 10:86. [doi](https://doi.org/10.3389/fnins.2016.00086)
 - Pisa D, Alonso R, Rábano A, Rodal I, Carrasco L (2015). Different brain regions are infected with fungi in Alzheimer's disease. *Sci Rep* 5:15015. [doi](https://doi.org/10.1038/srep15015)
@@ -981,6 +1002,7 @@ Peer-reviewed literature and preprints, consulted 3 and 4 October 2026, with the
 - Stensmyr MC, Dweck HK, Farhan A, Ibba I, Strutz A, Mukunda L, Linz J, Grabe V et al. (2012). A conserved dedicated olfactory circuit for detecting harmful microbes in Drosophila. *Cell* 151:1345–57. [doi](https://doi.org/10.1016/j.cell.2012.09.046)
 - Stouthamer R, Luck RF, Hamilton WD (1990). Antibiotics cause parthenogenetic *Trichogramma* (Hymenoptera/Trichogrammatidae) to revert to sex. *PNAS* 87:2424–2427. [doi](https://doi.org/10.1073/pnas.87.7.2424)
 - Theis KR, Venkataraman A, Dycus JA, Koonter KD, Schmitt-Matzen EN, Wagner AP, Holekamp KE, Schmidt TM (2013). Symbiotic bacteria appear to mediate hyena social odors. *Proc Natl Acad Sci U S A* 110:19832–7. [doi](https://doi.org/10.1073/pnas.1306477110)
+- Vacher MC et al. (2023). Alzheimer's disease-like neuropathology in three species of oceanic dolphin. *Eur J Neurosci* 57:1161-79. [doi](https://doi.org/10.1111/ejn.15900)
 - Van Paesschen W, Revesz T, Duncan JS (1997). Corpora amylacea in hippocampal sclerosis. *J Neurol Neurosurg Psychiatry* 63:513-5. [doi](https://doi.org/10.1136/jnnp.63.4.513)
 - Watanabe K, Yukuhiro F, Matsuura Y, Fukatsu T, Noda H (2014). Intrasperm vertical symbiont transmission. *PNAS* 111:7433–7437. [doi](https://doi.org/10.1073/pnas.1402476111)
 - Wein T, Sorek R (2022). Bacterial origins of human cell-autonomous innate immune mechanisms. *Nature Reviews Immunology* 22:629–638. [DOI](https://doi.org/10.1038/s41577-022-00705-4)

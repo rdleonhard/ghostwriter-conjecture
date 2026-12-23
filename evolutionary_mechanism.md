@@ -468,6 +468,27 @@ The search order that follows is specific. Look first in plants and their endoph
 
 *Claude's note, at the author's direction.* The strong form of the author's question, that brain cells are themselves the brood, is not what any of this shows. What it shows is weaker and still unusual: the cells of the brain are long-lived vessels that carry and exchange the descendants of bacteria, and a wall-free bacterium is capable of living inside such a cell. Whether anything beyond mitochondria does so in a healthy mammalian brain is unreported either way.
 
+*The author on whether the amyloid bodies are the eggs, 23 December 2026, in his words.* "The amyloid is a strange one for sure. Because here I am looking for some kind of robust protection for the brood in the form of some sort of shell that would protect it from alcohol, even, and especially when the Ghost dies. I wonder if those amyloids are eggs. They seem like it. We could crack one open and see if viable brood survive."
+
+**Bacteria build amyloid themselves.** *Gathered by Claude at the author's direction.* Amyloid is not only a disease product of animals. *Escherichia coli* assembles its surface fibres, curli, as amyloid, and uses them to build the matrix that holds a biofilm together ([Chapman et al. 2002](https://doi.org/10.1126/science.1067484)). Bacterial amyloid also cross-seeds an animal's own aggregation: rats and nematodes exposed to curli showed increased aggregation of alpha-synuclein ([Chen et al. 2016](https://doi.org/10.1038/srep34477)). So a protective amyloid casing around a bacterial population is ordinary microbiology, built by the bacteria.
+
+**What has been found inside the brain's deposits.**
+
+- **Microbes are seeded into amyloid and held there.** Beta-amyloid is deposited rapidly around herpesviruses, which the authors read as protection against infection of the brain ([Eimer et al. 2018](https://doi.org/10.1016/j.neuron.2018.11.043)); *Salmonella* in a mouse brain seeded amyloid that formed around the bacteria ([Kumar et al. 2016](https://doi.org/10.1126/scitranslmed.aaf1059)).
+- **Bacterial molecules sit with the pathology.** Molecules of Gram-negative bacteria were found associated with Alzheimer's disease pathology in human brain ([Zhan et al. 2016](https://doi.org/10.1212/WNL.0000000000003391)).
+- **Rounded bodies in the brain carry microbial antigens.** Corpora amylacea, now also called wasteosomes, are granular bodies that accumulate with age and in disease. In brains from Alzheimer's, Parkinson's and motor neurone disease they were stained by antibodies raised against fungi, and bodies from control brains were almost free of that staining ([Pisa et al. 2016](https://doi.org/10.3389/fnins.2016.00086)). The same group reported fungal material in brain tissue in Alzheimer's ([Pisa et al. 2015](https://doi.org/10.1038/srep15015)). That claim is disputed in the field; Claude has not surveyed the replies to it.
+- **These bodies are containers, and they leave the brain.** Wasteosomes are polyglucosan aggregates that entrap and isolate waste substances, are expelled from the brain into the cerebrospinal fluid, and are taken up and digested by macrophages. They can be purified from post-mortem cerebrospinal fluid ([Riba et al. 2022](https://doi.org/10.1186/s13578-022-00915-2)).
+
+**The test the author asks for, written out.** *Drafted by Claude at his direction; it has not been run, and nothing above reports viable bacteria inside any such body.*
+
+1. Collect wasteosomes from post-mortem cerebrospinal fluid by the published purification, and amyloid plaque cores from brain tissue, from several donors and from controls.
+2. Sterilise the outside of each preparation and plate the final wash. Anything that grows from the wash disqualifies that batch, which is what separates an occupant from a contaminant.
+3. Open them without killing what is inside: enzymic digestion of the polyglucosan, or mechanical disruption. The solvents that dissolve amyloid are too harsh for this step.
+4. Read out four ways: culture on several media including one for mycoplasmas, aerobic and anaerobic; a stain that distinguishes live cells from dead; sequencing of the contents against reagent blanks carried through the whole procedure; and electron microscopy of the opened bodies.
+5. The result that would count for the conjecture is a viable organism recovered from inside bodies whose outer wash was sterile, from more than one donor, absent from the blanks.
+
+*Claude's note.* The author's reasoning for a shell is that amyloid resists what ordinary proteins do not: it needs strong acids or solvents to dissolve, and it resists digestion by enzymes and detergents. That is correct and is from general knowledge, not sourced here. Against the idea: amyloid is a mesh of protein fibrils, not a sealed wall, and small molecules including alcohols pass through it. The polyglucosan and mineral core of a wasteosome is the better candidate for a shell, and it is also the one that can be collected from fluid rather than cut from tissue.
+
 ## 9. The Cambrian radiation, and what the established accounts already explain
 
 The motivating case is the appearance of animal body plans in the Early Cambrian, concentrated around 530 to 520 million years ago within a window of roughly 541 to 514. The conjecture was built to address it. Honesty requires beginning with how much of it is already accounted for.
@@ -670,6 +691,8 @@ Peer-reviewed literature and preprints, consulted 3 and 4 October 2026, with the
 - Branton WG, Ellestad KK, Maingat F, Wheatley BM, Rud E, Warren RL, Holt RA, Surette MG, Power C (2013). Brain microbial populations in HIV/AIDS: α-proteobacteria predominate independent of host immune status. *PLoS One* 8:e54673. [doi](https://doi.org/10.1371/journal.pone.0054673)
 - Butterfield NJ (2000). *Bangiomorpha pubescens* n. gen., n. sp.: implications for the evolution of sex, multicellularity, and the Mesoproterozoic/Neoproterozoic radiation of eukaryotes. *Paleobiology* 26:386–404. [doi](https://doi.org/10.1666/0094-8373(2000)026%3C0386:BPNGNS%3E2.0.CO;2)
 - Caragata EP, Rancès E, Hedges LM, Gofton AW, Johnson KN, O'Neill SL, McGraw EA (2013). Dietary cholesterol modulates pathogen blocking by *Wolbachia*. *PLoS Pathog* 9:e1003459. [doi](https://doi.org/10.1371/journal.ppat.1003459)
+- Chapman MR, Robinson LS, Pinkner JS, Roth R, Heuser J, Hammar M, Normark S, Hultgren SJ (2002). Role of *Escherichia coli* curli operons in directing amyloid fiber formation. *Science* 295:851–855. [doi](https://doi.org/10.1126/science.1067484)
+- Chen SG et al. (2016). Exposure to the functional bacterial amyloid protein curli enhances alpha-synuclein aggregation in aged Fischer 344 rats and *Caenorhabditis elegans*. *Sci Rep* 6:34477. [doi](https://doi.org/10.1038/srep34477)
 - Clayton AL, Oakeson KF, Gutin M, Pontes A, Dunn DM, von Niederhausern AC, Weiss RB, Fisher M, Dale C (2012). A novel human-infection-derived bacterium provides insights into the evolutionary origins of mutualistic insect-bacterial symbioses. *PLoS Genet* 8:e1002990. [doi](https://doi.org/10.1371/journal.pgen.1002990)
 - Damiani C et al. (2008). Paternal transmission of symbiotic bacteria in malaria vectors. *Curr Biol* 18:R1087–R1088. [doi](https://doi.org/10.1016/j.cub.2008.10.040)
 - Dawkins R (1976). *The Selfish Gene*. Oxford University Press. Book.
@@ -677,6 +700,7 @@ Peer-reviewed literature and preprints, consulted 3 and 4 October 2026, with the
 - Dessì D, Delogu G, Emonte E, Catania MR, Fiori PL, Rappelli P (2005). Long-term survival and intracellular replication of *Mycoplasma hominis* in *Trichomonas vaginalis* cells. *Infect Immun* 73:1180–1186. [doi](https://doi.org/10.1128/IAI.73.2.1180-1186.2005)
 - Dillon RJ, Vennard CT, Charnley AK (2000). Exploitation of gut bacteria in the locust. *Nature* 403:851. [doi](https://doi.org/10.1038/35002669)
 - Dworak M, McCarley RW, Kim T, Kalinchuk AV, Basheer R (2010). Sleep and brain energy levels: ATP changes during sleep. *J Neurosci* 30:9007–9016. [doi](https://doi.org/10.1523/JNEUROSCI.1423-10.2010)
+- Eimer WA et al. (2018). Alzheimer's disease-associated β-amyloid is rapidly seeded by herpesviridae to protect against brain infection. *Neuron* 99:56–63. [doi](https://doi.org/10.1016/j.neuron.2018.11.043)
 - Emami K et al. (2023). Repurposing drugs with specific activity against L-form bacteria. *Front Microbiol* 14:1097413. [doi](https://doi.org/10.3389/fmicb.2023.1097413)
 - Fast EM, Toomey ME, Panaram K, Desjardins D, Kolaczyk ED, Frydman HM (2011). *Wolbachia* enhance *Drosophila* stem cell proliferation and target the germline stem cell niche. *Science* 334:990–992. [doi](https://doi.org/10.1126/science.1209609)
 - Ferris P, Olson BJSC, De Hoff PL, et al. (2010). Evolution of an expanded sex-determining locus in *Volvox*. *Science* 328(5976):351–354. [DOI](https://doi.org/10.1126/science.1186222)
@@ -714,6 +738,8 @@ Peer-reviewed literature and preprints, consulted 3 and 4 October 2026, with the
 - Nagy LG, Ohm RA, Kovács GM, et al. (2014). Latent homology and convergent regulatory evolution underlies the repeated emergence of yeasts. *Nature Communications* 5:4471. [DOI](https://doi.org/10.1038/ncomms5471)
 - Nilsson DE, Pelger S (1994). A pessimistic estimate of the time required for an eye to evolve. *Proceedings of the Royal Society B* 256(1345):53–58. [doi:10.1098/rspb.1994.0048](https://doi.org/10.1098/rspb.1994.0048)
 - Pentz JT, MacGillivray K, DuBose JG, Conlin PL, Reinhardt E, Libby E, Ratcliff WC (2023). Evolutionary consequences of nascent multicellular life cycles. *eLife* 12:e84336. [DOI](https://doi.org/10.7554/eLife.84336)
+- Pisa D, Alonso R, Rábano A, Horst MN, Carrasco L (2016). Corpora amylacea of brain tissue from neurodegenerative diseases are stained with specific antifungal antibodies. *Front Neurosci* 10:86. [doi](https://doi.org/10.3389/fnins.2016.00086)
+- Pisa D, Alonso R, Rábano A, Rodal I, Carrasco L (2015). Different brain regions are infected with fungi in Alzheimer's disease. *Sci Rep* 5:15015. [doi](https://doi.org/10.1038/srep15015)
 - Rasgon JL, Gamston CE, Ren X (2006). Survival of *Wolbachia pipientis* in cell-free medium. *Appl Environ Microbiol* 72:6934–6937. [doi](https://doi.org/10.1128/AEM.01673-06)
 - Ratcliff WC, Denison RF, Borrello M, Travisano M (2012). Experimental evolution of multicellularity. *PNAS* 109(5):1595–1600. [DOI](https://doi.org/10.1073/pnas.1115323109)
 - Ratcliff WC, Herron MD, Howell K, Pentz JT, Rosenzweig F, Travisano M (2013). Experimental evolution of an alternating uni- and multicellular life cycle in *Chlamydomonas reinhardtii*. *Nature Communications* 4:2742. [DOI](https://doi.org/10.1038/ncomms3742)
@@ -722,6 +748,7 @@ Peer-reviewed literature and preprints, consulted 3 and 4 October 2026, with the
 - Kapitonov VV, Jurka J (2005). RAG1 core and V(D)J recombination signal sequences were derived from Transib transposons. *PLoS Biology* 3:e181. [DOI](https://doi.org/10.1371/journal.pbio.0030181)
 - Kranzusch PJ (2026). Shared principles of human and bacterial antiviral immunity. *Nature* 656:307–319. [DOI](https://doi.org/10.1038/s41586-026-10756-5)
 - Morehouse BR, Govande AA, Millman A, et al. (2020). STING cyclic dinucleotide sensing originated in bacteria. *Nature* 586:429–433. [DOI](https://doi.org/10.1038/s41586-020-2719-5)
+- Riba M et al. (2022). Wasteosomes (corpora amylacea) of human brain can be phagocytosed and digested by macrophages. *Cell Biosci* 12:177. [doi](https://doi.org/10.1186/s13578-022-00915-2)
 - Rivière S, Challet L, Fluegge D, Spehr M, Rodriguez I (2009). Formyl peptide receptor-like proteins are a novel family of vomeronasal chemosensors. *Nature* 459:574–7. [doi](https://doi.org/10.1038/nature08029)
 - Rosado CJ, Buckle AM, Law RHP, et al. (2007). A common fold mediates vertebrate defense and bacterial attack. *Science* 317:1548–1551. [DOI](https://doi.org/10.1126/science.1144706)
 - Sharon G, Segal D, Zilber-Rosenberg I, Rosenberg E (2011). Symbiotic bacteria are responsible for diet-induced mating preference in Drosophila melanogaster, providing support for the hologenome concept of evolution. *Gut Microbes* 2:190–2. [doi](https://doi.org/10.4161/gmic.2.3.16103)
@@ -743,6 +770,7 @@ Peer-reviewed literature and preprints, consulted 3 and 4 October 2026, with the
 - Dapito DH, Mencin A, Gwak GY, et al. (2012). Promotion of hepatocellular carcinoma by the intestinal microbiota and TLR4. *Cancer Cell* 21:504–516. [DOI](https://doi.org/10.1016/j.ccr.2012.02.007)
 - Whitlock MC, Agrawal AF (2009). Purging the genome with sexual selection: reducing mutation load through selection on males. *Evolution* 63:569–82. [doi](https://doi.org/10.1111/j.1558-5646.2008.00558.x)
 - Xie L et al. (2013). Sleep drives metabolite clearance from the adult brain. *Science* 342:373–377. [doi](https://doi.org/10.1126/science.1241224)
+- Zhan X et al. (2016). Gram-negative bacterial molecules associate with Alzheimer disease pathology. *Neurology* 87:2324–2332. [doi](https://doi.org/10.1212/WNL.0000000000003391)
 - Zhan Y, Chen PJ, Sadler WD, et al. (2013). Gut microbiota protects against gastrointestinal tumorigenesis caused by epithelial injury. *Cancer Research* 73:7199–7210. [DOI](https://doi.org/10.1158/0008-5472.CAN-13-0827)
 - Rathje K, Mortzfeld B, Hoeppner MP, Taubenheim J, Bosch TCG, Klimovich A (2020). Dynamic interactions within the host-associated microbiota cause tumor formation in the basal metazoan Hydra. *PLoS Pathogens* 16:e1008375. [DOI](https://doi.org/10.1371/journal.ppat.1008375)
 - Weiland-Bräuer N, Pinnow N, Langfeldt D, et al. (2020). The native microbiome is crucial for offspring generation and fitness of *Aurelia aurita*. *mBio* 11:e02336-20. [DOI](https://doi.org/10.1128/mBio.02336-20)

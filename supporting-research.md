@@ -25,7 +25,12 @@ A note on model provenance, at the author's request: the main paper (`evolutiona
 - [9. Salmonella: what it does to eggs, and what it cannot do](#9-salmonella-what-it-does-to-eggs-and-what-it-cannot-do)
 - [10. One coincidence, offered as a coincidence](#10-one-coincidence-offered-as-a-coincidence)
 - [11. The hypothesis restated, and what would test it](#11-the-hypothesis-restated-and-what-would-test-it)
-- [12. Stated here from general knowledge, not sourced](#12-stated-here-from-general-knowledge-not-sourced)
+- [12. The crew: clip and cage](#12-the-crew-clip-and-cage)
+- [13. Whether editor lineages fight each other](#13-whether-editor-lineages-fight-each-other)
+- [14. Kuru: wrong agent, right shape](#14-kuru-wrong-agent-right-shape)
+- [15. The vaccinated chicken, and what nobody has looked at](#15-the-vaccinated-chicken-and-what-nobody-has-looked-at)
+- [16. Infection and psychiatric illness: the numbers, and one flat absence](#16-infection-and-psychiatric-illness-the-numbers-and-one-flat-absence)
+- [17. Stated here from general knowledge, not sourced](#17-stated-here-from-general-knowledge-not-sourced)
 - [References](#references)
 
 ## 1. The hypothesis this entry was run on
@@ -197,13 +202,128 @@ What it does not have: any test. It is a hypothesis.
 - **I.** Measure egg failure attributable to fungal infection in oviparous and viviparous sister taxa from the same habitat. If retention is an antifungal strategy, the oviparous sister should carry the loss.
 - **J.** Follow up the unexplained *S.* Pullorum bloom at sexual maturity (Wigley 2001) — whether the trigger is hormonal, and whether the organism is reading the host's reproductive state. This one is about a mechanism of host-state sensing, not about the egg hypothesis.
 
-## 12. Stated here from general knowledge, not sourced
+## 12. The crew: clip and cage
+
+**Entered 23 December 2026.** The author, reading sections 7 to 11 above and the two papers in this section, stated:
+
+> My intuition is that the entire editing process started out as a crew of Pros, with some going extinct and needing replaced. … Coleoptericin-A is also a good find. It's like capturing and keeping different Pros as pets or cattle or something. I'd suspect it was originally bacterial in production, then later adopted into the host. So these two devices show how the Ros got its crew: clip and cage. The cage and controlled reproduction would also allow breeding, and in theory allow the editor to clip in parts that were broken off other invaders. They could make some real monsters there, likely ready to expel something that went wrong. Into where though? The ocean?
+
+He also asked that *Frischella perrara* be recorded as a candidate for the lineage he has called the collector — the thing that, on his account, first learned to gather DNA in the Precambrian. **Recorded here as a candidate and nothing more; no published work places *F. perrara* or its relatives in that role, and the conjecture's collector remains an unobserved entity.**
+
+### The clip: a genotoxin, and a signet carried by the allies
+
+The author asked, on 23 December and before these papers were looked up, what the signal would be that tells every cell in the body not to attack a resident — "like it wears a royal signet."
+
+A molecular instance of that arrangement was published in September 2026. The honeybee gut symbiont *Frischella perrara* produces **colibactin, a genotoxin that damages DNA**. It shortens the bee's lifespan but increases survivorship after challenge with the pathogen *Serratia marcescens*, and mutants unable to make colibactin fail to confer that protection. It reduces pathogen loads by causing **colibactin-dependent DNA damage and prophage induction**. And:
+
+> ***clbS*, a gene conferring protection from colibactin, is ubiquitous among bacteria restricted to bee guts but absent from opportunistic colonizers, including pathogens** ([Song 2026](https://doi.org/10.1038/s41564-026-02438-9)).*
+
+The authors conclude that colibactin functions in interbacterial competition and protects against pathogens "while permitting co-evolved symbionts to persist."
+
+**†** Claude's reading, with the direction of the arrangement stated carefully, because it is not quite what the author imagined. The badge is not displayed to the host and does not instruct host cells to stand down. It is an immunity gene carried by the co-evolved residents, which makes them survivors of a chemical purge that clears everything else. The effect the author described — a resident community that persists while arrivals are destroyed, with the destruction done by DNA damage — is real and published. The mechanism is bacterial chemistry and bacterial immunity, with the host as the arena rather than the agent.
+
+### The clip is old, mobile, and spans two classes of proteobacteria, including a marine one
+
+- The colibactin pathway's homologues were originally known only from closely related Enterobacteriaceae, but a **divergent variant of the gene cluster was found in a marine alphaproteobacterial *Pseudovibrio* strain**, and the pathway was then identified in *F. perrara*, a bee gut symbiont. *F. perrara* and *E. coli* produce related colibactin-dependent metabolites, and *F. perrara* causes DNA damage in eukaryotic cells in vitro in a colibactin-pathway-dependent manner ([Engel 2015](https://doi.org/10.1128/AEM.03283-14)).
+- In *E. coli*, the *pks* island is acquired as a genomic island and **inserts at *asn* tRNA loci**, usually adjacent to the yersiniabactin High Pathogenicity Island, and in some strains next to the remnant of an integrative and conjugative element — with several independent acquisition scenarios reconstructed across phylogroups ([Auvray 2021](https://doi.org/10.1099/mgen.0.000579)).
+
+**†** Claude's note: the author wrote "the ocean?" in the same message, before these papers were retrieved, asking where a failed construct would be expelled to. The divergent colibactin cluster in a *marine alphaproteobacterium* is not an answer to that question and should not be read as one — *Pseudovibrio* is a Rhodobacterales sponge associate, not a Rickettsiales, and nothing connects it to the conjecture. What it does establish is narrower and still worth having: **a DNA-damaging biosynthetic island that travels between distantly related proteobacteria, including into the sea, carried on mobile elements that integrate at tRNA sites.** A transmissible toolkit for damaging DNA is a real object in the world. Whether anything ever used one to write DNA rather than break it is the conjecture's Link 3, and remains unobserved.
+
+### The cage: an immune effector repurposed to keep a symbiont
+
+In the cereal weevil *Sitophilus*, the antimicrobial peptide **coleoptericin-A selectively targets the endosymbiont inside the bacteriocyte and regulates its growth by inhibiting cell division**. Silencing *colA* by RNA interference caused the endosymbionts to shrink, **escape from the bacteriocytes, and spread into the insect's tissues**. The authors conclude that long-term host–symbiont coevolution "might have shaped immune effectors for symbiont maintenance" ([Login 2011](https://doi.org/10.1126/science.1209728)). The control pathway is an IMD-like pathway that serves both endosymbiont control and host immunity ([Maire 2018](https://doi.org/10.1186/s40168-017-0397-9)); antimicrobial peptides tracking endosymbiont dynamics are reviewed in [Masson 2016](https://doi.org/10.1098/rstb.2015.0298).
+
+**†** Claude's reading, and one correction to the author's version of it. He suspected coleoptericin-A was "originally bacterial in production, then later adopted into the host." It is a weevil gene, expressed by weevil bacteriome tissue, and nothing in this literature suggests bacterial origin; the published framing is the reverse, that a host immune effector was repurposed for symbiont maintenance. His structural point survives intact without that claim: **the cage is real, it is built by the host, and removing it releases the occupant into the body.** That last result is the closest published thing to what an accidental release of a confined symbiont would look like.
+
+### A crew with weapons, codiversifying with the host for 80 million years
+
+The bee gut microbiota has codiversified with bees for **more than 80 million years**. A survey of 198 isolate genomes across nine Gram-negative species found type VI secretion systems — the apparatus for injecting toxic proteins into neighbouring cells — present in five species clusters **found only in bees**, including *Frischella perrara*, *Snodgrassella alvi* and *Gilliamella* spp., with at least three T6SS loci inferred present in the common ancestor ([Steele & Moran 2021](https://doi.org/10.1128/mSystems.00063-21)).
+
+**†** Claude's reading: this is the best published analogue of the author's "crew" — a fixed set of bacterial lineages, restricted to one host clade, carrying inherited weapons systems against each other, tracking the host's own diversification across the better part of a hundred million years. It is a crew. What it is not, on any evidence here, is a crew that edits the host.
+
+### One mobile element can carry a crew member's whole function
+
+In the aphid facultative symbiont *Regiella insecticola*, 20 high-quality genomes showed evolution driven largely by gene gains on mobile genetic elements. A plasmid, **pRILSR1**, encoding a type IV secretion system and a highly expressed predicted effector, has spread horizontally between distantly related *Regiella* clades. **Only plasmid-bearing strains protect the aphid against the fungal pathogen *Pandora neoaphidis*, and loss of the plasmid in culture abolished the protection** ([Panossian 2026](https://doi.org/10.1073/pnas.2607226123)).
+
+**†** Claude's caution, which matters here more than the result does: this is heritable change in what the *symbiont* can do, arriving on a mobile element. It is not the symbiont editing the host. The conjecture needs the second thing and this is the first thing. It is recorded because it shows gain and loss of a single element flipping a crew member's entire functional role, which is the kind of modularity the author's "clip in parts" describes — at the level of the bacterium's own genome.
+
+## 13. Whether editor lineages fight each other
+
+The author asked whether similar ghostwriter lineages war with one another. They do, and the contest resolves almost deterministically.
+
+Mixing *Drosophila* cell lines stably infected with the faithful *w*Mel strain and the promiscuous *w*Ri strain, **wMel outcompeted wRi quickly and reproducibly, competitively excluding it even from minuscule starting quantities** — an outcome the authors describe as nearly deterministic and independent of starting frequency. wMel also outgrew wRi in the other strain's native cell background. The authors connect this to the low observed rate of mixed infections in nature and the rarity of host-switching ([Mirchandani 2024](https://doi.org/10.1371/journal.ppat.1012149)).
+
+Between genera the pattern holds: *Wolbachia* dominates *Spiroplasma* in co-infected spider mites ([Yang 2020](https://doi.org/10.1111/imb.12607)), and the two interact in planthopper hosts ([Yoshida 2019](https://doi.org/10.1002/ece3.5392)).
+
+**†** Claude's reading: one editor to a ship appears to be the observed rule rather than a postulate the conjecture has to defend, and the conflict is invisible in field data because it is over before anyone samples it. This supports the author's expectation. It bears on competition between symbiont strains and says nothing about whether either strain edits its host.
+
+## 14. Kuru: wrong agent, right shape
+
+The author raised the brain-eating disease as a possible instance of a war between ghostwriter lineages.
+
+**Correcting the premise plainly: kuru is a prion disease.** The agent is a misfolded conformer of the host's own prion protein. There is no organism, no genome and no lineage, and it therefore cannot be a conflict between editors.
+
+What does survive from the intuition is that a brain-borne conflict left a heritable mark on the human germline:
+
+- Balancing selection at the prion protein gene, read as the signature of **prehistoric kuru-like epidemics** — that is, of ancient and geographically widespread cannibalism, written into the genome ([Mead 2003](https://doi.org/10.1126/science.1083320); see also [Mead 2008](https://doi.org/10.1098/rstb.2008.0087)).
+- In the kuru-exposed Fore population, a naturally occurring prion protein variant, **V127, that completely prevents prion disease** ([Asante 2015](https://doi.org/10.1038/nature14510)).
+
+**†** Claude's reading: the shape the author described — conflict transmitted through consumed brain tissue, leaving a permanent genetic record — is real, documented, and caused by something that is not alive. The mechanism is protein conformation, not an organism. It is recorded here because the author's instinct about the *form* of the event was right while the agent was wrong, and because the distinction is the kind the conjecture has to be able to make.
+
+## 15. The vaccinated chicken, and what nobody has looked at
+
+**Entered 23 December 2026.** The author proposed a natural experiment: European and other commercial flocks are vaccinated against *Salmonella* Enteritidis on a large scale. If, on his account, the organism is native to the bird rather than merely a pathogen of it, clearing it should cost the bird something — and he predicted, specifically, **more amyloid in the chicken's brain, or a protective shell laid down by the brood to wait out the attack.**
+
+### Vaccination does produce amyloid in chickens. This is established.
+
+- **Vaccine-associated AA amyloidosis in chickens is a named, documented phenomenon.** In birds that survived an outbreak as juveniles, amyloid deposition was measured by tissue: liver 24 per cent in juveniles and absent in mature birds; spleen 36 per cent in juveniles and 40 per cent in mature birds; pectoral muscle 88 per cent in juveniles and 43.75 per cent in mature birds. The authors conclude that deposition **tends to regress when the causative factors — vaccination and chronic inflammation — are removed** ([Ibi 2015](https://doi.org/10.1292/jvms.15-0029)).
+- Amyloid arthropathy in broiler breeders has been traced to *Enterococcus faecalis*, including contamination of Marek's disease vaccine suspensions ([Landman 2000](https://doi.org/10.1080/03079450094234); [Steentjes 2002](https://doi.org/10.1080/03079450120106606)).
+- In Japanese quail, AA amyloidosis was induced experimentally by repeated **lipopolysaccharide** injection in adults, enhanced by injected amyloid, and shown to be **transmissible regardless of age** — including the first report of **cross-species transmission of avian AA amyloidosis**, in which chicken amyloid fibrils induced the disease in young quail ([Nakayama 2017](https://doi.org/10.1177/0300985817723692)).
+
+### And the *Salmonella* vaccine specifically has a documented systemic cost
+
+Seven commercial layer flocks across three producers experienced increased mortality **2 to 3 weeks after administration of *Salmonella* Enteritidis bacterins**, with weekly mortality from 0.16 to 1.38 per cent peaking at that interval and then declining rapidly; post-mortem showed enlarged livers with disseminated haemorrhages ([Carnaccini 2016](https://doi.org/10.1637/11297-100915-Reg.1)).
+
+### What this does and does not do for the prediction
+
+**†** Claude's assessment, and it is genuinely split.
+
+*For it:* the author predicted that clearing the organism would be followed by amyloid, and vaccination in chickens is followed by amyloid. He stated the prediction before the lookup. The amyloid is also transmissible between individuals and across species in birds, which is not what a purely passive degradation product would be expected to do.
+
+*Against it:* the published mechanism is ordinary reactive AA amyloidosis — serum amyloid A, driven by inflammation of any cause, including a contaminated vaccine or an injection reaction — and it requires no symbiont and no brood. The deposits are in liver, spleen, joints and muscle. The prediction was about the **brain**, and amyloid in the brain is not what these papers report. And the amyloid regresses once the inflammation stops, which is what a stress response does and not what a protective shell built to wait out a siege would do.
+
+*The gap, and it is a clean one:* **no one has measured amyloid in the brain of a vaccinated chicken.** Avian AA amyloidosis studies report liver, spleen, muscle, joints and intestine. The brain is not in the tissue panel. That is an unoccupied question answerable from archived tissue.
+
+### The headless chicken, and where a bird's hippocampus is
+
+The author asked which part of the brain a chicken can survive without, recalling the bird kept alive by dropper feeding, and whether the hippocampus remained.
+
+The anatomical answer is unfavourable to the way the question was put. The avian hippocampal formation is in the **dorsomedial telencephalon** — the forebrain, in the head — with the dorsomedial subdivision proposed as homologous to Ammon's horn and the V-shaped layer to the dentate gyrus ([Atoji & Wild 2016](https://doi.org/10.1002/hipo.22660); circuit anatomy in [Rook 2023](https://doi.org/10.1002/cne.25462)). It is not displaced toward the body in birds.
+
+**†** Claude's note: a decapitated bird retains brainstem, not hippocampus. On the conjecture's own architecture the consequence is not that such a bird should die — brainstem function is what keeps a body running — but that it should be **reproductively finished**, the chamber having been removed with the head. That is trivially true of a headless chicken and therefore tests nothing. Recorded so the question is not asked twice. *(The survival of the bird in question, and the account that the cut spared most of the brainstem while a clot prevented exsanguination, is popular history and is not sourced here.)*
+
+## 16. Infection and psychiatric illness: the numbers, and one flat absence
+
+**Entered 23 December 2026**, at the author's request, on whether power struggles inside a proposed symbiont population might surface as mental illness. What follows is what the literature actually reports, and it does not test that proposal.
+
+- **Toxoplasma and schizophrenia.** Across 66 studies, 11,540 patients and 69,491 controls, *Toxoplasma*-IgG seropositivity was associated with increased odds of schizophrenia, **OR 1.91 (95% CI 1.61–2.27)**. Heterogeneity was large (I² = 80 per cent), and **temporality was addressed in only 4 of the 66 studies** — in the great majority it is unknown whether infection preceded illness ([Contopoulos-Ioannidis 2022](https://doi.org/10.1176/appi.prcp.20210041)).
+- **Prenatal maternal infection.** Pooled across 20 studies, **RR 1.18 (95% CI 1.08–1.28)**, with significant effects for TORCH and mixed infections and non-significant estimates for unspecified viral and bacterial infection ([Kaminsky 2026](https://doi.org/10.1016/j.schres.2026.11.014)).
+- **Endogenous retroviral envelope.** HERV-W Env has been reported to disturb dopaminergic neuron development through a DRD2/PP2A/AKT1/GSK3 route ([Yan 2022](https://doi.org/10.3390/v14010145)).
+
+**The absence.** A search for any connection between dissociative identity disorder, multiple personality, or possession phenomena and any infectious agent returned **nothing** — no positive literature, no negative literature, no hypothesis papers. This is not weak evidence either way; there is no body of work.
+
+**†** Claude's assessment: these are population-level associations of modest size, with the direction of causation largely unestablished, and every one of them has an explanation in conventional immunology and neurodevelopment that requires nothing the conjecture proposes. Claude's recommendation to the author, recorded because he asked the question in writing, is that this material does not support a statement about mental illness and that the conjecture is better served by leaving the topic alone until it has a mechanism to offer.
+
+## 17. Stated here from general knowledge, not sourced
 
 - That *Repenomamus* gut content is a juvenile *Psittacosaurus* and not an egg.
 - That monotremes retain egg-laying.
 - The figure of roughly 115 independent origins of viviparity in squamates.
 - That *Agilodocodon* is a Middle Jurassic climbing docodont and that Late Jurassic gliding mammaliaforms are known.
 - That Enteritidis and Typhimurium are typhoid-toxin-negative and serve as negative controls; reported to Claude from a review during this work, not re-verified against the primary source.
+- That kuru is a prion disease with no organismal agent.
+- That *Pseudovibrio* is a marine alphaproteobacterium of the Rhodobacterales and a sponge associate.
+- The popular account of the chicken that survived decapitation, including the claim that the cut spared most of the brainstem.
 
 ## How this page was made
 
@@ -212,36 +332,56 @@ The literature below was located with PubMed and Europe PMC searches and verifie
 Gathered by Claude at the author's direction and offered in support. Claude does not endorse the conjecture this material was gathered for; its reasons are stated in `README.md` and in the main paper.
 
 ## References
-
 - Abby SS, Rocha EPC (2012). The non-flagellar type III secretion system evolved from the bacterial flagellum and diversified into host-cell adapted systems. *PLoS Genetics* 8:e1002983. [DOI](https://doi.org/10.1371/journal.pgen.1002983)
 - Altizer S, Bartel R, Han BA (2011). Animal migration and infectious disease risk. *Science* 331:296–302. [DOI](https://doi.org/10.1126/science.1194694)
+- Asante EA, Smidak M, Grimshaw A, et al. (2015). A naturally occurring variant of the human prion protein completely prevents prion disease. *Nature* 522:478–481. [DOI](https://doi.org/10.1038/nature14510)
+- Atoji Y, Wild JM (2016). Proposed homology of the dorsomedial subdivision and V-shaped layer of the avian hippocampus to Ammon's horn and dentate gyrus, respectively. *Hippocampus* 26:1608–1617. [DOI](https://doi.org/10.1002/hipo.22660)
+- Auvray F, Perrat A, Arimizu Y, et al. (2021). Insights into the acquisition of the pks island and production of colibactin in the *Escherichia coli* population. *Microbial Genomics* 7:000579. [DOI](https://doi.org/10.1099/mgen.0.000579)
 - Bartel RA, Oberhauser KS, de Roode JC, Altizer SM (2011). Monarch butterfly migration and parasite transmission in eastern North America. *Ecology* 92:342–351. [DOI](https://doi.org/10.1890/10-0489.1)
 - Brown CR, Brown MB, Roche EA (2017). Why come back home? Breeding-site fidelity varies with group size and parasite load in a colonial bird. *Animal Behaviour* 132:167–180. [DOI](https://doi.org/10.1016/j.anbehav.2017.08.009)
 - Bunker ME, Elliott G, Heyer-Gray H, Martin MO, Arnold AE, Weiss SL (2021). Vertically transmitted microbiome protects eggs from fungal infection and egg failure. *Animal Microbiome* 3:43. [DOI](https://doi.org/10.1186/s42523-021-00104-5)
-- Cook MI, Beissinger SR, Toranzos GA, Rodriguez RA, Arendt WJ (2003). Trans-shell infection by pathogenic micro-organisms reduces the shelf life of non-incubated bird's eggs: a constraint on the onset of incubation? *Proceedings of the Royal Society B* 270:2233–2240. [DOI](https://doi.org/10.1098/rspb.2003.2508)
+- Carnaccini S, Shivaprasad HL, Cutler GJ, et al. (2016). Characterization of seven outbreaks of hemorrhagic hepatopathy syndrome in commercial pullets following the administration of a *Salmonella* Enteritidis bacterin. *Avian Diseases* 60:68–75. [DOI](https://doi.org/10.1637/11297-100915-Reg.1)
+- Contopoulos-Ioannidis DG, Gianniki M, Ai-Nhi Truong A, Montoya JG (2022). Toxoplasmosis and schizophrenia: a systematic review and meta-analysis of prevalence and associations and future directions. *Psychiatric Research and Clinical Practice* 4:48–60. [DOI](https://doi.org/10.1176/appi.prcp.20210041)
 - Cook MI, Beissinger SR, Toranzos GA, Arendt WJ (2005). Incubation reduces microbial growth on eggshells and the opportunity for trans-shell infection. *Ecology Letters* 8:532–537. [DOI](https://doi.org/10.1111/j.1461-0248.2005.00748.x)
+- Cook MI, Beissinger SR, Toranzos GA, Rodriguez RA, Arendt WJ (2003). Trans-shell infection by pathogenic micro-organisms reduces the shelf life of non-incubated bird's eggs: a constraint on the onset of incubation? *Proceedings of the Royal Society B* 270:2233–2240. [DOI](https://doi.org/10.1098/rspb.2003.2508)
 - D'Alba L, Torres R, Waterhouse GIN, Eliason C, Hauber ME, Shawkey MD (2016). The evolution of eggshell cuticle in relation to nesting ecology. *Proceedings of the Royal Society B* 283:20160687. [DOI](https://doi.org/10.1098/rspb.2016.0687)
 - De Buck J, Van Immerseel F, Haesebrouck F, Ducatelle R (2004). Tubular glands of the isthmus are the predominant colonization site of *Salmonella* Enteritidis in the upper oviduct of laying hens. *Poultry Science* 83:352–358. [DOI](https://doi.org/10.1093/ps/83.3.352)
 - Del Bel Belluz L, Guidi R, Pateras IS, et al. (2016). The typhoid toxin promotes host survival and the establishment of a persistent asymptomatic infection. *PLoS Pathogens* 12:e1005528. [DOI](https://doi.org/10.1371/journal.ppat.1005528)
 - dos Reis M, Inoue J, Hasegawa M, Asher RJ, Donoghue PCJ, Yang Z (2012). Phylogenomic datasets provide both precision and accuracy in estimating the timescale of placental mammal phylogeny. *Proceedings of the Royal Society B* 279:3491–3500. [DOI](https://doi.org/10.1098/rspb.2012.0683)
+- Engel P, Vizcaino MI, Crawford JM (2015). Gut symbionts from distinct hosts exhibit genotoxic activity via divergent colibactin biosynthesis pathways. *Applied and Environmental Microbiology* 81:1502–1512. [DOI](https://doi.org/10.1128/AEM.03283-14)
 - Gantois I, Ducatelle R, Pasmans F, Haesebrouck F, Gast R, Humphrey TJ, Van Immerseel F (2009). Mechanisms of egg contamination by *Salmonella* Enteritidis. *FEMS Microbiology Reviews* 33:718–738. [DOI](https://doi.org/10.1111/j.1574-6976.2008.00161.x)
 - Genise JF, Sarzetti LC (2011). Fossil cocoons associated with a dinosaur egg from Patagonia, Argentina. *Palaeontology* 54:815–823. [DOI](https://doi.org/10.1111/j.1475-4983.2011.01064.x)
 - Grossnickle DM, Smith SM, Wilson GP (2019). Untangling the multiple ecological radiations of early mammals. *Trends in Ecology & Evolution* 34:936–949. [DOI](https://doi.org/10.1016/j.tree.2019.05.008)
 - Guidi R, Levi L, Rouf SF, Puiac S, Rhen M, Frisan T (2016). Bacterial genotoxin functions as immune-modulator and promotes host survival. *Microbial Cell* 3:355–357. [DOI](https://doi.org/10.15698/mic2016.08.520)
 - Hoffman EA, Rowe TB (2018). Jurassic stem-mammal perinates and the origin of mammalian reproduction and growth. *Nature* 561:104–108. [DOI](https://doi.org/10.1038/s41586-018-0441-3)
+- Ibi K, Murakami T, Goda WM, et al. (2015). Prevalence of amyloid deposition in mature healthy chickens in the flock that previously had outbreaks of vaccine-associated amyloidosis. *Journal of Veterinary Medical Science* 77:1241–1245. [DOI](https://doi.org/10.1292/jvms.15-0029)
 - Ibler AEM, ElGhazaly M, Naylor KL, Bulgakova NA, F El-Khamisy S, Humphreys D (2019). Typhoid toxin exhausts the RPA response to DNA replication stress driving senescence and *Salmonella* infection. *Nature Communications* 10:4040. [DOI](https://doi.org/10.1038/s41467-019-12064-1)
 - Iizuka M, Tsuji M, Yamamoto T, et al. (2021). Activation-induced cytidine deaminase is a possible regulator of cross-talk between oocytes and granulosa cells through GDF-9 and SCF feedback system. *Scientific Reports* 11:3833. [DOI](https://doi.org/10.1038/s41598-021-83529-x)
+- Kaminsky V, Lozano-Blasco A, et al. (2026). Prenatal maternal infection and risk of schizophrenia in offspring: a systematic review and meta-analysis. *Schizophrenia Research*. [DOI](https://doi.org/10.1016/j.schres.2026.11.014)
 - Keller LH, Benz CE, Schifferli DM, Eckroade RJ (1995). *Salmonella enteritidis* colonization of the reproductive tract and forming and freshly laid eggs of chickens. *Infection and Immunity* 63:2443–2449. [DOI](https://doi.org/10.1128/iai.63.7.2443-2449.1995)
+- Landman WJM, Bogaard AEJM van den, Doornenbal P, Tooten PCJ, Elbers ARW, Gruys E (2000). Contamination of Marek's disease vaccine suspensions with *Enterococcus faecalis* and its possible role in amyloid arthropathy. *Avian Pathology* 29:21–25. [DOI](https://doi.org/10.1080/03079450094234)
+- Login FH, Balmand S, Vallier A, Vincent-Monégat C, Vigneron A, Weiss-Gayet M, Rochat D, Heddi A (2011). Antimicrobial peptides keep insect endosymbionts under control. *Science* 334:362–365. [DOI](https://doi.org/10.1126/science.1209728)
 - Luo Z-X, Yuan C-X, Meng Q-J, Ji Q (2011). A Jurassic eutherian mammal and divergence of marsupials and placentals. *Nature* 476:442–445. [DOI](https://doi.org/10.1038/nature10291)
+- Maire J, Vincent-Monégat C, Masson F, Zaidman-Rémy A, Heddi A (2018). An IMD-like pathway mediates both endosymbiont control and host immunity in the cereal weevil *Sitophilus* spp. *Microbiome* 6:6. [DOI](https://doi.org/10.1186/s40168-017-0397-9)
 - Martínez-Renau E, Mazorra-Alonso M, Ruiz-Castellano C, Martín-Vivaldi M, Martín-Platero AM, Barón MD, Soler JJ (2022). Microbial infection risk predicts antimicrobial potential of avian symbionts. *Frontiers in Microbiology* 13:1010961. [DOI](https://doi.org/10.3389/fmicb.2022.1010961)
+- Masson F, Zaidman-Rémy A, Heddi A (2016). Antimicrobial peptides and cell processes tracking endosymbiont dynamics. *Philosophical Transactions of the Royal Society B* 371:20150298. [DOI](https://doi.org/10.1098/rstb.2015.0298)
+- Mead S, Stumpf MPH, Whitfield J, et al. (2003). Balancing selection at the prion protein gene consistent with prehistoric kurulike epidemics. *Science* 300:640–643. [DOI](https://doi.org/10.1126/science.1083320)
+- Mead S, Whitfield J, Poulter M, et al. (2008). Genetic susceptibility, evolution and the kuru epidemic. *Philosophical Transactions of the Royal Society B* 363:3741–3746. [DOI](https://doi.org/10.1098/rstb.2008.0087)
+- Mirchandani C, Wang P, Jacobs J, et al. (2024). Mixed *Wolbachia* infections resolve rapidly during in vitro evolution. *PLoS Pathogens* 20:e1012149. [DOI](https://doi.org/10.1371/journal.ppat.1012149)
+- Nakayama Y, Kamiie J, Watanabe G, Suzuki K, Murakami T (2017). Spontaneous, experimentally induced, and transmissible AA amyloidosis in Japanese quail (*Coturnix japonica*). *Veterinary Pathology* 54:912–921. [DOI](https://doi.org/10.1177/0300985817723692)
 - Okamura M, Kamijima Y, Miyamoto T, Tani H, Sasai K, Baba E (2001). Differences among six *Salmonella* serovars in abilities to colonize reproductive organs and to contaminate eggs in laying hens. *Avian Diseases* 45(1):61–69. PMID 11332500. *(No DOI located; cite by PMID.)*
+- Panossian B, Kolp MR, Wu T, et al. (2026). Phenotypic divergence is driven by mobile genetic elements in a heritable insect symbiont. *PNAS* 123:e2607226123. [DOI](https://doi.org/10.1073/pnas.2607226123)
 - Rabsch W, Hargis BM, Tsolis RM, Kingsley RA, Hinz K-H, Tschäpe H, Bäumler AJ (2000). Competitive exclusion of *Salmonella* Enteritidis by *Salmonella* Gallinarum in poultry. *Emerging Infectious Diseases* 6:443–448. [DOI](https://doi.org/10.3201/eid0605.000501)
 - Rana S, et al. (2021). Activation of epigenetic regulator KDM6B by *Salmonella* Typhimurium enables chronic infections. *Gut Microbes* 13:1986665. [DOI](https://doi.org/10.1080/19490976.2021.1986665)
+- Rook N, Letzner S, Packheiser J, Güntürkün O, Beste C (2023). Neuronal circuits within the homing pigeon hippocampal formation. *Journal of Comparative Neurology* 531:790–813. [DOI](https://doi.org/10.1002/cne.25462)
 - Sarmiento-Ramírez JM, Abella E, Martín MP, Tellería MT, López-Jurado LF, Marco A, Diéguez-Uribeondo J (2010). *Fusarium solani* is responsible for mass mortalities in nests of loggerhead sea turtle, *Caretta caretta*, in Boavista, Cape Verde. *FEMS Microbiology Letters* 312:192–200. [DOI](https://doi.org/10.1111/j.1574-6968.2010.02116.x)
 - Sarmiento-Ramírez JM, van der Voort M, Raaijmakers JM, Diéguez-Uribeondo J (2014). Global distribution of two fungal pathogens threatening endangered sea turtles. *PLoS ONE* 9:e85853. [DOI](https://doi.org/10.1371/journal.pone.0085853)
 - Satterfield DA, Maerz JC, Altizer S (2015). Loss of migratory behaviour increases infection risk for a butterfly host. *Proceedings of the Royal Society B* 282:20141734. [DOI](https://doi.org/10.1098/rspb.2014.1734)
 - Shaw AK, Binning SA (2016). Migratory recovery from infection as a selective pressure for the evolution of migration. *The American Naturalist* 187:491–501. [DOI](https://doi.org/10.1086/685386)
 - Shine R (2002). Reconstructing an adaptationist scenario: what selective forces favor the evolution of viviparity in montane reptiles? *The American Naturalist* 160:582–593. [DOI](https://doi.org/10.1086/342815)
+- Song Y, Powell JE, Wong JWH, et al. (2026). Colibactin produced by a honeybee gut symbiont mediates pathogen defence. *Nature Microbiology* 11:2408–2422. [DOI](https://doi.org/10.1038/s41564-026-02438-9)
+- Steele MI, Moran NA (2021). Evolution of interbacterial antagonism in bee gut microbiota reflects host and symbiont diversification. *mSystems* 6:e00063-21. [DOI](https://doi.org/10.1128/mSystems.00063-21)
+- Steentjes A, Veldman KT, Mevius DJ, Landman WJM (2002). Molecular epidemiology of unilateral amyloid arthropathy in broiler breeders associated with *Enterococcus faecalis*. *Avian Pathology* 31:31–39. [DOI](https://doi.org/10.1080/03079450120106606)
 - Tanaka K, Zelenitsky DK, Therrien F (2015). Eggshell porosity provides insight on evolution of nesting in dinosaurs. *PLoS ONE* 10:e0142829. [DOI](https://doi.org/10.1371/journal.pone.0142829)
 - Teitelbaum CS, Huang S, Hall RJ, Altizer S (2018). Migratory behaviour predicts greater parasite diversity in ungulates. *Proceedings of the Royal Society B* 285:20180089. [DOI](https://doi.org/10.1098/rspb.2018.0089)
 - Thiagarajan D, Saeed AM, Asem EK (1994). Mechanism of transovarian transmission of *Salmonella enteritidis* in laying hens. *Poultry Science* 73:89–98. [DOI](https://doi.org/10.3382/ps.0730089)
@@ -250,5 +390,8 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Wigley P, Berchieri A Jr, Page KL, Smith AL, Barrow PA (2001). *Salmonella enterica* serovar Pullorum persists in splenic macrophages and in the reproductive tract during persistent, disease-free carriage in chickens. *Infection and Immunity* 69:7873–7879. [DOI](https://doi.org/10.1128/IAI.69.12.7873-7879.2001)
 - Wilson JA, Mohabey DM, Peters SE, Head JJ (2010). Predation upon hatchling dinosaurs by a new snake from the Late Cretaceous of India. *PLoS Biology* 8:e1000322. [DOI](https://doi.org/10.1371/journal.pbio.1000322)
 - Winger BM, Auteri GG, Pegan TM, Weeks BC (2019). A long winter for the Red Queen: rethinking the evolution of seasonal migration. *Biological Reviews* 94:737–752. [DOI](https://doi.org/10.1111/brv.12476)
+- Yan Q, Wu X, Zhou P, et al. (2022). HERV-W envelope triggers abnormal dopaminergic neuron process through DRD2/PP2A/AKT1/GSK3 for schizophrenia risk. *Viruses* 14:145. [DOI](https://doi.org/10.3390/v14010145)
+- Yang K, Xie K, Zhu Y-X, Huo S-M, Hoffmann A, Hong X-Y (2020). *Wolbachia* dominate *Spiroplasma* in the co-infected spider mite *Tetranychus truncatus*. *Insect Molecular Biology* 29:19–37. [DOI](https://doi.org/10.1111/imb.12607)
 - Yang T-R, Chen Y-H, Wiemann J, Spiering B, Sander PM (2018). Fossil eggshell cuticle elucidates dinosaur nesting ecology. *PeerJ* 6:e5144. [DOI](https://doi.org/10.7717/peerj.5144)
+- Yoshida K, Sanada-Morimura S, Huang S-H, Tokuda M (2019). Influences of two coexisting endosymbionts, CI-inducing *Wolbachia* and male-killing *Spiroplasma*, on the performance of their host *Laodelphax striatellus*. *Ecology and Evolution* 9:8214–8224. [DOI](https://doi.org/10.1002/ece3.5392)
 - Zaher H, Dantas RT, Hsiou AS, et al. (2022). The skull of *Sanajeh indicus*, a Cretaceous snake with an upper temporal bar, and the origin of ophidian wide-gaped feeding. *Zoological Journal of the Linnean Society* 197:656–697. [DOI](https://doi.org/10.1093/zoolinnean/zlac001)

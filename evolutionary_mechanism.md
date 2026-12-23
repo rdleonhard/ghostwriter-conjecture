@@ -370,6 +370,16 @@ The search order that follows is specific. Look first in plants and their endoph
 - Flies have a dedicated olfactory circuit for detecting harmful microbes ([Stensmyr et al. 2012](https://doi.org/10.1016/j.cell.2012.09.046)), and a family of receptors in the mammalian nose belongs to a class that detects bacterial peptides ([Rivière et al. 2009](https://doi.org/10.1038/nature08029)).
 - Gut bacteria were reported to set mating preference in flies ([Sharon et al. 2011](https://doi.org/10.4161/gmic.2.3.16103)). A later attempt to repeat that result did not succeed; that statement is from Claude's general knowledge and is not sourced here.
 
+*The author, later the same day, in his words. One typo is corrected.* "So this 'mating dance' would have certain parameters, starting with 'go over there, then come back,' and would end up being 'swim upstream to show what you can do.' With a lot of other variation. … The parasites test is a good one, a lady dropping her glove in the lion's den is a good one, if whomever got it out procreated with her. War, as traditionally fought is a great one, the Gallipoli charge is terrible for selection, taking out courageous men who answered the call to arms and followed orders without hesitation. I want to know when the male/female distinction is first created. What type of creature, and what time period? What part of the world? Ocean, I'd assume?"
+
+**When the two sexes arose.** *Gathered by Claude in answer to the author's question.*
+
+- **Sex is older than the two sexes.** The machinery for sexual reproduction is found across eukaryotes and is taken to go back to their common ancestor ([Speijer et al. 2015](https://doi.org/10.1073/pnas.1501725112)). Small and large sex cells, which is what male and female mean, came later and arose many times.
+- **The oldest fossil taken to show it is a red alga.** *Bangiomorpha pubescens* is a filament from rocks of Arctic Canada, described as bearing on the evolution of sex and of multicellularity ([Butterfield 2000](https://doi.org/10.1666/0094-8373(2000)026%3C0386:BPNGNS%3E2.0.CO;2)) and since dated ([Gibson et al. 2018](https://doi.org/10.1130/G39829.1)). The age of about 1,047 million years, the locality (Somerset Island) and the shallow-sea setting are from Claude's memory of those papers, not checked against their text.
+- **In red algae the egg stays and the male cell travels.** The male cells have no means of swimming and drift to an egg that remains on the parent. This is from general knowledge and is not sourced.
+- **In one living group, the two sexes appear with the body.** Among the volvocine green algae, small sperm and large eggs evolved repeatedly from ancestors that were already multicellular, and the more complex species have more sexual traits ([Hanschen et al. 2018](https://doi.org/10.1086/698301)). The sexes there grew out of an older system of mating types ([Geng et al. 2014](https://doi.org/10.1371/journal.pbio.1001904)).
+- **Animals.** Every main animal group, sponges included, makes sperm and eggs, so their common ancestor is taken to have done so, in the sea, before the groups diverged. This is from general knowledge and is not sourced.
+
 ## 9. The Cambrian radiation, and what the established accounts already explain
 
 The motivating case is the appearance of animal body plans in the Early Cambrian, concentrated around 530 to 520 million years ago within a window of roughly 541 to 514. The conjecture was built to address it. Honesty requires beginning with how much of it is already accounted for.
@@ -566,14 +576,18 @@ Peer-reviewed literature and preprints, consulted 3 and 4 October 2026, with the
 
 - Aktipis CA, Boddy AM, Jansen G, Hibner U, Hochberg ME, Maley CC, Wilkinson GS (2015). Cancer across the tree of life: cooperation and cheating in multicellularity. *Philosophical Transactions of the Royal Society B* 370(1673):20140219. [DOI](https://doi.org/10.1098/rstb.2014.0219)
 - Bozdag GO, Zamani-Dahaj SA, Day TC, et al. (2023). De novo evolution of macroscopic multicellularity. *Nature* 617(7962):747–754. [DOI](https://doi.org/10.1038/s41586-023-06052-1)
+- Butterfield NJ (2000). *Bangiomorpha pubescens* n. gen., n. sp.: implications for the evolution of sex, multicellularity, and the Mesoproterozoic/Neoproterozoic radiation of eukaryotes. *Paleobiology* 26:386–404. [doi](https://doi.org/10.1666/0094-8373(2000)026%3C0386:BPNGNS%3E2.0.CO;2)
 - Dawkins R (1976). *The Selfish Gene*. Oxford University Press. Book.
 - Dillon RJ, Vennard CT, Charnley AK (2000). Exploitation of gut bacteria in the locust. *Nature* 403:851. [doi](https://doi.org/10.1038/35002669)
 - Ferris P, Olson BJSC, De Hoff PL, et al. (2010). Evolution of an expanded sex-determining locus in *Volvox*. *Science* 328(5976):351–354. [DOI](https://doi.org/10.1126/science.1186222)
+- Geng S, De Hoff P, Umen JG (2014). Evolution of sexes from an ancestral mating-type specification pathway. *PLoS Biol* 12:e1001904. [doi](https://doi.org/10.1371/journal.pbio.1001904)
+- Gibson TM, Shih PM, Cumming VM, Fischer WW, Crockford PW, Hodgskiss MSW et al. (2018). Precise age of *Bangiomorpha pubescens* dates the origin of eukaryotic photosynthesis. *Geology* 46:135–138. [doi](https://doi.org/10.1130/G39829.1)
 - Graham LA, Davies PL (2021). Horizontal gene transfer in vertebrates: a fishy tale. *Trends in Genetics* 37(6):501–503. [DOI](https://doi.org/10.1016/j.tig.2021.02.006)
 - Graham LA, Lougheed SC, Ewart KV, Davies PL (2008). Lateral transfer of a lectin-like antifreeze protein gene in fishes. *PLoS ONE* 3(7):e2616. [DOI](https://doi.org/10.1371/journal.pone.0002616)
 - Grieshop K, Maurizio PL, Arnqvist G, Berger D (2021). Selection in males purges the mutation load on female fitness. *Evol Lett* 5:328–343. [doi](https://doi.org/10.1002/evl3.239)
 - Grochau-Wright ZI, Hanschen ER, Ferris PJ, Hamaji T, Nozaki H, Olson BJSC, Michod RE (2017). Genetic basis for soma is present in undifferentiated volvocine green algae. *Journal of Evolutionary Biology* 30(6):1205–1218. [DOI](https://doi.org/10.1111/jeb.13100)
 - Hamilton WD, Zuk M (1982). Heritable true fitness and bright birds: a role for parasites?. *Science* 218:384–7. [doi](https://doi.org/10.1126/science.7123238)
+- Hanschen ER, Herron MD, Wiens JJ, Nozaki H, Michod RE (2018). Multicellularity drives the evolution of sexual traits. *Am Nat* 192:E93–E105. [doi](https://doi.org/10.1086/698301)
 - Havird JC, Forsythe ES, Williams AM, Werren JH, Dowling DK, Sloan DB (2019). Selfish mitonuclear conflict. *Current Biology* 29(11):R496–R511. [DOI](https://doi.org/10.1016/j.cub.2019.03.020)
 - Hehemann JH, Correc G, Barbeyron T, et al. (2010). Transfer of carbohydrate-active enzymes from marine bacteria to Japanese gut microbiota. *Nature* 464(7290):908–912. [doi:10.1038/nature08937](https://doi.org/10.1038/nature08937)
 - Hornett EA, Charlat S, Duplouy AMR, Davies N, Roderick GK, Wedell N, Hurst GDD (2006). Evolution of male-killer suppression in a natural population. *PLoS Biology* 4(9):e283. [DOI](https://doi.org/10.1371/journal.pbio.0040283)
@@ -598,6 +612,7 @@ Peer-reviewed literature and preprints, consulted 3 and 4 October 2026, with the
 - Rosado CJ, Buckle AM, Law RHP, et al. (2007). A common fold mediates vertebrate defense and bacterial attack. *Science* 317:1548–1551. [DOI](https://doi.org/10.1126/science.1144706)
 - Sharon G, Segal D, Zilber-Rosenberg I, Rosenberg E (2011). Symbiotic bacteria are responsible for diet-induced mating preference in Drosophila melanogaster, providing support for the hologenome concept of evolution. *Gut Microbes* 2:190–2. [doi](https://doi.org/10.4161/gmic.2.3.16103)
 - Singh PB, Herbert J, Roser B, Arnott L, Tucker DK, Brown RE (1990). Rearing rats in a germ-free environment eliminates their odors of individuality. *J Chem Ecol* 16:1667–82. [doi](https://doi.org/10.1007/BF01014099)
+- Speijer D, Lukeš J, Eliáš M (2015). Sex is a ubiquitous, ancient, and inherent attribute of eukaryotic life. *PNAS* 112:8827–8834. [doi](https://doi.org/10.1073/pnas.1501725112)
 - Stensmyr MC, Dweck HK, Farhan A, Ibba I, Strutz A, Mukunda L, Linz J, Grabe V et al. (2012). A conserved dedicated olfactory circuit for detecting harmful microbes in Drosophila. *Cell* 151:1345–57. [doi](https://doi.org/10.1016/j.cell.2012.09.046)
 - Theis KR, Venkataraman A, Dycus JA, Koonter KD, Schmitt-Matzen EN, Wagner AP, Holekamp KE, Schmidt TM (2013). Symbiotic bacteria appear to mediate hyena social odors. *Proc Natl Acad Sci U S A* 110:19832–7. [doi](https://doi.org/10.1073/pnas.1306477110)
 - Wein T, Sorek R (2022). Bacterial origins of human cell-autonomous innate immune mechanisms. *Nature Reviews Immunology* 22:629–638. [DOI](https://doi.org/10.1038/s41577-022-00705-4)

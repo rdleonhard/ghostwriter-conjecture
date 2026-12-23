@@ -210,6 +210,21 @@ Thirteen hypotheses, each of which can fail on its own. Full specifications, wit
 
 Six of the thirteen need only public data, and four more can start with it. H11 is an alternative to the authorship step rather than a part of the conjecture: its failure would not sink it. **H13 is the one that tests the central claim**, and it is the place to start. It was revised on 20 December to the test this page states. On its first wording, sterile *Volvox* already met the "against" condition; that version and the author's answer are kept [with it](TESTS.md#h13-as-first-posted).
 
+### Further tests proposed on 23 December 2026, not yet numbered
+
+*Proposed by Claude at the author's direction. They are kept out of the numbered register above because that register is the author's; he has not yet decided whether these join it. All of them follow from the material entered in [section 8](evolutionary_mechanism.md#8-where-the-editor-would-have-to-live-germline-access-the-two-sexes-the-brain-and-the-lymph) on the same day.*
+
+| | Test | Why it is worth running | Needs |
+| --- | --- | --- | --- |
+| A | **Mutation-accumulation lines of *Drosophila paulistorum*, with the symbiont and with it knocked down.** Compare rate, spectrum and parent of origin of new mutations, counting insertions separately | The only animal where the inherited bacterium is obligate, sits in both germline and brain, and can be removed. The closest thing to a direct test of the authorship claim in an existing laboratory system | A fly lab, trio sequencing |
+| B | **Compare the nuclear genomes of the *D. paulistorum* semispecies** for insertions present in one and absent from the others and from every database, then ask whether they track the symbiont strain rather than the host phylogeny | An insertion that follows the crew and not the hull would be the first positive evidence of authorship. A null result is a real cost, because this is the conjecture's most favourable system | Sequencing; some data may already exist |
+| C | **Ask of existing electron microscopy of the *D. paulistorum* brain whether one bacterium in the structure is distinguished** by size, shape or position | Moves the author's single-queen prediction from the mammalian hippocampus, where it cannot be checked, to a fly brain, where it can | Existing images, or new ones |
+| D | **Test whether the side of the brain the symbiont occupies predicts the wing a male extends in courtship** | Strictly lateral tropism has no accepted explanation; a match would be hard to put down to development | Fly behaviour, imaging |
+| E | **Resequence the symbiont from brain and from ovary of the same fly** | One genome in two stations is what the author's picture needs; divergence would close his route from the male's brain to the next generation | Sequencing |
+| F | **Query brain sequence data for the order Rickettsiales specifically** | Neither *Rickettsia* nor *Wolbachia* appears on the published list of reagent contaminants, so a hit could not be dismissed as kit contamination, which is the standing objection to every brain microbiome result. No published study has resolved a mammalian brain signal to that order | Public brain datasets; then a laboratory's own controls |
+
+Tests A and B are the two that could settle something. Test F is the cheapest, and the only one of the six aimed at the author's mammalian prediction, which the checks of 23 December otherwise went against: the human brain's alpha-proteobacterial signal resolves to a different order from *Wolbachia*, to the most-flagged laboratory contaminant genus there is, and one group has already searched volumetric electron microscopy of healthy brain tissue for bacteria and found none. That record is printed in full in section 8.
+
 ### The headline test: the mother's side
 
 Ordinary point mutations are strongly paternal: roughly 80% of new ones arise in the father's germline. The conjecture predicts that large coordinated innovations run the other way. The reasoning is practical. A handful of large, long-lived eggs in a body the bacteria already occupy is a workable target, and a vast, constantly renewed supply of sperm is not.

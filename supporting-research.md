@@ -31,7 +31,8 @@ A note on model provenance, at the author's request: the main paper (`evolutiona
 - [15. The vaccinated chicken, and what nobody has looked at](#15-the-vaccinated-chicken-and-what-nobody-has-looked-at)
 - [16. Infection and psychiatric illness: the numbers, and one flat absence](#16-infection-and-psychiatric-illness-the-numbers-and-one-flat-absence)
 - [17. Why the body builds amyloid, and what is inside one](#17-why-the-body-builds-amyloid-and-what-is-inside-one)
-- [18. Stated here from general knowledge, not sourced](#18-stated-here-from-general-knowledge-not-sourced)
+- [18. Herpesviruses as candidate brood](#18-herpesviruses-as-candidate-brood)
+- [19. Stated here from general knowledge, not sourced](#19-stated-here-from-general-knowledge-not-sourced)
 - [References](#references)
 
 ## 1. The hypothesis this entry was run on
@@ -380,7 +381,80 @@ Claude could not verify the relevant neuroanatomy from the literature within thi
 
 Amyloid being an antimicrobial trap is a substantial and still-contested hypothesis in Alzheimer's research, not settled fact, and the competing account in which Aβ aggregation is straightforwardly pathological remains the majority position. Microbial nucleic acid inside plaques is reported for one virus by one group's method. None of this bears on whether anything edits a host genome, and none of it identifies a brood, a queen, or a chamber.
 
-## 18. Stated here from general knowledge, not sourced
+## 18. Herpesviruses as candidate brood
+
+**Entered 23 December 2026.** Reading the Wozniak result in section 17, the author proposed:
+
+> I've not considered whether certain known human viruses like herpes and HPV could be contenders for the native brood. Why would they cause reactions in the genitals? Maybe that's the war we were looking for as to which one would dominate. But the weird thing is our understanding of these viruses, with many speculated to retreat deep into the spinal fluid and the brain, as it's often described. Perhaps one of them is the editor's brood, or his mRNA that he uses to communicate to the important regions, or something else. Because one wonders why the brain or spine would allow a harmful virus to just hang out. The notion that amyloid could be a trap for a virus is downright silly. Viruses are notoriously fragile. I wonder if herpes has a signet.
+
+Four checkable claims. Three come back strongly in his favour and one comes back against him.
+
+### A herpesvirus is already in the human germline, and its transmission is maternally biased
+
+This is the strongest item. Human herpesviruses 6A and 6B exist in two forms: community-acquired free virus, and **inherited chromosomally integrated HHV-6A/6B (iciHHV-6), carried in the host's own chromosomes and transmitted through the germline**. The integration site is the telomere.
+
+A study of families and tissues found ([Wood 2021](https://doi.org/10.7554/eLife.70452)):
+
+- **predominantly maternal transmission** of acquired HHV-6B in families;
+- some copies of acquired HHV-6B in the saliva of healthy adults **had gained a telomere**, indicating integration and latency — that is, the free virus was observed entering the integrated state;
+- **excision of the viral genome from telomeres occurs at a surprisingly high frequency and varies between tissues**;
+- newly formed short telomeres created by partial viral release are frequently lengthened, **particularly in telomerase-expressing pluripotent cells**;
+- carriers are **mosaic** for different integration structures, including **circular extra-chromosomal forms with the potential to reactivate**;
+- and an HHV-6B strain was observed transmitted **from an iciHHV-6B mother to her non-iciHHV-6B son**.
+
+Prevalence is low and varies regionally, and carriage has been associated with angina ([Wood 2025](https://doi.org/10.1128/jvi.02160-24)); clinical features of inherited carriage are reviewed in [Miura 2025](https://doi.org/10.1097/INF.0000000000004890) and latency, integration and reactivation in [Pantry 2017](https://doi.org/10.3390/v9070194).
+
+**†** Claude's assessment, and the split matters. **For the author:** every structural feature the conjecture demands of a brood is present here in a real human agent — genome-integrated, germline-transmitted, maternally biased in family transmission, capable of excising, capable of reactivating, present as extrachromosomal circles, mosaic between tissues, and preferentially stabilised in pluripotent cells. He did not need to postulate this architecture; a documented human virus has it. **Against the strong version:** inherited carriage is confined to a small and regionally variable fraction of the population, so iciHHV-6 cannot be a universal native brood in all humans. What the finding establishes is that the architecture is possible and instantiated, not that it is general.
+
+### Why the nervous system tolerates it: the virus keeps the neuron alive
+
+The author asked why the brain or spine would let a harmful virus hang about. The published answer is that during latency the virus is not behaving harmfully — it is actively preventing the host cell from dying.
+
+The latency-associated transcript (LAT) is the principal product of latent HSV-1 and is **anti-apoptotic**; the anti-apoptotic function in neuronal culture correlates with expression of specific viral microRNAs ([Oh 2024](https://doi.org/10.1371/journal.ppat.1012307)), and in vivo knockdown of LAT reduces reactivation from latency ([Watson 2018](https://doi.org/10.1128/JVI.00812-18)).
+
+More pointedly for the author's "or his mRNA that he uses to communicate": **LAT-derived miR-H2 and miR-H3 were found to target MAPT and SNCA — tau and α-synuclein — interfering with caspase activation and apoptosis, with the effect described by the authors as neuronal protection** ([Saadatpour 2025](https://doi.org/10.1016/j.brainresbull.2025.111506)).
+
+**†** Claude's note: the principal thing a latent herpesvirus expresses in a neuron is a non-coding RNA, and its documented function is to keep that neuron alive while downregulating the two proteins most central to neurodegeneration. The author proposed, before this lookup, that one of these viruses might be "his mRNA that he uses to communicate to the important regions." The object he described — a viral transcript, in a neuron, regulating host neuronal genes — exists and is characterised. **What is absent is any evidence that it serves another organism's purposes rather than the virus's own**, and keeping its host cell alive is exactly what a latent virus would do for itself.
+
+### Herpes has a signet, and in cytomegalovirus it is a counterfeit of the host's own identity badge
+
+The author asked directly whether herpes has a signet. It does, and the virus's version is more audacious than the bacterial one in section 12, because it does not merely carry an immunity gene — it forges the host's identity molecule.
+
+- **Human cytomegalovirus gpUL18 is an MHC class I homologue**, presented at the cell surface and engaging the inhibitory receptor LILRB1 — a viral protein wearing the host's "do not kill me, I am self" badge. Its surface expression is regulated together with HLA-E by the UL40 signal peptide ([Prod'homme 2012](https://doi.org/10.4049/jimmunol.1102068)), and UL18 uses US6 to evade both NK and T-cell responses ([Kim 2008](https://doi.org/10.1371/journal.ppat.1000123)); NK and T-cell evasion mechanisms are reviewed in [Sarker 2025](https://doi.org/10.1007/s00705-025-06457-5).
+- In HSV-1, **ICP47 blocks TAP, the transporter that loads peptides onto MHC class I** ([Früh 1995](https://doi.org/10.1038/375415a0)) — so the cell cannot display what it contains. Inhibition of MHC class I is a virulence factor in vivo ([Orr 2005](https://doi.org/10.1371/journal.ppat.0010007)), ICP47 contributes to neuroinvasiveness ([Burgos 2006](https://doi.org/10.1080/13550280601009546)), and structurally diverse viral TAP inhibitors converge on a shared mechanism for stalling the transporter ([Lee 2025](https://doi.org/10.1073/pnas.2516676122)).
+
+**†** Claude's reading: the author asked whether such a thing exists and it does, in two forms — counterfeiting the badge (UL18) and blocking its production (ICP47). This is a genuine answer to his question and it was published long before he asked it. It is also, on the conventional account, simply immune evasion, which is what every successful persistent virus must have. The arrangement is necessary for the conjecture and nowhere near sufficient for it.
+
+### The amyloid trap: the author called this silly, and it is published, and it is specifically about herpes
+
+Recorded plainly because it goes against him.
+
+> *Aβ oligomers **bind herpesvirus surface glycoproteins**, accelerating β-amyloid deposition and leading to **protective viral entrapment activity** in 5XFAD mouse and 3D human neural cell culture infection models against neurotropic **herpes simplex virus 1 and human herpesvirus 6A and B*** ([Eimer 2018](https://doi.org/10.1016/j.neuron.2018.06.030), *Neuron*; erratum [here](https://doi.org/10.1016/j.neuron.2018.11.043)).
+
+And at population scale: across 14 cohort studies of more than 10 million older adults, anti-herpetic medication was associated with reduced dementia risk, **aHR 0.87 (95% CI 0.78–0.97)** ([Chang 2026](https://doi.org/10.1177/13872877251409323)).
+
+**†** Claude's assessment. The objection as stated does not hold. "Viruses are notoriously fragile" describes the survival of enveloped virions **outside** a host, where desiccation destroys the envelope; it has no bearing on entrapment within tissue, and the published mechanism is not mechanical crushing but **direct binding of Aβ oligomers to viral surface glycoproteins**, which is a chemistry argument rather than a toughness argument. The entrapment model was tested against herpesviruses specifically, including the germline-integrating HHV-6A/B, and it worked.
+
+**†** What the author should take from it anyway, because it is not all bad for him. Whichever reading is right, **the plaque is a herpes-associated structure**: Wozniak found the viral DNA in 90 per cent of plaques, and Eimer found the mechanism that puts it there. That makes the trap-versus-clutch question of section 17 sharper rather than weaker, and it makes the discriminating test more valuable. If plaques are traps, the herpes DNA inside them should be in non-replicating, degraded virions. If the author is right, it should be replication-competent.
+
+### The genital question, answered mechanically
+
+**†** Claude's answer, and it is unexciting. HSV-1 establishes latency in the trigeminal ganglion and HSV-2 in the sacral ganglia, and recurrent lesions appear in the dermatome that the harbouring ganglion serves. On the standard account the site of eruption is a consequence of which nerve the virus is sitting in, and requires no purpose. *(Claude did not retrieve a citation for the ganglion-to-dermatome mapping in this session; it is listed as unsourced in section 19.)*
+
+On HPV, which the author raised alongside: HPV is detectable in semen and on sperm and is associated with impaired male fertility and assisted-reproduction outcomes ([Garolla 2013](https://doi.org/10.1016/j.jri.2013.03.004); [Sun 2025](https://doi.org/10.1186/s12985-025-02833-4)). So genital viruses do reach the gametes. **Against reading that as a transmission strategy:** the documented association is with reduced fertility, which is the opposite of what an agent dependent on the host's reproduction would be expected to cause.
+
+### Two tests this opens
+
+**†** Proposed by Claude, not adopted by the author:
+
+- **O.** **Compare amyloid burden and dementia incidence between iciHHV-6 carriers and non-carriers.** Inherited carriage is detectable from ordinary germline sequence data, so this is answerable now from existing biobank-scale cohorts without collecting anything new. If a germline-integrated herpesvirus is a brood that builds or provokes the deposits, carriers should differ. If it is an inert telomeric passenger, they should not. Claude regards this as the single most tractable test in this file after test N.
+- **P.** Test N of section 17, applied to herpes specifically: determine whether the HSV-1 DNA found within plaques is **replication-competent** or degraded. Wozniak's in situ method localises the genome; it does not establish its state.
+
+### What this section does not establish
+
+No herpesvirus has been shown to edit a host genome to the host's benefit or to any purpose beyond its own replication. iciHHV-6 integrates, but integration at a telomere is not editing, and nothing connects it to the maternal mutation clusters, to the germline, or to any trait. The conjecture's Link 3 is untouched by everything above.
+
+## 19. Stated here from general knowledge, not sourced
 
 - That *Repenomamus* gut content is a juvenile *Psittacosaurus* and not an egg.
 - That monotremes retain egg-laying.
@@ -393,6 +467,8 @@ Amyloid being an antimicrobial trap is a substantial and still-contested hypothe
 - The staging of amyloid-β deposition across brain regions, including Claude's recollection that it begins in neocortex rather than hippocampus. **Not sourced; do not rely on it.**
 - The reported preference of amyloid deposition for highly connected cortical hubs. Not sourced here.
 - That serum amyloid A is the precursor protein of AA amyloid and that AA amyloidosis is driven by inflammation of any cause.
+- That HSV-1 establishes latency in the trigeminal ganglion and HSV-2 in the sacral ganglia, and that recurrent lesions appear in the dermatome served by the harbouring ganglion.
+- That the fragility of enveloped virions refers to their survival outside a host.
 
 ## How this page was made
 
@@ -409,7 +485,9 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Bartel RA, Oberhauser KS, de Roode JC, Altizer SM (2011). Monarch butterfly migration and parasite transmission in eastern North America. *Ecology* 92:342–351. [DOI](https://doi.org/10.1890/10-0489.1)
 - Brown CR, Brown MB, Roche EA (2017). Why come back home? Breeding-site fidelity varies with group size and parasite load in a colonial bird. *Animal Behaviour* 132:167–180. [DOI](https://doi.org/10.1016/j.anbehav.2017.08.009)
 - Bunker ME, Elliott G, Heyer-Gray H, Martin MO, Arnold AE, Weiss SL (2021). Vertically transmitted microbiome protects eggs from fungal infection and egg failure. *Animal Microbiome* 3:43. [DOI](https://doi.org/10.1186/s42523-021-00104-5)
+- Burgos JS, Ramirez C, Sastre I, Valdivieso F (2006). ICP47 mediates viral neuroinvasiveness by induction of TAP protein following intravenous inoculation of herpes simplex virus type 1 in mice. *Journal of NeuroVirology* 12:420–427. [DOI](https://doi.org/10.1080/13550280601009546)
 - Carnaccini S, Shivaprasad HL, Cutler GJ, et al. (2016). Characterization of seven outbreaks of hemorrhagic hepatopathy syndrome in commercial pullets following the administration of a *Salmonella* Enteritidis bacterin. *Avian Diseases* 60:68–75. [DOI](https://doi.org/10.1637/11297-100915-Reg.1)
+- Chang ST, et al. (2026). Anti-herpetic treatment reduces dementia risk: a systematic review and meta-analysis. *Journal of Alzheimer's Disease*. [DOI](https://doi.org/10.1177/13872877251409323)
 - Contopoulos-Ioannidis DG, Gianniki M, Ai-Nhi Truong A, Montoya JG (2022). Toxoplasmosis and schizophrenia: a systematic review and meta-analysis of prevalence and associations and future directions. *Psychiatric Research and Clinical Practice* 4:48–60. [DOI](https://doi.org/10.1176/appi.prcp.20210041)
 - Cook MI, Beissinger SR, Toranzos GA, Arendt WJ (2005). Incubation reduces microbial growth on eggshells and the opportunity for trans-shell infection. *Ecology Letters* 8:532–537. [DOI](https://doi.org/10.1111/j.1461-0248.2005.00748.x)
 - Cook MI, Beissinger SR, Toranzos GA, Rodriguez RA, Arendt WJ (2003). Trans-shell infection by pathogenic micro-organisms reduces the shelf life of non-incubated bird's eggs: a constraint on the onset of incubation? *Proceedings of the Royal Society B* 270:2233–2240. [DOI](https://doi.org/10.1098/rspb.2003.2508)
@@ -417,8 +495,11 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - De Buck J, Van Immerseel F, Haesebrouck F, Ducatelle R (2004). Tubular glands of the isthmus are the predominant colonization site of *Salmonella* Enteritidis in the upper oviduct of laying hens. *Poultry Science* 83:352–358. [DOI](https://doi.org/10.1093/ps/83.3.352)
 - Del Bel Belluz L, Guidi R, Pateras IS, et al. (2016). The typhoid toxin promotes host survival and the establishment of a persistent asymptomatic infection. *PLoS Pathogens* 12:e1005528. [DOI](https://doi.org/10.1371/journal.ppat.1005528)
 - dos Reis M, Inoue J, Hasegawa M, Asher RJ, Donoghue PCJ, Yang Z (2012). Phylogenomic datasets provide both precision and accuracy in estimating the timescale of placental mammal phylogeny. *Proceedings of the Royal Society B* 279:3491–3500. [DOI](https://doi.org/10.1098/rspb.2012.0683)
+- Eimer WA, Vijaya Kumar DK, Navalpur Shanmugam NK, et al. (2018). Alzheimer's disease-associated β-amyloid is rapidly seeded by Herpesviridae to protect against brain infection. *Neuron* 99:56–63.e3. [DOI](https://doi.org/10.1016/j.neuron.2018.06.030)
 - Engel P, Vizcaino MI, Crawford JM (2015). Gut symbionts from distinct hosts exhibit genotoxic activity via divergent colibactin biosynthesis pathways. *Applied and Environmental Microbiology* 81:1502–1512. [DOI](https://doi.org/10.1128/AEM.03283-14)
+- Früh K, Ahn K, Djaballah H, et al. (1995). A viral inhibitor of peptide transporters for antigen presentation. *Nature* 375:415–418. [DOI](https://doi.org/10.1038/375415a0)
 - Gantois I, Ducatelle R, Pasmans F, Haesebrouck F, Gast R, Humphrey TJ, Van Immerseel F (2009). Mechanisms of egg contamination by *Salmonella* Enteritidis. *FEMS Microbiology Reviews* 33:718–738. [DOI](https://doi.org/10.1111/j.1574-6976.2008.00161.x)
+- Garolla A, Pizzol D, Bertoldo A, Menegazzo M, Barzon L, Foresta C (2013). Sperm viral infection and male infertility: focus on HBV, HCV, HIV, HPV, HSV, HCMV, and AAV. *Journal of Reproductive Immunology* 100:20–29. [DOI](https://doi.org/10.1016/j.jri.2013.03.004)
 - Genise JF, Sarzetti LC (2011). Fossil cocoons associated with a dinosaur egg from Patagonia, Argentina. *Palaeontology* 54:815–823. [DOI](https://doi.org/10.1111/j.1475-4983.2011.01064.x)
 - Grossnickle DM, Smith SM, Wilson GP (2019). Untangling the multiple ecological radiations of early mammals. *Trends in Ecology & Evolution* 34:936–949. [DOI](https://doi.org/10.1016/j.tree.2019.05.008)
 - Guidi R, Levi L, Rouf SF, Puiac S, Rhen M, Frisan T (2016). Bacterial genotoxin functions as immune-modulator and promotes host survival. *Microbial Cell* 3:355–357. [DOI](https://doi.org/10.15698/mic2016.08.520)
@@ -429,8 +510,10 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Iizuka M, Tsuji M, Yamamoto T, et al. (2021). Activation-induced cytidine deaminase is a possible regulator of cross-talk between oocytes and granulosa cells through GDF-9 and SCF feedback system. *Scientific Reports* 11:3833. [DOI](https://doi.org/10.1038/s41598-021-83529-x)
 - Kaminsky V, Lozano-Blasco A, et al. (2026). Prenatal maternal infection and risk of schizophrenia in offspring: a systematic review and meta-analysis. *Schizophrenia Research*. [DOI](https://doi.org/10.1016/j.schres.2026.11.014)
 - Keller LH, Benz CE, Schifferli DM, Eckroade RJ (1995). *Salmonella enteritidis* colonization of the reproductive tract and forming and freshly laid eggs of chickens. *Infection and Immunity* 63:2443–2449. [DOI](https://doi.org/10.1128/iai.63.7.2443-2449.1995)
+- Kim Y, Park B, Cho S, et al. (2008). Human cytomegalovirus UL18 utilizes US6 for evading the NK and T-cell responses. *PLoS Pathogens* 4:e1000123. [DOI](https://doi.org/10.1371/journal.ppat.1000123)
 - Kumar DKV, Choi SH, Washicosky KJ, et al. (2016). Amyloid-β peptide protects against microbial infection in mouse and worm models of Alzheimer's disease. *Science Translational Medicine* 8:340ra72. [DOI](https://doi.org/10.1126/scitranslmed.aaf1059)
 - Landman WJM, Bogaard AEJM van den, Doornenbal P, Tooten PCJ, Elbers ARW, Gruys E (2000). Contamination of Marek's disease vaccine suspensions with *Enterococcus faecalis* and its possible role in amyloid arthropathy. *Avian Pathology* 29:21–25. [DOI](https://doi.org/10.1080/03079450094234)
+- Lee J, et al. (2025). Structurally diverse viral inhibitors converge on a shared mechanism to stall the antigen transporter TAP. *PNAS* 122:e2516676122. [DOI](https://doi.org/10.1073/pnas.2516676122)
 - Login FH, Balmand S, Vallier A, Vincent-Monégat C, Vigneron A, Weiss-Gayet M, Rochat D, Heddi A (2011). Antimicrobial peptides keep insect endosymbionts under control. *Science* 334:362–365. [DOI](https://doi.org/10.1126/science.1209728)
 - Luo Z-X, Yuan C-X, Meng Q-J, Ji Q (2011). A Jurassic eutherian mammal and divergence of marsupials and placentals. *Nature* 476:442–445. [DOI](https://doi.org/10.1038/nature10291)
 - Maire J, Vincent-Monégat C, Masson F, Zaidman-Rémy A, Heddi A (2018). An IMD-like pathway mediates both endosymbiont control and host immunity in the cereal weevil *Sitophilus* spp. *Microbiome* 6:6. [DOI](https://doi.org/10.1186/s40168-017-0397-9)
@@ -439,12 +522,19 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Mead S, Stumpf MPH, Whitfield J, et al. (2003). Balancing selection at the prion protein gene consistent with prehistoric kurulike epidemics. *Science* 300:640–643. [DOI](https://doi.org/10.1126/science.1083320)
 - Mead S, Whitfield J, Poulter M, et al. (2008). Genetic susceptibility, evolution and the kuru epidemic. *Philosophical Transactions of the Royal Society B* 363:3741–3746. [DOI](https://doi.org/10.1098/rstb.2008.0087)
 - Mirchandani C, Wang P, Jacobs J, et al. (2024). Mixed *Wolbachia* infections resolve rapidly during in vitro evolution. *PLoS Pathogens* 20:e1012149. [DOI](https://doi.org/10.1371/journal.ppat.1012149)
+- Miura H, et al. (2025). Inherited chromosomally integrated HHV-6: diagnosis and clinical features. *Pediatric Infectious Disease Journal*. [DOI](https://doi.org/10.1097/INF.0000000000004890)
 - Nakayama Y, Kamiie J, Watanabe G, Suzuki K, Murakami T (2017). Spontaneous, experimentally induced, and transmissible AA amyloidosis in Japanese quail (*Coturnix japonica*). *Veterinary Pathology* 54:912–921. [DOI](https://doi.org/10.1177/0300985817723692)
+- Oh JJ, et al. (2024). The anti-apoptotic function of HSV-1 LAT in neuronal cell cultures but not its function during reactivation correlates with expression of two small non-coding RNAs. *PLoS Pathogens* 20:e1012307. [DOI](https://doi.org/10.1371/journal.ppat.1012307)
 - Okamura M, Kamijima Y, Miyamoto T, Tani H, Sasai K, Baba E (2001). Differences among six *Salmonella* serovars in abilities to colonize reproductive organs and to contaminate eggs in laying hens. *Avian Diseases* 45(1):61–69. PMID 11332500. *(No DOI located; cite by PMID.)*
+- Orr MT, Edelmann KH, Vieira J, Corey L, Raulet DH, Wilson CB (2005). Inhibition of MHC class I is a virulence factor in herpes simplex virus infection of mice. *PLoS Pathogens* 1:e7. [DOI](https://doi.org/10.1371/journal.ppat.0010007)
 - Panossian B, Kolp MR, Wu T, et al. (2026). Phenotypic divergence is driven by mobile genetic elements in a heritable insect symbiont. *PNAS* 123:e2607226123. [DOI](https://doi.org/10.1073/pnas.2607226123)
+- Pantry SN, Medveczky PG (2017). Latency, integration, and reactivation of human herpesvirus-6. *Viruses* 9:194. [DOI](https://doi.org/10.3390/v9070194)
+- Prod'homme V, Tomasec P, Montag C, et al. (2012). Human cytomegalovirus UL40 signal peptide regulates cell surface expression of the NK cell ligands HLA-E and gpUL18. *Journal of Immunology* 188:2794–2804. [DOI](https://doi.org/10.4049/jimmunol.1102068)
 - Rabsch W, Hargis BM, Tsolis RM, Kingsley RA, Hinz K-H, Tschäpe H, Bäumler AJ (2000). Competitive exclusion of *Salmonella* Enteritidis by *Salmonella* Gallinarum in poultry. *Emerging Infectious Diseases* 6:443–448. [DOI](https://doi.org/10.3201/eid0605.000501)
 - Rana S, et al. (2021). Activation of epigenetic regulator KDM6B by *Salmonella* Typhimurium enables chronic infections. *Gut Microbes* 13:1986665. [DOI](https://doi.org/10.1080/19490976.2021.1986665)
 - Rook N, Letzner S, Packheiser J, Güntürkün O, Beste C (2023). Neuronal circuits within the homing pigeon hippocampal formation. *Journal of Comparative Neurology* 531:790–813. [DOI](https://doi.org/10.1002/cne.25462)
+- Saadatpour F, et al. (2025). Neuroprotection effect of HSV-1 LAT-derived miR-H2 and miR-H3 associated with Tau and alpha-synuclein downregulation. *Brain Research Bulletin* 231:111506. [DOI](https://doi.org/10.1016/j.brainresbull.2025.111506)
+- Sarker A, et al. (2025). NK and T cell evasion mechanism of human cytomegalovirus. *Archives of Virology* 170:259. [DOI](https://doi.org/10.1007/s00705-025-06457-5)
 - Sarmiento-Ramírez JM, Abella E, Martín MP, Tellería MT, López-Jurado LF, Marco A, Diéguez-Uribeondo J (2010). *Fusarium solani* is responsible for mass mortalities in nests of loggerhead sea turtle, *Caretta caretta*, in Boavista, Cape Verde. *FEMS Microbiology Letters* 312:192–200. [DOI](https://doi.org/10.1111/j.1574-6968.2010.02116.x)
 - Sarmiento-Ramírez JM, van der Voort M, Raaijmakers JM, Diéguez-Uribeondo J (2014). Global distribution of two fungal pathogens threatening endangered sea turtles. *PLoS ONE* 9:e85853. [DOI](https://doi.org/10.1371/journal.pone.0085853)
 - Satterfield DA, Maerz JC, Altizer S (2015). Loss of migratory behaviour increases infection risk for a butterfly host. *Proceedings of the Royal Society B* 282:20141734. [DOI](https://doi.org/10.1098/rspb.2014.1734)
@@ -453,15 +543,19 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Song Y, Powell JE, Wong JWH, et al. (2026). Colibactin produced by a honeybee gut symbiont mediates pathogen defence. *Nature Microbiology* 11:2408–2422. [DOI](https://doi.org/10.1038/s41564-026-02438-9)
 - Steele MI, Moran NA (2021). Evolution of interbacterial antagonism in bee gut microbiota reflects host and symbiont diversification. *mSystems* 6:e00063-21. [DOI](https://doi.org/10.1128/mSystems.00063-21)
 - Steentjes A, Veldman KT, Mevius DJ, Landman WJM (2002). Molecular epidemiology of unilateral amyloid arthropathy in broiler breeders associated with *Enterococcus faecalis*. *Avian Pathology* 31:31–39. [DOI](https://doi.org/10.1080/03079450120106606)
+- Sun XH, et al. (2025). Human papillomavirus infection in males: implications for fertility, assisted reproductive outcomes, and vaccination strategies. *Virology Journal* 22:203. [DOI](https://doi.org/10.1186/s12985-025-02833-4)
 - Tanaka K, Zelenitsky DK, Therrien F (2015). Eggshell porosity provides insight on evolution of nesting in dinosaurs. *PLoS ONE* 10:e0142829. [DOI](https://doi.org/10.1371/journal.pone.0142829)
 - Teitelbaum CS, Huang S, Hall RJ, Altizer S (2018). Migratory behaviour predicts greater parasite diversity in ungulates. *Proceedings of the Royal Society B* 285:20180089. [DOI](https://doi.org/10.1098/rspb.2018.0089)
 - Thiagarajan D, Saeed AM, Asem EK (1994). Mechanism of transovarian transmission of *Salmonella enteritidis* in laying hens. *Poultry Science* 73:89–98. [DOI](https://doi.org/10.3382/ps.0730089)
 - Thomson NR, Clayton DJ, Windhorst D, et al. (2008). Comparative genome analysis of *Salmonella* Enteritidis PT4 and *Salmonella* Gallinarum 287/91 provides insights into evolutionary and host adaptation pathways. *Genome Research* 18:1624–1637. [DOI](https://doi.org/10.1101/gr.077404.108)
 - Wang C, Lau CY, Ma F, Zheng C (2021). Genome-wide screen identifies curli amyloid fibril as a bacterial component promoting host neurodegeneration. *PNAS* 118:e2106504118. [DOI](https://doi.org/10.1073/pnas.2106504118)
 - Wang Y, Zhou X, Lin J, et al. (2020). Chicken cecal DNA methylome alteration in the response to *Salmonella enterica* serovar Enteritidis inoculation. *BMC Genomics* 21:814. [DOI](https://doi.org/10.1186/s12864-020-07174-w)
+- Watson ZL, Washington SD, Phelan DM, et al. (2018). In vivo knockdown of the herpes simplex virus 1 latency-associated transcript reduces reactivation from latency. *Journal of Virology* 92:e00812-18. [DOI](https://doi.org/10.1128/JVI.00812-18)
 - Wigley P, Berchieri A Jr, Page KL, Smith AL, Barrow PA (2001). *Salmonella enterica* serovar Pullorum persists in splenic macrophages and in the reproductive tract during persistent, disease-free carriage in chickens. *Infection and Immunity* 69:7873–7879. [DOI](https://doi.org/10.1128/IAI.69.12.7873-7879.2001)
 - Wilson JA, Mohabey DM, Peters SE, Head JJ (2010). Predation upon hatchling dinosaurs by a new snake from the Late Cretaceous of India. *PLoS Biology* 8:e1000322. [DOI](https://doi.org/10.1371/journal.pbio.1000322)
 - Winger BM, Auteri GG, Pegan TM, Weeks BC (2019). A long winter for the Red Queen: rethinking the evolution of seasonal migration. *Biological Reviews* 94:737–752. [DOI](https://doi.org/10.1111/brv.12476)
+- Wood ML, et al. (2025). Inherited chromosomally integrated human herpesvirus 6: regional variation in prevalence, association with angina, and identification of ancestral haplotypes. *Journal of Virology*. [DOI](https://doi.org/10.1128/jvi.02160-24)
+- Wood ML, Veal CD, Neumann R, et al. (2021). Variation in human herpesvirus 6B telomeric integration, excision, and transmission between tissues and individuals. *eLife* 10:e70452. [DOI](https://doi.org/10.7554/eLife.70452)
 - Wozniak MA, Mee AP, Itzhaki RF (2009). Herpes simplex virus type 1 DNA is located within Alzheimer's disease amyloid plaques. *Journal of Pathology* 217:131–138. [DOI](https://doi.org/10.1002/path.2449)
 - Yan Q, Wu X, Zhou P, et al. (2022). HERV-W envelope triggers abnormal dopaminergic neuron process through DRD2/PP2A/AKT1/GSK3 for schizophrenia risk. *Viruses* 14:145. [DOI](https://doi.org/10.3390/v14010145)
 - Yang K, Xie K, Zhu Y-X, Huo S-M, Hoffmann A, Hong X-Y (2020). *Wolbachia* dominate *Spiroplasma* in the co-infected spider mite *Tetranychus truncatus*. *Insect Molecular Biology* 29:19–37. [DOI](https://doi.org/10.1111/imb.12607)

@@ -30,7 +30,8 @@ A note on model provenance, at the author's request: the main paper (`evolutiona
 - [14. Kuru: wrong agent, right shape](#14-kuru-wrong-agent-right-shape)
 - [15. The vaccinated chicken, and what nobody has looked at](#15-the-vaccinated-chicken-and-what-nobody-has-looked-at)
 - [16. Infection and psychiatric illness: the numbers, and one flat absence](#16-infection-and-psychiatric-illness-the-numbers-and-one-flat-absence)
-- [17. Stated here from general knowledge, not sourced](#17-stated-here-from-general-knowledge-not-sourced)
+- [17. Why the body builds amyloid, and what is inside one](#17-why-the-body-builds-amyloid-and-what-is-inside-one)
+- [18. Stated here from general knowledge, not sourced](#18-stated-here-from-general-knowledge-not-sourced)
 - [References](#references)
 
 ## 1. The hypothesis this entry was run on
@@ -314,7 +315,72 @@ The anatomical answer is unfavourable to the way the question was put. The avian
 
 **†** Claude's assessment: these are population-level associations of modest size, with the direction of causation largely unestablished, and every one of them has an explanation in conventional immunology and neurodevelopment that requires nothing the conjecture proposes. Claude's recommendation to the author, recorded because he asked the question in writing, is that this material does not support a statement about mental illness and that the conjecture is better served by leaving the topic alone until it has a mechanism to offer.
 
-## 17. Stated here from general knowledge, not sourced
+## 17. Why the body builds amyloid, and what is inside one
+
+**Entered 23 December 2026.** Reading section 15, the author rejected the account given there:
+
+> Why would the body respond to stress by creating amyloid? … "It's not your theory, it's just how things are for some unexplained reason" doesn't do it for me. If you crack open a newly formed amyloid, you'll find bacterial DNA. They look like eggs, they force the bacteria to overproduce brood in an attempt to survive and replace the next generation. I notice they're at nerve centres. I think we could track where they end up and assume that's where the crew hangs out naturally.
+
+**Claude's concession, recorded because the objection was correct.** Section 15 called the mechanism "ordinary reactive AA amyloidosis" and treated that as an explanation. It is not one. Naming serum amyloid A as the precursor and inflammation as the trigger describes a pathway; it does not say why an organism would possess the pathway. The author was right to refuse it, and the published answer to the question he asked is closer to his reading than to the one this file gave.
+
+### Amyloid is a weapon. This is the published answer to "why".
+
+The amyloid-β peptide is an antimicrobial peptide, and its aggregation — the behaviour considered intrinsically pathological — appears to be **how it works rather than how it fails**. Aβ expression protects against fungal and bacterial infection in mouse, nematode and cell-culture models. The proposed mechanism is sequential: soluble oligomers bind microbial cell-wall carbohydrates through a heparin-binding domain; developing protofibrils inhibit pathogen adhesion to host cells; and **propagating β-amyloid fibrils mediate agglutination and eventual entrapment of unattached microbes**. The authors state the consequence directly — that β-amyloid may play a protective role in innate immunity and that **"infectious or sterile inflammatory stimuli may drive amyloidosis"** ([Kumar 2016](https://doi.org/10.1126/scitranslmed.aaf1059), Moir and Tanzi).
+
+That is the answer to the author's question. The body builds amyloid under inflammatory stress because amyloid is a net, and the net goes up whenever the alarm sounds, with or without anything to catch.
+
+**And the demonstration used *Salmonella*.** In the same paper: *Salmonella* Typhimurium infection of the brains of transgenic 5XFAD mice produced **rapid seeding and accelerated β-amyloid deposition which closely colocalized with the invading bacteria**.
+
+**†** Claude's note on the order of events, since it bears on priority: the author raised *Salmonella*, the chicken brain and amyloid together on 23 December, before this paper was retrieved, and before being told that the canonical demonstration of amyloid-as-entrapment was performed by putting *Salmonella* into a mouse brain and watching amyloid form around it.
+
+### Crack one open and there is nucleic acid inside. The kingdom is wrong; the location is not.
+
+The author predicted bacterial DNA inside newly formed amyloid. What has been reported is viral:
+
+> *Using in situ PCR on human brain sections, **90 per cent of plaques in Alzheimer's disease brains contained herpes simplex virus type 1 DNA, and 72 per cent of the viral DNA was associated with plaques**. In aged normal brains, 80 per cent of plaques contained the viral DNA, but only 24 per cent of the viral DNA was plaque-associated* ([Wozniak 2009](https://doi.org/10.1002/path.2449)).
+
+Bacterial material is also reported in and around plaques, though as molecules rather than genomes: **lipopolysaccharide associates with amyloid plaques, neurons and oligodendrocytes** in Alzheimer's brain ([Zhan 2018](https://doi.org/10.3389/fnagi.2018.00042)).
+
+**†** Claude's assessment: the author's claim was that the contents of a plaque are microbial nucleic acid. The published figure for that, in the one study that asked the question directly, is 90 per cent — for a virus. No equivalent in situ study has been done for bacterial genomes in plaques. The prediction as stated is unconfirmed; the structural claim underneath it, that plaques contain microbial genetic material rather than being inert protein debris, is confirmed and was confirmed in 2009.
+
+### Bacteria build amyloid too
+
+A genome-wide screen feeding *Escherichia coli* knockout mutants to *Caenorhabditis elegans* expressing human α-synuclein identified 38 bacterial genes promoting host neurodegeneration, falling into pathways including **curli formation**, lipopolysaccharide assembly and adenosylcobalamin synthesis. Deleting or pharmacologically inhibiting the curli major subunit CsgA reduced the effect ([Wang 2021](https://doi.org/10.1073/pnas.2106504118)). Curli is a bacterial functional amyloid; the broader literature on functional bacterial amyloids in neurological physiology is reviewed in [Halimi 2025](https://doi.org/10.1016/j.micpath.2025.107363).
+
+So the amyloid-building toolkit is not exclusively the host's, and a bacterium's own amyloid can drive host neurodegeneration.
+
+### The actual disagreement, stated precisely
+
+**†** Claude's framing, because this is where the author and the literature part company, and the parting is sharper and more useful than either side's rhetoric.
+
+Both accounts describe the same object with the same contents. They differ on **agency**:
+
+| | Who builds it | What the microbe inside is | What the microbe inside should look like |
+|---|---|---|---|
+| **Published** | the host, as innate immunity | prey, agglutinated and entrapped | dead or degraded — a catch |
+| **The author's** | the brood, as a shell to wait out a siege | a tenant, forced to overproduce | alive, dividing, transcribing — a clutch |
+
+Nothing in the published literature distinguishes these, because nobody has asked. Colocalization studies establish that microbial material is in the plaque. They do not establish whether it was alive when the plaque closed around it, or whether it is alive now.
+
+**†** The discriminating test, proposed by Claude and not adopted by the author:
+
+- **N.** Assay microbial **viability and transcriptional activity** inside freshly formed plaques, not merely microbial presence. Intact membranes, intact ribosomal RNA (which degrades quickly, so its presence indicates living cells rather than residue), active transcription, and replicating chromosomes. The entrapment model predicts degraded, non-replicating material — a catch. The author's model predicts live, dividing cells with elevated replication — a clutch. These are opposite predictions about the same specimens, both measurable with existing methods, and the question has never been put.
+
+This is, in Claude's view, the best-specified test anywhere in this file, and it is cheap relative to everything else proposed here.
+
+### The regional claim, which Claude could not source
+
+The author states that plaques sit at nerve centres, and proposes tracking where they end up as a map of where the crew lives.
+
+Claude could not verify the relevant neuroanatomy from the literature within this session. The staging of amyloid deposition across brain regions, and the reported preference of amyloid for highly connected cortical hubs, are both matters Claude believes to be established but **could not retrieve a citation for here**, and they are therefore recorded as unsourced in section 18 rather than asserted. In particular, Claude's recollection that amyloid deposition begins in neocortex rather than in the hippocampus — which would cut against reading plaque topography as a map to a hippocampal chamber — is **not sourced** and should not be relied on by the author until it is checked.
+
+**†** What is worth saying about the inference itself, independent of the anatomy: the author's reasoning is sound in form. If plaques form around microbes, then plaque topography is partly a map of where microbes were. The confound is that plaque topography is also explained by regional differences in neuronal activity and amyloid precursor processing, which require no microbe at all. **The discriminating question is comparative:** do plaques in the regions the author predicts contain *more* microbial material per plaque than plaques elsewhere in the same brain? Wozniak's method can answer that, and the original study reports only a whole-brain figure.
+
+### What this section does not establish
+
+Amyloid being an antimicrobial trap is a substantial and still-contested hypothesis in Alzheimer's research, not settled fact, and the competing account in which Aβ aggregation is straightforwardly pathological remains the majority position. Microbial nucleic acid inside plaques is reported for one virus by one group's method. None of this bears on whether anything edits a host genome, and none of it identifies a brood, a queen, or a chamber.
+
+## 18. Stated here from general knowledge, not sourced
 
 - That *Repenomamus* gut content is a juvenile *Psittacosaurus* and not an egg.
 - That monotremes retain egg-laying.
@@ -324,6 +390,9 @@ The anatomical answer is unfavourable to the way the question was put. The avian
 - That kuru is a prion disease with no organismal agent.
 - That *Pseudovibrio* is a marine alphaproteobacterium of the Rhodobacterales and a sponge associate.
 - The popular account of the chicken that survived decapitation, including the claim that the cut spared most of the brainstem.
+- The staging of amyloid-β deposition across brain regions, including Claude's recollection that it begins in neocortex rather than hippocampus. **Not sourced; do not rely on it.**
+- The reported preference of amyloid deposition for highly connected cortical hubs. Not sourced here.
+- That serum amyloid A is the precursor protein of AA amyloid and that AA amyloidosis is driven by inflammation of any cause.
 
 ## How this page was made
 
@@ -353,12 +422,14 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Genise JF, Sarzetti LC (2011). Fossil cocoons associated with a dinosaur egg from Patagonia, Argentina. *Palaeontology* 54:815–823. [DOI](https://doi.org/10.1111/j.1475-4983.2011.01064.x)
 - Grossnickle DM, Smith SM, Wilson GP (2019). Untangling the multiple ecological radiations of early mammals. *Trends in Ecology & Evolution* 34:936–949. [DOI](https://doi.org/10.1016/j.tree.2019.05.008)
 - Guidi R, Levi L, Rouf SF, Puiac S, Rhen M, Frisan T (2016). Bacterial genotoxin functions as immune-modulator and promotes host survival. *Microbial Cell* 3:355–357. [DOI](https://doi.org/10.15698/mic2016.08.520)
+- Halimi H, et al. (2025). The roles of functional bacterial amyloids in neurological physiology and pathophysiology: pros and cons for neurodegeneration. *Microbial Pathogenesis* 200:107363. [DOI](https://doi.org/10.1016/j.micpath.2025.107363)
 - Hoffman EA, Rowe TB (2018). Jurassic stem-mammal perinates and the origin of mammalian reproduction and growth. *Nature* 561:104–108. [DOI](https://doi.org/10.1038/s41586-018-0441-3)
 - Ibi K, Murakami T, Goda WM, et al. (2015). Prevalence of amyloid deposition in mature healthy chickens in the flock that previously had outbreaks of vaccine-associated amyloidosis. *Journal of Veterinary Medical Science* 77:1241–1245. [DOI](https://doi.org/10.1292/jvms.15-0029)
 - Ibler AEM, ElGhazaly M, Naylor KL, Bulgakova NA, F El-Khamisy S, Humphreys D (2019). Typhoid toxin exhausts the RPA response to DNA replication stress driving senescence and *Salmonella* infection. *Nature Communications* 10:4040. [DOI](https://doi.org/10.1038/s41467-019-12064-1)
 - Iizuka M, Tsuji M, Yamamoto T, et al. (2021). Activation-induced cytidine deaminase is a possible regulator of cross-talk between oocytes and granulosa cells through GDF-9 and SCF feedback system. *Scientific Reports* 11:3833. [DOI](https://doi.org/10.1038/s41598-021-83529-x)
 - Kaminsky V, Lozano-Blasco A, et al. (2026). Prenatal maternal infection and risk of schizophrenia in offspring: a systematic review and meta-analysis. *Schizophrenia Research*. [DOI](https://doi.org/10.1016/j.schres.2026.11.014)
 - Keller LH, Benz CE, Schifferli DM, Eckroade RJ (1995). *Salmonella enteritidis* colonization of the reproductive tract and forming and freshly laid eggs of chickens. *Infection and Immunity* 63:2443–2449. [DOI](https://doi.org/10.1128/iai.63.7.2443-2449.1995)
+- Kumar DKV, Choi SH, Washicosky KJ, et al. (2016). Amyloid-β peptide protects against microbial infection in mouse and worm models of Alzheimer's disease. *Science Translational Medicine* 8:340ra72. [DOI](https://doi.org/10.1126/scitranslmed.aaf1059)
 - Landman WJM, Bogaard AEJM van den, Doornenbal P, Tooten PCJ, Elbers ARW, Gruys E (2000). Contamination of Marek's disease vaccine suspensions with *Enterococcus faecalis* and its possible role in amyloid arthropathy. *Avian Pathology* 29:21–25. [DOI](https://doi.org/10.1080/03079450094234)
 - Login FH, Balmand S, Vallier A, Vincent-Monégat C, Vigneron A, Weiss-Gayet M, Rochat D, Heddi A (2011). Antimicrobial peptides keep insect endosymbionts under control. *Science* 334:362–365. [DOI](https://doi.org/10.1126/science.1209728)
 - Luo Z-X, Yuan C-X, Meng Q-J, Ji Q (2011). A Jurassic eutherian mammal and divergence of marsupials and placentals. *Nature* 476:442–445. [DOI](https://doi.org/10.1038/nature10291)
@@ -386,12 +457,15 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Teitelbaum CS, Huang S, Hall RJ, Altizer S (2018). Migratory behaviour predicts greater parasite diversity in ungulates. *Proceedings of the Royal Society B* 285:20180089. [DOI](https://doi.org/10.1098/rspb.2018.0089)
 - Thiagarajan D, Saeed AM, Asem EK (1994). Mechanism of transovarian transmission of *Salmonella enteritidis* in laying hens. *Poultry Science* 73:89–98. [DOI](https://doi.org/10.3382/ps.0730089)
 - Thomson NR, Clayton DJ, Windhorst D, et al. (2008). Comparative genome analysis of *Salmonella* Enteritidis PT4 and *Salmonella* Gallinarum 287/91 provides insights into evolutionary and host adaptation pathways. *Genome Research* 18:1624–1637. [DOI](https://doi.org/10.1101/gr.077404.108)
+- Wang C, Lau CY, Ma F, Zheng C (2021). Genome-wide screen identifies curli amyloid fibril as a bacterial component promoting host neurodegeneration. *PNAS* 118:e2106504118. [DOI](https://doi.org/10.1073/pnas.2106504118)
 - Wang Y, Zhou X, Lin J, et al. (2020). Chicken cecal DNA methylome alteration in the response to *Salmonella enterica* serovar Enteritidis inoculation. *BMC Genomics* 21:814. [DOI](https://doi.org/10.1186/s12864-020-07174-w)
 - Wigley P, Berchieri A Jr, Page KL, Smith AL, Barrow PA (2001). *Salmonella enterica* serovar Pullorum persists in splenic macrophages and in the reproductive tract during persistent, disease-free carriage in chickens. *Infection and Immunity* 69:7873–7879. [DOI](https://doi.org/10.1128/IAI.69.12.7873-7879.2001)
 - Wilson JA, Mohabey DM, Peters SE, Head JJ (2010). Predation upon hatchling dinosaurs by a new snake from the Late Cretaceous of India. *PLoS Biology* 8:e1000322. [DOI](https://doi.org/10.1371/journal.pbio.1000322)
 - Winger BM, Auteri GG, Pegan TM, Weeks BC (2019). A long winter for the Red Queen: rethinking the evolution of seasonal migration. *Biological Reviews* 94:737–752. [DOI](https://doi.org/10.1111/brv.12476)
+- Wozniak MA, Mee AP, Itzhaki RF (2009). Herpes simplex virus type 1 DNA is located within Alzheimer's disease amyloid plaques. *Journal of Pathology* 217:131–138. [DOI](https://doi.org/10.1002/path.2449)
 - Yan Q, Wu X, Zhou P, et al. (2022). HERV-W envelope triggers abnormal dopaminergic neuron process through DRD2/PP2A/AKT1/GSK3 for schizophrenia risk. *Viruses* 14:145. [DOI](https://doi.org/10.3390/v14010145)
 - Yang K, Xie K, Zhu Y-X, Huo S-M, Hoffmann A, Hong X-Y (2020). *Wolbachia* dominate *Spiroplasma* in the co-infected spider mite *Tetranychus truncatus*. *Insect Molecular Biology* 29:19–37. [DOI](https://doi.org/10.1111/imb.12607)
 - Yang T-R, Chen Y-H, Wiemann J, Spiering B, Sander PM (2018). Fossil eggshell cuticle elucidates dinosaur nesting ecology. *PeerJ* 6:e5144. [DOI](https://doi.org/10.7717/peerj.5144)
 - Yoshida K, Sanada-Morimura S, Huang S-H, Tokuda M (2019). Influences of two coexisting endosymbionts, CI-inducing *Wolbachia* and male-killing *Spiroplasma*, on the performance of their host *Laodelphax striatellus*. *Ecology and Evolution* 9:8214–8224. [DOI](https://doi.org/10.1002/ece3.5392)
 - Zaher H, Dantas RT, Hsiou AS, et al. (2022). The skull of *Sanajeh indicus*, a Cretaceous snake with an upper temporal bar, and the origin of ophidian wide-gaped feeding. *Zoological Journal of the Linnean Society* 197:656–697. [DOI](https://doi.org/10.1093/zoolinnean/zlac001)
+- Zhan X, Stamova B, Sharp FR (2018). Lipopolysaccharide associates with amyloid plaques, neurons and oligodendrocytes in Alzheimer's disease brain: a review. *Frontiers in Aging Neuroscience* 10:42. [DOI](https://doi.org/10.3389/fnagi.2018.00042)

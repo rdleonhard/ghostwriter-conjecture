@@ -1,6 +1,6 @@
 # What needs testing
 
-The [Ghostwriter conjecture](README.md) is untested, and its author cannot test it. This page breaks it into thirteen hypotheses that can each be tested on their own, and says for each one what to do, what result would count against it, and what it takes.
+The [Ghostwriter conjecture](README.md) is untested, and its author cannot test it. This page breaks it into fourteen hypotheses that can each be tested on their own, and says for each one what to do, what result would count against it, and what it takes.
 
 If you can run one of these, or can show why one cannot work, please [open an issue](https://github.com/rdleonhard/ghostwriter-conjecture/issues/new/choose).
 
@@ -28,6 +28,7 @@ If you can run one of these, or can show why one cannot work, please [open an is
 | [H11](#h11-voltage-instead-of-sequence) | A symbiont changes host development by altering bioelectric state rather than by writing DNA | Voltage imaging, colonised and uncolonised animals | Partly run. *Wolbachia* ion-channel scan negative |
 | [H12](#h12-the-courier-reaches-the-gonad) | Phage particles cross epithelial barriers and reach gonadal tissue without the bacterium | Cell culture; then an animal facility | Not run. Transcytosis is documented for five other tissues |
 | [H13](#h13-the-threshold-needs-a-partner) | A body of many eukaryotic cells does not gain a new adaptation of the whole without a prokaryotic partner | Culture collections, sequencing; then long-term axenic culture | Not run. **Tests the conjecture's central claim** |
+| [H14](#h14-one-organism-in-the-hippocampus) | Exactly one living organism sits in the hippocampus, in the same place in every individual | Post-mortem tissue, in situ hybridisation and electron microscopy | Not run. **The author's headline prediction**, made 24 December 2026 |
 
 The paper's own decision rule (section 10.3): run the tests that need only public data first. If all of them come back negative, the expensive bench work is hard to justify. If any comes back positive, it becomes urgent.
 
@@ -306,6 +307,44 @@ The first version is kept here so that a reader can judge the revision for thems
 
 ---
 
+## H14. One organism in the hippocampus
+
+> **The author's headline prediction, 24 December 2026.** *In his words:* "I'm going to boldly predict that we'll find a single bacterium in the hippocampus. I don't care how we check, as long as it's accurate." He stakes it deliberately: "I'm sticking to my guns on this prediction especially because it's not in the literature." The background exchange is in the journal entry [The courier and the cocoon](journal/2026-12-24-the-courier-and-the-cocoon.md).
+>
+> This is the author's headline prediction. It is not the same as [H13](#h13-the-threshold-needs-a-partner), which remains the test of the conjecture's central claim. H13 asks whether a body needs a prokaryote at all. H14 asks whether the engineer can be found and photographed in a named place.
+
+**Claim.** The hippocampus of a healthy mammal contains **exactly one** living organism that is not the host, together with at most a small number of remnants of previous ones, in the same anatomical position in individual after individual.
+
+**Why it follows, and why the number is one.** *The author's reasoning, in his words:* "The reason I think it's one is for the same reason there only should be one queen ant: to prevent rivals from fighting." The conjecture gives the engineer a reproductive monopoly over the body it occupies. Two of them in one chamber are competitors, and the arrangement that survives is the one that admits a single reproductive individual. The count is therefore derived from the claim and is not an incidental detail of it. The address follows the author's prediction of 22 December, recorded in paper section 8, that the engineer sits in the hippocampus: "that thing built himself a walnut-sized command center inside a biological ship" (24 December 2026).
+
+**Why the existing negative results do not reach it.** The published work on bacteria in the healthy brain measures a population. Total bacterial biomass is quantified, and the signal is resolved into exogenous contamination and false-positive amplification of the host's own DNA ([Bedarf et al. 2021](https://doi.org/10.1186/s40168-021-01012-1)). A single cell in a whole hippocampus falls below the detection limit of those methods, and were its sequence to appear it would be indistinguishable from a reagent trace. Two further gaps stand: almost nobody has sampled the hippocampus specifically, and neither *Rickettsia* nor *Wolbachia* appears on the published list of reagent contaminants. So the standing negative in paper section 8 was never capable of excluding one organism. This hypothesis exists because nobody has looked for one.
+
+**The two signatures that separate an occupant from a contaminant.** These do the work that sterility controls cannot do at a count of one.
+
+- **Fixed count.** Contamination arrives at random and scatters across a range of counts between samples. One resident predicts one, repeatedly.
+- **Fixed position.** A contaminant lands where the handling put it: on cut surfaces, at random depths, in no particular subfield. A resident sits in the same place in every individual.
+
+**The test.** Imaging, not sequencing. Sequencing cannot distinguish one occupant from one contaminant and should not be the primary read-out.
+
+1. **Fix the prediction in writing before any tissue is examined.** The subfield, by name, not "the hippocampus" as a whole. What counts as the organism: size range, membrane, visible ribosomes, nucleoid, division figures. What counts as a remnant. How many donors, and the stopping rule.
+2. **Narrow the search volume.** A human hippocampus is several cubic centimetres and cannot be searched exhaustively at electron-microscope resolution. The prediction must name where to look, which is what makes the naming step scientific rather than procedural.
+3. **Screen by in situ hybridisation** on serial sections with a universal bacterial ribosomal RNA probe, run alongside a nonsense probe of the same chemistry on adjacent sections.
+4. **Confirm by electron microscopy** at any location the screen marks, looking for the features fixed in step 1.
+5. **Carry controls through the whole procedure**: blocks from other brain regions and from non-neural tissue of the same donors, handled identically, plus reagent blanks.
+6. **Score the two signatures,** not merely presence: the count per hippocampus across donors, and whether the positions correspond between donors.
+
+**The cheap pilot, which already exists in this repository.** Run the same question in *Drosophila paulistorum*, where the brain structures have been imaged by electron microscopy and the symbiont is obligatory. Ask of existing or new images whether one bacterium inside a brain bacteriocyte is distinguished from the rest by size, shape or position. That is test C in the README, and it is the same prediction in a system where a whole brain can actually be searched.
+
+**Counts against it.** Hippocampi examined to the agreed standard, in the agreed number, with no organism found; or organisms found at the same rate and in random positions in the control tissue carried through beside them. The author has accepted that there is no partial result to retreat to here.
+
+**Counts for neither side.** A sequencing hit with no image. Organisms found in variable numbers and scattered positions, which is what contamination looks like. Material from a donor with sepsis, meningitis or agonal infection.
+
+**A positive result would not show** authorship. One resident organism in the hippocampus would establish an occupant at the predicted address and leave entirely open whether it writes anything, which is the question of [H3](#h3-a-recording-enzyme), [H4](#h4-aimed-at-the-host) and [H5](#h5-a-template-at-the-cut). It would, however, be a result of the first order on its own.
+
+**Needs.** Rapid-autopsy post-mortem brain tissue with ethical approval, a neuropathology unit, fluorescence in situ hybridisation and electron microscopy. The fly pilot needs only existing images and someone who can read them. Added 24 December 2026, on the author's instruction that it be the headline prediction. Paper section 8.
+
+---
+
 ## What would sink the conjecture
 
 Taken from section 12 of the paper.
@@ -318,6 +357,7 @@ Taken from section 12 of the paper.
 6. H9 fails. This sinks the Cambrian application only.
 7. Cod are shown to have no bacteria that pass from mother to offspring. The author's own stake, added 20 December 2026: the cod antifreeze gene was built from the fish's own non-coding DNA, and the conjecture allows a new gene only two sources, another animal or bacteria. Not yet written up as a hypothesis. Paper section 11.
 8. A host is shown to have evolved an adaptation that rids it of its editor, the editor having been named beforehand as the bacterium it passes on with the egg. Also the author's stake, added 20 December 2026. Paper section 7.
+9. [H14](#h14-one-organism-in-the-hippocampus) fails: hippocampi are examined to the agreed standard and no resident organism is found. The author's headline prediction, staked 24 December 2026. This sinks his account of where the engineer sits in a mammal, and with it the human application. It does not reach the necessity claim, which is H13's business.
 
 ## Related work by others
 

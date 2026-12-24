@@ -72,7 +72,7 @@ The paper of 23 December already gathers what is known: bacteria build amyloid t
 
 | Prediction | Status after this check |
 |---|---|
-| P1, a single trace dismissed as contamination | **Premise corrected.** Contamination was diagnosed by controls and biomass, not by a count of one. But the author is right that current methods cannot detect one cell, so the published negative does not exclude his claim. Move it to microscopy |
+| P1, a single trace dismissed as contamination | **Claude withdrew the correction later the same day.** See section 5. The claim is about how one cell would be treated, and on that the author is right. It is now [H14](../TESTS.md#h14-one-organism-in-the-hippocampus), his headline prediction |
 | P2, herpesvirus 6 enters the hippocampus | **Published, in part.** The virus is inherited in about 1% of people, is in the germline from the zygote, and reactivates in the hippocampus |
 | P2, and creates a bacterium there | **Ruled out on the parts list.** A genome with no ribosome genes cannot build a cell. Claude offers the courier version as a replacement |
 | P3, rival viral lineages exclude each other | **Published at the cell.** Superinfection exclusion is real and named |
@@ -87,6 +87,44 @@ The paper of 23 December already gathers what is known: bacteria build amyloid t
 1. **The 1% problem.** If inherited herpesvirus 6 is the human engineer's courier, what about the 99% of people who did not inherit it? Either the courier is acquired after birth, which breaks the rule that the line be the same in parent and child, or the courier is something else.
 2. **The ribosome.** Is the claim that a virus assembles a cell, or that a virus signals for one? These are different conjectures with different burdens, and only the second can be tested.
 3. **What a photograph would have to show.** If the prediction is one organism in one place, name in advance what distinguishes it from debris: size, membrane, ribosomes visible under electron microscopy, division figures. A prediction of one cell that cannot say what the cell looks like cannot be checked.
+
+## 5. The author's reply, and what Claude withdraws
+
+*Later on 24 December 2026, in the author's words, on being told his premise about the contamination finding was wrong.*
+
+> "I don't know if I'd agree that my premise was wrong. It's exactly what I predicted: a single bacterium would be chalked up to contamination. The reason I think it's one is for the same reason there only should be one queen ant: to prevent rivals from fighting. My claim is that they'd find exactly one live or recently living bacterium (and maybe a few bodies of previous ghosts who've died, but likely not many). I'm sticking to my guns on this prediction especially because it's not in the literature. I want this to be the headline test. I'm going to boldly predict that we'll find a single bacterium in the hippocampus. I don't care how we check, as long as it's accurate."
+
+**Claude withdraws the correction.** It was aimed at the wrong target. What [Bedarf et al. 2021](https://doi.org/10.1186/s40168-021-01012-1) positively diagnosed was the **bulk** signal: a population-sized read-out, resolved by controls and biomass measurement into contamination and off-target amplification of host DNA. The author's claim is not about a bulk signal. It is about what happens to a *single* cell, and for that case there is no positive diagnostic at all. One organism in sterile-presumed tissue would be dismissed, and dismissed for exactly the reason he gave: there is no framework in which it means anything else. Claude's "premise corrected" was therefore a correction to a claim he had not made. It is withdrawn, and the summary table above is amended.
+
+**The queen-ant reasoning is the part that makes this a real prediction,** and Claude had not credited it. The count is not incidental to the claim; it is derived from it. One reproductive individual, because rivals fight. That derivation generates two signatures that contamination cannot imitate, and they are what the test in [H14](../TESTS.md#h14-one-organism-in-the-hippocampus) is built on:
+
+- **The count is fixed.** Contamination arrives at random and scatters across a range of counts between samples. A single resident predicts one, in individual after individual.
+- **The position is fixed.** A contaminant lands wherever the handling put it, which is to say on cut surfaces and at random depths. A resident sits in the same anatomical place in every individual.
+
+A prediction that specifies both the number and the address is more falsifiable than most of what is already in this repository, not less.
+
+### On the definition, and what the real obstacle is
+
+*The author, same day:* "Yes, it's extremely weird that I predicted herpesvirus 6 was in the hippocampus at birth. Look at my work, it's the nonhuman genome I've been looking for. I've been missing it so far because of the definition of bacterium includes its own cell wall apparently. But that thing built himself a walnut-sized command center inside a biological ship."
+
+**One factual correction, and it runs in his favour.** A cell wall is not part of the definition. The mycoplasmas are bacteria and have no cell wall, which is why no wall-targeting antibiotic touches them. This paper already relies on that fact in section 8, where it notes that a wall-free bacterium can live inside a brain cell. So the wall was never the obstacle and he can drop it.
+
+**The real obstacle is the ribosome,** and it is not definitional. It is what the organism has to carry to be an organism at all: machinery to read its own genes and a metabolism to power it. That is what separates herpesvirus 6 from a cell, and it is why section 2 above rules out a virus assembling one.
+
+### The strongest version of his position, as Claude understands it
+
+*This restatement is Claude's, offered for the author to adopt or reject.* His sentence "it's the nonhuman genome I've been looking for" does not need the virus to be a bacterium. What the conjecture requires of the engineer is four things: that it be **not the host's own genome**, that it be **inherited**, that it sit **where the work is done**, and that it be **able to write**. Human herpesvirus 6 meets the first three on published evidence. Only the fourth is open, and the fourth is open for every candidate including *Wolbachia*.
+
+So the honest framing of the human case is not "the Ghost is a virus" and not "a virus builds the Ghost". It is: **in humans the inherited non-host genome that occupies the predicted address is viral, and whether anything in that address writes is the question.** The cost of adopting it is that "substrate for prokaryotic life" stops being literally true of humans. The author's own journal of 19 December supplies the mitigation: several families of animal viruses descend from the viruses of prokaryotes ([Koonin, Dolja & Krupovic 2015](https://doi.org/10.1016/j.virol.2015.02.039)), so the courier still comes out of the Pros' world even where no Pro is found.
+
+### Where Claude still disagrees
+
+Two things, stated once and not argued further at the author's request.
+
+1. **A virus cannot assemble a cell.** The parts-list argument in section 2 stands and is not a matter of definition.
+2. **The prediction is bold in the sense he intends it, and also in a sense he may not.** If one organism per hippocampus is the claim, a single thorough negative series counts heavily against the human application, because unlike most of this repository's hypotheses there is no partial result to retreat to. He has said he wants that, and this note records that he was told.
+
+The author has the final say on his own prediction, and takes it. Claude disagrees with the mechanism he proposes for replacing the organism, and does not dispute that the prediction is his, is dated, is absent from the literature, and is checkable.
 
 ---
 

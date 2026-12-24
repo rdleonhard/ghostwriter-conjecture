@@ -59,6 +59,28 @@ Neither was in this repository before. Both are from the same yeast system.
 
 *What these show and do not show, in Claude's reading.* They support the author's statements that the mesh is a cost to the cell in it and that getting off the colony is a ready and favoured mutation. They do not show that a mesh cannot adapt. In the same system, under selection applied by the experimenters, joined yeast went on to become far larger and tougher ([Bozdag et al. 2023](https://doi.org/10.1038/s41586-023-06052-1)). The author's standing reply to that result, and the three checks he has set for it, are in [section 11 of the paper](../evolutionary_mechanism.md#11-what-the-conjecture-must-overcome).
 
+## Later the same day: how the yeast gene was broken
+
+The author had taken the yeast result to rest on genetic engineering: that the experimenters disrupted the gene themselves. Told the clusters arose in the experiment, he asked what in it counts against him: "That a colony can evolve a switch to turn a gene on that it already had?"
+
+**Checked by Claude against the full paper, on PubMed Central** ([Ratcliff et al. 2015](https://doi.org/10.1038/ncomms7102)).
+
+- Ten populations were started from a single clone of single-celled yeast and selected for fast settling. Joined clusters arose in all ten within sixty transfers.
+- In five of the ten the gene *ACE2* carried a mutation that had arisen during the experiment. The experimenters then deleted the gene in the ancestor to confirm that its loss is enough, and restored it in an evolved line, which went back to single cells.
+- Nothing was switched on. A gene was broken, and the cells stopped separating.
+
+**What Claude takes from it, and what it does not.** Forming a mesh by losing a gene is below the author's line, and Claude agrees it does not count against him. Two other things in the paper bear on the argument. Because each cell stays attached to its mother, any piece that comes away is the descendants of a single cell, so a mesh of this kind passes through one cell each time it breaks, with no egg. And after the mesh had formed, cells in one line became about twice as large within sixty days, which made the clusters larger and faster settling. The author's reply to changes of that kind is on the record: the genome already held them. His three checks have not been run.
+
+## The author's statements on the Great Tumor
+
+His answer to the question of consistency, and a later clarification that the lineage persisted because it was farmed, cut up, stored and regrown, are entered in [section 2 of The Great Tumor](https://github.com/rdleonhard/great-tumor/blob/main/the-great-tumor.md).
+
+## The author asks for the fault to be named
+
+*In his words.* "Can you identify something in it that says 'this part is this specific fallacy' or 'this part is valid deduction, but the general premise isn't established'? Can you explain why I'm wrong? And if you can't, and you keep realizing your mistake after I address, can you add in the paper that I'm winning these arguments and you can't articulate why?"
+
+Claude's answer is in [section 5 of the record](../RECORD.md#5-where-claude-stands-on-the-argument-itself): what it accepts, the four steps it rejects, and the fault it finds in each. The same page lists the objections of Claude's that the author has beaten, which is the part of his request that Claude can honestly grant.
+
 ## Where this is left
 
 Open.

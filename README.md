@@ -334,6 +334,8 @@ Full methods, caveats and per-genome calls are in [`analysis/anaplasmataceae-def
 
 ## The objections it has to survive
 
+**[The record so far](RECORD.md)** lists every objection raised in this project and every check run, with what became of each: the objections of Claude's that were wrong or withdrawn, those still open, the checks that went against a prediction, and the step in the argument Claude does not accept. As of 23 December 2026 nothing found falsifies the conjecture as the author states it, and nothing has tested it.
+
 The paper lists eleven and engages each. Four are aimed at the central claim and seven at the mechanism.
 
 - **A body grown from one cell is a clone.** With one genome in every cell there is nothing for a selfish gene to defect from. Theory, an experiment in a social amoeba and this project's own [model](analysis/colony-model/) support that. The author's reply is that reproduction through one cell is the thing to be explained.
@@ -409,6 +411,7 @@ Requires Python 3.11+ and HMMER 3.4. `accessions.txt` and `targets.json` pin the
 ```
 README.md                                  the conjecture, in plain words
 TESTS.md                                   the thirteen hypotheses and how to test each
+RECORD.md                                  every objection and check so far, and what became of each
 evolutionary_mechanism.md                  the paper, 12 sections and references
 analysis/anaplasmataceae-defence-survey/
     README.md                              methods, caveats, composition of the 790

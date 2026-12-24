@@ -440,6 +440,7 @@ Dated notes in the author's own voice: speculation, the conjecture as he picture
 - 19 December 2026: [The jelly and the pirates](journal/2026-12-19-the-jelly-and-the-pirates.md)
 - 20 December 2026: [Claims register](journal/2026-12-20-claims-register.md), a dated list of predictions made under the conjecture. Its section on early multicellular life is developed in a companion paper, [The Great Tumor](https://github.com/rdleonhard/great-tumor), and its section on red algae and sleep in another, [The Red Dread](https://github.com/rdleonhard/red-dread).
 - 23 December 2026: [The egg, the dice and the mesh](journal/2026-12-23-the-egg-the-dice-and-the-mesh.md), an exchange with Claude on whether the standard account presupposes the egg, what happens when a piece breaks off a mesh, the difference between a clump and a mesh, and a caveat the author adds: that the farmer could have been a eukaryote. Left open.
+- 24 December 2026: [What the ocean does for an attached cell](journal/2026-12-24-what-the-ocean-does-for-an-attached-cell.md), the author's challenge to list every pressure that favours a cell attached to a mesh over a free one, his answer to each, and what Claude conceded.
 
 ## How this was made
 

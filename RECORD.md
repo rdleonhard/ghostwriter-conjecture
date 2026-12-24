@@ -2,14 +2,14 @@
 
 **Every objection raised against the Ghostwriter conjecture in this project, every check run, and what became of each.**
 
-*Compiled by Claude, Anthropic's AI model, at the author's direction, on 23 December 2026. The author asked for a plain account of where the argument stands, including the objections of Claude's that failed. He has not yet revised it. Sources for every item are in the [README](README.md), the [paper](evolutionary_mechanism.md) or the [journal](journal/).*
+*Compiled by Claude, Anthropic's AI model, at the author's direction, on 23 December 2026. The author asked for a plain account of where the argument stands, including the objections of Claude's that failed. Corrected on 24 December 2026, after the author answered Claude's argument point by point; the changes are marked. He has not yet revised it. Sources for every item are in the [README](README.md), the [paper](evolutionary_mechanism.md) or the [journal](journal/).*
 
 ## In four lines
 
 - **Not falsified.** Since 3 October 2026 the author has asked Claude to find a published result that falsifies the conjecture. Nothing found so far does, against the claim as the author states it.
 - **Not tested.** The test that would settle the central claim, [H13](TESTS.md#h13-the-threshold-needs-a-partner), has not been run by anyone. Authorship has never been observed.
 - **Several of Claude's objections were wrong or were withdrawn.** They are listed first, below.
-- **Claude still does not accept the argument for the central claim as a deduction,** and says which step it rejects in section 5. The author regards that objection as weak.
+- **Claude's remaining disagreement is narrow.** On 24 December it withdrew two of the four faults it had named and conceded the author's premise, that a mesh is a cost to its cells, for the ocean of the first mesh. What it still holds is in section 5. The author regards it as weak.
 
 ## 1. Objections and statements by Claude that did not survive
 
@@ -22,6 +22,10 @@
 | 20 December | A gap of some 450 million years after Gabon, in which the first lineage leaves no trace | Mostly removed, by a 2023 finding of a long-lived early eukaryotic signal that had gone unnoticed. Recorded in [The Great Tumor](https://github.com/rdleonhard/great-tumor) as a correction in the author's favour |
 | 23 December | That two headline tests "came back negative" | Withdrawn. They are two underpowered checks on one test of the mechanism, and neither is the test that hypothesis specifies |
 | 23 December | The clone objection, put as though reproduction through one cell could be taken as given | Conceded in part. A specialised egg is an adaptation of the body and cannot be presupposed. What Claude still holds is in section 5 |
+| 23 December | "Your mesh is cells that failed to separate, so it is a clone," with the charge that the author confuses the gene with the cell | Withdrawn on 24 December for the case in dispute. Once a new mutation arises in one cell, the mesh is not a clone at that gene, and there the interest of the cell and of the gene are the same, as the author argues |
+| 23 December | That the author's premise, a mesh costs its cells, fails in his own Great Tumor | Withdrawn on 24 December. Asked to list the pressures, Claude could name none established for that ocean that favours an attached cell over a free one |
+| 24 December | That a free cell cannot get inside a mesh because its cells are joined wall to wall | Wrong, and the author caught it. In a mesh joined mother to daughter there are gaps |
+| 24 December | That shielding and shared digestion favour the attached cell | Reduced after the author's reply. In a branching mesh both are benefits of position, which a free cell can take up for itself |
 
 ## 2. Objections that remain open, with both positions
 
@@ -67,14 +71,31 @@ The author asked Claude to say, step by step, what it accepts and what it reject
 4. A specialised egg cannot be assumed in an account of how bodies began.
 5. Being joined can cost the cell, and reverting to single cells is a ready and favoured mutation in some conditions. There are two published experiments to that effect.
 
-**Rejected, with the fault named.**
+**Named as faults on 23 December and withdrawn on 24 December.**
 
-1. **From "the gene is selfish" to "the cell is selfish."** This is an equivocation. In the author's own definition a mesh is cells that failed to separate, so it grew from one cell and its cells carry the same genes. A gene that makes its cell help the cell beside it is helping a copy of itself. The selfish gene predicts conflict among the cells of a mixed group and none among the cells of a clone. For that reason Claude does not agree with the sentence in the README that calls the conjecture a stronger version of the selfish gene. As argued, it puts the cell where that theory puts the gene.
-2. **"Either the mutant cell leaves and stops being part of a body, or every other cell adopts its gene."** This is a false dilemma. The omitted case is a branch of the mesh, descended from the mutant cell, coming away as a piece. Where cells stay attached to their mothers, any piece that comes away is the descendants of one cell. The authors who showed this describe it as "a geometric consequence of the snowflake yeast body plan" and not an adaptation ([Ratcliff et al. 2015](https://doi.org/10.1038/ncomms7102)). No egg is involved.
-3. **"A piece that breaks off will be selected to fall apart into single cells."** This is a valid step from a premise that is not established in general: that a lone cell always does better than a joined one. It holds in some published conditions and fails in others. It also fails in the author's own account of the Great Tumor, where the mesh is farmed, defended and too large to swallow.
-4. **From "is selected against" to "cannot."** The premises support a tendency. The conclusion is an impossibility.
+1. *The charge of equivocation between gene and cell.* Withdrawn. Claude had written that a mesh is a clone, so a gene that benefits the next cell benefits a copy of itself. The author's answer is that the case in dispute is a new mutation in one cell, and at that moment the mesh is not a clone at that gene. He is right. Claude therefore also withdraws its objection to the README's phrase "a stronger version of the selfish gene" as applied to that case. What is left of the point is this: a piece made up wholly of the mutant's descendants has no such conflict among its cells. That depends on such a piece existing, which is the next item, so it is not a separate argument.
+2. *The charge that the author's premise fails in his own Great Tumor.* Withdrawn. See the list of pressures below.
 
-**What follows and what does not.** If Claude is right about these steps, the central claim has not been proved from game theory. It has not been shown false either. It stands as an empirical claim that no experiment has yet tested, and the laboratory result nearest to a test is the yeast, where the author's reply is that the genome already held what changed. That reply has not been checked.
+**Still held.**
+
+1. **A case is left out.** The argument offers two outcomes for a mutant cell: it leaves and stops being part of a body, or every other cell adopts its gene. The third is a branch of the mesh, descended from the mutant, coming away as a piece. Where cells stay attached to their mothers, any piece that comes away is the descendants of one cell, which the authors who showed it call "a geometric consequence of the snowflake yeast body plan" ([Ratcliff et al. 2015](https://doi.org/10.1038/ncomms7102)). No egg is involved. *The author's answer:* such a piece either goes on meshing or does not, and selection favours the one that does not.
+2. **Whether selection always favours the piece that stops meshing is a question of fact.** It does where being joined is a pure cost. It does not where being joined pays the cell.
+3. **"Is selected against" is not "cannot."**
+
+**The list of pressures, 24 December.** The author asked for every selection pressure in the ocean that would favour a cell attached to a mesh over an identical free cell beside it, and answered each one. The exchange is in the [journal](journal/2026-12-24-what-the-ocean-does-for-an-attached-cell.md).
+
+| Pressure | Where it ended |
+|---|---|
+| A predator too small to take in the mesh | **Disagreed, and left there.** Claude holds that the attached cell is not edible and the free one is. The author holds that the free cell out-swims the joined ones, and that the size of the cells themselves did the work. Both agree no such predator is known from the time of the first mesh |
+| Shielding from toxins and ultraviolet light | **Conceded to the author** for a branching mesh. It stands only where joined cells share an outer coat |
+| Food digested outside the cell | **Conceded to the author** for any cell that can place itself. It helps only a cell that cannot hold its own position |
+| Sinking | **The physics stands:** in water the larger body sinks faster. Whether that benefits anything in the sea is unsourced, and the author allows only that it might |
+
+**What Claude concedes.** For the ocean of 2.1 billion years ago, with no predator that swallows eukaryotic cells, Claude cannot name an established pressure that favours a cell attached to a branching mesh over an identical free cell. For that time and place the author's premise stands: the mesh is a cost to its cells. In that setting selection favours cells that leave, and a mesh lasts only while leaving is rare or something outside keeps it. That is what the author says of the Great Tumor.
+
+**What the concession does not reach.** Later seas with small predators, where Claude holds that attachment pays the cell. And the central claim itself, which is about whether a mesh can gain a new adaptation.
+
+**What follows and what does not.** The central claim has not been proved from game theory, and it has not been shown false. It stands as an empirical claim that no experiment has yet tested. The laboratory result nearest to a test is the yeast, where the author's reply is that the genome already held what changed. That reply has not been checked.
 
 **One more disagreement.** The author says his model proposes no new mechanism. Claude agrees for the first half, necessity, which uses only selection as already understood. The second half, authorship, proposes a mechanism the README itself marks as never observed.
 

@@ -435,6 +435,12 @@ And at population scale: across 14 cohort studies of more than 10 million older 
 
 **†** Claude's assessment. The objection as stated does not hold. "Viruses are notoriously fragile" describes the survival of enveloped virions **outside** a host, where desiccation destroys the envelope; it has no bearing on entrapment within tissue, and the published mechanism is not mechanical crushing but **direct binding of Aβ oligomers to viral surface glycoproteins**, which is a chemistry argument rather than a toughness argument. The entrapment model was tested against herpesviruses specifically, including the germline-integrating HHV-6A/B, and it worked.
 
+**†** The author's clarification, 23 December 2026, and Claude's answer to it. Told of the Eimer result, the author restated his objection: he does not doubt that herpesvirus is in the plaque, he doubts that trapping is the purpose, on the grounds that catching individual virions would be "as useless as trying to trap drops of water in the ocean," and that the immune system has other means of destroying a virion than encasing it.
+
+*Where the objection fails.* Aβ fibrilization is a **seeded, self-propagating** cascade, so the quantity of amyloid laid down is not proportional to the quantity of trigger — one bound virion nucleates fibril growth, which is why the published language is that infection "seeds" and "dramatically accelerates" deposition. The response amplifies; it is not one net per virion. And the second half of the objection points the wrong way: the central nervous system is precisely where the immune system's other means are weakest — antibody access is restricted, cytotoxic surveillance is limited, and neurons are post-mitotic, so the ordinary solution of destroying the infected cell is maximally expensive. A local, innate, physical-chemical effector is what one would predict in that compartment specifically.
+
+*Where the objection has force, and Claude thinks it has real force.* The entrapment model accounts well for **initiation** and poorly for **chronicity**. It does not explain why the deposit persists for decades after the trigger, why it continues to accumulate, or why it proceeds to a degree that destroys the host. That gap is acknowledged within the field and is the strongest available argument that something other than a completed immune response is going on in a plaque. It does not favour the author's reading over any other alternative, but it is a genuine weakness and he identified it.
+
 **†** What the author should take from it anyway, because it is not all bad for him. Whichever reading is right, **the plaque is a herpes-associated structure**: Wozniak found the viral DNA in 90 per cent of plaques, and Eimer found the mechanism that puts it there. That makes the trap-versus-clutch question of section 17 sharper rather than weaker, and it makes the discriminating test more valuable. If plaques are traps, the herpes DNA inside them should be in non-replicating, degraded virions. If the author is right, it should be replication-competent.
 
 ### The genital question, answered mechanically
@@ -447,8 +453,29 @@ On HPV, which the author raised alongside: HPV is detectable in semen and on spe
 
 **†** Proposed by Claude, not adopted by the author:
 
-- **O.** **Compare amyloid burden and dementia incidence between iciHHV-6 carriers and non-carriers.** Inherited carriage is detectable from ordinary germline sequence data, so this is answerable now from existing biobank-scale cohorts without collecting anything new. If a germline-integrated herpesvirus is a brood that builds or provokes the deposits, carriers should differ. If it is an inert telomeric passenger, they should not. Claude regards this as the single most tractable test in this file after test N.
+- **O.** *(**On hold at the author's direction, 23 December 2026.** Recorded but not proposed.)* **Compare amyloid burden and dementia incidence between iciHHV-6 carriers and non-carriers.** Inherited carriage is detectable from ordinary germline sequence data, so this is answerable now from existing biobank-scale cohorts without collecting anything new. If a germline-integrated herpesvirus is a brood that builds or provokes the deposits, carriers should differ. If it is an inert telomeric passenger, they should not. Claude regards this as the single most tractable test in this file after test N.
 - **P.** Test N of section 17, applied to herpes specifically: determine whether the HSV-1 DNA found within plaques is **replication-competent** or degraded. Wozniak's in situ method localises the genome; it does not establish its state.
+
+### Why there is no genital herpes vaccine
+
+**Asked by the author on 23 December 2026**, who reasoned that if herpesviruses were integral to how the body is run, attempts to vaccinate them away should have gone badly.
+
+The record is public, large, and unambiguous, and the answer is that the vaccines failed on **efficacy**, not on safety.
+
+The Herpevac Trial for Women enrolled **8,323 women aged 18 to 30 who were seronegative for both HSV-1 and HSV-2**, randomised to an HSV-2 glycoprotein D subunit vaccine with alum and monophosphoryl lipid A, against a control arm receiving hepatitis A vaccine ([Belshe 2012](https://doi.org/10.1056/NEJMoa1103151), *New England Journal of Medicine*). The results:
+
+- **Overall vaccine efficacy against genital herpes disease: 20 per cent (95% CI −29 to 50).** Not efficacious.
+- **Efficacy against HSV-2 infection: −8 per cent (95% CI −59 to 26).** Nothing.
+- Efficacy against HSV-1 genital disease: 58 per cent; against HSV-1 infection 35 per cent (95% CI 13 to 52).
+- On safety, the reported signal was that the vaccine "was associated with an **increased risk of local reactions**" compared with the control vaccine.
+
+Two earlier trials in HSV-discordant couples had shown 73 and 74 per cent efficacy against genital disease in doubly seronegative women, with no efficacy in men or in HSV-1 seropositive women — a pattern that did not replicate at scale.
+
+The field's own summary: across roughly twenty years of trials using HSV-2 entry glycoproteins as immunogens, "**none achieved its primary endpoint**," though each was partially successful in delaying onset or protecting a subset of doubly seronegative women ([Egan 2020](https://doi.org/10.1016/j.trsl.2020.03.004)). Therapeutic vaccination has done better on a narrower endpoint — GEN-003 reduced recurrent viral shedding and recurrent genital disease ([Bernstein 2017](https://doi.org/10.1093/infdis/jix004); [Bernstein 2019](https://doi.org/10.1016/j.vaccine.2019.05.009)) — and development continues on glycoprotein B antigens ([English 2026](https://doi.org/10.3389/fimmu.2026.1827628)).
+
+**And a licensed human herpesvirus vaccine already exists.** Varicella-zoster virus is a human herpesvirus, and both varicella and recombinant zoster vaccines are licensed and in wide use, with effectiveness and safety monitored in ordinary post-marketing cohorts ([Petrakis 2026](https://doi.org/10.1016/j.virol.2026.111171)).
+
+**†** Claude's assessment, on the inference as much as the fact. The premise that the trial record is missing does not hold: the failures are published in the highest-profile venues, with negative point estimates and confidence intervals that cross zero, which is not the behaviour of a field concealing its results. A reported efficacy of 20 per cent with a confidence interval from −29 to 50 is a published failure, not a suppressed one. The mechanism of failure is well characterised and mundane — neutralising antibody to an entry glycoprotein does not prevent an agent that establishes ganglionic latency rapidly and spreads cell-to-cell shielded from antibody, and the correlates of protection were, on the field's own account, the wrong ones.
 
 ### What this section does not establish
 
@@ -469,6 +496,8 @@ No herpesvirus has been shown to edit a host genome to the host's benefit or to 
 - That serum amyloid A is the precursor protein of AA amyloid and that AA amyloidosis is driven by inflammation of any cause.
 - That HSV-1 establishes latency in the trigeminal ganglion and HSV-2 in the sacral ganglia, and that recurrent lesions appear in the dermatome served by the harbouring ganglion.
 - That the fragility of enveloped virions refers to their survival outside a host.
+- That varicella and recombinant zoster vaccines are licensed and in wide use, and that varicella-zoster virus is a human herpesvirus. The specific efficacy figures are not cited here.
+- That the central nervous system is immune-privileged, with restricted antibody access and limited cytotoxic surveillance, and that neurons are post-mitotic.
 
 ## How this page was made
 
@@ -483,6 +512,9 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Atoji Y, Wild JM (2016). Proposed homology of the dorsomedial subdivision and V-shaped layer of the avian hippocampus to Ammon's horn and dentate gyrus, respectively. *Hippocampus* 26:1608–1617. [DOI](https://doi.org/10.1002/hipo.22660)
 - Auvray F, Perrat A, Arimizu Y, et al. (2021). Insights into the acquisition of the pks island and production of colibactin in the *Escherichia coli* population. *Microbial Genomics* 7:000579. [DOI](https://doi.org/10.1099/mgen.0.000579)
 - Bartel RA, Oberhauser KS, de Roode JC, Altizer SM (2011). Monarch butterfly migration and parasite transmission in eastern North America. *Ecology* 92:342–351. [DOI](https://doi.org/10.1890/10-0489.1)
+- Belshe RB, Leone PA, Bernstein DI, et al. (2012). Efficacy results of a trial of a herpes simplex vaccine. *New England Journal of Medicine* 366:34–43. [DOI](https://doi.org/10.1056/NEJMoa1103151)
+- Bernstein DI, Flechtner JB, McNeil LK, et al. (2019). Therapeutic HSV-2 vaccine decreases recurrent virus shedding and recurrent genital herpes disease. *Vaccine* 37:3443–3450. [DOI](https://doi.org/10.1016/j.vaccine.2019.05.009)
+- Bernstein DI, Wald A, Warren T, et al. (2017). Therapeutic vaccine for genital herpes simplex virus-2 infection: findings from a randomized trial. *Journal of Infectious Diseases* 215:856–864. [DOI](https://doi.org/10.1093/infdis/jix004)
 - Brown CR, Brown MB, Roche EA (2017). Why come back home? Breeding-site fidelity varies with group size and parasite load in a colonial bird. *Animal Behaviour* 132:167–180. [DOI](https://doi.org/10.1016/j.anbehav.2017.08.009)
 - Bunker ME, Elliott G, Heyer-Gray H, Martin MO, Arnold AE, Weiss SL (2021). Vertically transmitted microbiome protects eggs from fungal infection and egg failure. *Animal Microbiome* 3:43. [DOI](https://doi.org/10.1186/s42523-021-00104-5)
 - Burgos JS, Ramirez C, Sastre I, Valdivieso F (2006). ICP47 mediates viral neuroinvasiveness by induction of TAP protein following intravenous inoculation of herpes simplex virus type 1 in mice. *Journal of NeuroVirology* 12:420–427. [DOI](https://doi.org/10.1080/13550280601009546)
@@ -495,8 +527,10 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - De Buck J, Van Immerseel F, Haesebrouck F, Ducatelle R (2004). Tubular glands of the isthmus are the predominant colonization site of *Salmonella* Enteritidis in the upper oviduct of laying hens. *Poultry Science* 83:352–358. [DOI](https://doi.org/10.1093/ps/83.3.352)
 - Del Bel Belluz L, Guidi R, Pateras IS, et al. (2016). The typhoid toxin promotes host survival and the establishment of a persistent asymptomatic infection. *PLoS Pathogens* 12:e1005528. [DOI](https://doi.org/10.1371/journal.ppat.1005528)
 - dos Reis M, Inoue J, Hasegawa M, Asher RJ, Donoghue PCJ, Yang Z (2012). Phylogenomic datasets provide both precision and accuracy in estimating the timescale of placental mammal phylogeny. *Proceedings of the Royal Society B* 279:3491–3500. [DOI](https://doi.org/10.1098/rspb.2012.0683)
+- Egan K, Hook LM, Naughton A, Friedman HM, Awasthi S (2020). Vaccines to prevent genital herpes. *Translational Research* 220:138–152. [DOI](https://doi.org/10.1016/j.trsl.2020.03.004)
 - Eimer WA, Vijaya Kumar DK, Navalpur Shanmugam NK, et al. (2018). Alzheimer's disease-associated β-amyloid is rapidly seeded by Herpesviridae to protect against brain infection. *Neuron* 99:56–63.e3. [DOI](https://doi.org/10.1016/j.neuron.2018.06.030)
 - Engel P, Vizcaino MI, Crawford JM (2015). Gut symbionts from distinct hosts exhibit genotoxic activity via divergent colibactin biosynthesis pathways. *Applied and Environmental Microbiology* 81:1502–1512. [DOI](https://doi.org/10.1128/AEM.03283-14)
+- English S, et al. (2026). Progress and prospects for herpesvirus vaccination using gB antigens. *Frontiers in Immunology* 17:1827628. [DOI](https://doi.org/10.3389/fimmu.2026.1827628)
 - Früh K, Ahn K, Djaballah H, et al. (1995). A viral inhibitor of peptide transporters for antigen presentation. *Nature* 375:415–418. [DOI](https://doi.org/10.1038/375415a0)
 - Gantois I, Ducatelle R, Pasmans F, Haesebrouck F, Gast R, Humphrey TJ, Van Immerseel F (2009). Mechanisms of egg contamination by *Salmonella* Enteritidis. *FEMS Microbiology Reviews* 33:718–738. [DOI](https://doi.org/10.1111/j.1574-6976.2008.00161.x)
 - Garolla A, Pizzol D, Bertoldo A, Menegazzo M, Barzon L, Foresta C (2013). Sperm viral infection and male infertility: focus on HBV, HCV, HIV, HPV, HSV, HCMV, and AAV. *Journal of Reproductive Immunology* 100:20–29. [DOI](https://doi.org/10.1016/j.jri.2013.03.004)
@@ -529,6 +563,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Orr MT, Edelmann KH, Vieira J, Corey L, Raulet DH, Wilson CB (2005). Inhibition of MHC class I is a virulence factor in herpes simplex virus infection of mice. *PLoS Pathogens* 1:e7. [DOI](https://doi.org/10.1371/journal.ppat.0010007)
 - Panossian B, Kolp MR, Wu T, et al. (2026). Phenotypic divergence is driven by mobile genetic elements in a heritable insect symbiont. *PNAS* 123:e2607226123. [DOI](https://doi.org/10.1073/pnas.2607226123)
 - Pantry SN, Medveczky PG (2017). Latency, integration, and reactivation of human herpesvirus-6. *Viruses* 9:194. [DOI](https://doi.org/10.3390/v9070194)
+- Petrakis V, et al. (2026). Real-world effectiveness and safety profile of recombinant zoster vaccine (RZV) among high-risk adult populations in Greece. *Virology* 614:111171. [DOI](https://doi.org/10.1016/j.virol.2026.111171)
 - Prod'homme V, Tomasec P, Montag C, et al. (2012). Human cytomegalovirus UL40 signal peptide regulates cell surface expression of the NK cell ligands HLA-E and gpUL18. *Journal of Immunology* 188:2794–2804. [DOI](https://doi.org/10.4049/jimmunol.1102068)
 - Rabsch W, Hargis BM, Tsolis RM, Kingsley RA, Hinz K-H, Tschäpe H, Bäumler AJ (2000). Competitive exclusion of *Salmonella* Enteritidis by *Salmonella* Gallinarum in poultry. *Emerging Infectious Diseases* 6:443–448. [DOI](https://doi.org/10.3201/eid0605.000501)
 - Rana S, et al. (2021). Activation of epigenetic regulator KDM6B by *Salmonella* Typhimurium enables chronic infections. *Gut Microbes* 13:1986665. [DOI](https://doi.org/10.1080/19490976.2021.1986665)

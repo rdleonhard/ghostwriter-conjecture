@@ -19,7 +19,7 @@ Robert Donald Leonhard, J.D., LL.M. · working paper · posted 3 October 2026, r
 
 <p align="center"><b><a href="https://www.youtube.com/watch?v=Og4_N5kzqcw">▶ Watch "The Ghostwriter Hypothesis" with narration (1:51)</a></b><br><sub>The preview above is silent. The video was made before the proposal was renamed a conjecture.</sub></p>
 
-> **This is a conjecture. It has not been tested, and its author cannot test it.** This page says what it is, what is and is not known, and which tests would settle it. If you can run one, [we are asking for your help](#how-to-help).
+> **This is a conjecture. It has not been tested, and its author cannot test it. (Claude's characterization, not the author's)(author's note: we've ran many tests so far simulating meshhes of eukaryotic cells and the likelyhood a single cell would break off the mesh and inherent a trait beneficial to the mesh *as a whole* is so close to nil that you might as well propose a Boltzmann Brain to explain complex life. My conjecture explains the development of complex life in a way that already uses existing evolutionary mechanism. I let Claude be skeptical and I will defer to scientific establish before I call my conjecture a theory, but do assume it's the most accurate picture of the evolutionary development of complex life available. I would characterize its predictive power as uncanny, but I don't have a lab to run tests, so I will also defer to Claude's characterization of the conjecture as untested and my ability to test it, in the academic sense, as severely limited.** This page says what it is, what is and is not known, and which tests would settle it. If you can run one, [we are asking for your help](#how-to-help).
 
 > **About the pushback.** The author asks Claude, Anthropic's AI model, to give rigorous pushback so that he has to defend his conjectures scientifically. The pushback is Claude's. It is not the author's view, and printing it does not mean he accepts it or the standard explanations it relies on.
 
@@ -239,6 +239,8 @@ Part of this can be asked on data that is already public. Large trio studies hav
 ## How to help
 
 The author is an independent researcher with no laboratory and no institutional affiliation. The one analysis within reach has been run and is reported below. The rest need a bench, a breeding colony, or resources open only to research institutions.
+
+*Author's note: One issue I keep running into is Anthropic's safeguards flagging me. If a biology department has access to more permitting controls, I'd be able to work in a more efficient manner. Claude is very good at research, but I end up getting limited by the model I'm allowed to use for certain inquiries. Please reach out to me if you have access to one of these models so that I may confidentially send you some of the more groundbreaking tests I need to run.*
 
 - **Take on a test.** [Open an issue](https://github.com/rdleonhard/ghostwriter-conjecture/issues/new/choose) naming the hypothesis, what you would do and what you would need. The work and the credit are yours.
 - **Break it.** Objections and counter-evidence are as welcome as support. If a published result already settles one of the thirteen, say so.

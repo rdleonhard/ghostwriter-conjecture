@@ -116,7 +116,7 @@ Two independent cases, both published, both in lineages that matter:
 
 **Leonhard's reply.** Building a body from genes already present is development, not evolution. The genes behind *Volvox*'s body cells are found in relatives that have no body cells, and are estimated to be about 200 million years older than the trait ([Grochau-Wright et al. 2017](https://doi.org/10.1111/jeb.13100)). The conjecture asks whether a sterile line can gain a new adaptation, and sterile *Volvox* has not been shown to do that.
 
-**Where that leaves it.** Open. What would settle it is the test above, run on a line like this one, or evidence of how the volvocine genes were first acquired. [H13](TESTS.md#h13-the-threshold-needs-a-partner) now specifies that test. Its first wording, and what became of it, is kept there.
+**Where that leaves it.** Open. What would settle it is the test above, run on a line like this one, or evidence of how the volvocine genes were first acquired. [H14](TESTS.md#h14-the-threshold-needs-a-partner) now specifies that test. Its first wording, and what became of it, is kept there.
 
 **Laboratory yeast.** This is the first objection anyone raises, and in Claude's judgement the strongest from experiment. Leonhard regards it as weak, and says why below. Single-celled yeast kept in laboratory culture, with no bacteria added, evolved into clusters, then a simple division of labour ([Ratcliff et al. 2012](https://doi.org/10.1073/pnas.1115323109)), then clusters about 20,000 times larger ([Bozdag et al. 2023](https://doi.org/10.1038/s41586-023-06052-1)), with selection shifting from cells to groups ([Pentz et al. 2023](https://doi.org/10.7554/eLife.84336)).
 
@@ -144,7 +144,7 @@ The threshold on this page was itself reworded on 19 December, a day after it wa
 
 ## How the authorship half would work
 
-The mechanism below is claim (b) — prokaryotes writing sequence into a host germline. It is the part of the conjecture that has never been observed. Claim (a), that the threshold needs a prokaryote at all, is tested separately by [H13](TESTS.md#h13-the-threshold-needs-a-partner) and does not depend on any of this being right.
+The mechanism below is claim (b) — prokaryotes writing sequence into a host germline. It is the part of the conjecture that has never been observed. Claim (a), that the threshold needs a prokaryote at all, is tested separately by [H14](TESTS.md#h14-the-threshold-needs-a-partner) and does not depend on any of this being right.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="figures/conjecture-dark.png">
@@ -182,36 +182,38 @@ Two requirements have been run together, here and elsewhere, and they are not th
 
 Requirement 1 is what gives the conjecture a mother's-side signature. Requirement 2 is what the mechanism needs, and it is the one that demands germline access. Satisfying the first does nothing for the second, which is why milk and the birth canal are not, by themselves, a way around the access problem.
 
-**But the courier need not be the organism.** [H2](TESTS.md#h2-the-phage-is-a-library) already makes the phage the library. A phage particle is not a bacterium, and it travels where a bacterium cannot. Phage transcytosis across epithelium is documented: diverse phages cross confluent cell layers derived from gut, lung, liver, kidney and brain, directionally and within minutes, and phages are recovered from blood, lymph and organs ([Nguyen et al. 2017](https://doi.org/10.1128/mBio.01874-17)). If that holds for gonadal tissue, the bacterium can stay in the gut — where birth and milk reliably put it — and only the cargo has to make the journey.
+**But the courier need not be the organism.** [H3](TESTS.md#h3-the-phage-is-a-library) already makes the phage the library. A phage particle is not a bacterium, and it travels where a bacterium cannot. Phage transcytosis across epithelium is documented: diverse phages cross confluent cell layers derived from gut, lung, liver, kidney and brain, directionally and within minutes, and phages are recovered from blood, lymph and organs ([Nguyen et al. 2017](https://doi.org/10.1128/mBio.01874-17)). If that holds for gonadal tissue, the bacterium can stay in the gut — where birth and milk reliably put it — and only the cargo has to make the journey.
 
-**This is a possibility, not a finding, and the gap is specific.** Gonad was not among the tissues tested. The published transport is broad and undirected across five unrelated tissue types, which is what passive absorption looks like, not delivery to an address: **nothing here supports the idea that a phage carries instructions for where to go.** And a particle arriving at a cell is a long way from sequence entering that cell's genome. The claim is testable, cheaply, and it is set out as [H12](TESTS.md#h12-the-courier-reaches-the-gonad).
+**This is a possibility, not a finding, and the gap is specific.** Gonad was not among the tissues tested. The published transport is broad and undirected across five unrelated tissue types, which is what passive absorption looks like, not delivery to an address: **nothing here supports the idea that a phage carries instructions for where to go.** And a particle arriving at a cell is a long way from sequence entering that cell's genome. The claim is testable, cheaply, and it is set out as [H13](TESTS.md#h13-the-courier-reaches-the-gonad).
 
 **What this replaces.** An earlier draft of this section argued that mammals were ruled out, on the grounds that mammalian reproductive-tract tropism means placental tropism and the placenta transmits nothing to anyone. That argument holds against organisms and fails against particles, so it has been withdrawn rather than published. The search order still puts vertebrates last, but for want of a candidate, not because the route is closed.
 
 ## What needs testing
 
-Fourteen hypotheses, each of which can fail on its own. Full specifications, with what a positive result would and would not show, are in **[TESTS.md](TESTS.md)**.
+Fourteen hypotheses, each of which can fail on its own. Full specifications, with what a positive result would and would not show, are in **[TESTS.md](TESTS.md)**. The numbering changed on 26 December 2026, when the hippocampus prediction was promoted to H1 and everything else moved up by one.
 
-> **The author's headline prediction, staked 24 December 2026.** *In his words:* "I'm going to boldly predict that we'll find a single bacterium in the hippocampus. I don't care how we check, as long as it's accurate." Exactly one living non-host organism in the hippocampus of a healthy mammal, in the same place in every individual, on the reasoning that there is one for the same reason a colony has one queen: to keep rivals from fighting. It is written up as **[H14](TESTS.md#h14-one-organism-in-the-hippocampus)**, it is absent from the literature, and the author has accepted that a thorough negative series would sink his account of where the engineer sits. It does not reach the central claim, which is H13's business.
+**Before anyone goes looking: [ETHICS.md](ETHICS.md)** sets out how the engineer is to be handled if it is found. The author's rule is that it is treated as a living human would be: no suffering, nothing done to its brood, preserve and sustain. Those rules were written before the first search, which is the only time they can be written honestly.
+
+> **The author's headline prediction, staked 24 December 2026 and sharpened 26 December.** *In his words:* "The strongest prediction is that there is exactly 1 a-Proteobacteria inside a healthy Hippocampus. That is the queen, that is the ghost. If we find exactly 1 in every healthy hippocampus, we've won." One living alphaproteobacterium in the hippocampus of a healthy mammal, in the same place in every individual, on the reasoning that there is one for the same reason a colony has one queen: to keep rivals from fighting. It is written up as **[H1](TESTS.md#h1-one-alphaproteobacterium-in-a-healthy-hippocampus)**, it is absent from the literature, and the author has accepted that a thorough negative series would sink his account of where the engineer sits. It does not reach the central claim, which is [H14](TESTS.md#h14-the-threshold-needs-a-partner)'s business. **It is the place to start.**
 
 | | Hypothesis | Would count against it | Needs | State |
 | --- | --- | --- | --- | --- |
-| [H1](TESTS.md#h1-the-mothers-side) | Non-templated insertions show a maternal excess, against the paternal excess in point mutations | The two classes split the same way, or not at all | Public trio data; then a breeding colony | **Partly run:** twice negative, and the template search has never been run by anyone |
-| [H2](TESTS.md#h2-the-phage-is-a-library) | The phage accumulates sequence from its host lineage | One ancient acquisition, unrelated to current hosts, no turnover | Public genomes | Not run |
-| [H3](TESTS.md#h3-a-recording-enzyme) | Some *Wolbachia* reverse transcriptases write DNA at a chosen site | All are selfish elements or debris | Public genomes | **Partly run:** retron search negative |
-| [H4](TESTS.md#h4-aimed-at-the-host) | Symbiont targeting machinery matches host sequence, not phage | Absent, or aimed at phage only | Public genomes, binding assays | **Partly run:** no CRISPR-Cas to score |
-| [H5](TESTS.md#h5-a-template-at-the-cut) | Symbiont-made breaks in the germline are sometimes repaired from a template | Only error-prone repair | Fly genetics, sequencing | Not run |
-| [H6](TESTS.md#h6-where-insertions-land) | Symbiont DNA favours maternally inherited chromosomes beyond the usual bias | No enrichment over transposable elements | Public genomes | Not run |
-| [H7](TESTS.md#h7-germline-mutation-depends-on-microbes) | Heritable mutation differs between germ-free and colonised animals | Identical rate, type and location | Germ-free facility, sequencing | Not run |
-| [H8](TESTS.md#h8-symbiont-bearing-lineages-evolve-faster) | Lineages with ancient inherited symbionts adapt faster | No association after controls | Public genomes | Not run |
-| [H9](TESTS.md#h9-old-enough-for-the-cambrian) | Any machinery found predates the Cambrian | Recent origin in derived insects only | Public genomes | Blocked on H3, H4 |
-| [H10](TESTS.md#h10-the-phage-travels-between-specialists) | Phage WO or its relatives occur in other inherited symbionts sharing a host | WO confined to *Wolbachia* beyond what ancestry explains | Public genomes | Not run |
-| [H11](TESTS.md#h11-voltage-instead-of-sequence) | A symbiont changes host development by voltage rather than by writing DNA | Same bioelectric patterns with and without the symbiont | Voltage imaging | **Partly run:** *Wolbachia* lacks the channels |
-| [H12](TESTS.md#h12-the-courier-reaches-the-gonad) | Phage particles cross epithelial barriers and reach gonadal tissue without the bacterium | No transport across gonadal layers while the gut control transports normally | Cell culture; then an animal facility | Not run |
-| **[H13](TESTS.md#h13-the-threshold-needs-a-partner)** | **A body of many eukaryotic cells does not gain a new adaptation of the whole without a prokaryotic partner** | **A sterile line evolving a new body-level adaptation from a mutation that arose while it was sterile** | **Culture collections, sequencing; then long-term axenic culture** | **Not run** |
-| **[H14](TESTS.md#h14-one-organism-in-the-hippocampus)** | **Exactly one living non-host organism sits in the hippocampus, in the same place in every individual** | **Hippocampi examined to the agreed standard with none found, or organisms scattered at random as in the controls** | **Post-mortem tissue, in situ hybridisation, electron microscopy** | **Not run. The author's headline prediction** |
+| **[H1](TESTS.md#h1-one-alphaproteobacterium-in-a-healthy-hippocampus)** | **Exactly one living alphaproteobacterium sits in the hippocampus of a healthy mammal, in the same place in every individual** | **Hippocampi examined to the agreed standard with none found; organisms scattered at random as in the controls; or an occupant that is not an alphaproteobacterium** | **Post-mortem tissue, in situ hybridisation, electron microscopy** | **Not run. The author's headline prediction, and the place to start** |
+| [H2](TESTS.md#h2-the-mothers-side) | Non-templated insertions show a maternal excess, against the paternal excess in point mutations | The two classes split the same way, or not at all | Public trio data; then a breeding colony | **Partly run:** twice negative, and the template search has never been run by anyone |
+| [H3](TESTS.md#h3-the-phage-is-a-library) | The phage accumulates sequence from its host lineage | One ancient acquisition, unrelated to current hosts, no turnover | Public genomes | Not run |
+| [H4](TESTS.md#h4-a-recording-enzyme) | Some *Wolbachia* reverse transcriptases write DNA at a chosen site | All are selfish elements or debris | Public genomes | **Partly run:** retron search negative |
+| [H5](TESTS.md#h5-aimed-at-the-host) | Symbiont targeting machinery matches host sequence, not phage | Absent, or aimed at phage only | Public genomes, binding assays | **Partly run:** no CRISPR-Cas to score |
+| [H6](TESTS.md#h6-a-template-at-the-cut) | Symbiont-made breaks in the germline are sometimes repaired from a template | Only error-prone repair | Fly genetics, sequencing | Not run |
+| [H7](TESTS.md#h7-where-insertions-land) | Symbiont DNA favours maternally inherited chromosomes beyond the usual bias | No enrichment over transposable elements | Public genomes | Not run |
+| [H8](TESTS.md#h8-germline-mutation-depends-on-microbes) | Heritable mutation differs between germ-free and colonised animals | Identical rate, type and location | Germ-free facility, sequencing | Not run |
+| [H9](TESTS.md#h9-symbiont-bearing-lineages-evolve-faster) | Lineages with ancient inherited symbionts adapt faster | No association after controls | Public genomes | Not run |
+| [H10](TESTS.md#h10-old-enough-for-the-cambrian) | Any machinery found predates the Cambrian | Recent origin in derived insects only | Public genomes | Blocked on H4, H5 |
+| [H11](TESTS.md#h11-the-phage-travels-between-specialists) | Phage WO or its relatives occur in other inherited symbionts sharing a host | WO confined to *Wolbachia* beyond what ancestry explains | Public genomes | Not run |
+| [H12](TESTS.md#h12-voltage-instead-of-sequence) | A symbiont changes host development by voltage rather than by writing DNA | Same bioelectric patterns with and without the symbiont | Voltage imaging | **Partly run:** *Wolbachia* lacks the channels |
+| [H13](TESTS.md#h13-the-courier-reaches-the-gonad) | Phage particles cross epithelial barriers and reach gonadal tissue without the bacterium | No transport across gonadal layers while the gut control transports normally | Cell culture; then an animal facility | Not run |
+| **[H14](TESTS.md#h14-the-threshold-needs-a-partner)** | **A body of many eukaryotic cells does not gain a new adaptation of the whole without a prokaryotic partner** | **A sterile line evolving a new body-level adaptation from a mutation that arose while it was sterile** | **Culture collections, sequencing; then long-term axenic culture** | **Not run** |
 
-Six of the thirteen need only public data, and four more can start with it. H11 is an alternative to the authorship step rather than a part of the conjecture: its failure would not sink it. **H13 is the one that tests the central claim**, and it is the place to start. It was revised on 20 December to the test this page states. On its first wording, sterile *Volvox* already met the "against" condition; that version and the author's answer are kept [with it](TESTS.md#h13-as-first-posted).
+Six of them need only public data, and four more can start with it. H12 is an alternative to the authorship step rather than a part of the conjecture: its failure would not sink it. **H14 is the one that tests the central claim**, and it is the place to start. It was revised on 20 December to the test this page states. On its first wording, sterile *Volvox* already met the "against" condition; that version and the author's answer are kept [with it](TESTS.md#h14-as-first-posted).
 
 ### Further tests proposed on 23 December 2026, not yet numbered
 
@@ -246,10 +248,10 @@ The author is an independent researcher with no laboratory and no institutional 
 *Author's note: One issue I keep running into is Anthropic's safeguards flagging me. If a biology department has access to more permitting controls, I'd be able to work in a more efficient manner. Claude is very good at research, but I end up getting limited by the model I'm allowed to use for certain inquiries. Please reach out to me if you have access to one of these models so that I may confidentially send you some of the more groundbreaking tests I need to run.*
 
 - **Take on a test.** [Open an issue](https://github.com/rdleonhard/ghostwriter-conjecture/issues/new/choose) naming the hypothesis, what you would do and what you would need. The work and the credit are yours.
-- **Break it.** Objections and counter-evidence are as welcome as support. If a published result already settles one of the thirteen, say so.
-- **Point to data.** A dataset, a study system for H1, or a paper we missed.
+- **Break it.** Objections and counter-evidence are as welcome as support. If a published result already settles one of the fourteen, say so.
+- **Point to data.** A dataset, a study system for H2, or a paper we missed.
 
-Who is best placed: *Wolbachia* and phage WO genomics groups (H2 to H6, H10), laboratories with germ-free flies, worms or mice (H7), comparative genomicists (H6, H8, H9, H10), developmental bioelectricity labs (H11), phage biologists and anyone with an epithelial transcytosis assay (H12), **algal culture collections and anyone working on the volvocine series or other independent origins of multicellularity (H13)**, and anyone working on a population that is acquiring a complex trait in real time (H1).
+Who is best placed: *Wolbachia* and phage WO genomics groups (H3 to H7, H11), laboratories with germ-free flies, worms or mice (H8), comparative genomicists (H7, H9, H10, H11), developmental bioelectricity labs (H12), phage biologists and anyone with an epithelial transcytosis assay (H13), **algal culture collections and anyone working on the volvocine series or other independent origins of multicellularity (H14)**, and anyone working on a population that is acquiring a complex trait in real time (H2).
 
 Results that go against the conjecture are recorded here with the same prominence as results that go for it.
 
@@ -258,7 +260,7 @@ Results that go against the conjecture are recorded here with the same prominenc
 - **The Icelandic short-read check.** In the parent-of-origin table published with [Jónsson et al. 2017](https://doi.org/10.1038/nature24018), the predicted split was not found: 20.6% of point mutations came from the mother against 17.1% of insertions, the wrong way round for the prediction and nowhere near significance. Only 39 non-templated insertions could be phased at all, of which 3 were maternal. Write-up and code: [analysis/mothers-side](analysis/mothers-side/).
 - **The long-read check.** Four generations of CEPH 1463, sequenced five ways and over 95% phased, give 68% of de novo structural variants to the father, and 8 paternal against 2 maternal among euchromatic de novo insertions ([Porubsky et al. 2025](https://doi.org/10.1038/s41586-025-08922-2)). The largest non-tandem-repeat de novo insertion is 27 bases, against the 28-base ceiling the short-read data gave: long reads closed the detection gap for structural variants and the ceiling did not move. Cattle pedigrees point the same way.
 
-Neither is enough data to settle the matter, and neither is the test H1 actually specifies. **What survives is sharper than what fell.** Across every one of these studies, de novo insertions are classified by whether they match a known mobile element, never by whether their sequence exists anywhere else in that individual's genome. The one donor search ever performed was run on a single insertion and found the donor, about 23 megabases upstream. The signature this conjecture predicts, an insertion with no source in the host genome at all, **has never been looked for, in any species, by anyone**. The methods to look are demonstrated; the scale and the question are missing. Details under [H1](TESTS.md#h1-the-mothers-side).
+Neither is enough data to settle the matter, and neither is the test H2 actually specifies. **What survives is sharper than what fell.** Across every one of these studies, de novo insertions are classified by whether they match a known mobile element, never by whether their sequence exists anywhere else in that individual's genome. The one donor search ever performed was run on a single insertion and found the donor, about 23 megabases upstream. The signature this conjecture predicts, an insertion with no source in the host genome at all, **has never been looked for, in any species, by anyone**. The methods to look are demonstrated; the scale and the question are missing. Details under [H2](TESTS.md#h2-the-mothers-side).
 
 ## Related work by others
 
@@ -310,8 +312,8 @@ A census of annotated protein products in the same 492 *Wolbachia* proteomes fin
 
 The limits, none of which rescues the conjecture:
 
-- **Negative for CRISPR-Cas, retrons and defence-associated reverse transcriptases only.** DefenseFinder carries no diversity-generating retroelement models (0 of 763), and DGRs target without an array. That search has not been run ([H3](TESTS.md#h3-a-recording-enzyme)).
-- **Guide complementarity was not scored.** Whether any targeting module matches host sequence rather than phage sequence is the part that would discriminate, and it is still open ([H4](TESTS.md#h4-aimed-at-the-host)).
+- **Negative for CRISPR-Cas, retrons and defence-associated reverse transcriptases only.** DefenseFinder carries no diversity-generating retroelement models (0 of 763), and DGRs target without an array. That search has not been run ([H4](TESTS.md#h4-a-recording-enzyme)).
+- **Guide complementarity was not scored.** Whether any targeting module matches host sequence rather than phage sequence is the part that would discriminate, and it is still open ([H5](TESTS.md#h5-aimed-at-the-host)).
 - **The mobile-element census is annotation keywords, not validated domain calls.** Counts include probable pseudogenes, which are abundant in this genus.
 - **Homology search cannot find genuinely novel machinery**, which is what the conjecture actually posits.
 - **None of this is evidence for directed editing.** The census shows capacity. Capacity was never the missing step.
@@ -329,11 +331,11 @@ Full methods, caveats and per-genome calls are in [`analysis/anaplasmataceae-def
 ## What would prove it wrong
 
 1. A body of many eukaryotic cells, kept free of prokaryotes, evolves a new beneficial adaptation that was not already written in its genome. This sinks the central claim.
-1. The two classes of change do not split by parent in opposite directions: no maternal excess in non-templated insertions set against the paternal excess in point mutations, across several independent systems, once the mitochondrial, regulatory and maternal-effect confounds are controlled (H1).
-2. Host germline mutation rate, spectrum and genomic distribution prove the same in germ-free and colonised animals (H7).
-3. Mining of inherited symbiont genomes finds no editing machinery, or finds only phage defence aimed at phage (H3, H4).
+1. The two classes of change do not split by parent in opposite directions: no maternal excess in non-templated insertions set against the paternal excess in point mutations, across several independent systems, once the mitochondrial, regulatory and maternal-effect confounds are controlled (H2).
+2. Host germline mutation rate, spectrum and genomic distribution prove the same in germ-free and colonised animals (H8).
+3. Mining of inherited symbiont genomes finds no editing machinery, or finds only phage defence aimed at phage (H4, H5).
 4. No insertion anywhere matches the manufactured-sequence signature: no host ancestry, no close bacterial match, and no transposable-element hallmarks. This is the weakest of the five, because an argument from the absence of a database match is exactly the argument that failed for the tardigrade and human gene-transfer claims.
-5. Candidate machinery, where found, dates to recent acquisitions in derived lineages and not to before the Cambrian (H9). This would sink the Cambrian application while leaving the general mechanism open.
+5. Candidate machinery, where found, dates to recent acquisitions in derived lineages and not to before the Cambrian (H10). This would sink the Cambrian application while leaving the general mechanism open.
 6. Cod are shown to have no bacteria that pass from mother to offspring. This is the author's own stake on the cod antifreeze gene.
 7. A host is shown to have evolved an adaptation that rids it of its editor. On the conjecture every adaptation of a body serves the microbe that wrote it, and the editor gains only through a new host for itself or its direct descendants, so this should never be found. The editor has to be named beforehand, as the bacterium the host passes on with the egg.
 
@@ -382,7 +384,7 @@ The mechanism needs sequence that a prokaryote manufactured for the job, placed 
 **[Open the interactive page →](https://rdleonhard.github.io/ghostwriter-conjecture/)** It walks through the conjecture and the hypotheses, then offers two models:
 
 - **What *Wolbachia* is documented to do.** A live simulation of cytoplasmic incompatibility. Release infected hosts with a click and watch the infection sweep through the population or collapse below its threshold.
-- **Sizing the headline test.** An exact calculator for H1. Set the maternal share you expect and see how many traceable innovations a study would have to score to detect it.
+- **Sizing the headline test.** An exact calculator for H2. Set the maternal share you expect and see how many traceable innovations a study would have to score to detect it.
 
 These are models, not evidence. A model shows what follows from its assumptions and cannot show that the assumptions hold.
 
@@ -416,6 +418,7 @@ Requires Python 3.11+ and HMMER 3.4. `accessions.txt` and `targets.json` pin the
 ```
 README.md                                  the conjecture, in plain words
 TESTS.md                                   the fourteen hypotheses and how to test each
+ETHICS.md                                  standing rules for handling the engineer, if it is found
 RECORD.md                                  every objection and check so far, and what became of each
 evolutionary_mechanism.md                  the paper, 12 sections and references
 analysis/anaplasmataceae-defence-survey/

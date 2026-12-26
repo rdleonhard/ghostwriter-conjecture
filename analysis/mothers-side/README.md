@@ -2,7 +2,7 @@
 
 **Leonhard's conjecture predicts that inserted DNA should come through mothers more often than ordinary point mutations do. This is the cheap version of that test, run on public human data. It found no such excess. It is a weak test, and it was described in advance as a test of the split and not of the conjecture.**
 
-Run by Claude on 22 December 2026 at the author's request. The test is [H1 in TESTS.md](../../TESTS.md), where the cheap version and its limits were written down before the run. **The conjecture remains untested. This result neither proves it nor disproves it.**
+Run by Claude on 22 December 2026 at the author's request. The test is [H2 in TESTS.md](../../TESTS.md), where the cheap version and its limits were written down before the run. **The conjecture remains untested. This result neither proves it nor disproves it.**
 
 ## The question
 
@@ -49,7 +49,7 @@ P values are Fisher's exact test, two-sided, uncorrected. Eighty-five insertions
 - **These families are not gaining a new adaptation.** TESTS.md said so before the run: this version tests the split, not the conjecture.
 - **"Not copied" is a rough class.** It asks only whether the added bases repeat the sequence directly beside them.
 
-The full version of H1, on long-read sequencing of a lineage that is gaining a new adaptation, has not been run.
+The full version of H2, on long-read sequencing of a lineage that is gaining a new adaptation, has not been run.
 
 ## To run it again
 

@@ -2,6 +2,10 @@
 
 The [Ghostwriter conjecture](README.md) is untested, and its author cannot test it. This page breaks it into fourteen hypotheses that can each be tested on their own, and says for each one what to do, what result would count against it, and what it takes.
 
+**Start with [H1](#h1-one-alphaproteobacterium-in-a-healthy-hippocampus).** It is the author's headline prediction, the most specific claim the conjecture makes, and it can be run on tissue that already exists. [H14](#h14-the-threshold-needs-a-partner) remains the test of the conjecture's central claim.
+
+**Anyone who goes looking for a living engineer is bound by [ETHICS.md](ETHICS.md)**, the standing rules for how it is to be handled. They were written before anybody went looking.
+
 If you can run one of these, or can show why one cannot work, please [open an issue](https://github.com/rdleonhard/ghostwriter-conjecture/issues/new/choose).
 
 ## How to read this page
@@ -9,32 +13,99 @@ If you can run one of these, or can show why one cannot work, please [open an is
 - **Conjecture** means the whole proposal. It is a claim we think is worth testing and have no means to test.
 - **Hypothesis** means one piece of it, stated so that a specific result would count against it.
 - No hypothesis below has been confirmed. Where part of a test has been run, the result is given, including when it went against us.
+- **The numbering changed on 26 December 2026.** The hippocampus prediction was promoted from H14 to H1, and everything from H1 to H13 moved up by one. The mother's side is now H2; the threshold is now H14.
 - Section numbers point to [the paper](evolutionary_mechanism.md), which calls the conjecture "the hypothesis" throughout because it was written before this page.
 
 ## At a glance
 
 | | Hypothesis | Needs | State |
 | --- | --- | --- | --- |
-| [H1](#h1-the-mothers-side) | Non-templated insertions show a maternal excess, against the paternal excess in point mutations | Public trio data; then a breeding colony | Untested. The cheap version can run on released data |
-| [H2](#h2-the-phage-is-a-library) | The phage carried by *Wolbachia* accumulates sequence from its host lineage | Public genomes | Not run. The same architecture is documented in another symbiont |
-| [H3](#h3-a-recording-enzyme) | Some *Wolbachia* reverse transcriptases are the kind that write DNA at a chosen site | Public genomes, purpose-built search profiles | Partly run. Retron search negative; the rest open |
-| [H4](#h4-aimed-at-the-host) | Symbiont targeting machinery is matched to host sequence, not phage sequence | Public genomes; binding assays | Partly run. No CRISPR-Cas to score; other families open |
-| [H5](#h5-a-template-at-the-cut) | Breaks made by symbiont nucleases in the host germline are sometimes repaired from a template | *Drosophila* bench work, sequencing | Not run |
-| [H6](#h6-where-insertions-land) | Symbiont-derived insertions favour maternally inherited chromosomes beyond the usual bias | Public genomes | Not run |
-| [H7](#h7-germline-mutation-depends-on-microbes) | Host germline mutation differs between germ-free and colonised animals | Germ-free animal facility, sequencing | Not run. Never measured by anyone, as far as we can find |
-| [H8](#h8-symbiont-bearing-lineages-evolve-faster) | Lineages with ancient inherited symbionts show faster adaptive evolution | Public genomes | Not run |
-| [H9](#h9-old-enough-for-the-cambrian) | Any machinery found predates the Cambrian | Public genomes | Blocked until H3 or H4 finds something |
-| [H10](#h10-the-phage-travels-between-specialists) | Phage WO or its relatives occur in inherited symbionts other than *Wolbachia* that share a host | Public genomes | Not run |
-| [H11](#h11-voltage-instead-of-sequence) | A symbiont changes host development by altering bioelectric state rather than by writing DNA | Voltage imaging, colonised and uncolonised animals | Partly run. *Wolbachia* ion-channel scan negative |
-| [H12](#h12-the-courier-reaches-the-gonad) | Phage particles cross epithelial barriers and reach gonadal tissue without the bacterium | Cell culture; then an animal facility | Not run. Transcytosis is documented for five other tissues |
-| [H13](#h13-the-threshold-needs-a-partner) | A body of many eukaryotic cells does not gain a new adaptation of the whole without a prokaryotic partner | Culture collections, sequencing; then long-term axenic culture | Not run. **Tests the conjecture's central claim** |
-| [H14](#h14-one-organism-in-the-hippocampus) | Exactly one living organism sits in the hippocampus, in the same place in every individual | Post-mortem tissue, in situ hybridisation and electron microscopy | Not run. **The author's headline prediction**, made 24 December 2026 |
+| **[H1](#h1-one-alphaproteobacterium-in-a-healthy-hippocampus)** | **Exactly one living alphaproteobacterium sits in the hippocampus of a healthy mammal, in the same place in every individual** | Post-mortem tissue, in situ hybridisation and electron microscopy | **Not run. The author's headline prediction, and the place to start** |
+| [H2](#h2-the-mothers-side) | Non-templated insertions show a maternal excess, against the paternal excess in point mutations | Public trio data; then a breeding colony | Untested. The cheap version can run on released data |
+| [H3](#h3-the-phage-is-a-library) | The phage carried by *Wolbachia* accumulates sequence from its host lineage | Public genomes | Not run. The same architecture is documented in another symbiont |
+| [H4](#h4-a-recording-enzyme) | Some *Wolbachia* reverse transcriptases are the kind that write DNA at a chosen site | Public genomes, purpose-built search profiles | Partly run. Retron search negative; the rest open |
+| [H5](#h5-aimed-at-the-host) | Symbiont targeting machinery is matched to host sequence, not phage sequence | Public genomes; binding assays | Partly run. No CRISPR-Cas to score; other families open |
+| [H6](#h6-a-template-at-the-cut) | Breaks made by symbiont nucleases in the host germline are sometimes repaired from a template | *Drosophila* bench work, sequencing | Not run |
+| [H7](#h7-where-insertions-land) | Symbiont-derived insertions favour maternally inherited chromosomes beyond the usual bias | Public genomes | Not run |
+| [H8](#h8-germline-mutation-depends-on-microbes) | Host germline mutation differs between germ-free and colonised animals | Germ-free animal facility, sequencing | Not run. Never measured by anyone, as far as we can find |
+| [H9](#h9-symbiont-bearing-lineages-evolve-faster) | Lineages with ancient inherited symbionts show faster adaptive evolution | Public genomes | Not run |
+| [H10](#h10-old-enough-for-the-cambrian) | Any machinery found predates the Cambrian | Public genomes | Blocked until H4 or H5 finds something |
+| [H11](#h11-the-phage-travels-between-specialists) | Phage WO or its relatives occur in inherited symbionts other than *Wolbachia* that share a host | Public genomes | Not run |
+| [H12](#h12-voltage-instead-of-sequence) | A symbiont changes host development by altering bioelectric state rather than by writing DNA | Voltage imaging, colonised and uncolonised animals | Partly run. *Wolbachia* ion-channel scan negative |
+| [H13](#h13-the-courier-reaches-the-gonad) | Phage particles cross epithelial barriers and reach gonadal tissue without the bacterium | Cell culture; then an animal facility | Not run. Transcytosis is documented for five other tissues |
+| [H14](#h14-the-threshold-needs-a-partner) | A body of many eukaryotic cells does not gain a new adaptation of the whole without a prokaryotic partner | Culture collections, sequencing; then long-term axenic culture | Not run. **Tests the conjecture's central claim** |
 
 The paper's own decision rule (section 10.3): run the tests that need only public data first. If all of them come back negative, the expensive bench work is hard to justify. If any comes back positive, it becomes urgent.
 
 ---
 
-## H1. The mother's side
+## H1. One alphaproteobacterium in a healthy hippocampus
+
+> **The author's headline prediction, staked 24 December 2026 and sharpened 26 December.** *In his words, 26 December:* "The strongest prediction is that there is exactly 1 a-Proteobacteria inside a healthy Hippocampus. That is the queen, that is the ghost. If we find exactly 1 in every healthy hippocampus, we've won."
+>
+> *And on 24 December:* "I'm going to boldly predict that we'll find a single bacterium in the hippocampus. I don't care how we check, as long as it's accurate." He stakes it deliberately: "I'm sticking to my guns on this prediction especially because it's not in the literature." The background exchange is in the journal entry [The courier and the cocoon](journal/2026-12-24-the-courier-and-the-cocoon.md).
+>
+> **This is the hypothesis to start with, and it is first on this page for that reason.** It is not the test of the conjecture's central claim — that is [H14](#h14-the-threshold-needs-a-partner), which asks whether a body needs a prokaryote at all. H1 asks something narrower and far more specific: whether the engineer can be found, counted and photographed at a named address in a healthy animal. It is the most falsifiable claim the conjecture makes, it runs against the standing expectation of the field, and it can be run on tissue that already exists.
+
+**Claim.** The hippocampus of a healthy adult mammal contains **exactly one** living organism that is not the host, that organism belongs to the **Alphaproteobacteria**, and it sits in the **same anatomical position in individual after individual**. At most a small number of remnants of previous occupants may be present with it.
+
+**Three things are predicted at once, and each can fail on its own.**
+
+| | Prediction | Fails if |
+| --- | --- | --- |
+| **(a) Count** | Exactly one, per hippocampus, in healthy tissue | None found to the agreed standard; or a variable number, scattered, as contamination behaves |
+| **(b) Clade** | Alphaproteobacteria | The occupant is real but belongs to another group |
+| **(c) Position** | The same subfield and the same position across donors | Occupants are real but land at random, which is what handling artefact looks like |
+
+Scored separately because they carry different weight. **(a) and (c) together are the result.** A fixed count at a fixed address is the thing contamination cannot imitate. **(b) is the author's sharpest commitment and the one most likely to cost him**: naming the clade in advance converts "we found a bacterium" into a prediction that a named group of organisms will be the one found. If an occupant is found at a fixed position and a fixed count but is not an alphaproteobacterium, (b) has failed and should be recorded as a failure — while remaining, on its own, a finding of the first order.
+
+**Why alphaproteobacteria, and why one.**
+
+*On the clade.* The conjecture's engineer is an inherited, intracellular prokaryote that has lived inside eukaryotic cells since before animals. The known organisms of that description cluster in one group. The mitochondrion itself descends from that branch ([Yang et al. 1985](https://doi.org/10.1073/pnas.82.13.4443)), as do *Rickettsia*, *Wolbachia* and the other inherited symbionts the conjecture has leaned on throughout, which is also why the repository's [790-genome survey](README.md#what-we-could-check-ourselves-a-790-genome-survey) searched those families and no others. The prediction is that the engineer is a relative of the passengers we already know about, not a stranger. *Note, for honesty's sake: because the mitochondrion is itself of alphaproteobacterial descent, a sequencing-based read-out cannot cleanly separate "an alphaproteobacterial occupant" from "the host's own mitochondria." This is the main reason the test below is an imaging test and the clade call is made on a separate, targeted probe rather than on bulk sequence.*
+
+*On the number.* *In the author's words:* "The reason I think it's one is for the same reason there only should be one queen ant: to prevent rivals from fighting." The conjecture gives the engineer a reproductive monopoly over the body it occupies. Two of them in one chamber are competitors, and the arrangement that survives is the one that admits a single reproductive individual. The count is derived from the claim and is not an incidental detail of it.
+
+*On the address.* The author's prediction of 22 December, recorded in paper section 8: "that thing built himself a walnut-sized command center inside a biological ship."
+
+**The healthy–diseased contrast.** *The author's expectation, 26 December, recorded as his and **not checked against the literature** at his direction:* diseased hippocampal tissue should carry a **stronger** alphaproteobacterial signal than healthy tissue, because the discipline that holds the colony to one queen has broken down and there are several. Healthy tissue should carry a **small but non-zero** signal — small because there is one organism, non-zero because every healthy individual should have had one.
+
+Two cautions are recorded with it, both Claude's:
+
+- **The diseased arm may be retrodiction.** If a raised alphaproteobacterial signal in diseased brain is already published, that half of this hypothesis describes a known result rather than predicting an unknown one, and a referee will say so immediately. **Anyone taking this on should check that literature first and label the diseased arm accordingly.** The prediction that is unambiguously the author's, and unambiguously untested, is the healthy one: a small, consistent, position-fixed occupant where the field expects nothing at all.
+- **Direction is cheaper than counts.** A difference *between two groups* survives contamination arguments that an absolute count cannot, because contamination should not know which block came from a diseased donor. If the healthy-tissue imaging proves too demanding to run first, the healthy-versus-diseased contrast is the more tractable entry point — but it is the weaker claim, and it is not what the author has staked.
+
+**Why the existing negative results do not reach it.** The published work on bacteria in the healthy brain measures a population. Total bacterial biomass is quantified, and the signal is resolved into exogenous contamination and false-positive amplification of the host's own DNA ([Bedarf et al. 2021](https://doi.org/10.1186/s40168-021-01012-1)). A single cell in a whole hippocampus falls below the detection limit of those methods, and were its sequence to appear it would be indistinguishable from a reagent trace. Two further gaps stand: almost nobody has sampled the hippocampus specifically, and neither *Rickettsia* nor *Wolbachia* appears on the published list of reagent contaminants. The standing negative in paper section 8 was never capable of excluding one organism. **This hypothesis exists because nobody has looked for one.**
+
+**The two signatures that separate an occupant from a contaminant.** These do the work that sterility controls cannot do at a count of one.
+
+- **Fixed count.** Contamination arrives at random and scatters across a range of counts between samples. One resident predicts one, donor after donor.
+- **Fixed position.** A contaminant lands where the handling put it: on cut surfaces, at random depths, in no particular subfield. A resident sits in the same place in every individual.
+
+**The test.** Imaging, not sequencing. Sequencing cannot distinguish one occupant from one contaminant, and because the suspect clade is the mitochondrion's own, it cannot cleanly distinguish an occupant from the host either. It should not be the primary read-out.
+
+1. **Fix the prediction in writing before any tissue is examined.** The subfield, by name, not "the hippocampus" as a whole. What counts as the organism: size range, membrane, visible ribosomes, nucleoid, division figures. What counts as a remnant. How the clade call is made. How many donors, and the stopping rule. Post it publicly before you look.
+2. **Narrow the search volume.** A human hippocampus is several cubic centimetres and cannot be searched exhaustively at electron-microscope resolution. The prediction must name where to look, which is what makes the naming step scientific rather than procedural.
+3. **Screen by in situ hybridisation** on serial sections with a universal bacterial ribosomal RNA probe, run alongside a nonsense probe of the same chemistry on adjacent sections.
+4. **Call the clade on a separate, targeted probe** — an alphaproteobacterial probe scored against probes for other groups, on the same material — rather than on bulk sequence, for the mitochondrial reason given above.
+5. **Confirm by electron microscopy** at any location the screen marks, looking for the features fixed in step 1.
+6. **Carry controls through the whole procedure**: blocks from other brain regions and from non-neural tissue of the same donors, handled identically, plus reagent blanks.
+7. **Score the three predictions separately**: count per hippocampus across donors; whether positions correspond between donors; and the clade call. Then, if the material allows, the healthy-versus-diseased contrast as a secondary analysis, with the literature check from above already on the record.
+
+**The cheap pilot, which already exists in this repository.** Run the same question in *Drosophila paulistorum*, where the brain structures have been imaged by electron microscopy and the symbiont is obligatory. Ask of existing or new images whether one bacterium inside a brain bacteriocyte is distinguished from the rest by size, shape or position. That is test C in the README, and it is the same prediction in a system where a whole brain can actually be searched. **See [ETHICS.md](ETHICS.md) on the fly pilot: it is one of the three cases the standing rules have not resolved.**
+
+**Counts against it.** Hippocampi examined to the agreed standard, in the agreed number, with no organism found; or organisms found at the same rate and in random positions in the control tissue carried through beside them. For the clade prediction specifically: an occupant that is consistently present and consistently placed but is not an alphaproteobacterium. The author has accepted that there is no partial result to retreat to on the count.
+
+**Counts for neither side.** A sequencing hit with no image. Organisms found in variable numbers and scattered positions, which is what contamination looks like. Material from a donor with sepsis, meningitis or agonal infection.
+
+**A positive result would not show** authorship. One resident alphaproteobacterium in the hippocampus of healthy donor after healthy donor would establish an occupant at a predicted address, in a predicted number, from a predicted group — and leave entirely open whether it writes anything, which is the question of [H4](#h4-a-recording-enzyme), [H5](#h5-aimed-at-the-host) and [H6](#h6-a-template-at-the-cut). The author's "we've won" should be read as a claim about the conjecture's predictive power rather than about its mechanism: a specific, public, prior prediction of a thing the field does not expect, confirmed, is the strongest possible argument that the conjecture is worth taking seriously. It is not by itself a demonstration that the engineer edits anything.
+
+**Ethics.** Any work under this hypothesis is bound by [ETHICS.md](ETHICS.md), which was written before anybody went looking and is not optional. The short form: preserve and sustain, no procedure whose purpose is harm, nothing done to the reproductive line, and a named person on the review board whose only duty is to the organism.
+
+**Needs.** Rapid-autopsy post-mortem brain tissue with ethical approval and donor consent naming this search, a neuropathology unit, fluorescence in situ hybridisation and electron microscopy. The fly pilot needs only existing images and someone who can read them. Promoted to H1 on 26 December 2026 at the author's instruction, having been added as H14 on 24 December. Paper section 8.
+
+---
+
+## H2. The mother's side
 
 **Claim.** Two classes of heritable change split by parent in *opposite* directions. Insertions of sequence with no local homologous template — and especially insertions of sequence that does not look host-derived — show a maternal excess, against the documented paternal excess in single-nucleotide mutations.
 
@@ -57,7 +128,7 @@ This version tests the *split*, not the conjecture. Humans acquire no coordinate
 - **Other species point the same way.** In 127 three-generation cattle pedigrees, de novo structural variants preferentially affect the paternal genome ([Lee et al. 2023](https://doi.org/10.1101/gr.277884.123)). In 390 dog trios the paternal age effect is about 1.5 times the human one, though the authors also report a maternal mechanism of germline instability mediated by *MLH1* ([Zhang et al. 2025](https://doi.org/10.1186/s13059-025-03804-2)). Neither publishes a de novo insertion catalogue with parent of origin, and no long-read one exists in any non-human species.
 - **A warning for anyone who runs this next.** Long-read calls of small de novo insertions validate badly: of ten long-read-unique small insertions tested in one study, none was confirmed as a true de novo event, about 70% being inherited after all, while 11 of 13 substitutions were confirmed ([Kucuk et al. 2023](https://doi.org/10.1186/s13073-023-01183-6)). Any apparent non-templated insertion signal needs orthogonal validation before it means anything.
 
-**What the check leaves standing, and it is the sharpest thing in this hypothesis.** *Claude's note at the author's direction.* The prediction has still not been tested as written, and the reason is specific: **nobody has ever searched the genome for a template.** Across every study above, de novo insertions are classified by whether they match a known mobile element, not by whether their sequence exists anywhere else in that individual's genome. The one donor search ever performed was run on one insertion and found the donor. The distinctive signature this conjecture predicts, an insertion whose sequence has no source in the host genome at all, has therefore never been looked for, in any species, by anyone. The pieces to look are all demonstrated at n = 8 in [Porubsky et al. 2025](https://doi.org/10.1038/s41586-025-08922-2): assembly-based calling, 96% phasing, and donor mapping. What is missing is scale and the question. That is a gap worth naming in public, and it is what H1 should now ask for: a long-read trio cohort in the hundreds to thousands of transmissions, with phased, sequence-resolved de novo insertions and a systematic genome-wide donor search, pre-registered.
+**What the check leaves standing, and it is the sharpest thing in this hypothesis.** *Claude's note at the author's direction.* The prediction has still not been tested as written, and the reason is specific: **nobody has ever searched the genome for a template.** Across every study above, de novo insertions are classified by whether they match a known mobile element, not by whether their sequence exists anywhere else in that individual's genome. The one donor search ever performed was run on one insertion and found the donor. The distinctive signature this conjecture predicts, an insertion whose sequence has no source in the host genome at all, has therefore never been looked for, in any species, by anyone. The pieces to look are all demonstrated at n = 8 in [Porubsky et al. 2025](https://doi.org/10.1038/s41586-025-08922-2): assembly-based calling, 96% phasing, and donor mapping. What is missing is scale and the question. That is a gap worth naming in public, and it is what H2 should now ask for: a long-read trio cohort in the hundreds to thousands of transmissions, with phased, sequence-resolved de novo insertions and a systematic genome-wide donor search, pre-registered.
 
 Two cautions belong with that. The open part of the platinum pedigree covers 23 of 28 members, and the member carrying the maternal SVA is in the controlled part (dbGaP phs003793.v1.p1), though the de novo table itself is openly published and was tabulated for this note. And the directional evidence available today runs against the conjecture twice over, in the Icelandic short-read data on 22 December and in the platinum pedigree on 23 December. Neither is anywhere near enough data to settle it, and neither is the conjecture's own test.
 
@@ -75,7 +146,7 @@ Two cautions belong with that. The open part of the platinum pedigree covers 23 
 
 **Needs.** A breeding colony, long-read trio sequencing, and a pre-registered scoring rule. Paper section 10.2.
 
-## H2. The phage is a library
+## H3. The phage is a library
 
 **Claim.** Phage WO, the virus carried in most *Wolbachia* genomes, accumulates sequence from the host lineage its *Wolbachia* lives in, and its contents change over time.
 
@@ -99,7 +170,7 @@ The APSE system shows the job being done without one. Recombination drops new ca
 
 **Needs.** Public genomes and phage WO expertise. Analysis only. Added to the conjecture 18 December 2026; not in the paper.
 
-## H3. A recording enzyme
+## H4. A recording enzyme
 
 **Claim.** Some of the reverse transcriptases in *Wolbachia* belong to families that write new DNA from an RNA template at a chosen place, and are not all selfish elements copying themselves.
 
@@ -115,7 +186,7 @@ The APSE system shows the job being done without one. Recombination drops new ca
 
 **Needs.** Public genomes. Analysis only. Paper sections 4 and 5; survey in [`analysis/anaplasmataceae-defence-survey/`](analysis/anaplasmataceae-defence-survey/).
 
-## H4. Aimed at the host
+## H5. Aimed at the host
 
 **Claim.** Where symbionts carry machinery that recognises specific DNA sequence, its targets match host sequence and not phage or plasmid sequence.
 
@@ -123,7 +194,7 @@ The APSE system shows the job being done without one. Recombination drops new ca
 
 **What we found.** The obvious candidate is CRISPR-Cas, and *Wolbachia* has none. No complete CRISPR-Cas system was found in any of 623 Anaplasmataceae genomes or 164 *Rickettsia* genomes, while three control genomes returned theirs. So there are no CRISPR guides to score. This is not a general negative: retrons, diversity-generating retroelements and bridge recombinases all target without a CRISPR array, and a lineage that uses phage as a tool would be selected against carrying anti-phage immunity.
 
-**The test.** Once H3 identifies candidate modules, score their guide or template sequences against host genomes and against phage and plasmid sequence. For protein-based readers, test binding to predicted host sites directly.
+**The test.** Once H4 identifies candidate modules, score their guide or template sequences against host genomes and against phage and plasmid sequence. For protein-based readers, test binding to predicted host sites directly.
 
 **Counts against it.** Targeting modules are absent, or their specificity matches phage and plasmid sequence only.
 
@@ -131,7 +202,7 @@ The APSE system shows the job being done without one. Recombination drops new ca
 
 **Needs.** Public genomes for the scoring; a molecular biology lab for binding assays. Paper sections 5 and 10.3. See also conjecture 23 under [related work](#related-work-by-others).
 
-## H5. A template at the cut
+## H6. A template at the cut
 
 **Claim.** In a host germline colonised by *Wolbachia*, DNA breaks made by symbiont nucleases are sometimes repaired using a template, not only patched with errors.
 
@@ -145,7 +216,7 @@ The APSE system shows the job being done without one. Recombination drops new ca
 
 **Needs.** *Drosophila* genetics, germline dissection, long-read sequencing. Paper section 5. See also conjecture 37 under [related work](#related-work-by-others).
 
-## H6. Where insertions land
+## H7. Where insertions land
 
 **Claim.** Symbiont-derived DNA in host genomes falls on maternally inherited or female-biased chromosomes more often than transposable elements do in the same genomes.
 
@@ -161,7 +232,7 @@ The APSE system shows the job being done without one. Recombination drops new ca
 
 **Needs.** Public genomes. Analysis only. Paper section 5.
 
-## H7. Germline mutation depends on microbes
+## H8. Germline mutation depends on microbes
 
 **Claim.** The rate, type or genomic location of new heritable mutations in an animal differs depending on whether it carries its microbes.
 
@@ -177,7 +248,7 @@ The APSE system shows the job being done without one. Recombination drops new ca
 
 **Needs.** A germ-free animal facility and sequencing. Paper section 10.3.
 
-## H8. Symbiont-bearing lineages evolve faster
+## H9. Symbiont-bearing lineages evolve faster
 
 **Claim.** Arthropod groups with ancient, inherited symbionts show higher rates of adaptive molecular evolution and diversification than groups without.
 
@@ -189,17 +260,17 @@ The APSE system shows the job being done without one. Recombination drops new ca
 
 **Needs.** Public genomes. Analysis only. Paper section 10.3.
 
-## H9. Old enough for the Cambrian
+## H10. Old enough for the Cambrian
 
-**Claim.** If H3 or H4 finds machinery, it dates to before the Cambrian (more than 541 million years ago) and is present in symbionts of early-branching animals.
+**Claim.** If H4 or H5 finds machinery, it dates to before the Cambrian (more than 541 million years ago) and is present in symbionts of early-branching animals.
 
 **The test.** Phylogenetic dating of whatever is found, across symbiont lineages.
 
 **Counts against it.** A recent origin confined to symbionts of derived insects. That would sink the Cambrian application of the conjecture while leaving the general mechanism open.
 
-**Needs.** Public genomes. Blocked until H3 or H4 turns something up. Paper section 9.
+**Needs.** Public genomes. Blocked until H4 or H5 turns something up. Paper section 9.
 
-## H10. The phage travels between specialists
+## H11. The phage travels between specialists
 
 **Claim.** Phage WO, or close relatives of it, occur in inherited symbionts other than *Wolbachia* that share a host: *Cardinium*, *Rickettsia*, *Spiroplasma* or others.
 
@@ -215,7 +286,7 @@ The APSE system shows the job being done without one. Recombination drops new ca
 
 **Needs.** Public genomes. Analysis only. Added 18 December 2026; not in the paper.
 
-## H11. Voltage instead of sequence
+## H12. Voltage instead of sequence
 
 **Claim.** An inherited symbiont changes its host's development by altering bioelectric state rather than by writing DNA.
 
@@ -233,11 +304,11 @@ If shape is partly bioelectric, a symbiont could change shape without touching t
 
 **Needs.** Voltage imaging and an animal system that can be reared with and without its symbiont. The genome scan runs on public data. Added 18 December 2026; not in the paper.
 
-## H12. The courier reaches the gonad
+## H13. The courier reaches the gonad
 
 **Claim.** Phage particles released by a symbiont cross epithelial barriers into the body interior and reach gonadal tissue, without the bacterium going anywhere.
 
-**Why it follows.** The conjecture's hardest physical obstacle has always been access: the editor has to reach the germline, and in most hosts it cannot. This hypothesis removes the requirement. If the phage is the library and the courier — which is the architecture adopted in [H2](#h2-the-phage-is-a-library) — then the bacterium can stay where it is and only the cargo has to travel. The symbiont needs to be in the host and heritable; it does not need to be in the egg.
+**Why it follows.** The conjecture's hardest physical obstacle has always been access: the editor has to reach the germline, and in most hosts it cannot. This hypothesis removes the requirement. If the phage is the library and the courier — which is the architecture adopted in [H3](#h3-the-phage-is-a-library) — then the bacterium can stay where it is and only the cargo has to travel. The symbiont needs to be in the host and heritable; it does not need to be in the egg.
 
 **What is already known.** Phage transcytosis across epithelium is documented. Diverse phages cross confluent cell layers derived from gut, lung, liver, kidney and brain, with a significant directional preference for apical-to-basolateral transport, about 0.1% of applied phage moving over two hours and crossing within ten minutes, trafficking through the vesicular and cytosolic compartments ([Nguyen et al. 2017](https://doi.org/10.1128/mBio.01874-17)). Phages are recovered from blood, lymph and organs — compartments long treated as sterile. The authors extrapolate roughly 31 billion phage particles crossing the gut epithelium into the body each day.
 
@@ -254,9 +325,9 @@ If shape is partly bioelectric, a symbiont could change shape without touching t
 
 **Needs.** Cell culture for stage 1 — no new method, and the protocol is published. An animal facility with a colonised and an uncolonised line for stage 2. Added 18 December 2026; not in the paper.
 
-## H13. The threshold needs a partner
+## H14. The threshold needs a partner
 
-> **Revised 20 December 2026.** H13 was first posted on 18 December on a different wording of the threshold. That version, and what became of it, is kept at the [end of this section](#h13-as-first-posted).
+> **Revised 20 December 2026.** H14 was first posted on 18 December on a different wording of the threshold. That version, and what became of it, is kept at the [end of this section](#h14-as-first-posted).
 
 **Claim.** A body of many eukaryotic cells does not gain a new adaptation of the body as a whole without a prokaryotic partner. Kept sterile, such a lineage can go on using and rearranging what its genome already holds. It does not evolve something new at the level of the body.
 
@@ -289,7 +360,7 @@ Three things have to be fixed before the experiment starts, or the result will b
 
 **Needs.** Culture collections and 16S or shotgun sequencing for the survey, which is cheap and largely public. Long-term axenic culture and whole-genome sequencing for the experiment. Added 18 December 2026, revised 20 December 2026. Paper section 10.1.
 
-### H13 as first posted
+### H14 as first posted
 
 The 18 December version read:
 
@@ -307,57 +378,19 @@ The first version is kept here so that a reader can judge the revision for thems
 
 ---
 
-## H14. One organism in the hippocampus
-
-> **The author's headline prediction, 24 December 2026.** *In his words:* "I'm going to boldly predict that we'll find a single bacterium in the hippocampus. I don't care how we check, as long as it's accurate." He stakes it deliberately: "I'm sticking to my guns on this prediction especially because it's not in the literature." The background exchange is in the journal entry [The courier and the cocoon](journal/2026-12-24-the-courier-and-the-cocoon.md).
->
-> This is the author's headline prediction. It is not the same as [H13](#h13-the-threshold-needs-a-partner), which remains the test of the conjecture's central claim. H13 asks whether a body needs a prokaryote at all. H14 asks whether the engineer can be found and photographed in a named place.
-
-**Claim.** The hippocampus of a healthy mammal contains **exactly one** living organism that is not the host, together with at most a small number of remnants of previous ones, in the same anatomical position in individual after individual.
-
-**Why it follows, and why the number is one.** *The author's reasoning, in his words:* "The reason I think it's one is for the same reason there only should be one queen ant: to prevent rivals from fighting." The conjecture gives the engineer a reproductive monopoly over the body it occupies. Two of them in one chamber are competitors, and the arrangement that survives is the one that admits a single reproductive individual. The count is therefore derived from the claim and is not an incidental detail of it. The address follows the author's prediction of 22 December, recorded in paper section 8, that the engineer sits in the hippocampus: "that thing built himself a walnut-sized command center inside a biological ship" (24 December 2026).
-
-**Why the existing negative results do not reach it.** The published work on bacteria in the healthy brain measures a population. Total bacterial biomass is quantified, and the signal is resolved into exogenous contamination and false-positive amplification of the host's own DNA ([Bedarf et al. 2021](https://doi.org/10.1186/s40168-021-01012-1)). A single cell in a whole hippocampus falls below the detection limit of those methods, and were its sequence to appear it would be indistinguishable from a reagent trace. Two further gaps stand: almost nobody has sampled the hippocampus specifically, and neither *Rickettsia* nor *Wolbachia* appears on the published list of reagent contaminants. So the standing negative in paper section 8 was never capable of excluding one organism. This hypothesis exists because nobody has looked for one.
-
-**The two signatures that separate an occupant from a contaminant.** These do the work that sterility controls cannot do at a count of one.
-
-- **Fixed count.** Contamination arrives at random and scatters across a range of counts between samples. One resident predicts one, repeatedly.
-- **Fixed position.** A contaminant lands where the handling put it: on cut surfaces, at random depths, in no particular subfield. A resident sits in the same place in every individual.
-
-**The test.** Imaging, not sequencing. Sequencing cannot distinguish one occupant from one contaminant and should not be the primary read-out.
-
-1. **Fix the prediction in writing before any tissue is examined.** The subfield, by name, not "the hippocampus" as a whole. What counts as the organism: size range, membrane, visible ribosomes, nucleoid, division figures. What counts as a remnant. How many donors, and the stopping rule.
-2. **Narrow the search volume.** A human hippocampus is several cubic centimetres and cannot be searched exhaustively at electron-microscope resolution. The prediction must name where to look, which is what makes the naming step scientific rather than procedural.
-3. **Screen by in situ hybridisation** on serial sections with a universal bacterial ribosomal RNA probe, run alongside a nonsense probe of the same chemistry on adjacent sections.
-4. **Confirm by electron microscopy** at any location the screen marks, looking for the features fixed in step 1.
-5. **Carry controls through the whole procedure**: blocks from other brain regions and from non-neural tissue of the same donors, handled identically, plus reagent blanks.
-6. **Score the two signatures,** not merely presence: the count per hippocampus across donors, and whether the positions correspond between donors.
-
-**The cheap pilot, which already exists in this repository.** Run the same question in *Drosophila paulistorum*, where the brain structures have been imaged by electron microscopy and the symbiont is obligatory. Ask of existing or new images whether one bacterium inside a brain bacteriocyte is distinguished from the rest by size, shape or position. That is test C in the README, and it is the same prediction in a system where a whole brain can actually be searched.
-
-**Counts against it.** Hippocampi examined to the agreed standard, in the agreed number, with no organism found; or organisms found at the same rate and in random positions in the control tissue carried through beside them. The author has accepted that there is no partial result to retreat to here.
-
-**Counts for neither side.** A sequencing hit with no image. Organisms found in variable numbers and scattered positions, which is what contamination looks like. Material from a donor with sepsis, meningitis or agonal infection.
-
-**A positive result would not show** authorship. One resident organism in the hippocampus would establish an occupant at the predicted address and leave entirely open whether it writes anything, which is the question of [H3](#h3-a-recording-enzyme), [H4](#h4-aimed-at-the-host) and [H5](#h5-a-template-at-the-cut). It would, however, be a result of the first order on its own.
-
-**Needs.** Rapid-autopsy post-mortem brain tissue with ethical approval, a neuropathology unit, fluorescence in situ hybridisation and electron microscopy. The fly pilot needs only existing images and someone who can read them. Added 24 December 2026, on the author's instruction that it be the headline prediction. Paper section 8.
-
----
-
 ## What would sink the conjecture
 
 Taken from section 12 of the paper.
 
-1. H13 fails: a body of many eukaryotic cells, kept free of prokaryotes, evolves a new adaptation of the whole from a mutation that arose while it was sterile. This sinks the necessity half, and with it the conjecture's central claim. (Revised 20 December 2026; the first wording is kept under [H13](#h13-as-first-posted).)
-2. H1 fails: the two classes of change do not split by parent in opposite directions, across several independent systems with the confounds controlled.
-3. H7 fails: host germline mutation is the same with and without microbes.
-4. H3 and H4 fail: inherited symbionts carry no editing machinery, or only phage defence aimed at phage.
-5. No insertion anywhere looks manufactured: no host ancestry, no close bacterial match, no transposable-element hallmarks. This is the weakest of the five, because "no match in the database" is the same argument that failed for earlier claims of gene transfer into tardigrades and humans.
-6. H9 fails. This sinks the Cambrian application only.
-7. Cod are shown to have no bacteria that pass from mother to offspring. The author's own stake, added 20 December 2026: the cod antifreeze gene was built from the fish's own non-coding DNA, and the conjecture allows a new gene only two sources, another animal or bacteria. Not yet written up as a hypothesis. Paper section 11.
-8. A host is shown to have evolved an adaptation that rids it of its editor, the editor having been named beforehand as the bacterium it passes on with the egg. Also the author's stake, added 20 December 2026. Paper section 7.
-9. [H14](#h14-one-organism-in-the-hippocampus) fails: hippocampi are examined to the agreed standard and no resident organism is found. The author's headline prediction, staked 24 December 2026. This sinks his account of where the engineer sits in a mammal, and with it the human application. It does not reach the necessity claim, which is H13's business.
+1. [H1](#h1-one-alphaproteobacterium-in-a-healthy-hippocampus) fails: hippocampi are examined to the agreed standard and no resident organism is found. The author's headline prediction, staked 24 December 2026. This sinks his account of where the engineer sits in a mammal, and with it the human application. It does not reach the necessity claim, which is H14's business.
+2. H14 fails: a body of many eukaryotic cells, kept free of prokaryotes, evolves a new adaptation of the whole from a mutation that arose while it was sterile. This sinks the necessity half, and with it the conjecture's central claim. (Revised 20 December 2026; the first wording is kept under [H14](#h14-as-first-posted).)
+3. H2 fails: the two classes of change do not split by parent in opposite directions, across several independent systems with the confounds controlled.
+4. H8 fails: host germline mutation is the same with and without microbes.
+5. H4 and H5 fail: inherited symbionts carry no editing machinery, or only phage defence aimed at phage.
+6. No insertion anywhere looks manufactured: no host ancestry, no close bacterial match, no transposable-element hallmarks. This is the weakest of the five, because "no match in the database" is the same argument that failed for earlier claims of gene transfer into tardigrades and humans.
+7. H10 fails. This sinks the Cambrian application only.
+8. Cod are shown to have no bacteria that pass from mother to offspring. The author's own stake, added 20 December 2026: the cod antifreeze gene was built from the fish's own non-coding DNA, and the conjecture allows a new gene only two sources, another animal or bacteria. Not yet written up as a hypothesis. Paper section 11.
+9. A host is shown to have evolved an adaptation that rids it of its editor, the editor having been named beforehand as the bacterium it passes on with the egg. Also the author's stake, added 20 December 2026. Paper section 7.
 
 ## Related work by others
 
@@ -365,9 +398,9 @@ On 17 December 2026 Anthropic published [Claude Conjectures](https://conjectures
 
 | Catalog entry | What it proposes | Bears on |
 | --- | --- | --- |
-| [37](https://conjectures.claude.com/genome-gazing/37) | *Wolbachia* proteins resembling TALE DNA-binding proteins may cause targeted, heritable C-to-T changes in insect ribosomal RNA genes | H5: a symbiont changing host germline sequence at chosen sites |
-| [23](https://conjectures.claude.com/genome-gazing/23) | Repeat proteins of *Wolbachia* and insects may recognise insect ribosomal RNA genes one base per repeat | H4: a symbiont protein that reads host sequence |
-| [131](https://conjectures.claude.com/genome-gazing/131) | Some bacteria of the mouth and nose may take CRISPR spacers from the chromosomes of their animal host | H4, in reverse: host sequence stored in a bacterial targeting array |
+| [37](https://conjectures.claude.com/genome-gazing/37) | *Wolbachia* proteins resembling TALE DNA-binding proteins may cause targeted, heritable C-to-T changes in insect ribosomal RNA genes | H6: a symbiont changing host germline sequence at chosen sites |
+| [23](https://conjectures.claude.com/genome-gazing/23) | Repeat proteins of *Wolbachia* and insects may recognise insect ribosomal RNA genes one base per repeat | H5: a symbiont protein that reads host sequence |
+| [131](https://conjectures.claude.com/genome-gazing/131) | Some bacteria of the mouth and nose may take CRISPR spacers from the chromosomes of their animal host | H5, in reverse: host sequence stored in a bacterial targeting array |
 
 What to keep in mind:
 
@@ -375,7 +408,7 @@ What to keep in mind:
 - **Even if all three hold, they do not establish this conjecture.** Entry 37 concerns single-letter changes in one gene family. It says nothing about manufactured sequence, coordinated innovation, or benefit to the host.
 - **Our survey could not have found these proteins.** TALE-like repeat proteins are in neither DefenseFinder nor our annotation census.
 
-Anthropic is funding academic and nonprofit laboratories to test catalog entries. A laboratory testing entry 37 could add one readout at little extra cost: whether the changes arise on the maternally inherited copy. That would be the first direct measurement bearing on H1, for single-letter edits if not for coordinated innovations. A laboratory already sequencing co-infected insects could also settle H10 from the same data. If you are that laboratory, we would like to hear from you.
+Anthropic is funding academic and nonprofit laboratories to test catalog entries. A laboratory testing entry 37 could add one readout at little extra cost: whether the changes arise on the maternally inherited copy. That would be the first direct measurement bearing on H2, for single-letter edits if not for coordinated innovations. A laboratory already sequencing co-infected insects could also settle H11 from the same data. If you are that laboratory, we would like to hear from you.
 
 ## Taking one on
 

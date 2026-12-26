@@ -72,7 +72,7 @@ The paper of 23 December already gathers what is known: bacteria build amyloid t
 
 | Prediction | Status after this check |
 |---|---|
-| P1, a single trace dismissed as contamination | **Claude withdrew the correction later the same day.** See section 5. The claim is about how one cell would be treated, and on that the author is right. It is now [H14](../TESTS.md#h14-one-organism-in-the-hippocampus), his headline prediction |
+| P1, a single trace dismissed as contamination | **Claude withdrew the correction later the same day.** See section 5. The claim is about how one cell would be treated, and on that the author is right. It is now [H1](../TESTS.md#h1-one-alphaproteobacterium-in-a-healthy-hippocampus), his headline prediction |
 | P2, herpesvirus 6 enters the hippocampus | **Published, in part.** The virus is inherited in about 1% of people, is in the germline from the zygote, and reactivates in the hippocampus |
 | P2, and creates a bacterium there | **Ruled out on the parts list.** A genome with no ribosome genes cannot build a cell. Claude offers the courier version as a replacement |
 | P3, rival viral lineages exclude each other | **Published at the cell.** Superinfection exclusion is real and named |
@@ -96,7 +96,7 @@ The paper of 23 December already gathers what is known: bacteria build amyloid t
 
 **Claude withdraws the correction.** It was aimed at the wrong target. What [Bedarf et al. 2021](https://doi.org/10.1186/s40168-021-01012-1) positively diagnosed was the **bulk** signal: a population-sized read-out, resolved by controls and biomass measurement into contamination and off-target amplification of host DNA. The author's claim is not about a bulk signal. It is about what happens to a *single* cell, and for that case there is no positive diagnostic at all. One organism in sterile-presumed tissue would be dismissed, and dismissed for exactly the reason he gave: there is no framework in which it means anything else. Claude's "premise corrected" was therefore a correction to a claim he had not made. It is withdrawn, and the summary table above is amended.
 
-**The queen-ant reasoning is the part that makes this a real prediction,** and Claude had not credited it. The count is not incidental to the claim; it is derived from it. One reproductive individual, because rivals fight. That derivation generates two signatures that contamination cannot imitate, and they are what the test in [H14](../TESTS.md#h14-one-organism-in-the-hippocampus) is built on:
+**The queen-ant reasoning is the part that makes this a real prediction,** and Claude had not credited it. The count is not incidental to the claim; it is derived from it. One reproductive individual, because rivals fight. That derivation generates two signatures that contamination cannot imitate, and they are what the test in [H1](../TESTS.md#h1-one-alphaproteobacterium-in-a-healthy-hippocampus) is built on:
 
 - **The count is fixed.** Contamination arrives at random and scatters across a range of counts between samples. A single resident predicts one, in individual after individual.
 - **The position is fixed.** A contaminant lands wherever the handling put it, which is to say on cut surfaces and at random depths. A resident sits in the same anatomical place in every individual.

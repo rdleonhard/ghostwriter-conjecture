@@ -735,7 +735,7 @@ The motivating case is the appearance of animal body plans in the Early Cambrian
 
 ### 10.1 The central test: a sterile body under selection
 
-This tests necessity. It is the only test here that bears on the central claim and not on its mechanism, and it is the one the author has named as the test that would prove him wrong. It is set out for volunteers as [H13](TESTS.md#h13-the-threshold-needs-a-partner).
+This tests necessity. It is the only test here that bears on the central claim and not on its mechanism, and it is the one the author has named as the test that would prove him wrong. It is set out for volunteers as [H14](TESTS.md#h14-the-threshold-needs-a-partner).
 
 **The prediction.** A body of many eukaryotic cells, kept free of prokaryotes, does not gain a new adaptation of the body as a whole. The same lineage carrying its inherited microbes can.
 
@@ -827,7 +827,7 @@ Eleven objections stand, and a proponent should engage them and not route around
 
 *Author's reply.* That wording was not his claim. Building a body from genes already present is development, not evolution. The genes behind *Volvox*'s body cells are found in relatives that have no body cells, and the genetic basis is estimated to have arisen about 200 million years ago, before the trait ([Grochau-Wright et al. 2017](https://doi.org/10.1111/jeb.13100)). The conjecture asks whether a sterile body can gain something new, and sterile *Volvox* has not been shown to.
 
-*Where that leaves it.* Open. The threshold was reworded after this result was raised, which a reader is entitled to weigh, and both wordings are kept in [TESTS.md](TESTS.md#h13-as-first-posted). The reply also leaves a question it does not answer: how the volvocine lineage came by those genes in the first place, and whether a prokaryote was involved.
+*Where that leaves it.* Open. The threshold was reworded after this result was raised, which a reader is entitled to weigh, and both wordings are kept in [TESTS.md](TESTS.md#h14-as-first-posted). The reply also leaves a question it does not answer: how the volvocine lineage came by those genes in the first place, and whether a prokaryote was involved.
 
 **Yeast evolve as multicellular groups in the laboratory.** Claude regards this as the strongest experimental objection, and the nearest thing in the record to the test of section 10.1. The author regards it as weak, for the reasons in his reply below and in section 1. Single-celled *Saccharomyces cerevisiae*, placed in conditions expected to favour multicellularity, evolved clusters that reproduce by multicellular propagules. The clusters later evolved higher rates of programmed cell death, which the authors describe as a simple division of labour that increases propagule production ([Ratcliff et al. 2012](https://doi.org/10.1073/pnas.1115323109)). Carried on for 600 rounds of selection for larger size, such "snowflake" yeast in the anaerobic treatment became about 20,000 times larger and about 10,000 times tougher while keeping a clonal life cycle, through the evolution of elongated cells whose branches entangle ([Bozdag et al. 2023](https://doi.org/10.1038/s41586-023-06052-1)). When clonal clusters were compared with yeast that aggregate from separate cells, the clonal ones gained most of their fitness from the survival of the group, which the authors read as a shift in the level of selection from cells to groups ([Pentz et al. 2023](https://doi.org/10.7554/eLife.84336)). These are cultures of yeast alone: no bacterium is added at any stage, and none is reported.
 

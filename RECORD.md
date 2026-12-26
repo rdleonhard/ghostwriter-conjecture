@@ -7,7 +7,7 @@
 ## In four lines
 
 - **Not falsified.** Since 3 October 2026 the author has asked Claude to find a published result that falsifies the conjecture. Nothing found so far does, against the claim as the author states it.
-- **Not tested.** The test that would settle the central claim, [H13](TESTS.md#h13-the-threshold-needs-a-partner), has not been run by anyone. Authorship has never been observed.
+- **Not tested.** The test that would settle the central claim, [H14](TESTS.md#h14-the-threshold-needs-a-partner), has not been run by anyone. Authorship has never been observed.
 - **Several of Claude's objections were wrong or were withdrawn.** They are listed first, below.
 - **Claude's remaining disagreement is narrow.** On 24 December it withdrew two of the four faults it had named and conceded the author's premise, that a mesh is a cost to its cells, for the ocean of the first mesh. What it still holds is in section 5. The author regards it as weak.
 
@@ -25,7 +25,7 @@
 | 23 December | "Your mesh is cells that failed to separate, so it is a clone," with the charge that the author confuses the gene with the cell | Withdrawn on 24 December for the case in dispute. Once a new mutation arises in one cell, the mesh is not a clone at that gene, and there the interest of the cell and of the gene are the same, as the author argues |
 | 23 December | That the author's premise, a mesh costs its cells, fails in his own Great Tumor | Withdrawn on 24 December. Asked to list the pressures, Claude could name none established for that ocean that favours an attached cell over a free one |
 | 24 December | That a free cell cannot get inside a mesh because its cells are joined wall to wall | Wrong, and the author caught it. In a mesh joined mother to daughter there are gaps |
-| 24 December | That the author's premise about the brain-bacteria finding was wrong, because contamination was positively diagnosed rather than assumed | Withdrawn the same day. The published diagnosis applies to a population-sized signal. The author's claim is about a single cell, for which there is no positive diagnostic, and on that he is right. See [H14](TESTS.md#h14-one-organism-in-the-hippocampus) |
+| 24 December | That the author's premise about the brain-bacteria finding was wrong, because contamination was positively diagnosed rather than assumed | Withdrawn the same day. The published diagnosis applies to a population-sized signal. The author's claim is about a single cell, for which there is no positive diagnostic, and on that he is right. See [H1](TESTS.md#h1-one-alphaproteobacterium-in-a-healthy-hippocampus) |
 | 24 December | That shielding and shared digestion favour the attached cell | Reduced after the author's reply. In a branching mesh both are benefits of position, which a free cell can take up for itself |
 
 ## 2. Objections that remain open, with both positions

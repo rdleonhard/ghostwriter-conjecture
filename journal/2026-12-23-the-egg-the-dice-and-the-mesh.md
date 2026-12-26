@@ -6,7 +6,7 @@
 
 ## What started it
 
-Claude had summarised the record as two headline tests that "came back negative." The author objected. The two results are checks on one test, the mother's-side count ([H1](../TESTS.md#h1-the-mothers-side)); neither had enough data, neither is the test H1 specifies, and both bear on the authorship mechanism and not on the central claim. Claude withdrew the wording.
+Claude had summarised the record as two headline tests that "came back negative." The author objected. The two results are checks on one test, the mother's-side count ([H2](../TESTS.md#h2-the-mothers-side)); neither had enough data, neither is the test H2 specifies, and both bear on the authorship mechanism and not on the central claim. Claude withdrew the wording.
 
 The author's objection went to something else: the standard reply to his central claim, that a body grown from one cell is a clone, so a mutation in the founding cell is carried by the whole body.
 
@@ -42,7 +42,7 @@ On the standard account: "You, and the status quo, propose that maybe a mesh bre
 
 *In his words.* "The only caveat I'd make is that it's possible a yuke, perhaps even broken off, adapted to farm it. The reason I wanted to point that out is because my entire conjecture could also be seen through that lens, where complex life is being manipulated by a yuke that evolved the ability to control its substrate. The reason I don't think that's likely, again, is the low variance that's necessary to maintain equilibrium with the mitochondria."
 
-*Claude's note.* This is a rival to the conjecture that keeps all of its game theory and changes only the agent. The two come apart on [H13](../TESTS.md#h13-the-threshold-needs-a-partner). As worded, H13 is failed by a body that gains a new adaptation while kept free of prokaryotes. On the caveat, such a body could still have a eukaryotic partner, so a run of H13 should record eukaryotic symbionts as well as bacterial ones.
+*Claude's note.* This is a rival to the conjecture that keeps all of its game theory and changes only the agent. The two come apart on [H14](../TESTS.md#h14-the-threshold-needs-a-partner). As worded, H14 is failed by a body that gains a new adaptation while kept free of prokaryotes. On the caveat, such a body could still have a eukaryotic partner, so a run of H14 should record eukaryotic symbionts as well as bacterial ones.
 
 ## Clump and mesh
 

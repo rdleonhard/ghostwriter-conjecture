@@ -12,19 +12,20 @@ body:
     attributes:
       label: Which hypothesis?
       options:
-        - H1. The mother's side
-        - H2. The phage is a library
-        - H3. A recording enzyme
-        - H4. Aimed at the host
-        - H5. A template at the cut
-        - H6. Where insertions land
-        - H7. Germline mutation depends on microbes
-        - H8. Symbiont-bearing lineages evolve faster
-        - H9. Old enough for the Cambrian
-        - H10. The phage travels between specialists
-        - H11. Voltage instead of sequence
-        - H12. The courier reaches the gonad
-        - H13. The threshold needs a partner
+        - H1. One alphaproteobacterium in a healthy hippocampus
+        - H2. The mother's side
+        - H3. The phage is a library
+        - H4. A recording enzyme
+        - H5. Aimed at the host
+        - H6. A template at the cut
+        - H7. Where insertions land
+        - H8. Germline mutation depends on microbes
+        - H9. Symbiont-bearing lineages evolve faster
+        - H10. Old enough for the Cambrian
+        - H11. The phage travels between specialists
+        - H12. Voltage instead of sequence
+        - H13. The courier reaches the gonad
+        - H14. The threshold needs a partner
         - Something not on the list
     validations:
       required: true

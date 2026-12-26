@@ -5,7 +5,7 @@
 Robert Donald Leonhard, J.D., LL.M. · working paper · posted 3 October 2026, revised 18 and 20 December 2026 · this page updated 20 December 2026
 
 [![Status](https://img.shields.io/badge/status-conjecture%2C%20untested-8a8f98)](#what-would-prove-it-wrong)
-[![Help test it](https://img.shields.io/badge/help%20test%20it-13%20open%20hypotheses-f47230)](TESTS.md)
+[![Help test it](https://img.shields.io/badge/help%20test%20it-14%20open%20hypotheses-f47230)](TESTS.md)
 [![Read the paper](https://img.shields.io/badge/paper-read%20the%20full%20text-257de0)](evolutionary_mechanism.md)
 [![Watch the explainer](https://img.shields.io/badge/explainer-4%20min%20on%20YouTube-e0392b?logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=X0TY-Jby2uc)
 [![Interactive page](https://img.shields.io/badge/interactive-explore%20it-6a4ce2)](https://rdleonhard.github.io/ghostwriter-conjecture/)
@@ -190,7 +190,9 @@ Requirement 1 is what gives the conjecture a mother's-side signature. Requiremen
 
 ## What needs testing
 
-Thirteen hypotheses, each of which can fail on its own. Full specifications, with what a positive result would and would not show, are in **[TESTS.md](TESTS.md)**.
+Fourteen hypotheses, each of which can fail on its own. Full specifications, with what a positive result would and would not show, are in **[TESTS.md](TESTS.md)**.
+
+> **The author's headline prediction, staked 24 December 2026.** *In his words:* "I'm going to boldly predict that we'll find a single bacterium in the hippocampus. I don't care how we check, as long as it's accurate." Exactly one living non-host organism in the hippocampus of a healthy mammal, in the same place in every individual, on the reasoning that there is one for the same reason a colony has one queen: to keep rivals from fighting. It is written up as **[H14](TESTS.md#h14-one-organism-in-the-hippocampus)**, it is absent from the literature, and the author has accepted that a thorough negative series would sink his account of where the engineer sits. It does not reach the central claim, which is H13's business.
 
 | | Hypothesis | Would count against it | Needs | State |
 | --- | --- | --- | --- | --- |
@@ -207,6 +209,7 @@ Thirteen hypotheses, each of which can fail on its own. Full specifications, wit
 | [H11](TESTS.md#h11-voltage-instead-of-sequence) | A symbiont changes host development by voltage rather than by writing DNA | Same bioelectric patterns with and without the symbiont | Voltage imaging | **Partly run:** *Wolbachia* lacks the channels |
 | [H12](TESTS.md#h12-the-courier-reaches-the-gonad) | Phage particles cross epithelial barriers and reach gonadal tissue without the bacterium | No transport across gonadal layers while the gut control transports normally | Cell culture; then an animal facility | Not run |
 | **[H13](TESTS.md#h13-the-threshold-needs-a-partner)** | **A body of many eukaryotic cells does not gain a new adaptation of the whole without a prokaryotic partner** | **A sterile line evolving a new body-level adaptation from a mutation that arose while it was sterile** | **Culture collections, sequencing; then long-term axenic culture** | **Not run** |
+| **[H14](TESTS.md#h14-one-organism-in-the-hippocampus)** | **Exactly one living non-host organism sits in the hippocampus, in the same place in every individual** | **Hippocampi examined to the agreed standard with none found, or organisms scattered at random as in the controls** | **Post-mortem tissue, in situ hybridisation, electron microscopy** | **Not run. The author's headline prediction** |
 
 Six of the thirteen need only public data, and four more can start with it. H11 is an alternative to the authorship step rather than a part of the conjecture: its failure would not sink it. **H13 is the one that tests the central claim**, and it is the place to start. It was revised on 20 December to the test this page states. On its first wording, sterile *Volvox* already met the "against" condition; that version and the author's answer are kept [with it](TESTS.md#h13-as-first-posted).
 
@@ -376,7 +379,7 @@ The mechanism needs sequence that a prokaryote manufactured for the job, placed 
 
 <p align="center"><a href="https://rdleonhard.github.io/ghostwriter-conjecture/"><img src="figures/model-ci.png" alt="A grid of 8,640 simulated hosts. Two green waves of Wolbachia-infected hosts are spreading outward through a blue uninfected population." width="100%"></a></p>
 
-**[Open the interactive page →](https://rdleonhard.github.io/ghostwriter-conjecture/)** It walks through the conjecture and the thirteen hypotheses, then offers two models:
+**[Open the interactive page →](https://rdleonhard.github.io/ghostwriter-conjecture/)** It walks through the conjecture and the hypotheses, then offers two models:
 
 - **What *Wolbachia* is documented to do.** A live simulation of cytoplasmic incompatibility. Release infected hosts with a click and watch the infection sweep through the population or collapse below its threshold.
 - **Sizing the headline test.** An exact calculator for H1. Set the maternal share you expect and see how many traceable innovations a study would have to score to detect it.
@@ -412,7 +415,7 @@ Requires Python 3.11+ and HMMER 3.4. `accessions.txt` and `targets.json` pin the
 
 ```
 README.md                                  the conjecture, in plain words
-TESTS.md                                   the thirteen hypotheses and how to test each
+TESTS.md                                   the fourteen hypotheses and how to test each
 RECORD.md                                  every objection and check so far, and what became of each
 evolutionary_mechanism.md                  the paper, 12 sections and references
 analysis/anaplasmataceae-defence-survey/
@@ -443,6 +446,7 @@ Dated notes in the author's own voice: speculation, the conjecture as he picture
 - 20 December 2026: [Claims register](journal/2026-12-20-claims-register.md), a dated list of predictions made under the conjecture. Its section on early multicellular life is developed in a companion paper, [The Great Tumor](https://github.com/rdleonhard/great-tumor), and its section on red algae and sleep in another, [The Red Dread](https://github.com/rdleonhard/red-dread).
 - 23 December 2026: [The egg, the dice and the mesh](journal/2026-12-23-the-egg-the-dice-and-the-mesh.md), an exchange with Claude on whether the standard account presupposes the egg, what happens when a piece breaks off a mesh, the difference between a clump and a mesh, and a caveat the author adds: that the farmer could have been a eukaryote. Left open.
 - 24 December 2026: [What the ocean does for an attached cell](journal/2026-12-24-what-the-ocean-does-for-an-attached-cell.md), the author's challenge to list every pressure that favours a cell attached to a mesh over a free one, his answer to each, and what Claude conceded.
+- 24 December 2026: [The courier and the cocoon](journal/2026-12-24-the-courier-and-the-cocoon.md), the author's predictions about the human lineage of the engineer: a single bacterium in the hippocampus mistaken for contamination, herpesvirus 6 as what arrives when it dies, herpes sores as a fight between rival lineages, and the amyloid bodies as cocoons. Untested. Claude's checks against the literature are attached to each, including one that rules out a virus building a cell.
 
 ## How this was made
 

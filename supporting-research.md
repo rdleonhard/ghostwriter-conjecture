@@ -35,6 +35,7 @@ A note on model provenance, at the author's request: the main paper (`evolutiona
 - [19. Stated here from general knowledge, not sourced](#19-stated-here-from-general-knowledge-not-sourced)
 - [20. The gut flush: a bacterium that makes the host purge its own microbiota](#20-the-gut-flush-a-bacterium-that-makes-the-host-purge-its-own-microbiota)
 - [21. The tick's engineer is injected into the mammal it feeds on](#21-the-ticks-engineer-is-injected-into-the-mammal-it-feeds-on)
+- [22. Unknown microbes the standard methods miss: the blood, not the brain](#22-unknown-microbes-the-standard-methods-miss-the-blood-not-the-brain)
 - [References](#references)
 
 ## 1. The hypothesis this entry was run on
@@ -535,6 +536,20 @@ No herpesvirus has been shown to edit a host genome to the host's benefit or to 
 
 **What it does not establish.** That *M. mitochondrii* does anything at all in the human it enters. Seropositivity shows exposure, not colonisation, still less residence or editing. No disease has been attributed to it. The author's framing of a takeover attempt is his, is not supported by any of this, and should not be read into the papers.
 
+## 22. Unknown microbes the standard methods miss: the blood, not the brain
+
+**Brought by the author, 26 December 2026.** He pointed to a passage in a review of the brain microbiome question which allows that there could be brain microbes that standard approaches do not recover or identify, and cites as its support a study of cell-free DNA in human blood.
+
+**The review.** Its conclusion is that the evidence for microbes in diseased brains is quite strong, and that a compelling demonstration of resident microbes in the healthy human brain "remains to be done" ([Link 2021](https://doi.org/10.1177/26331055211018709)). The author of the review is sympathetic to the possibility and still calls the healthy-brain case open.
+
+**The study it cites.** Shotgun sequencing of circulating cell-free DNA from 1,351 blood samples from 188 patients, assembled from scratch and not matched against known genomes, gave 7,190 contiguous stretches longer than 1,000 base pairs. Of these, 3,761 had little or no sequence homology in any existing database. The vast majority carry coding sequences, and they were validated by finding them in independent experiments and by direct PCR amplification. Placed on the tree of life by their nearest neighbours, many represent entirely novel taxa, and the authors conclude that microbial diversity within the human body is substantially broader than previously appreciated ([Kowarsky et al. 2017](https://doi.org/10.1073/pnas.1707009114)).
+
+**Why this was recorded.** The standing objection to an uncatalogued resident is that the human body has been sequenced exhaustively and anything there would have been seen. This is a published answer to that objection. A method that matches reads against a reference database cannot report what is not in the database, and thousands of such sequences turned up in blood when someone assembled without one.
+
+**What it means for [H1](TESTS.md#h1-one-alphaproteobacterium-in-a-healthy-hippocampus).** H1 is read out by imaging, not sequencing, and this does not change that. It bears on the step where the clade is called. If sequence is used there, a search against known genomes alone could miss the organism the prediction is about, and assembly from scratch should be specified in advance alongside it.
+
+**What it does not establish.** That anything lives in a healthy brain. The DNA was in blood, which carries fragments from the gut, the skin and the mouth, so the sources may be ordinary residents of the body's surfaces. Cell-free DNA is not a living cell at a fixed address, which is what H1 names. The 188 were patients and not healthy donors. The abstract reports new bacteria and viruses broadly and does not single out the alphaproteobacteria. Both papers were read as abstracts only.
+
 ## How this page was made
 
 The literature below was located with PubMed and Europe PMC searches and verified against Crossref for author, year, title, journal and DOI before being written down. Every DOI on this page was checked programmatically on 23 December 2026. Two figures that could not be re-verified against a citation are flagged in place as unverified rather than cited. Full texts were read where openly available; where only an abstract was available, the claim drawn from it is limited to what the abstract states.
@@ -581,9 +596,11 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Kaminsky V, Lozano-Blasco A, et al. (2026). Prenatal maternal infection and risk of schizophrenia in offspring: a systematic review and meta-analysis. *Schizophrenia Research*. [DOI](https://doi.org/10.1016/j.schres.2026.11.014)
 - Keller LH, Benz CE, Schifferli DM, Eckroade RJ (1995). *Salmonella enteritidis* colonization of the reproductive tract and forming and freshly laid eggs of chickens. *Infection and Immunity* 63:2443–2449. [DOI](https://doi.org/10.1128/iai.63.7.2443-2449.1995)
 - Kim Y, Park B, Cho S, et al. (2008). Human cytomegalovirus UL18 utilizes US6 for evading the NK and T-cell responses. *PLoS Pathogens* 4:e1000123. [DOI](https://doi.org/10.1371/journal.ppat.1000123)
+- Kowarsky M, Camunas-Soler J, Kertesz M, et al. (2017). Numerous uncharacterized and highly divergent microbes which colonize humans are revealed by circulating cell-free DNA. *PNAS* 114:9623–9628. [DOI](https://doi.org/10.1073/pnas.1707009114)
 - Kumar DKV, Choi SH, Washicosky KJ, et al. (2016). Amyloid-β peptide protects against microbial infection in mouse and worm models of Alzheimer's disease. *Science Translational Medicine* 8:340ra72. [DOI](https://doi.org/10.1126/scitranslmed.aaf1059)
 - Landman WJM, Bogaard AEJM van den, Doornenbal P, Tooten PCJ, Elbers ARW, Gruys E (2000). Contamination of Marek's disease vaccine suspensions with *Enterococcus faecalis* and its possible role in amyloid arthropathy. *Avian Pathology* 29:21–25. [DOI](https://doi.org/10.1080/03079450094234)
 - Lee J, et al. (2025). Structurally diverse viral inhibitors converge on a shared mechanism to stall the antigen transporter TAP. *PNAS* 122:e2516676122. [DOI](https://doi.org/10.1073/pnas.2516676122)
+- Link CD (2021). Is there a brain microbiome? *Neuroscience Insights* 16:26331055211018709. [DOI](https://doi.org/10.1177/26331055211018709)
 - Login FH, Balmand S, Vallier A, Vincent-Monégat C, Vigneron A, Weiss-Gayet M, Rochat D, Heddi A (2011). Antimicrobial peptides keep insect endosymbionts under control. *Science* 334:362–365. [DOI](https://doi.org/10.1126/science.1209728)
 - Luo Z-X, Yuan C-X, Meng Q-J, Ji Q (2011). A Jurassic eutherian mammal and divergence of marsupials and placentals. *Nature* 476:442–445. [DOI](https://doi.org/10.1038/nature10291)
 - Maire J, Vincent-Monégat C, Masson F, Zaidman-Rémy A, Heddi A (2018). An IMD-like pathway mediates both endosymbiont control and host immunity in the cereal weevil *Sitophilus* spp. *Microbiome* 6:6. [DOI](https://doi.org/10.1186/s40168-017-0397-9)

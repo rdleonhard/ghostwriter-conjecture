@@ -40,6 +40,7 @@ A note on model provenance, at the author's request: the main paper (`evolutiona
 - [24. The octopus that recodes itself: real environmental editing, by the animal's own enzyme](#24-the-octopus-that-recodes-itself-real-environmental-editing-by-the-animals-own-enzyme)
 - [25. Amphibians: an inherited crowd, an alga in the egg, and a hippocampus to search](#25-amphibians-an-inherited-crowd-an-alga-in-the-egg-and-a-hippocampus-to-search)
 - [26. From fish to frog, and a prediction about cravings](#26-from-fish-to-frog-and-a-prediction-about-cravings)
+- [27. Feeding the crew at any risk, and the weevil that digests its own](#27-feeding-the-crew-at-any-risk-and-the-weevil-that-digests-its-own)
 - [References](#references)
 
 ## 1. The hypothesis this entry was run on
@@ -670,6 +671,45 @@ One point of Darwinian logic belongs here. A microbe that drives its host into f
 
 That any animal has been shown to take a risk for a nutrient its microbes need and it does not. No example of the kind the author describes, with a source derived from red algae, was looked for or found. All papers in this section were read as abstracts only.
 
+## 27. Feeding the crew at any risk, and the weevil that digests its own
+
+This section continues section 26 and records an exchange of 26 December 2026.
+
+### The author's reply to the last point of section 26
+
+Section 26 closed with Claude's note that an inherited resident's cravings should cost the host only up to the point where the host still breeds. *The author's answer, in his words:* "that last point on cutting against inherited crew doesn't work because my point is that the animal could never face the option of letting the inherited bacteria starve. So whatever the bacteria needs to stay alive, the animal will get, even if there is a high probability of death. Do you understand[]? There is no scen[a]rio where the risk is so high that the animal won't try to secure the food if the risk [to] the inherited bacteria is certain without it. The animal will never behave in such a way that lets it starve while it continues on. Indeed, the ghostwriter is likely the last to die."
+
+**Claude withdraws the point as written.** The note compared a risk of death with no risk. The author's case compares a risk of death with a certainty. If the resident is essential and starves, that line ends whatever the animal does, so any chance better than none is worth taking and selection favours the animal that takes it. The argument is ordinary Darwinian arithmetic and it is valid given its premise, which is that the resident is essential.
+
+**What the corrected prediction says.** The risk an animal will accept to obtain something for an essential inherited resident has no ceiling when the resident's need is absolute, and falls away as the need becomes partial.
+
+### The weevil
+
+**Published.** The cereal weevil *Sitophilus* carries the bacterium *Sodalis pierantonius* in specialised cells, and the association is of the kind transmitted vertically across host generations. The bacteria multiply intensively in the young adult, which depends on them for the tyrosine and phenylalanine needed to build its cuticle. Once the cuticle is complete, the bacteria are rapidly eliminated within a few days. The elimination relies on activation of apoptosis and autophagy, allowing digestion and recycling of the endosymbiont material ([Vigneron et al. 2014](https://doi.org/10.1016/j.cub.2014.07.065)). The same laboratory's earlier paper, already in the reference list of this page, is titled for its finding that antimicrobial peptides keep insect endosymbionts under control ([Login et al. 2011](https://doi.org/10.1126/science.1209728)).
+
+**Why Claude raised it.** As a case against "the animal will never behave in such a way that lets it starve while it continues on". Here a host disposes of an inherited resident on a schedule and carries on. Two limits were stated at the time: the bacterium is inherited, so its lineage must persist somewhere in the animal, and it is a nutritional helper and not the author's engineer.
+
+### The author's reading of the weevil
+
+*In his words:* "My account does not need to say why that mechanism is never turned on the Ghostwriter because it obviously wouldn't. If the Ghostwriter created the substrate, why would he turn it on himself? What it does show is that that mechanism would be cheaper evolutionarily (if a yuke substrate could mutate a trait beneficial to the whole animal) than dying attempting to feed a bacterium. Interesting example, though."
+
+**Claude's note.** The two sentences do different work and should be kept apart.
+
+- *The first is valid inside the conjecture and has no force outside it.* If the engineer wrote the body, the body's disposal machinery is the engineer's own and would not be aimed at its author. That follows. It also assumes authorship, which is the thing in dispute, so it cannot be offered to a sceptic as a reason.
+- *The second is an argument a sceptic has to answer.* Bodies demonstrably have machinery for destroying an inherited resident. If a body could gain new whole-body adaptations unaided, then where a resident's needs are costly, discarding the resident would be cheaper than dying to feed it. Persistent costly provisioning of an inherited resident, where disposal machinery exists, is therefore harder for the standard account than for the author's.
+- *The standard account does have an answer, and it is dependence.* A host that has come to need its resident cannot discard it without first replacing what it supplies. The published amoeba case shows how fast that arises: an infection that was initially harmful became, within five years, one the host's nucleus could not function without ([Jeon 1972](https://doi.org/10.1126/science.176.4039.1122)). On that reading a host keeps a costly resident because it cannot do otherwise, not because it cannot evolve.
+- *What would separate the two.* The weevil itself. Its disposal step is timed to the moment the resident stops being needed. On the standard account that timing evolved in the host. On the author's it was written by a resident. Whether the genes controlling the timing sit in the weevil or trace to the bacterium is a question with an answer, and these searches did not find one.
+
+### The invader and the resident
+
+*The author, same message:* "I don't know if a host can take another, but it seems like they try, at least salmonella tries to take over mammals. It could be the case that we'd see a war with the status quo ghost defending against the invading ghost." And earlier the same day, on a starving host: "I suppose it's possible we'd see, as an animal is starving to death, the ghostwriter begin to eat the substrate ... Would it try to flee to a new host?"
+
+**Claude's note.** These are recorded as the author's, with nothing sourced for them here. Whether resident lineages exclude rivals is the subject of section 13, and an invader clearing residents is section 20. *Salmonella* is a pathogen that spreads between hosts and is not inherited, so it is an example of an invader and not of a second engineer. One consequence should be stated. The certainty argument at the head of this section rests on the resident sharing the host's fate. A resident that can leave a dying host for another does not share it, and for such a resident the published hypothesis of manipulation at the host's expense (section 26) applies in full.
+
+### Not checked
+
+The author listed what the engineer would eat, on the supposition that its diet is whatever red algae supply: cholesterol, bromide, taurine, arachidonic acid and eicosapentaenoic acid. Only the two fatty acids were checked, against the single seaweed survey cited in section 25. That inherited bacteria move between insect species was stated by Claude from general knowledge; a search on 26 December did not retrieve a source and none is cited. No evidence was found of an inherited bacterium in an octopus, or of one passing from prey to predator there. The papers in this section were read as abstracts only.
+
 ## How this page was made
 
 The literature below was located with PubMed and Europe PMC searches and verified against Crossref for author, year, title, journal and DOI before being written down. Every DOI on this page was checked programmatically on 23 December 2026. Two figures that could not be re-verified against a citation are flagged in place as unverified rather than cited. Full texts were read where openly available; where only an abstract was available, the claim drawn from it is limited to what the abstract states.
@@ -677,6 +717,7 @@ The literature below was located with PubMed and Europe PMC searches and verifie
 Gathered by Claude at the author's direction and offered in support. Claude does not endorse the conjecture this material was gathered for; its reasons are stated in `README.md` and in the main paper.
 
 ## References
+
 
 
 
@@ -732,6 +773,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Ibi K, Murakami T, Goda WM, et al. (2015). Prevalence of amyloid deposition in mature healthy chickens in the flock that previously had outbreaks of vaccine-associated amyloidosis. *Journal of Veterinary Medical Science* 77:1241–1245. [DOI](https://doi.org/10.1292/jvms.15-0029)
 - Ibler AEM, ElGhazaly M, Naylor KL, Bulgakova NA, F El-Khamisy S, Humphreys D (2019). Typhoid toxin exhausts the RPA response to DNA replication stress driving senescence and *Salmonella* infection. *Nature Communications* 10:4040. [DOI](https://doi.org/10.1038/s41467-019-12064-1)
 - Iizuka M, Tsuji M, Yamamoto T, et al. (2021). Activation-induced cytidine deaminase is a possible regulator of cross-talk between oocytes and granulosa cells through GDF-9 and SCF feedback system. *Scientific Reports* 11:3833. [DOI](https://doi.org/10.1038/s41598-021-83529-x)
+- Jeon KW (1972). Development of cellular dependence on infective organisms: micrurgical studies in amoebas. *Science* 176:1122–1123. [DOI](https://doi.org/10.1126/science.176.4039.1122)
 - Kaminsky V, Lozano-Blasco A, et al. (2026). Prenatal maternal infection and risk of schizophrenia in offspring: a systematic review and meta-analysis. *Schizophrenia Research*. [DOI](https://doi.org/10.1016/j.schres.2026.11.014)
 - Keller LH, Benz CE, Schifferli DM, Eckroade RJ (1995). *Salmonella enteritidis* colonization of the reproductive tract and forming and freshly laid eggs of chickens. *Infection and Immunity* 63:2443–2449. [DOI](https://doi.org/10.1128/iai.63.7.2443-2449.1995)
 - Kerney R, Kim E, Hangarter RP, Heiss AA, Bishop CD, Hall BK (2011). Intracellular invasion of green algae in a salamander host. *PNAS* 108:6497–6502. [DOI](https://doi.org/10.1073/pnas.1018259108)
@@ -795,6 +837,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Thomson NR, Clayton DJ, Windhorst D, et al. (2008). Comparative genome analysis of *Salmonella* Enteritidis PT4 and *Salmonella* Gallinarum 287/91 provides insights into evolutionary and host adaptation pathways. *Genome Research* 18:1624–1637. [DOI](https://doi.org/10.1101/gr.077404.108)
 - Trevelline BK, Kohl KD (2022). The gut microbiome influences host diet selection behavior. *PNAS* 119:e2117537119. [DOI](https://doi.org/10.1073/pnas.2117537119)
 - Tsai CJ, Sun Pan B (2012). Identification of sulfoglycolipid bioactivities and characteristic fatty acids of marine macroalgae. *Journal of Agricultural and Food Chemistry* 60:8404–8410. [DOI](https://doi.org/10.1021/jf302241d)
+- Vigneron A, Masson F, Vallier A, et al. (2014). Insects recycle endosymbionts when the benefit is over. *Current Biology* 24:2267–2273. [DOI](https://doi.org/10.1016/j.cub.2014.07.065)
 - Voss G, Rosenthal JJC (2023). High-level RNA editing diversifies the coleoid cephalopod brain proteome. *Briefings in Functional Genomics* 22:525–532. [DOI](https://doi.org/10.1093/bfgp/elad034)
 - Wang C, Lau CY, Ma F, Zheng C (2021). Genome-wide screen identifies curli amyloid fibril as a bacterial component promoting host neurodegeneration. *PNAS* 118:e2106504118. [DOI](https://doi.org/10.1073/pnas.2106504118)
 - Wang Y, Zhou X, Lin J, et al. (2020). Chicken cecal DNA methylome alteration in the response to *Salmonella enterica* serovar Enteritidis inoculation. *BMC Genomics* 21:814. [DOI](https://doi.org/10.1186/s12864-020-07174-w)

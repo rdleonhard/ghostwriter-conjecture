@@ -46,6 +46,7 @@ A note on model provenance, at the author's request: the main paper (`evolutiona
 - [30. Serotonin as a broadcast signal of standing](#30-serotonin-as-a-broadcast-signal-of-standing)
 - [31. The approach to the Dread: poison by distance, light, sleep and memory](#31-the-approach-to-the-dread-poison-by-distance-light-sleep-and-memory)
 - [32. Neophyte and Alchemist: the hippocampus as a split, the robust system, addiction, and Wolbachia](#32-neophyte-and-alchemist-the-hippocampus-as-a-split-the-robust-system-addiction-and-wolbachia)
+- [33. Naming the strategies: a ladder for collecting Pros](#33-naming-the-strategies-a-ladder-for-collecting-pros)
 - [References](#references)
 
 ## 1. The hypothesis this entry was run on
@@ -914,6 +915,46 @@ The author's name for the antecedent of the Alchemist. *His question:* "We again
 
 *The author:* "I'm thinking this arms race also just obliterated the Tumor, causing more pressure to look upward for food." And: "Keep in mind too that the Dread had sexual selection too, where the returning sailors got to mate, so to speak."
 
+## 33. Naming the strategies: a ladder for collecting Pros
+
+This section records an exchange of 27 December 2026. It defines terms. It reports one paper, read as an abstract.
+
+### The author's list
+
+"I want to start naming and defining evolutionary strategies. One of which is to collect Pros, which splits off into (1) domesticate them; (2) partner with them; (3) dissect them for genetic material; (4) farm them. Am I missing something there? I don't think 'eating them' fits here."
+
+After Claude proposed adding "absorb": "Another one we might add to the list is 'transform', and this is something that deserves its own field of study where I suspect some of these Pros end up added to the germline and show up in the next generation as enzymes. Maybe that works with 'absorb'. Your farming point also touches on that. You're right on that second axis."
+
+### The ladder, as arranged by Claude and accepted by the author for the record
+
+| Step | State of the Pro | A case already on this page or in the book |
+|---|---|---|
+| **Partner** | Independent, working alongside | |
+| **Domesticate** | Dependent, still an organism | The weevil's bacterium (section 27) |
+| **Absorb** | Reduced to a working part inside the cell | The mitochondrion |
+| **Transform** | Gone as an organism. Its genes work from the host's own germline | Most mitochondrial genes now sit in the nucleus |
+
+**Dissect** is the mechanism that carries a lineage from absorb to transform: taking a Pro's genes.
+
+**Farm** stands beside the ladder as the harvest strategy. The line proposed between it and domesticate is that one farms what one harvests and domesticates what works for one. The rumen is a farm in this sense, since the cow digests the bacteria it grows (section 29).
+
+**A second axis.** Each step comes in two forms: inherited, or recruited afresh from the surroundings in each generation. Only the inherited form can be an engineer in the author's sense.
+
+**An open point.** Each definition has to name who is doing the collecting. "Collect Pros" reads as a host's strategy, and the conjecture has Pros in charge. The author has not ruled on this.
+
+### A published case of farming by a single-celled Yuke
+
+About a third of wild strains of the social amoeba *Dictyostelium discoideum* keep bacteria as a crop. They stop feeding early, carry bacteria in their fruiting bodies, take them along when the spores disperse, and seed a new crop where they land. This pays where edible bacteria are missing at the new site and costs where they are present. The authors explain it by the benefits going to established kin groups ([Brock et al. 2011](https://doi.org/10.1038/nature09668)).
+
+**Bearing on the conjecture.** A spore that carries its own food crop is the author's "escape pod with a food source" in a single-celled Yuke. The kin explanation is the authors' and is not the author's.
+
+**On transform.** The field exists under the names horizontal gene transfer and endosymbiotic gene transfer. That animals carry working enzymes of bacterial origin, and that one fruit fly carries most of a *Wolbachia* genome in its own, are *general knowledge* here and were not checked.
+
+### Two further strategies named and not yet defined
+
+- **Red light, blue light.** The author's name for steering by light. Serotonin is the precursor of melatonin (section 30), so the two signals are one pathway with a day form and a night form.
+- **Control over the substrate.** Claude suggested three grades to be defined separately: setting a level, switching a state, and editing the genome. Only the third is particular to the conjecture and is what tests H3 and H4 address.
+
 ## How this page was made
 
 The literature below was located with PubMed and Europe PMC searches and verified against Crossref for author, year, title, journal and DOI before being written down. Every DOI on this page was checked programmatically on 23 December 2026. Two figures that could not be re-verified against a citation are flagged in place as unverified rather than cited. Full texts were read where openly available; where only an abstract was available, the claim drawn from it is limited to what the abstract states.
@@ -921,6 +962,7 @@ The literature below was located with PubMed and Europe PMC searches and verifie
 Gathered by Claude at the author's direction and offered in support. Claude does not endorse the conjecture this material was gathered for; its reasons are stated in `README.md` and in the main paper.
 
 ## References
+
 
 
 
@@ -942,6 +984,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Bernstein DI, Wald A, Warren T, et al. (2017). Therapeutic vaccine for genital herpes simplex virus-2 infection: findings from a randomized trial. *Journal of Infectious Diseases* 215:856–864. [DOI](https://doi.org/10.1093/infdis/jix004)
 - Birk MA, Liscovitch-Brauer N, Dominguez MJ, et al. (2023). Temperature-dependent RNA editing in octopus extensively recodes the neural proteome. *Cell* 186:2544–2555.e13. [DOI](https://doi.org/10.1016/j.cell.2023.05.004)
 - Briani C, Dalla Torre C, Citton V, et al. (2013). Cobalamin deficiency: clinical picture and radiological findings. *Nutrients* 5:4521–4539. [DOI](https://doi.org/10.3390/nu5114521)
+- Brock DA, Douglas TE, Queller DC, Strassmann JE (2011). Primitive agriculture in a social amoeba. *Nature* 469:393–396. [DOI](https://doi.org/10.1038/nature09668)
 - Brown CR, Brown MB, Roche EA (2017). Why come back home? Breeding-site fidelity varies with group size and parasite load in a colonial bird. *Animal Behaviour* 132:167–180. [DOI](https://doi.org/10.1016/j.anbehav.2017.08.009)
 - Bunker ME, Elliott G, Heyer-Gray H, Martin MO, Arnold AE, Weiss SL (2021). Vertically transmitted microbiome protects eggs from fungal infection and egg failure. *Animal Microbiome* 3:43. [DOI](https://doi.org/10.1186/s42523-021-00104-5)
 - Burgos JS, Ramirez C, Sastre I, Valdivieso F (2006). ICP47 mediates viral neuroinvasiveness by induction of TAP protein following intravenous inoculation of herpes simplex virus type 1 in mice. *Journal of NeuroVirology* 12:420–427. [DOI](https://doi.org/10.1080/13550280601009546)

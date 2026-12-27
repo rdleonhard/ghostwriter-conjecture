@@ -44,6 +44,8 @@ A note on model provenance, at the author's request: the main paper (`evolutiona
 - [28. Words for the hull serving its resident, and goitre as a candidate case](#28-words-for-the-hull-serving-its-resident-and-goitre-as-a-candidate-case)
 - [29. What the Alchemist made: the halogen reaction, the cow, and a prediction not yet run](#29-what-the-alchemist-made-the-halogen-reaction-the-cow-and-a-prediction-not-yet-run)
 - [30. Serotonin as a broadcast signal of standing](#30-serotonin-as-a-broadcast-signal-of-standing)
+- [31. The approach to the Dread: poison by distance, light, sleep and memory](#31-the-approach-to-the-dread-poison-by-distance-light-sleep-and-memory)
+- [32. Neophyte and Alchemist: the hippocampus as a split, the robust system, addiction, and Wolbachia](#32-neophyte-and-alchemist-the-hippocampus-as-a-split-the-robust-system-addiction-and-wolbachia)
 - [References](#references)
 
 ## 1. The hypothesis this entry was run on
@@ -825,6 +827,93 @@ Claude first read the laager sentence as starvation of the animal. *The author's
 
 **The claim to test.** That hippocampal activity sets the output of the raphe nuclei.
 
+## 31. The approach to the Dread: poison by distance, light, sleep and memory
+
+This section and the next record an exchange of 27 December 2026. Papers were read as abstracts only. Statements marked *general knowledge* were not checked against a source.
+
+### The author's picture
+
+"So we would want to know where the toxin layers would be from the Dread ... Do we care about harm to the substrate? Sure, but the real devastating intolerable harm would be to the microbes controlling the substrate ... This is the development of the Alchemist, needing to, at each layer, convert the toxins into something it can process to keep the crew alive. I'd imagine the 'egg as escape pod' is a very common strategy during this time. Basically you have the golem absorb and process toxins as much as possible while the microbes feast, then bail when things get too toxic and start over again. The crew also gains members during this time, finding different specialists Pros to ride along with. As we get higher and higher through the layers of toxins, the substrate attaches. We've achieved the Alchemist. Paint the picture of what this looks like chemically."
+
+### What the chemistry gives: layers by distance from the alga
+
+| Layer | What the alga puts there | What it hits | An answer that exists in living things |
+|---|---|---|---|
+| **Far field** | Bromoform and related small halogen compounds, which dissolve and drift | Pros. These compounds inhibit methane formation by reacting with the reduced B12-type cofactors that carry a methyl group ([Ungerfeld & Cancino-Padilla 2026](https://doi.org/10.1016/j.animal.2026.101994)) | Organohalide-respiring bacteria use halogenated compounds as the end point of respiration, with a B12-type cofactor at the active site of the enzyme ([Schubert et al. 2018](https://doi.org/10.1093/femsec/fiy035)) |
+| **Near field** | Halogenated furanones | Pros. The furanones of the red alga *Delisea pulchra* compete with a bacterial signal molecule and interfere with quorum sensing, swarming and communication between species ([Rasmussen et al. 2000](https://doi.org/10.1099/00221287-146-12-3237)) | Not searched |
+| **Contact** | Peroxide and reactive bromine (section 29) | Any cell that touches it | Taurine. In the white cells that make reactive chlorine and bromine, taurine is present at 15 to 19 millimolar and is halogenated by them ([Heller 2008](https://doi.org/10.1002/cmdc.200800257)). Animals also run the reaction themselves to cross-link collagen (section 29) |
+| **Ingestion** | Kainic acid, made in red algae by a two-enzyme pathway whose genes are clustered in two species ([Chekan et al. 2019](https://doi.org/10.1002/anie.201902910)) | Nerve cells, through a glutamate receptor | Not searched |
+
+**What this supports.** The two outer layers are documented attacks on prokaryotes, one on B12 chemistry and one on signalling, so an approaching animal would lose its crew before its own cells were harmed. B12 runs through the approach: the far-field poison attacks B12-dependent enzymes, and the bacteria able to live on halogen compounds use a B12-type cofactor to do it. Taurine, which was on the author's list in section 29 without a role, has one here.
+
+**What it does not.** Each answer exists somewhere in nature. Nothing shows they were assembled in one lineage in this order, or that eggs were used to retreat between layers. Those are the author's claims. A prediction that follows, not yet worded or run: animals living on red algae carry halogen-respiring bacteria.
+
+### Light: blue as the all clear
+
+Claude first said that water absorbs red light near the surface and that red algae are the deep specialists, so an approach would be downward (*general knowledge*). *The author's correction:* "you have to look at it from the animal perspective. Blue is 'all clear'. If it's absorbed by the Dread, that means its a warning." Claude withdrew the point. With the Dread overhead, its pigment removes the blue-green band from the light below it, so loss of blue marks its presence.
+
+### Sleep
+
+*The author:* "the bottleneck described by it is an emergency signal sent to the substrate to cease all activity ... 'Don't move, just quietly sink'. That is the origin of sleep and why all complex life has that as base mechanics." And of his earlier statement that melatonin was the first trick: "perhaps that went too far. Likely the first trick was the ascent, and melatonin was the decent."
+
+**Published.** In the larva of a marine worm, melatonin is made in brain photoreceptors under a light-set clock and released at night. It changes the firing of the nerve cells that drive the swimming cilia, and the authors propose that it adjusts the vertical position of zooplankton in response to light. They describe melatonin as present throughout animals ([Tosches et al. 2014](https://doi.org/10.1016/j.cell.2014.07.042)).
+
+**Not checked.** That sleep-like states are reported in jellyfish and *Hydra* and that melatonin promotes them (*general knowledge*).
+
+### Memory
+
+Claude reported that a close relative of kainic acid, domoic acid, causes amnesic shellfish poisoning and a delayed epilepsy of the temporal lobe in humans and sea lions ([Ramsdell & Gulland 2014](https://doi.org/10.3390/md12031185)), and that the hippocampus is the classic site of damage from both compounds (*general knowledge*). Domoic acid was first isolated from a red alga, though present-day poisonings come from diatoms (*general knowledge*).
+
+*The author:* "Ros's predecessors may have evolved a mechanism to store memory (like, stay exactly this far away for this amount of time, then go up this much and stay until this signal). Then the Dread evolves a chemical to wipe that memory. I wonder if we're able to test this in the fossil record with whether kainic acid developed shortly after the hippocampus."
+
+**Claude's note.** Neither a small molecule nor soft brain tissue fossilises usefully, but the order can be tested by dating the algal genes against the animals that have a hippocampus. A rival reading exists (*general knowledge*): the receptor that kainic acid overdrives is far older than the hippocampus, and the alga it was first found in was a traditional worm remedy, so the toxin may have evolved against small grazing invertebrates with memory loss in vertebrates as a side effect.
+
+**Wording offered and not adopted.** "The red-algal pathway for kainic acid arose after the first animals with a hippocampus, not before. The toxin acts more strongly on the hippocampal form of the receptor than on the forms found in animals without a hippocampus." *The author declined the second sentence:* "I don't know if the acid evolved to better target the Alchemist antecedent (the 'Neophyte'). It could've been a potency thing where the acid just had to get stronger and stronger." Without it the dating cannot separate the two readings. Kainic acid is therefore kept as an illustration of the contest and is not offered as a test.
+
+## 32. Neophyte and Alchemist: the hippocampus as a split, the robust system, addiction, and Wolbachia
+
+### A new term: the Neophyte
+
+The author's name for the antecedent of the Alchemist. *His question:* "We again reach the hippocampus though. Is that an important split in of itself? The Neophyte that never becomes the Alchemist splits off into something else? I would imagine the Dread wrecking several species that simply tap out and do something else."
+
+**Claude's suggestion.** A hippocampus exists only in the backboned animals. Insects and octopuses have memory organs of separate origin (*general knowledge*). The thyroid line (section 29) and the hippocampus therefore mark the same branch, and one reading fits the animal tree without setting it aside:
+
+| Stage | Who | What they have |
+|---|---|---|
+| Neophyte | The ancestor of the two-sided animals | Sleep, melatonin, the bromine cross-link |
+| Tapped out | Insects, slugs, worms | The Neophyte's equipment, taken elsewhere |
+| Alchemist | The line leading to the backboned animals | The iodine organ, then the hippocampus |
+
+**The author's ruling, 27 December 2026:** none yet. "On the ruling about insects, I don't really know enough about their systems to make a call here. They would have a version of the Ghost, and they do in wolbachia. I wonder if wolbachia and ghost split prior to the alchemist."
+
+### Wolbachia as the insect's Ghost
+
+**Published.** *Wolbachia* is an alphaproteobacterium and the most abundant inherited intracellular bacterium. In arthropods its infections are typically transient on evolutionary timescales, and co-divergence of host and bacterium is thought to be rare. The two main arthropod lineages of *Wolbachia* are estimated to have originated about 200 million years ago, an age that coincides with the diversification of many insect groups ([Gerth & Bleidorn 2016](https://doi.org/10.1038/nmicrobiol.2016.241)).
+
+**What that means for the author's question.**
+
+- *In favour:* it is the same class of bacterium that test H1 looks for in the hippocampus, and it is inherited.
+- *Against Wolbachia as an insect Ghost:* insects are far older than 200 million years (*general knowledge*), so their body plan was in place before these lineages existed. And an engineer has to stay with its line, where *Wolbachia* mostly comes and goes. The cases where a host cannot do without it are the exceptions listed in section 23.
+- *On the split:* it cannot be dated until a hippocampal bacterium is found and sequenced. The claim would then read: its line and *Wolbachia*'s diverged before insects and backboned animals did. That is recorded as a possible prediction, not worded finally and not run.
+
+### The robust system
+
+*The author:* "at a certain point of this battle we reach a singularity where Ros can process whatever the Dread throws at it. The Apothecary becomes dominated by the Alchemist. It can't innovate a new poison that Ros can't process. This leads to Ros have a very robust system that can handle many chemicals, and even new ones that it couldn't possibly have been exposed to. This clearly has limitations, but it's what Ros has that nothing else does. That, and an drug addiction."
+
+**Published, with land plants in the Dread's role.** The diversity of the cytochrome P450 drug-metabolising enzymes is attributed to continuous coevolution between plants producing defensive chemicals and animals answering with new enzymes to detoxify them. The authors call it animal-plant warfare ([Gonzalez & Nebert 1990](https://doi.org/10.1016/0168-9525(90)90174-5)).
+
+**Claude's note.** "What Ros has that nothing else does" does not hold as stated. These enzymes occur across all life, and insects use them to defeat new pesticides within a few generations (*general knowledge*). If insects are not Ros, the system is not exclusive to Ros. A comparative form could be tested and has not been: that Ros lineages have a broader and more inducible system than sponges, comb jellies and jellyfish.
+
+### The addiction
+
+**Published as a paradox.** The most commonly used drugs are plant neurotoxins that evolved to punish animals for eating them, yet humans seek them out. The authors call this a paradox for theories of drug reward and suggest humans may have evolved to counter-exploit the toxins ([Sullivan, Hagen & Hammerstein 2008](https://doi.org/10.1098/rspb.2007.1673)).
+
+**Claude's note.** The author's claim needs what theirs does not: a named red-algal compound and the receptor it acts on.
+
+### Recorded without sources
+
+*The author:* "I'm thinking this arms race also just obliterated the Tumor, causing more pressure to look upward for food." And: "Keep in mind too that the Dread had sexual selection too, where the returning sailors got to mate, so to speak."
+
 ## How this page was made
 
 The literature below was located with PubMed and Europe PMC searches and verified against Crossref for author, year, title, journal and DOI before being written down. Every DOI on this page was checked programmatically on 23 December 2026. Two figures that could not be re-verified against a citation are flagged in place as unverified rather than cited. Full texts were read where openly available; where only an abstract was available, the claim drawn from it is limited to what the abstract states.
@@ -832,6 +921,7 @@ The literature below was located with PubMed and Europe PMC searches and verifie
 Gathered by Claude at the author's direction and offered in support. Claude does not endorse the conjecture this material was gathered for; its reasons are stated in `README.md` and in the main paper.
 
 ## References
+
 
 
 
@@ -861,6 +951,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Carter-Franklin JN, Butler A (2004). Vanadium bromoperoxidase-catalyzed biosynthesis of halogenated marine natural products. *Journal of the American Chemical Society* 126:15060–15066. [DOI](https://doi.org/10.1021/ja047925p)
 - Chang ST, et al. (2026). Anti-herpetic treatment reduces dementia risk: a systematic review and meta-analysis. *Journal of Alzheimer's Disease*. [DOI](https://doi.org/10.1177/13872877251409323)
 - Chapman PA, Hudson D, Morgan XC, Beck CW (2024). The role of family and environment in determining the skin bacterial communities of captive aquatic frogs, *Xenopus laevis*. *FEMS Microbiology Ecology* 100:fiae131. [DOI](https://doi.org/10.1093/femsec/fiae131)
+- Chekan JR, McKinnie SMK, Moore ML, Poplawski SG, Michael TP, Moore BS (2019). Scalable biosynthesis of the seaweed neurochemical, kainic acid. *Angewandte Chemie International Edition* 58:8454–8457. [DOI](https://doi.org/10.1002/anie.201902910)
 - Chernet BT, Levin M (2014). Transmembrane voltage potential of somatic cells controls oncogene-mediated tumorigenesis at long-range. *Oncotarget* 5:3287–3306. [DOI](https://doi.org/10.18632/oncotarget.1935)
 - Chhadva P, Lee T, Sarantopoulos CD, et al. (2015). Human tear serotonin levels correlate with symptoms and signs of dry eye. *Ophthalmology* 122:1675–1680. [DOI](https://doi.org/10.1016/j.ophtha.2015.04.010)
 - Contopoulos-Ioannidis DG, Gianniki M, Ai-Nhi Truong A, Montoya JG (2022). Toxoplasmosis and schizophrenia: a systematic review and meta-analysis of prevalence and associations and future directions. *Psychiatric Research and Clinical Practice* 4:48–60. [DOI](https://doi.org/10.1176/appi.prcp.20210041)
@@ -886,12 +977,15 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Gantois I, Ducatelle R, Pasmans F, Haesebrouck F, Gast R, Humphrey TJ, Van Immerseel F (2009). Mechanisms of egg contamination by *Salmonella* Enteritidis. *FEMS Microbiology Reviews* 33:718–738. [DOI](https://doi.org/10.1111/j.1574-6976.2008.00161.x)
 - Garolla A, Pizzol D, Bertoldo A, Menegazzo M, Barzon L, Foresta C (2013). Sperm viral infection and male infertility: focus on HBV, HCV, HIV, HPV, HSV, HCMV, and AAV. *Journal of Reproductive Immunology* 100:20–29. [DOI](https://doi.org/10.1016/j.jri.2013.03.004)
 - Genise JF, Sarzetti LC (2011). Fossil cocoons associated with a dinosaur egg from Patagonia, Argentina. *Palaeontology* 54:815–823. [DOI](https://doi.org/10.1111/j.1475-4983.2011.01064.x)
+- Gerth M, Bleidorn C (2016). Comparative genomics provides a timeframe for *Wolbachia* evolution and exposes a recent biotin synthesis operon transfer. *Nature Microbiology* 2:16241. [DOI](https://doi.org/10.1038/nmicrobiol.2016.241)
+- Gonzalez FJ, Nebert DW (1990). Evolution of the P450 gene superfamily: animal-plant 'warfare', molecular drive and human genetic differences in drug oxidation. *Trends in Genetics* 6:182–186. [DOI](https://doi.org/10.1016/0168-9525(90)90174-5)
 - González-Montaña JR, Escalera-Valente F, Alonso AJ, et al. (2020). Relationship between vitamin B12 and cobalt metabolism in domestic ruminant: an update. *Animals* 10:1855. [DOI](https://doi.org/10.3390/ani10101855)
 - Graham ER, Fay SA, Davey A, Sanders RW (2013). Intracapsular algae provide fixed carbon to developing embryos of the salamander *Ambystoma maculatum*. *Journal of Experimental Biology* 216:452–459. [DOI](https://doi.org/10.1242/jeb.076711)
 - Grossnickle DM, Smith SM, Wilson GP (2019). Untangling the multiple ecological radiations of early mammals. *Trends in Ecology & Evolution* 34:936–949. [DOI](https://doi.org/10.1016/j.tree.2019.05.008)
 - Guidi R, Levi L, Rouf SF, Puiac S, Rhen M, Frisan T (2016). Bacterial genotoxin functions as immune-modulator and promotes host survival. *Microbial Cell* 3:355–357. [DOI](https://doi.org/10.15698/mic2016.08.520)
 - Halimi H, et al. (2025). The roles of functional bacterial amyloids in neurological physiology and pathophysiology: pros and cons for neurodegeneration. *Microbial Pathogenesis* 200:107363. [DOI](https://doi.org/10.1016/j.micpath.2025.107363)
 - Hardie J, Leckstein P (2007). Antibiotics, primary symbionts and wing polyphenism in three aphid species. *Insect Biochemistry and Molecular Biology* 37:886–890. [DOI](https://doi.org/10.1016/j.ibmb.2007.05.005)
+- Heller A (2008). Apoptosis-inducing high NO concentrations are not sustained either in nascent or in developed cancers. *ChemMedChem* 3:1493–1499. [DOI](https://doi.org/10.1002/cmdc.200800257)
 - Herrera-Rincon C, Paré JF, Martyniuk CJ, et al. (2020). An in vivo brain-bacteria interface: the developing brain as a key regulator of innate immunity. *NPJ Regenerative Medicine* 5:2. [DOI](https://doi.org/10.1038/s41536-020-0087-2)
 - Hoffman EA, Rowe TB (2018). Jurassic stem-mammal perinates and the origin of mammalian reproduction and growth. *Nature* 561:104–108. [DOI](https://doi.org/10.1038/s41586-018-0441-3)
 - Hosokawa T, Koga R, Kikuchi Y, Meng XY, Fukatsu T (2010). *Wolbachia* as a bacteriocyte-associated nutritional mutualist. *PNAS* 107:769–774. [DOI](https://doi.org/10.1073/pnas.0911476107)
@@ -942,7 +1036,9 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Rabsch W, Hargis BM, Tsolis RM, Kingsley RA, Hinz K-H, Tschäpe H, Bäumler AJ (2000). Competitive exclusion of *Salmonella* Enteritidis by *Salmonella* Gallinarum in poultry. *Emerging Infectious Diseases* 6:443–448. [DOI](https://doi.org/10.3201/eid0605.000501)
 - Radolf JD, Strle K, Lemieux JE, Strle F (2021). Lyme disease in humans. *Current Issues in Molecular Biology* 42:333–384. [DOI](https://doi.org/10.21775/cimb.042.333)
 - Raleigh MJ, McGuire MT, Brammer GL, Pollack DB, Yuwiler A (1991). Serotonergic mechanisms promote dominance acquisition in adult male vervet monkeys. *Brain Research* 559:181–190. [DOI](https://doi.org/10.1016/0006-8993(91)90001-c)
+- Ramsdell JS, Gulland FM (2014). Domoic acid epileptic disease. *Marine Drugs* 12:1185–1207. [DOI](https://doi.org/10.3390/md12031185)
 - Rana S, et al. (2021). Activation of epigenetic regulator KDM6B by *Salmonella* Typhimurium enables chronic infections. *Gut Microbes* 13:1986665. [DOI](https://doi.org/10.1080/19490976.2021.1986665)
+- Rasmussen TB, Manefield M, Andersen JB, et al. (2000). How *Delisea pulchra* furanones affect quorum sensing and swarming motility in *Serratia liquefaciens* MG1. *Microbiology* 146:3237–3244. [DOI](https://doi.org/10.1099/00221287-146-12-3237)
 - Rook N, Letzner S, Packheiser J, Güntürkün O, Beste C (2023). Neuronal circuits within the homing pigeon hippocampal formation. *Journal of Comparative Neurology* 531:790–813. [DOI](https://doi.org/10.1002/cne.25462)
 - Ruta M, Coates MI, Quicke DLJ (2003). Early tetrapod relationships revisited. *Biological Reviews* 78:251–345. [DOI](https://doi.org/10.1017/s1464793102006103)
 - Saadatpour F, et al. (2025). Neuroprotection effect of HSV-1 LAT-derived miR-H2 and miR-H3 associated with Tau and alpha-synuclein downregulation. *Brain Research Bulletin* 231:111506. [DOI](https://doi.org/10.1016/j.brainresbull.2025.111506)
@@ -951,6 +1047,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Sarmiento-Ramírez JM, van der Voort M, Raaijmakers JM, Diéguez-Uribeondo J (2014). Global distribution of two fungal pathogens threatening endangered sea turtles. *PLoS ONE* 9:e85853. [DOI](https://doi.org/10.1371/journal.pone.0085853)
 - Sassera D, Beninati T, Bandi C, Bouman EAP, Sacchi L, Fabbi M, Lo N (2006). '*Candidatus* Midichloria mitochondrii', an endosymbiont of the tick *Ixodes ricinus* with a unique intramitochondrial lifestyle. *International Journal of Systematic and Evolutionary Microbiology* 56:2535–2540. [DOI](https://doi.org/10.1099/ijs.0.64386-0)
 - Satterfield DA, Maerz JC, Altizer S (2015). Loss of migratory behaviour increases infection risk for a butterfly host. *Proceedings of the Royal Society B* 282:20141734. [DOI](https://doi.org/10.1098/rspb.2014.1734)
+- Schubert T, Adrian L, Sawers RG, Diekert G (2018). Organohalide respiratory chains: composition, topology and key enzymes. *FEMS Microbiology Ecology* 94:fiy035. [DOI](https://doi.org/10.1093/femsec/fiy035)
 - Schäberle TF, Schiefer A, Schmitz A, König GM, Hoerauf A, Pfarr K (2014). Corallopyronin A — a promising antibiotic for treatment of filariasis. *International Journal of Medical Microbiology* 304:72–78. [DOI](https://doi.org/10.1016/j.ijmm.2013.08.010)
 - Shaw AK, Binning SA (2016). Migratory recovery from infection as a selective pressure for the evolution of migration. *The American Naturalist* 187:491–501. [DOI](https://doi.org/10.1086/685386)
 - Shen LR, Lai CQ, Feng X, et al. (2010). *Drosophila* lacks C20 and C22 PUFAs. *Journal of Lipid Research* 51:2985–2992. [DOI](https://doi.org/10.1194/jlr.M008524)
@@ -962,6 +1059,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Steele MI, Moran NA (2021). Evolution of interbacterial antagonism in bee gut microbiota reflects host and symbiont diversification. *mSystems* 6:e00063-21. [DOI](https://doi.org/10.1128/mSystems.00063-21)
 - Steentjes A, Veldman KT, Mevius DJ, Landman WJM (2002). Molecular epidemiology of unilateral amyloid arthropathy in broiler breeders associated with *Enterococcus faecalis*. *Avian Pathology* 31:31–39. [DOI](https://doi.org/10.1080/03079450120106606)
 - Stocker MR, Nesbitt SJ, Kligman BT, et al. (2019). The earliest equatorial record of frogs from the Late Triassic of Arizona. *Biology Letters* 15:20180922. [DOI](https://doi.org/10.1098/rsbl.2018.0922)
+- Sullivan RJ, Hagen EH, Hammerstein P (2008). Revealing the paradox of drug reward in human evolution. *Proceedings of the Royal Society B* 275:1231–1241. [DOI](https://doi.org/10.1098/rspb.2007.1673)
 - Sun XH, et al. (2025). Human papillomavirus infection in males: implications for fertility, assisted reproductive outcomes, and vaccination strategies. *Virology Journal* 22:203. [DOI](https://doi.org/10.1186/s12985-025-02833-4)
 - Tanaka K, Zelenitsky DK, Therrien F (2015). Eggshell porosity provides insight on evolution of nesting in dinosaurs. *PLoS ONE* 10:e0142829. [DOI](https://doi.org/10.1371/journal.pone.0142829)
 - Taylor MJ, Bandi C, Hoerauf A (2005). *Wolbachia* bacterial endosymbionts of filarial nematodes. *Advances in Parasitology* 60:245–284. [DOI](https://doi.org/10.1016/S0065-308X(05)60004-8)
@@ -969,8 +1067,10 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Teitelbaum CS, Huang S, Hall RJ, Altizer S (2018). Migratory behaviour predicts greater parasite diversity in ungulates. *Proceedings of the Royal Society B* 285:20180089. [DOI](https://doi.org/10.1098/rspb.2018.0089)
 - Thiagarajan D, Saeed AM, Asem EK (1994). Mechanism of transovarian transmission of *Salmonella enteritidis* in laying hens. *Poultry Science* 73:89–98. [DOI](https://doi.org/10.3382/ps.0730089)
 - Thomson NR, Clayton DJ, Windhorst D, et al. (2008). Comparative genome analysis of *Salmonella* Enteritidis PT4 and *Salmonella* Gallinarum 287/91 provides insights into evolutionary and host adaptation pathways. *Genome Research* 18:1624–1637. [DOI](https://doi.org/10.1101/gr.077404.108)
+- Tosches MA, Bucher D, Vopalensky P, Arendt D (2014). Melatonin signaling controls circadian swimming behavior in marine zooplankton. *Cell* 159:46–57. [DOI](https://doi.org/10.1016/j.cell.2014.07.042)
 - Trevelline BK, Kohl KD (2022). The gut microbiome influences host diet selection behavior. *PNAS* 119:e2117537119. [DOI](https://doi.org/10.1073/pnas.2117537119)
 - Tsai CJ, Sun Pan B (2012). Identification of sulfoglycolipid bioactivities and characteristic fatty acids of marine macroalgae. *Journal of Agricultural and Food Chemistry* 60:8404–8410. [DOI](https://doi.org/10.1021/jf302241d)
+- Ungerfeld EM, Cancino-Padilla N (2026). Interaction of vitamin B12 with bromoform, other halogenated methane analogues, and *Asparagopsis* on methanogenesis in mixed ruminal cultures. *Animal* 20:101994. [DOI](https://doi.org/10.1016/j.animal.2026.101994)
 - Vigneron A, Masson F, Vallier A, et al. (2014). Insects recycle endosymbionts when the benefit is over. *Current Biology* 24:2267–2273. [DOI](https://doi.org/10.1016/j.cub.2014.07.065)
 - Voss G, Rosenthal JJC (2023). High-level RNA editing diversifies the coleoid cephalopod brain proteome. *Briefings in Functional Genomics* 22:525–532. [DOI](https://doi.org/10.1093/bfgp/elad034)
 - Walther DJ, Bader M (2003). A unique central tryptophan hydroxylase isoform. *Biochemical Pharmacology* 66:1673–1680. [DOI](https://doi.org/10.1016/s0006-2952(03)00556-2)

@@ -36,6 +36,7 @@ A note on model provenance, at the author's request: the main paper (`evolutiona
 - [20. The gut flush: a bacterium that makes the host purge its own microbiota](#20-the-gut-flush-a-bacterium-that-makes-the-host-purge-its-own-microbiota)
 - [21. The tick's engineer is injected into the mammal it feeds on](#21-the-ticks-engineer-is-injected-into-the-mammal-it-feeds-on)
 - [22. Unknown microbes the standard methods miss: the blood, not the brain](#22-unknown-microbes-the-standard-methods-miss-the-blood-not-the-brain)
+- [23. Antibiotics and fertility: four animals that stop breeding when their crew is killed](#23-antibiotics-and-fertility-four-animals-that-stop-breeding-when-their-crew-is-killed)
 - [References](#references)
 
 ## 1. The hypothesis this entry was run on
@@ -550,6 +551,27 @@ No herpesvirus has been shown to edit a host genome to the host's benefit or to 
 
 **What it does not establish.** That anything lives in a healthy brain. The DNA was in blood, which carries fragments from the gut, the skin and the mouth, so the sources may be ordinary residents of the body's surfaces. Cell-free DNA is not a living cell at a fixed address, which is what H1 names. The 188 were patients and not healthy donors. The abstract reports new bacteria and viruses broadly and does not single out the alphaproteobacteria. Both papers were read as abstracts only.
 
+## 23. Antibiotics and fertility: four animals that stop breeding when their crew is killed
+
+**The author's question, 26 December 2026.** Having asked whether antiviral drugs harm mammalian reproduction, and been told that the ones that do are the nucleoside analogues that hit any dividing tissue while the virus-specific drugs do not, he asked the same question of antibiotics. The answer divides along a line that matters to the conjecture: by whether the animal carries an inherited bacterium.
+
+### In humans, the effect is small and poorly evidenced
+
+A review of antimicrobials and male reproduction states that antibiotics have long been suspected of contributing to male infertility and that there are remarkably limited data to support that premise. It finds minimal human data for reduced semen quality with nitrofurantoin, ciprofloxacin, ofloxacin and sulfamethoxazole; one antiparasitic drug, niridazole, shown to cause reversible spermatogenic arrest in 20 men with schistosomiasis; and the confound that the infections these drugs treat are themselves harmful to male reproduction, so that treatment often improves the measurements. Its conclusion is that the assumption of reproductive toxicity is common and the supporting evidence decidedly lacking ([Drobnis & Nangia 2017](https://doi.org/10.1007/978-3-319-69535-8_10)). The antiparasitic class is a separate matter: those drugs are designed to be toxic to eukaryotic cells, which is a property of their chemistry and not of the microbiology.
+
+### In animals with inherited bacteria, ordinary antibiotics sterilise the host
+
+- **Filarial nematodes.** The worms depend on *Wolbachia*, described as essential for normal development and fertility ([Taylor, Bandi & Hoerauf 2005](https://doi.org/10.1016/S0065-308X(05)60004-8)). Depleting it with doxycycline or rifampicin causes a permanent block in oogenesis, embryogenesis and development, and slow death of the adult worms ([Schäberle et al. 2014](https://doi.org/10.1016/j.ijmm.2013.08.010)). Doxycycline sterilises adult female worms, and this is now used in the field against river blindness ([Murdoch 2010](https://doi.org/10.1097/QCO.0b013e328336a256)).
+- **Bedbugs.** A *Wolbachia* strain lives in a dedicated organ, the bacteriome, and is transmitted vertically through the stem cell niche of the germarium to the oocytes. Eliminating it caused retarded growth and sterility of the host insect, and both were rescued by oral supplementation with B vitamins ([Hosokawa et al. 2010](https://doi.org/10.1073/pnas.0911476107)).
+- **Tsetse flies.** Work on the fly's *Wolbachia* was blocked for years because antibiotic treatment also damages the obligate mutualist *Wigglesworthia*, "without which the flies are sterile"; the authors obtained fertile symbiont-free lines only by feeding tetracycline together with yeast extract ([Alam et al. 2011](https://doi.org/10.1371/journal.ppat.1002415)).
+- **Aphids.** Destroying the primary symbiont *Buchnera* with antibiotic-treated host plants leads to inhibited growth and low or zero fecundity ([Hardie & Leckstein 2007](https://doi.org/10.1016/j.ibmb.2007.05.005)).
+
+**Why this was recorded.** It is the clearest published support for the conjecture's premise that an inherited prokaryote can be load-bearing for its host, and here the function it bears is reproduction itself. Four independent animal lineages cease to breed when a cheap antibiotic removes a bacterium that is passed down the germ line. In the bedbug the route of transmission is documented into the oocyte, which is the architecture the conjecture proposes.
+
+**What it does not establish, and the objection to state first.** In every case where the mechanism is known, it is nutritional. The bedbug's sterility was reversed by B vitamins and the tsetse's by yeast extract, which identifies the symbiont as a supplier and not an author. Nothing here shows a symbiont editing a host genome, and a critic is entitled to say the material shows only that some animals cannot feed themselves unaided, which is not in dispute. Mammals are absent from the list: antibiotics are taken by the course in enormous numbers with no fertility signal of this kind. The conjecture's answer is that the dependency can be bypassed by supplying what the symbiont made, and that its claim concerns novel adaptations across generations rather than an individual's capacity to conceive, but the asymmetry is real and should be met rather than left for a reader to find.
+
+**What it suggests to look for.** In the bedbug and the tsetse the dependency runs through a dedicated organ with germline transmission. Whether any mammal has such an organ has not been asked, because no one expects one. That is the same architecture named by [H1](TESTS.md#h1-one-alphaproteobacterium-in-a-healthy-hippocampus).
+
 ## How this page was made
 
 The literature below was located with PubMed and Europe PMC searches and verified against Crossref for author, year, title, journal and DOI before being written down. Every DOI on this page was checked programmatically on 23 December 2026. Two figures that could not be re-verified against a citation are flagged in place as unverified rather than cited. Full texts were read where openly available; where only an abstract was available, the claim drawn from it is limited to what the abstract states.
@@ -558,6 +580,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 
 ## References
 - Abby SS, Rocha EPC (2012). The non-flagellar type III secretion system evolved from the bacterial flagellum and diversified into host-cell adapted systems. *PLoS Genetics* 8:e1002983. [DOI](https://doi.org/10.1371/journal.pgen.1002983)
+- Alam U, Medlock J, Brelsfoard C, et al. (2011). *Wolbachia* symbiont infections induce strong cytoplasmic incompatibility in the tsetse fly *Glossina morsitans*. *PLoS Pathogens* 7:e1002415. [DOI](https://doi.org/10.1371/journal.ppat.1002415)
 - Altizer S, Bartel R, Han BA (2011). Animal migration and infectious disease risk. *Science* 331:296–302. [DOI](https://doi.org/10.1126/science.1194694)
 - Asante EA, Smidak M, Grimshaw A, et al. (2015). A naturally occurring variant of the human prion protein completely prevents prion disease. *Nature* 522:478–481. [DOI](https://doi.org/10.1038/nature14510)
 - Atoji Y, Wild JM (2016). Proposed homology of the dorsomedial subdivision and V-shaped layer of the avian hippocampus to Ammon's horn and dentate gyrus, respectively. *Hippocampus* 26:1608–1617. [DOI](https://doi.org/10.1002/hipo.22660)
@@ -578,6 +601,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - De Buck J, Van Immerseel F, Haesebrouck F, Ducatelle R (2004). Tubular glands of the isthmus are the predominant colonization site of *Salmonella* Enteritidis in the upper oviduct of laying hens. *Poultry Science* 83:352–358. [DOI](https://doi.org/10.1093/ps/83.3.352)
 - Del Bel Belluz L, Guidi R, Pateras IS, et al. (2016). The typhoid toxin promotes host survival and the establishment of a persistent asymptomatic infection. *PLoS Pathogens* 12:e1005528. [DOI](https://doi.org/10.1371/journal.ppat.1005528)
 - dos Reis M, Inoue J, Hasegawa M, Asher RJ, Donoghue PCJ, Yang Z (2012). Phylogenomic datasets provide both precision and accuracy in estimating the timescale of placental mammal phylogeny. *Proceedings of the Royal Society B* 279:3491–3500. [DOI](https://doi.org/10.1098/rspb.2012.0683)
+- Drobnis EZ, Nangia AK (2017). Antimicrobials and male reproduction. *Advances in Experimental Medicine and Biology* 1034:131–161. [DOI](https://doi.org/10.1007/978-3-319-69535-8_10)
 - Egan K, Hook LM, Naughton A, Friedman HM, Awasthi S (2020). Vaccines to prevent genital herpes. *Translational Research* 220:138–152. [DOI](https://doi.org/10.1016/j.trsl.2020.03.004)
 - Eimer WA, Vijaya Kumar DK, Navalpur Shanmugam NK, et al. (2018). Alzheimer's disease-associated β-amyloid is rapidly seeded by Herpesviridae to protect against brain infection. *Neuron* 99:56–63.e3. [DOI](https://doi.org/10.1016/j.neuron.2018.06.030)
 - Engel P, Vizcaino MI, Crawford JM (2015). Gut symbionts from distinct hosts exhibit genotoxic activity via divergent colibactin biosynthesis pathways. *Applied and Environmental Microbiology* 81:1502–1512. [DOI](https://doi.org/10.1128/AEM.03283-14)
@@ -589,7 +613,9 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Grossnickle DM, Smith SM, Wilson GP (2019). Untangling the multiple ecological radiations of early mammals. *Trends in Ecology & Evolution* 34:936–949. [DOI](https://doi.org/10.1016/j.tree.2019.05.008)
 - Guidi R, Levi L, Rouf SF, Puiac S, Rhen M, Frisan T (2016). Bacterial genotoxin functions as immune-modulator and promotes host survival. *Microbial Cell* 3:355–357. [DOI](https://doi.org/10.15698/mic2016.08.520)
 - Halimi H, et al. (2025). The roles of functional bacterial amyloids in neurological physiology and pathophysiology: pros and cons for neurodegeneration. *Microbial Pathogenesis* 200:107363. [DOI](https://doi.org/10.1016/j.micpath.2025.107363)
+- Hardie J, Leckstein P (2007). Antibiotics, primary symbionts and wing polyphenism in three aphid species. *Insect Biochemistry and Molecular Biology* 37:886–890. [DOI](https://doi.org/10.1016/j.ibmb.2007.05.005)
 - Hoffman EA, Rowe TB (2018). Jurassic stem-mammal perinates and the origin of mammalian reproduction and growth. *Nature* 561:104–108. [DOI](https://doi.org/10.1038/s41586-018-0441-3)
+- Hosokawa T, Koga R, Kikuchi Y, Meng XY, Fukatsu T (2010). *Wolbachia* as a bacteriocyte-associated nutritional mutualist. *PNAS* 107:769–774. [DOI](https://doi.org/10.1073/pnas.0911476107)
 - Ibi K, Murakami T, Goda WM, et al. (2015). Prevalence of amyloid deposition in mature healthy chickens in the flock that previously had outbreaks of vaccine-associated amyloidosis. *Journal of Veterinary Medical Science* 77:1241–1245. [DOI](https://doi.org/10.1292/jvms.15-0029)
 - Ibler AEM, ElGhazaly M, Naylor KL, Bulgakova NA, F El-Khamisy S, Humphreys D (2019). Typhoid toxin exhausts the RPA response to DNA replication stress driving senescence and *Salmonella* infection. *Nature Communications* 10:4040. [DOI](https://doi.org/10.1038/s41467-019-12064-1)
 - Iizuka M, Tsuji M, Yamamoto T, et al. (2021). Activation-induced cytidine deaminase is a possible regulator of cross-talk between oocytes and granulosa cells through GDF-9 and SCF feedback system. *Scientific Reports* 11:3833. [DOI](https://doi.org/10.1038/s41598-021-83529-x)
@@ -611,6 +637,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Mead S, Whitfield J, Poulter M, et al. (2008). Genetic susceptibility, evolution and the kuru epidemic. *Philosophical Transactions of the Royal Society B* 363:3741–3746. [DOI](https://doi.org/10.1098/rstb.2008.0087)
 - Mirchandani C, Wang P, Jacobs J, et al. (2024). Mixed *Wolbachia* infections resolve rapidly during in vitro evolution. *PLoS Pathogens* 20:e1012149. [DOI](https://doi.org/10.1371/journal.ppat.1012149)
 - Miura H, et al. (2025). Inherited chromosomally integrated HHV-6: diagnosis and clinical features. *Pediatric Infectious Disease Journal*. [DOI](https://doi.org/10.1097/INF.0000000000004890)
+- Murdoch ME (2010). Onchodermatitis. *Current Opinion in Infectious Diseases* 23:124–131. [DOI](https://doi.org/10.1097/QCO.0b013e328336a256)
 - Nakayama Y, Kamiie J, Watanabe G, Suzuki K, Murakami T (2017). Spontaneous, experimentally induced, and transmissible AA amyloidosis in Japanese quail (*Coturnix japonica*). *Veterinary Pathology* 54:912–921. [DOI](https://doi.org/10.1177/0300985817723692)
 - Oh JJ, et al. (2024). The anti-apoptotic function of HSV-1 LAT in neuronal cell cultures but not its function during reactivation correlates with expression of two small non-coding RNAs. *PLoS Pathogens* 20:e1012307. [DOI](https://doi.org/10.1371/journal.ppat.1012307)
 - Okamura M, Kamijima Y, Miyamoto T, Tani H, Sasai K, Baba E (2001). Differences among six *Salmonella* serovars in abilities to colonize reproductive organs and to contaminate eggs in laying hens. *Avian Diseases* 45(1):61–69. PMID 11332500. *(No DOI located; cite by PMID.)*
@@ -629,6 +656,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Sarmiento-Ramírez JM, van der Voort M, Raaijmakers JM, Diéguez-Uribeondo J (2014). Global distribution of two fungal pathogens threatening endangered sea turtles. *PLoS ONE* 9:e85853. [DOI](https://doi.org/10.1371/journal.pone.0085853)
 - Sassera D, Beninati T, Bandi C, Bouman EAP, Sacchi L, Fabbi M, Lo N (2006). '*Candidatus* Midichloria mitochondrii', an endosymbiont of the tick *Ixodes ricinus* with a unique intramitochondrial lifestyle. *International Journal of Systematic and Evolutionary Microbiology* 56:2535–2540. [DOI](https://doi.org/10.1099/ijs.0.64386-0)
 - Satterfield DA, Maerz JC, Altizer S (2015). Loss of migratory behaviour increases infection risk for a butterfly host. *Proceedings of the Royal Society B* 282:20141734. [DOI](https://doi.org/10.1098/rspb.2014.1734)
+- Schäberle TF, Schiefer A, Schmitz A, König GM, Hoerauf A, Pfarr K (2014). Corallopyronin A — a promising antibiotic for treatment of filariasis. *International Journal of Medical Microbiology* 304:72–78. [DOI](https://doi.org/10.1016/j.ijmm.2013.08.010)
 - Shaw AK, Binning SA (2016). Migratory recovery from infection as a selective pressure for the evolution of migration. *The American Naturalist* 187:491–501. [DOI](https://doi.org/10.1086/685386)
 - Shine R (2002). Reconstructing an adaptationist scenario: what selective forces favor the evolution of viviparity in montane reptiles? *The American Naturalist* 160:582–593. [DOI](https://doi.org/10.1086/342815)
 - Song Y, Powell JE, Wong JWH, et al. (2026). Colibactin produced by a honeybee gut symbiont mediates pathogen defence. *Nature Microbiology* 11:2408–2422. [DOI](https://doi.org/10.1038/s41564-026-02438-9)
@@ -637,6 +665,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Steentjes A, Veldman KT, Mevius DJ, Landman WJM (2002). Molecular epidemiology of unilateral amyloid arthropathy in broiler breeders associated with *Enterococcus faecalis*. *Avian Pathology* 31:31–39. [DOI](https://doi.org/10.1080/03079450120106606)
 - Sun XH, et al. (2025). Human papillomavirus infection in males: implications for fertility, assisted reproductive outcomes, and vaccination strategies. *Virology Journal* 22:203. [DOI](https://doi.org/10.1186/s12985-025-02833-4)
 - Tanaka K, Zelenitsky DK, Therrien F (2015). Eggshell porosity provides insight on evolution of nesting in dinosaurs. *PLoS ONE* 10:e0142829. [DOI](https://doi.org/10.1371/journal.pone.0142829)
+- Taylor MJ, Bandi C, Hoerauf A (2005). *Wolbachia* bacterial endosymbionts of filarial nematodes. *Advances in Parasitology* 60:245–284. [DOI](https://doi.org/10.1016/S0065-308X(05)60004-8)
 - Teitelbaum CS, Huang S, Hall RJ, Altizer S (2018). Migratory behaviour predicts greater parasite diversity in ungulates. *Proceedings of the Royal Society B* 285:20180089. [DOI](https://doi.org/10.1098/rspb.2018.0089)
 - Thiagarajan D, Saeed AM, Asem EK (1994). Mechanism of transovarian transmission of *Salmonella enteritidis* in laying hens. *Poultry Science* 73:89–98. [DOI](https://doi.org/10.3382/ps.0730089)
 - Thomson NR, Clayton DJ, Windhorst D, et al. (2008). Comparative genome analysis of *Salmonella* Enteritidis PT4 and *Salmonella* Gallinarum 287/91 provides insights into evolutionary and host adaptation pathways. *Genome Research* 18:1624–1637. [DOI](https://doi.org/10.1101/gr.077404.108)

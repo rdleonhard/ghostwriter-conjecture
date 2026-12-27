@@ -41,6 +41,9 @@ A note on model provenance, at the author's request: the main paper (`evolutiona
 - [25. Amphibians: an inherited crowd, an alga in the egg, and a hippocampus to search](#25-amphibians-an-inherited-crowd-an-alga-in-the-egg-and-a-hippocampus-to-search)
 - [26. From fish to frog, and a prediction about cravings](#26-from-fish-to-frog-and-a-prediction-about-cravings)
 - [27. Feeding the crew at any risk, and the weevil that digests its own](#27-feeding-the-crew-at-any-risk-and-the-weevil-that-digests-its-own)
+- [28. Words for the hull serving its resident, and goitre as a candidate case](#28-words-for-the-hull-serving-its-resident-and-goitre-as-a-candidate-case)
+- [29. What the Alchemist made: the halogen reaction, the cow, and a prediction not yet run](#29-what-the-alchemist-made-the-halogen-reaction-the-cow-and-a-prediction-not-yet-run)
+- [30. Serotonin as a broadcast signal of standing](#30-serotonin-as-a-broadcast-signal-of-standing)
 - [References](#references)
 
 ## 1. The hypothesis this entry was run on
@@ -710,6 +713,118 @@ Section 26 closed with Claude's note that an inherited resident's cravings shoul
 
 The author listed what the engineer would eat, on the supposition that its diet is whatever red algae supply: cholesterol, bromide, taurine, arachidonic acid and eicosapentaenoic acid. Only the two fatty acids were checked, against the single seaweed survey cited in section 25. That inherited bacteria move between insect species was stated by Claude from general knowledge; a search on 26 December did not retrieve a source and none is cited. No evidence was found of an inherited bacterium in an octopus, or of one passing from prey to predator there. The papers in this section were read as abstracts only.
 
+## 28. Words for the hull serving its resident, and goitre as a candidate case
+
+This section and the two after it record an exchange of 27 December 2026. Papers were read as abstracts only. Statements marked *general knowledge* were not checked against a source.
+
+### The vocabulary
+
+*The author:* "We need a word for the mechanism of complex life sacrificing its own interest for that of its microbes. It's going to become important to describe certain behavior we witness." And: "We need something like the evolutionary strategy of a colony protecting its queen."
+
+Terms proposed by Claude, none yet adopted by the author except where noted:
+
+| Term | Meaning proposed |
+|---|---|
+| **Tribute** | One cost or risk borne by the hull to supply something an inherited resident needs and the hull's own cells do not. |
+| **Fealty** | The standing strategy of which a tribute is one act: the hull feeds, shelters and defends the resident ahead of itself. |
+| **Principal** | The protected resident, in the sense used both in close protection and in the law of agency. The hull is its agent. |
+| **Screen** | The layers placed around the principal to take the hit first, as escorts around the high-value ship in a convoy. |
+| **Orbis** | The Roman all-round formation with the baggage in the centre. Offered as a Latin term of art. |
+| **Laager** | The author's choice of verb, from the Boer wagon circle. *His sentence:* "You see the substrate start to laager when starved of this essential chemical." |
+
+**Cautions recorded.** "Altruism" and "sacrifice" were avoided because both imply the hull has an interest of its own that it gives up. The queen analogy describes the behaviour but borrows an explanation, kinship, that does not transfer: a hull and its bacterium share no genes, and the author's tie is authorship. Biology already has "extended phenotype" and "host manipulation" for parasites that spread between hosts, and "disposable soma" for the body as a throwaway carrier of the germline (*general knowledge*).
+
+### Starving the Ghost, not the body
+
+Claude first read the laager sentence as starvation of the animal. *The author's correction:* "This isn't starvation of the body. It's starvation of the Ghost. The entire substrate will begin to act in a way that preserves the ghost at all cost. It's almost as if the substrate surviving doesn't even matter if the ghost dies."
+
+*His example:* "When the human substrate is deprived of iodine, which is essential to the ghost, it will develop goiters in order to trap what little can be found in the diet, specifically for the preservation of the ghost at the evolutionary cost of the rest of the substrate."
+
+**For it** (*general knowledge*). Goitre was historically a disease of inland mountain regions far from the sea. Iodine is a marine element and seaweeds concentrate it. When iodine is short the thyroid enlarges and traps iodide more avidly, and the brain holds on to its thyroid hormone better than other tissues. A review traces iodine uptake and iodinated amino acids from seaweeds, at the base of the food chain, through invertebrates to the vertebrate thyroid (Di Fiore et al. 2012).
+
+**Against it.** The hull's own cells use iodine, as thyroid hormone, so the case fails the second test of section 26 in the same way sodium did. No bacterium that requires iodine was found; one narrow search was made.
+
+*The author's reply:* "The 'press on the windpipe' part is kind of my point. To the extent that it keeps the hull's own hormone supply going, there is likely something in that process that feeds the ghost." And later: "The standard account would nix whatever's in the brain that's eating up too much essential resources and focus on running, jumping, climbing, clawing, and whatever else will be good for the substrate as a whole. Instead we see a giant lump in the throat develop to feed something up top at the expense of everything else."
+
+**Claude's note.** Offered as evidence, the inference from hoarding to a resident affirms the consequent, because the standard account also expects hoarding. The author disputes that premise, which is a disagreement about what the standard account predicts and is left open. As a hypothesis the claim is sound and has a test: when a hippocampal bacterium is found, whether it takes up iodine or thyroid hormone. Goitre is held as a candidate case.
+
+## 29. What the Alchemist made: the halogen reaction, the cow, and a prediction not yet run
+
+### The author's statement
+
+"As a reminder, the two strategies to survive the Dread: (1) hide and wait for the all clear (Pho); and (2) face it head on and eat it (Ros). The first animal to eat the Dread, I've called the 'Alchemist'. While the Red Alga developed toxins as a manner to defend against predators, the Alchemist responded with turning that chemistry into food." And: "The cow itself, in my view is a machine that converts green grass (and whatever else it eats) into whatever red alga produced during the Dread." And: "Something evolved to attach its mouth to that toxic cocktail ... What is the chemistry?"
+
+### A candidate answer: one reaction, halide plus peroxide
+
+- **The alga's weapon.** Red algae are a rich source of halogenated compounds. Their vanadium bromoperoxidase oxidises bromide with hydrogen peroxide to a reactive bromine species and attaches it to other molecules ([Carter-Franklin & Butler 2004](https://doi.org/10.1021/ja047925p)).
+- **The animal runs the same reaction to build itself.** Bromide is a required cofactor for the enzyme peroxidasin, which converts it to hypobromous acid and so forms the cross-links of the collagen IV scaffold under every tissue. Flies deprived of bromine die and are rescued by restoring it ([McCall et al. 2014](https://doi.org/10.1016/j.cell.2014.05.009)).
+- **The cross-link first appears at the grade of the stinging animals.** It arose at the divergence of sponges and cnidarians and is conserved in everything since. The enzyme itself is conserved throughout animals, sponges included ([Fidler et al. 2014](https://doi.org/10.1073/pnas.1318499111)).
+- **The animal also uses it as a weapon.** Eosinophil peroxidase prefers bromide and makes hypobromous acid, which is potently toxic to cells ([Slungaard & Mahoney 1991](https://doi.org/10.1084/jem.173.1.117)).
+- **The thyroid runs it with iodide.** Thyroid peroxidase is expressed in the endostyle of the lancelet, the organ held to be the precursor of the thyroid follicle ([Ogasawara 2000](https://doi.org/10.1007/s004270050309)).
+
+**Cautions.** The algal enzyme uses vanadium and the animal enzymes use haem iron (*general knowledge*), so the animals did not inherit the alga's enzyme. The same chemistry was reached with different machinery. And the animal enzyme is present in sponges, which the author counts as Pho. Only the cross-link is new at the Hydra grade.
+
+### What the cow makes, and who makes it
+
+*The author asked:* "What does ghost need from the Red Alga that the cow is able to make with its four (I think) stomachs?"
+
+**Vitamin B12 is the best candidate.** Land plants contain none. Many algae are rich in it, and the red alga nori holds as much as liver. More than half of 326 algal species surveyed must obtain it from outside, and the source appears to be bacteria ([Croft et al. 2005](https://doi.org/10.1038/nature04056)). Among edible algae, the lavers contain substantial amounts and others none or traces ([Watanabe 2007](https://doi.org/10.3181/0703-MR-67)). In the cow, rumen microorganisms make it and need cobalt to do so, and cobalt deficiency runs from loss of appetite and wasting to death ([González-Montaña et al. 2020](https://doi.org/10.3390/ani10101855)). In humans, deficiency damages the spinal cord and nerves and impairs memory, and these signs can precede the blood signs ([Briani et al. 2013](https://doi.org/10.3390/nu5114521)). No animal, plant or fungus can make B12 (*general knowledge*).
+
+**The direction is the reverse of the question.** B12 is something Pros make and the hull needs. Either the Ghost lost the pathway and depends on supply, as most algae do, or the brain's supply is for the Ghost. The genome of a hippocampal bacterium would show which: the B12 pathway, or only the uptake genes.
+
+**Cobalt and the mountain lick.** Cobalt is used only by the bacteria. An animal travelling to a lick for cobalt would pass the test that sodium failed in section 26. Whether cobalt drives lick visits was not searched.
+
+**The rest of the list** (*general knowledge* unless cited). Cholesterol is made by the cow's own cells from acetate, which rumen bacteria make from grass. Taurine is made in the liver from sulphur amino acids obtained by digesting rumen bacteria. Arachidonic acid, EPA and DHA are made in the liver from fats in grass, most of which the rumen saturates first. Iodine and bromine are elements and are only gathered. Land plants hold almost none of the finished products. On cholesterol there is a source: it is 34 to 87 percent of the sterols of red seaweeds, where green and brown seaweeds are dominated by plant-type sterols ([Lopes et al. 2011](https://doi.org/10.1111/j.1529-8817.2011.01028.x)), and 92 percent in a single-celled red alga ([Durmaz et al. 2007](https://doi.org/10.3923/pjbs.2007.1144.1146)). That red algae are rich in taurine was not checked.
+
+### The Ros prediction: a first run, then a rule
+
+*The author:* "the Ros lineage (not 'animals', which includes Pho) is a machine that either (a) feeds on the chemicals produced by Red Alga; or (b) feeds on something else that converts chemicals into the ones produced by Red Alga. This is a bold, bold prediction Claude. It is not a post-hoc description of what we find in nature. Falsify it."
+
+**What Claude did, and the author's objection.** Claude judged the wording unfalsifiable as it stood, since eating, eating a converter and making it oneself cover every way of having a chemical. Claude rewrote it as "every Ros requires every listed chemical and Pho do not" and tested that in the same turn. *The author:* "next time my wording needs tightening, let's do that first ... The 'a Ros needs every single chemical' is a little too far." The rule now is that wording is agreed before any search.
+
+**Results of that first run, kept for the record.**
+
+- *Cholesterol:* supports. See above.
+- *Long-chain fats:* fail on that wording. *Drosophila* has no arachidonic acid, EPA or DHA at any life stage, and its genome lacks the enzymes that make them ([Shen et al. 2010](https://doi.org/10.1194/jlr.M008524)). This item can no longer be tested blind.
+- *Bromine:* does not separate Ros from Pho if the stinging animals are Pho, because they have the cross-link.
+- *Iodine and the thyroid:* confined to chordates.
+- *Whether insects need B12:* not verified.
+
+**Rulings since.** The list stands at cholesterol, bromine, iodine, taurine, B12 and the long-chain fats. The Alchemist is now pictured as Hydra-like: "a jelly being with a mouth". Stinging animals may sit on both sides, and "Something anchored to the ground that stings wouldn't be a Ros." Dependence does not mean the animal dies without the chemical: "You might see a Pho go from one food source to another, but Ros will always need to either eat Red Alga or make or find its chemical compounds."
+
+**The circularity point, conceded by Claude.** Claude objected that defining Ros by a proto-thyroid makes "Ros depend on iodine" true by definition. *The author:* "If the animal were the one evolving, you could evolve the thyroid into something else or nix it altogether." That defines Ros by descent and predicts what happens afterwards, which can fail. Claude calls this form a ratchet.
+
+**Wording proposed and not yet agreed or run.** "The Ros are the descendants of the Alchemist, a Hydra-like animal ancestral to all two-sided animals. Each listed chemical entered the Ros line at some point. From that point on, no descendant lineage has lost the dependence or replaced the chemical with another. Pho lineages show no such ratchet." Scoring would be per item, and one confirmed loss fails that item.
+
+**An open disagreement about the tree.** Insects and slugs sit on one branch of the two-sided animals and the chordates on the other (*general knowledge*). Any ancestor shared by insects and vertebrates is also an ancestor of slugs, so on a definition by descent they are Ros or Pho together. *The author:* "we're going to have to ignore that branch as outdated. The real branch is the one I describe. My conjecture tells the story of evolution from the perspective of the microbes." *Claude's position:* the tree rests on genome comparison, the same kind of evidence the author's lineages rest on, and setting it aside will lose scientific readers. The alternative is to define Ros by chemistry alone and treat their place on the tree as a result.
+
+### Two living illustrations
+
+- **A polyp that settles on a red alga at a bacterial signal.** The cue that turns a swimming coral larva into a polyp is tetrabromopyrrole, a bromine compound made by *Pseudoalteromonas* bacteria living on crustose coralline algae, which are red algae ([Tebben et al. 2011](https://doi.org/10.1371/journal.pone.0019082); [Siboni et al. 2012](https://doi.org/10.1371/journal.pone.0037774)). The polyp does not eat the alga. Polyps are carnivores (*general knowledge*).
+- **A slug that eats algal chemistry and reuses it.** The sea hare takes compounds from its algal diet, concentrates them in its skin and ink, and uses them as an alarm signal to its own kind ([Kicklighter et al. 2011](https://doi.org/10.1073/pnas.1103906108)). PubMed indexes the paper under red algae. The abstract says only "algal diet". It is a modern animal and is no evidence of descent.
+
+### Recorded without sources
+
+*The author:* "If ghost dies, likely the substrate attempts to evolve on its own, which always looks like cancer as the individual cells become selfish and are no longer being controlled by the chemical signals of the Ghost." The first half matches the published view of cancer as cheating cited in the main paper. Nothing was found for the second.
+
+## 30. Serotonin as a broadcast signal of standing
+
+*The author:* "One big one we need to tackle is seratonine. I suspect its meant to signal to the substrate whether to be aggressive or passive, to adopt a k strategy or an r strategy. If the Ghostwriter determines the substrate needs to become more passive, I imagine seratonine gets dumped. Would that be what crying is?" And: "I'd characterize it almost like a macro chemical the ghost uses to tell its substrate to go on offense or defense ... I do see the tears as the ghost making a quick macro chemical dump, as if it misunderstood its standing."
+
+**Published.**
+
+- **Two separate systems.** Brain serotonin is made in the raphe nuclei of the brainstem. Body serotonin is made mainly by cells of the gut wall and stored in platelets. Each has its own enzyme from its own gene, and removing the body's enzyme in mice left brain serotonin close to normal. The authors describe two systems, independently regulated. Serotonin is also the precursor of melatonin and is made in large amounts in the pineal gland ([Walther & Bader 2003](https://doi.org/10.1016/s0006-2952(03)00556-2)).
+- **Microbes regulate the gut's supply.** Spore-forming gut bacteria promote serotonin synthesis by the host's gut cells, and microbial metabolites raise gut and blood serotonin in germ-free mice ([Yano et al. 2015](https://doi.org/10.1016/j.cell.2015.02.047)). These are gut bacteria and not an inherited resident.
+- **It tracks standing.** With the dominant male removed from groups of vervet monkeys, a subordinate given drugs that enhance serotonin activity became dominant in every case, and when he was given drugs that reduce it his cage mate became dominant. The authors distinguish dominance from aggression ([Raleigh et al. 1991](https://doi.org/10.1016/0006-8993(91)90001-c)).
+- **It switches a whole animal's strategy.** In the desert locust serotonin is necessary and sufficient for the change from the solitary form that avoids others to the swarming form ([Anstey et al. 2009](https://doi.org/10.1126/science.1165939)).
+- **It is in tears.** Serotonin is present in human tears. The study measured resting tears in patients with dry eye, not crying ([Chhadva et al. 2015](https://doi.org/10.1016/j.ophtha.2015.04.010)).
+
+**Where it fits.** A small cluster of brainstem cells releasing serotonin across the whole brain (*general knowledge*) is fairly described as a broadcast, the author's "macro chemical". The monkey result supports "standing". The link to melatonin joins this to the author's earlier statement that melatonin was the Ghost's first trick.
+
+**Where it does not.** The source of brain serotonin is the brainstem, and the hippocampus is one of its main receivers (*general knowledge*). For a hippocampal resident to set the level, the hippocampus would have to act back on the raphe nuclei, and a search for what controls those cells found nothing. Serotonin does not cross from brain to blood and is broken down in place (*general knowledge*), so serotonin in tears would come from the body's supply. Tears are a few millilitres against a body store held mostly in the gut, which is Claude's reasoning and not a source. Nothing was found on emotional tears. In both animal studies more serotonin went with more social and confident behaviour, which is not obviously "passive". Serotonin was not checked against r and K strategies.
+
+**The claim to test.** That hippocampal activity sets the output of the raphe nuclei.
+
 ## How this page was made
 
 The literature below was located with PubMed and Europe PMC searches and verified against Crossref for author, year, title, journal and DOI before being written down. Every DOI on this page was checked programmatically on 23 December 2026. Two figures that could not be re-verified against a citation are flagged in place as unverified rather than cited. Full texts were read where openly available; where only an abstract was available, the claim drawn from it is limited to what the abstract states.
@@ -721,11 +836,13 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 
 
 
+
 - Abby SS, Rocha EPC (2012). The non-flagellar type III secretion system evolved from the bacterial flagellum and diversified into host-cell adapted systems. *PLoS Genetics* 8:e1002983. [DOI](https://doi.org/10.1371/journal.pgen.1002983)
 - Alam U, Medlock J, Brelsfoard C, et al. (2011). *Wolbachia* symbiont infections induce strong cytoplasmic incompatibility in the tsetse fly *Glossina morsitans*. *PLoS Pathogens* 7:e1002415. [DOI](https://doi.org/10.1371/journal.ppat.1002415)
 - Alcock J, Maley CC, Aktipis CA (2014). Is eating behavior manipulated by the gastrointestinal microbiota? Evolutionary pressures and potential mechanisms. *BioEssays* 36:940–949. [DOI](https://doi.org/10.1002/bies.201400071)
 - Altizer S, Bartel R, Han BA (2011). Animal migration and infectious disease risk. *Science* 331:296–302. [DOI](https://doi.org/10.1126/science.1194694)
 - Anderson JS, Reisz RR, Scott D, Fröbisch NB, Sumida SS (2008). A stem batrachian from the Early Permian of Texas and the origin of frogs and salamanders. *Nature* 453:515–518. [DOI](https://doi.org/10.1038/nature06865)
+- Anstey ML, Rogers SM, Ott SR, Burrows M, Simpson SJ (2009). Serotonin mediates behavioral gregarization underlying swarm formation in desert locusts. *Science* 323:627–630. [DOI](https://doi.org/10.1126/science.1165939)
 - Asante EA, Smidak M, Grimshaw A, et al. (2015). A naturally occurring variant of the human prion protein completely prevents prion disease. *Nature* 522:478–481. [DOI](https://doi.org/10.1038/nature14510)
 - Atoji Y, Wild JM (2016). Proposed homology of the dorsomedial subdivision and V-shaped layer of the avian hippocampus to Ammon's horn and dentate gyrus, respectively. *Hippocampus* 26:1608–1617. [DOI](https://doi.org/10.1002/hipo.22660)
 - Auvray F, Perrat A, Arimizu Y, et al. (2021). Insights into the acquisition of the pks island and production of colibactin in the *Escherichia coli* population. *Microbial Genomics* 7:000579. [DOI](https://doi.org/10.1099/mgen.0.000579)
@@ -734,34 +851,42 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Bernstein DI, Flechtner JB, McNeil LK, et al. (2019). Therapeutic HSV-2 vaccine decreases recurrent virus shedding and recurrent genital herpes disease. *Vaccine* 37:3443–3450. [DOI](https://doi.org/10.1016/j.vaccine.2019.05.009)
 - Bernstein DI, Wald A, Warren T, et al. (2017). Therapeutic vaccine for genital herpes simplex virus-2 infection: findings from a randomized trial. *Journal of Infectious Diseases* 215:856–864. [DOI](https://doi.org/10.1093/infdis/jix004)
 - Birk MA, Liscovitch-Brauer N, Dominguez MJ, et al. (2023). Temperature-dependent RNA editing in octopus extensively recodes the neural proteome. *Cell* 186:2544–2555.e13. [DOI](https://doi.org/10.1016/j.cell.2023.05.004)
+- Briani C, Dalla Torre C, Citton V, et al. (2013). Cobalamin deficiency: clinical picture and radiological findings. *Nutrients* 5:4521–4539. [DOI](https://doi.org/10.3390/nu5114521)
 - Brown CR, Brown MB, Roche EA (2017). Why come back home? Breeding-site fidelity varies with group size and parasite load in a colonial bird. *Animal Behaviour* 132:167–180. [DOI](https://doi.org/10.1016/j.anbehav.2017.08.009)
 - Bunker ME, Elliott G, Heyer-Gray H, Martin MO, Arnold AE, Weiss SL (2021). Vertically transmitted microbiome protects eggs from fungal infection and egg failure. *Animal Microbiome* 3:43. [DOI](https://doi.org/10.1186/s42523-021-00104-5)
 - Burgos JS, Ramirez C, Sastre I, Valdivieso F (2006). ICP47 mediates viral neuroinvasiveness by induction of TAP protein following intravenous inoculation of herpes simplex virus type 1 in mice. *Journal of NeuroVirology* 12:420–427. [DOI](https://doi.org/10.1080/13550280601009546)
 - Burns JA, Kerney R, Duhamel S (2020). Heterotrophic carbon fixation in a salamander-alga symbiosis. *Frontiers in Microbiology* 11:1815. [DOI](https://doi.org/10.3389/fmicb.2020.01815)
 - Butler AB (2017). Of horse-caterpillars and homologies: evolution of the hippocampus and its name. *Brain, Behavior and Evolution* 90:7–14. [DOI](https://doi.org/10.1159/000475981)
 - Carnaccini S, Shivaprasad HL, Cutler GJ, et al. (2016). Characterization of seven outbreaks of hemorrhagic hepatopathy syndrome in commercial pullets following the administration of a *Salmonella* Enteritidis bacterin. *Avian Diseases* 60:68–75. [DOI](https://doi.org/10.1637/11297-100915-Reg.1)
+- Carter-Franklin JN, Butler A (2004). Vanadium bromoperoxidase-catalyzed biosynthesis of halogenated marine natural products. *Journal of the American Chemical Society* 126:15060–15066. [DOI](https://doi.org/10.1021/ja047925p)
 - Chang ST, et al. (2026). Anti-herpetic treatment reduces dementia risk: a systematic review and meta-analysis. *Journal of Alzheimer's Disease*. [DOI](https://doi.org/10.1177/13872877251409323)
 - Chapman PA, Hudson D, Morgan XC, Beck CW (2024). The role of family and environment in determining the skin bacterial communities of captive aquatic frogs, *Xenopus laevis*. *FEMS Microbiology Ecology* 100:fiae131. [DOI](https://doi.org/10.1093/femsec/fiae131)
 - Chernet BT, Levin M (2014). Transmembrane voltage potential of somatic cells controls oncogene-mediated tumorigenesis at long-range. *Oncotarget* 5:3287–3306. [DOI](https://doi.org/10.18632/oncotarget.1935)
+- Chhadva P, Lee T, Sarantopoulos CD, et al. (2015). Human tear serotonin levels correlate with symptoms and signs of dry eye. *Ophthalmology* 122:1675–1680. [DOI](https://doi.org/10.1016/j.ophtha.2015.04.010)
 - Contopoulos-Ioannidis DG, Gianniki M, Ai-Nhi Truong A, Montoya JG (2022). Toxoplasmosis and schizophrenia: a systematic review and meta-analysis of prevalence and associations and future directions. *Psychiatric Research and Clinical Practice* 4:48–60. [DOI](https://doi.org/10.1176/appi.prcp.20210041)
 - Cook MI, Beissinger SR, Toranzos GA, Arendt WJ (2005). Incubation reduces microbial growth on eggshells and the opportunity for trans-shell infection. *Ecology Letters* 8:532–537. [DOI](https://doi.org/10.1111/j.1461-0248.2005.00748.x)
 - Cook MI, Beissinger SR, Toranzos GA, Rodriguez RA, Arendt WJ (2003). Trans-shell infection by pathogenic micro-organisms reduces the shelf life of non-incubated bird's eggs: a constraint on the onset of incubation? *Proceedings of the Royal Society B* 270:2233–2240. [DOI](https://doi.org/10.1098/rspb.2003.2508)
+- Croft MT, Lawrence AD, Raux-Deery E, Warren MJ, Smith AG (2005). Algae acquire vitamin B12 through a symbiotic relationship with bacteria. *Nature* 438:90–93. [DOI](https://doi.org/10.1038/nature04056)
 - D'Alba L, Torres R, Waterhouse GIN, Eliason C, Hauber ME, Shawkey MD (2016). The evolution of eggshell cuticle in relation to nesting ecology. *Proceedings of the Royal Society B* 283:20160687. [DOI](https://doi.org/10.1098/rspb.2016.0687)
 - Daeschler EB, Shubin NH, Jenkins FA (2006). A Devonian tetrapod-like fish and the evolution of the tetrapod body plan. *Nature* 440:757–763. [DOI](https://doi.org/10.1038/nature04639)
 - De Buck J, Van Immerseel F, Haesebrouck F, Ducatelle R (2004). Tubular glands of the isthmus are the predominant colonization site of *Salmonella* Enteritidis in the upper oviduct of laying hens. *Poultry Science* 83:352–358. [DOI](https://doi.org/10.1093/ps/83.3.352)
 - Del Bel Belluz L, Guidi R, Pateras IS, et al. (2016). The typhoid toxin promotes host survival and the establishment of a persistent asymptomatic infection. *PLoS Pathogens* 12:e1005528. [DOI](https://doi.org/10.1371/journal.ppat.1005528)
+- Di Fiore A, Nesca A, D'Armiento M (2012). Thyroid phylogeny: from seaweeds to man [in Italian]. *La Clinica Terapeutica* 163:e73–76. PMID 22555839; no DOI listed.
 - dos Reis M, Inoue J, Hasegawa M, Asher RJ, Donoghue PCJ, Yang Z (2012). Phylogenomic datasets provide both precision and accuracy in estimating the timescale of placental mammal phylogeny. *Proceedings of the Royal Society B* 279:3491–3500. [DOI](https://doi.org/10.1098/rspb.2012.0683)
 - Drobnis EZ, Nangia AK (2017). Antimicrobials and male reproduction. *Advances in Experimental Medicine and Biology* 1034:131–161. [DOI](https://doi.org/10.1007/978-3-319-69535-8_10)
 - Du Y, Wang C, Zhang Y, Liu H (2025). Evolutionary origins and adaptive significance of A-to-I RNA editing in animals and fungi. *BioEssays* 47:e202400220. [DOI](https://doi.org/10.1002/bies.202400220)
+- Durmaz Y, Monteiro M, Koru E, Bandarra N (2007). Concentration of sterols of *Porphyridium cruentum* biomass at stationary phase. *Pakistan Journal of Biological Sciences* 10:1144–1146. [DOI](https://doi.org/10.3923/pjbs.2007.1144.1146)
 - Egan K, Hook LM, Naughton A, Friedman HM, Awasthi S (2020). Vaccines to prevent genital herpes. *Translational Research* 220:138–152. [DOI](https://doi.org/10.1016/j.trsl.2020.03.004)
 - Eimer WA, Vijaya Kumar DK, Navalpur Shanmugam NK, et al. (2018). Alzheimer's disease-associated β-amyloid is rapidly seeded by Herpesviridae to protect against brain infection. *Neuron* 99:56–63.e3. [DOI](https://doi.org/10.1016/j.neuron.2018.06.030)
 - Engel MS, Grimaldi DA (2004). New light shed on the oldest insect. *Nature* 427:627–630. [DOI](https://doi.org/10.1038/nature02291)
 - Engel P, Vizcaino MI, Crawford JM (2015). Gut symbionts from distinct hosts exhibit genotoxic activity via divergent colibactin biosynthesis pathways. *Applied and Environmental Microbiology* 81:1502–1512. [DOI](https://doi.org/10.1128/AEM.03283-14)
 - English S, et al. (2026). Progress and prospects for herpesvirus vaccination using gB antigens. *Frontiers in Immunology* 17:1827628. [DOI](https://doi.org/10.3389/fimmu.2026.1827628)
+- Fidler AL, Vanacore RM, Chetyrkin SV, et al. (2014). A unique covalent bond in basement membrane is a primordial innovation for tissue evolution. *PNAS* 111:331–336. [DOI](https://doi.org/10.1073/pnas.1318499111)
 - Früh K, Ahn K, Djaballah H, et al. (1995). A viral inhibitor of peptide transporters for antigen presentation. *Nature* 375:415–418. [DOI](https://doi.org/10.1038/375415a0)
 - Gantois I, Ducatelle R, Pasmans F, Haesebrouck F, Gast R, Humphrey TJ, Van Immerseel F (2009). Mechanisms of egg contamination by *Salmonella* Enteritidis. *FEMS Microbiology Reviews* 33:718–738. [DOI](https://doi.org/10.1111/j.1574-6976.2008.00161.x)
 - Garolla A, Pizzol D, Bertoldo A, Menegazzo M, Barzon L, Foresta C (2013). Sperm viral infection and male infertility: focus on HBV, HCV, HIV, HPV, HSV, HCMV, and AAV. *Journal of Reproductive Immunology* 100:20–29. [DOI](https://doi.org/10.1016/j.jri.2013.03.004)
 - Genise JF, Sarzetti LC (2011). Fossil cocoons associated with a dinosaur egg from Patagonia, Argentina. *Palaeontology* 54:815–823. [DOI](https://doi.org/10.1111/j.1475-4983.2011.01064.x)
+- González-Montaña JR, Escalera-Valente F, Alonso AJ, et al. (2020). Relationship between vitamin B12 and cobalt metabolism in domestic ruminant: an update. *Animals* 10:1855. [DOI](https://doi.org/10.3390/ani10101855)
 - Graham ER, Fay SA, Davey A, Sanders RW (2013). Intracapsular algae provide fixed carbon to developing embryos of the salamander *Ambystoma maculatum*. *Journal of Experimental Biology* 216:452–459. [DOI](https://doi.org/10.1242/jeb.076711)
 - Grossnickle DM, Smith SM, Wilson GP (2019). Untangling the multiple ecological radiations of early mammals. *Trends in Ecology & Evolution* 34:936–949. [DOI](https://doi.org/10.1016/j.tree.2019.05.008)
 - Guidi R, Levi L, Rouf SF, Puiac S, Rhen M, Frisan T (2016). Bacterial genotoxin functions as immune-modulator and promotes host survival. *Microbial Cell* 3:355–357. [DOI](https://doi.org/10.15698/mic2016.08.520)
@@ -777,6 +902,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Kaminsky V, Lozano-Blasco A, et al. (2026). Prenatal maternal infection and risk of schizophrenia in offspring: a systematic review and meta-analysis. *Schizophrenia Research*. [DOI](https://doi.org/10.1016/j.schres.2026.11.014)
 - Keller LH, Benz CE, Schifferli DM, Eckroade RJ (1995). *Salmonella enteritidis* colonization of the reproductive tract and forming and freshly laid eggs of chickens. *Infection and Immunity* 63:2443–2449. [DOI](https://doi.org/10.1128/iai.63.7.2443-2449.1995)
 - Kerney R, Kim E, Hangarter RP, Heiss AA, Bishop CD, Hall BK (2011). Intracellular invasion of green algae in a salamander host. *PNAS* 108:6497–6502. [DOI](https://doi.org/10.1073/pnas.1018259108)
+- Kicklighter CE, Kamio M, Nguyen L, Germann MW, Derby CD (2011). Mycosporine-like amino acids are multifunctional molecules in sea hares and their marine community. *PNAS* 108:11494–11499. [DOI](https://doi.org/10.1073/pnas.1103906108)
 - Kim Y, Park B, Cho S, et al. (2008). Human cytomegalovirus UL18 utilizes US6 for evading the NK and T-cell responses. *PLoS Pathogens* 4:e1000123. [DOI](https://doi.org/10.1371/journal.ppat.1000123)
 - Kouete MT, Bletz MC, LaBumbard BC, Woodhams DC, Blackburn DC (2023). Parental care contributes to vertical transmission of microbes in a skin-feeding and direct-developing caecilian. *Animal Microbiome* 5:28. [DOI](https://doi.org/10.1186/s42523-023-00243-x)
 - Kowarsky M, Camunas-Soler J, Kertesz M, et al. (2017). Numerous uncharacterized and highly divergent microbes which colonize humans are revealed by circulating cell-free DNA. *PNAS* 114:9623–9628. [DOI](https://doi.org/10.1073/pnas.1707009114)
@@ -788,12 +914,14 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Link CD (2021). Is there a brain microbiome? *Neuroscience Insights* 16:26331055211018709. [DOI](https://doi.org/10.1177/26331055211018709)
 - Liu Y, Jones CD, Day LB, Summers K, Burmeister SS (2020). Cognitive phenotype and differential gene expression in a hippocampal homologue in two species of frog. *Integrative and Comparative Biology* 60:1007–1023. [DOI](https://doi.org/10.1093/icb/icaa032)
 - Login FH, Balmand S, Vallier A, Vincent-Monégat C, Vigneron A, Weiss-Gayet M, Rochat D, Heddi A (2011). Antimicrobial peptides keep insect endosymbionts under control. *Science* 334:362–365. [DOI](https://doi.org/10.1126/science.1209728)
+- Lopes G, Sousa C, Bernardo J, et al. (2011). Sterol profiles in 18 macroalgae of the Portuguese coast. *Journal of Phycology* 47:1210–1218. [DOI](https://doi.org/10.1111/j.1529-8817.2011.01028.x)
 - Luo Z-X, Yuan C-X, Meng Q-J, Ji Q (2011). A Jurassic eutherian mammal and divergence of marsupials and placentals. *Nature* 476:442–445. [DOI](https://doi.org/10.1038/nature10291)
 - Maire J, Vincent-Monégat C, Masson F, Zaidman-Rémy A, Heddi A (2018). An IMD-like pathway mediates both endosymbiont control and host immunity in the cereal weevil *Sitophilus* spp. *Microbiome* 6:6. [DOI](https://doi.org/10.1186/s40168-017-0397-9)
 - Mariconti M, Epis S, Gaibani P, et al. (2012). Humans parasitized by the hard tick *Ixodes ricinus* are seropositive to *Midichloria mitochondrii*: is *Midichloria* a novel pathogen, or just a marker of tick bite? *Pathogens and Global Health* 106:391–396. [DOI](https://doi.org/10.1179/2047773212Y.0000000050)
 - Martínez-Renau E, Mazorra-Alonso M, Ruiz-Castellano C, Martín-Vivaldi M, Martín-Platero AM, Barón MD, Soler JJ (2022). Microbial infection risk predicts antimicrobial potential of avian symbionts. *Frontiers in Microbiology* 13:1010961. [DOI](https://doi.org/10.3389/fmicb.2022.1010961)
 - Masson F, Zaidman-Rémy A, Heddi A (2016). Antimicrobial peptides and cell processes tracking endosymbiont dynamics. *Philosophical Transactions of the Royal Society B* 371:20150298. [DOI](https://doi.org/10.1098/rstb.2015.0298)
 - Matsuda H, Shi YB (2010). An essential and evolutionarily conserved role of protein arginine methyltransferase 1 for adult intestinal stem cells during postembryonic development. *Stem Cells* 28:2073–2083. [DOI](https://doi.org/10.1002/stem.529)
+- McCall AS, Cummings CF, Bhave G, Vanacore R, Page-McCaw A, Hudson BG (2014). Bromine is an essential trace element for assembly of collagen IV scaffolds in tissue development and architecture. *Cell* 157:1380–1392. [DOI](https://doi.org/10.1016/j.cell.2014.05.009)
 - Mead S, Stumpf MPH, Whitfield J, et al. (2003). Balancing selection at the prion protein gene consistent with prehistoric kurulike epidemics. *Science* 300:640–643. [DOI](https://doi.org/10.1126/science.1083320)
 - Mead S, Whitfield J, Poulter M, et al. (2008). Genetic susceptibility, evolution and the kuru epidemic. *Philosophical Transactions of the Royal Society B* 363:3741–3746. [DOI](https://doi.org/10.1098/rstb.2008.0087)
 - Mirchandani C, Wang P, Jacobs J, et al. (2024). Mixed *Wolbachia* infections resolve rapidly during in vitro evolution. *PLoS Pathogens* 20:e1012149. [DOI](https://doi.org/10.1371/journal.ppat.1012149)
@@ -803,6 +931,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Murdoch ME (2010). Onchodermatitis. *Current Opinion in Infectious Diseases* 23:124–131. [DOI](https://doi.org/10.1097/QCO.0b013e328336a256)
 - Nakayama Y, Kamiie J, Watanabe G, Suzuki K, Murakami T (2017). Spontaneous, experimentally induced, and transmissible AA amyloidosis in Japanese quail (*Coturnix japonica*). *Veterinary Pathology* 54:912–921. [DOI](https://doi.org/10.1177/0300985817723692)
 - Niedźwiedzki G, Szrek P, Narkiewicz K, Narkiewicz M, Ahlberg PE (2010). Tetrapod trackways from the early Middle Devonian period of Poland. *Nature* 463:43–48. [DOI](https://doi.org/10.1038/nature08623)
+- Ogasawara M (2000). Overlapping expression of amphioxus homologs of the thyroid transcription factor-1 gene and thyroid peroxidase gene in the endostyle: insight into evolution of the thyroid gland. *Development Genes and Evolution* 210:231–242. [DOI](https://doi.org/10.1007/s004270050309)
 - Oh JJ, et al. (2024). The anti-apoptotic function of HSV-1 LAT in neuronal cell cultures but not its function during reactivation correlates with expression of two small non-coding RNAs. *PLoS Pathogens* 20:e1012307. [DOI](https://doi.org/10.1371/journal.ppat.1012307)
 - Okamura M, Kamijima Y, Miyamoto T, Tani H, Sasai K, Baba E (2001). Differences among six *Salmonella* serovars in abilities to colonize reproductive organs and to contaminate eggs in laying hens. *Avian Diseases* 45(1):61–69. PMID 11332500. *(No DOI located; cite by PMID.)*
 - Orr MT, Edelmann KH, Vieira J, Corey L, Raulet DH, Wilson CB (2005). Inhibition of MHC class I is a virulence factor in herpes simplex virus infection of mice. *PLoS Pathogens* 1:e7. [DOI](https://doi.org/10.1371/journal.ppat.0010007)
@@ -812,6 +941,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Prod'homme V, Tomasec P, Montag C, et al. (2012). Human cytomegalovirus UL40 signal peptide regulates cell surface expression of the NK cell ligands HLA-E and gpUL18. *Journal of Immunology* 188:2794–2804. [DOI](https://doi.org/10.4049/jimmunol.1102068)
 - Rabsch W, Hargis BM, Tsolis RM, Kingsley RA, Hinz K-H, Tschäpe H, Bäumler AJ (2000). Competitive exclusion of *Salmonella* Enteritidis by *Salmonella* Gallinarum in poultry. *Emerging Infectious Diseases* 6:443–448. [DOI](https://doi.org/10.3201/eid0605.000501)
 - Radolf JD, Strle K, Lemieux JE, Strle F (2021). Lyme disease in humans. *Current Issues in Molecular Biology* 42:333–384. [DOI](https://doi.org/10.21775/cimb.042.333)
+- Raleigh MJ, McGuire MT, Brammer GL, Pollack DB, Yuwiler A (1991). Serotonergic mechanisms promote dominance acquisition in adult male vervet monkeys. *Brain Research* 559:181–190. [DOI](https://doi.org/10.1016/0006-8993(91)90001-c)
 - Rana S, et al. (2021). Activation of epigenetic regulator KDM6B by *Salmonella* Typhimurium enables chronic infections. *Gut Microbes* 13:1986665. [DOI](https://doi.org/10.1080/19490976.2021.1986665)
 - Rook N, Letzner S, Packheiser J, Güntürkün O, Beste C (2023). Neuronal circuits within the homing pigeon hippocampal formation. *Journal of Comparative Neurology* 531:790–813. [DOI](https://doi.org/10.1002/cne.25462)
 - Ruta M, Coates MI, Quicke DLJ (2003). Early tetrapod relationships revisited. *Biological Reviews* 78:251–345. [DOI](https://doi.org/10.1017/s1464793102006103)
@@ -823,7 +953,10 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Satterfield DA, Maerz JC, Altizer S (2015). Loss of migratory behaviour increases infection risk for a butterfly host. *Proceedings of the Royal Society B* 282:20141734. [DOI](https://doi.org/10.1098/rspb.2014.1734)
 - Schäberle TF, Schiefer A, Schmitz A, König GM, Hoerauf A, Pfarr K (2014). Corallopyronin A — a promising antibiotic for treatment of filariasis. *International Journal of Medical Microbiology* 304:72–78. [DOI](https://doi.org/10.1016/j.ijmm.2013.08.010)
 - Shaw AK, Binning SA (2016). Migratory recovery from infection as a selective pressure for the evolution of migration. *The American Naturalist* 187:491–501. [DOI](https://doi.org/10.1086/685386)
+- Shen LR, Lai CQ, Feng X, et al. (2010). *Drosophila* lacks C20 and C22 PUFAs. *Journal of Lipid Research* 51:2985–2992. [DOI](https://doi.org/10.1194/jlr.M008524)
 - Shine R (2002). Reconstructing an adaptationist scenario: what selective forces favor the evolution of viviparity in montane reptiles? *The American Naturalist* 160:582–593. [DOI](https://doi.org/10.1086/342815)
+- Siboni N, Abrego D, Seneca F, et al. (2012). Using bacterial extract along with differential gene expression in *Acropora millepora* larvae to decouple the processes of attachment and metamorphosis. *PLoS ONE* 7:e37774. [DOI](https://doi.org/10.1371/journal.pone.0037774)
+- Slungaard A, Mahoney JR (1991). Bromide-dependent toxicity of eosinophil peroxidase for endothelium and isolated working rat hearts: a model for eosinophilic endocarditis. *Journal of Experimental Medicine* 173:117–126. [DOI](https://doi.org/10.1084/jem.173.1.117)
 - Song Y, Powell JE, Wong JWH, et al. (2026). Colibactin produced by a honeybee gut symbiont mediates pathogen defence. *Nature Microbiology* 11:2408–2422. [DOI](https://doi.org/10.1038/s41564-026-02438-9)
 - Stecher B, Robbiani R, Walker AW, et al. (2007). *Salmonella enterica* serovar Typhimurium exploits inflammation to compete with the intestinal microbiota. *PLoS Biology* 5:2177–2189. [DOI](https://doi.org/10.1371/journal.pbio.0050244)
 - Steele MI, Moran NA (2021). Evolution of interbacterial antagonism in bee gut microbiota reflects host and symbiont diversification. *mSystems* 6:e00063-21. [DOI](https://doi.org/10.1128/mSystems.00063-21)
@@ -832,6 +965,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Sun XH, et al. (2025). Human papillomavirus infection in males: implications for fertility, assisted reproductive outcomes, and vaccination strategies. *Virology Journal* 22:203. [DOI](https://doi.org/10.1186/s12985-025-02833-4)
 - Tanaka K, Zelenitsky DK, Therrien F (2015). Eggshell porosity provides insight on evolution of nesting in dinosaurs. *PLoS ONE* 10:e0142829. [DOI](https://doi.org/10.1371/journal.pone.0142829)
 - Taylor MJ, Bandi C, Hoerauf A (2005). *Wolbachia* bacterial endosymbionts of filarial nematodes. *Advances in Parasitology* 60:245–284. [DOI](https://doi.org/10.1016/S0065-308X(05)60004-8)
+- Tebben J, Tapiolas DM, Motti CA, et al. (2011). Induction of larval metamorphosis of the coral *Acropora millepora* by tetrabromopyrrole isolated from a *Pseudoalteromonas* bacterium. *PLoS ONE* 6:e19082. [DOI](https://doi.org/10.1371/journal.pone.0019082)
 - Teitelbaum CS, Huang S, Hall RJ, Altizer S (2018). Migratory behaviour predicts greater parasite diversity in ungulates. *Proceedings of the Royal Society B* 285:20180089. [DOI](https://doi.org/10.1098/rspb.2018.0089)
 - Thiagarajan D, Saeed AM, Asem EK (1994). Mechanism of transovarian transmission of *Salmonella enteritidis* in laying hens. *Poultry Science* 73:89–98. [DOI](https://doi.org/10.3382/ps.0730089)
 - Thomson NR, Clayton DJ, Windhorst D, et al. (2008). Comparative genome analysis of *Salmonella* Enteritidis PT4 and *Salmonella* Gallinarum 287/91 provides insights into evolutionary and host adaptation pathways. *Genome Research* 18:1624–1637. [DOI](https://doi.org/10.1101/gr.077404.108)
@@ -839,9 +973,11 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Tsai CJ, Sun Pan B (2012). Identification of sulfoglycolipid bioactivities and characteristic fatty acids of marine macroalgae. *Journal of Agricultural and Food Chemistry* 60:8404–8410. [DOI](https://doi.org/10.1021/jf302241d)
 - Vigneron A, Masson F, Vallier A, et al. (2014). Insects recycle endosymbionts when the benefit is over. *Current Biology* 24:2267–2273. [DOI](https://doi.org/10.1016/j.cub.2014.07.065)
 - Voss G, Rosenthal JJC (2023). High-level RNA editing diversifies the coleoid cephalopod brain proteome. *Briefings in Functional Genomics* 22:525–532. [DOI](https://doi.org/10.1093/bfgp/elad034)
+- Walther DJ, Bader M (2003). A unique central tryptophan hydroxylase isoform. *Biochemical Pharmacology* 66:1673–1680. [DOI](https://doi.org/10.1016/s0006-2952(03)00556-2)
 - Wang C, Lau CY, Ma F, Zheng C (2021). Genome-wide screen identifies curli amyloid fibril as a bacterial component promoting host neurodegeneration. *PNAS* 118:e2106504118. [DOI](https://doi.org/10.1073/pnas.2106504118)
 - Wang Y, Zhou X, Lin J, et al. (2020). Chicken cecal DNA methylome alteration in the response to *Salmonella enterica* serovar Enteritidis inoculation. *BMC Genomics* 21:814. [DOI](https://doi.org/10.1186/s12864-020-07174-w)
 - Warne RW, Kirschman L, Zeglin L (2017). Manipulation of gut microbiota reveals shifting community structure shaped by host developmental windows in amphibian larvae. *Integrative and Comparative Biology* 57:786–794. [DOI](https://doi.org/10.1093/icb/icx100)
+- Watanabe F (2007). Vitamin B12 sources and bioavailability. *Experimental Biology and Medicine* 232:1266–1274. [DOI](https://doi.org/10.3181/0703-MR-67)
 - Watson ZL, Washington SD, Phelan DM, et al. (2018). In vivo knockdown of the herpes simplex virus 1 latency-associated transcript reduces reactivation from latency. *Journal of Virology* 92:e00812-18. [DOI](https://doi.org/10.1128/JVI.00812-18)
 - Wigley P, Berchieri A Jr, Page KL, Smith AL, Barrow PA (2001). *Salmonella enterica* serovar Pullorum persists in splenic macrophages and in the reproductive tract during persistent, disease-free carriage in chickens. *Infection and Immunity* 69:7873–7879. [DOI](https://doi.org/10.1128/IAI.69.12.7873-7879.2001)
 - Wilson JA, Mohabey DM, Peters SE, Head JJ (2010). Predation upon hatchling dinosaurs by a new snake from the Late Cretaceous of India. *PLoS Biology* 8:e1000322. [DOI](https://doi.org/10.1371/journal.pbio.1000322)
@@ -854,6 +990,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Yan Q, Wu X, Zhou P, et al. (2022). HERV-W envelope triggers abnormal dopaminergic neuron process through DRD2/PP2A/AKT1/GSK3 for schizophrenia risk. *Viruses* 14:145. [DOI](https://doi.org/10.3390/v14010145)
 - Yang K, Xie K, Zhu Y-X, Huo S-M, Hoffmann A, Hong X-Y (2020). *Wolbachia* dominate *Spiroplasma* in the co-infected spider mite *Tetranychus truncatus*. *Insect Molecular Biology* 29:19–37. [DOI](https://doi.org/10.1111/imb.12607)
 - Yang T-R, Chen Y-H, Wiemann J, Spiering B, Sander PM (2018). Fossil eggshell cuticle elucidates dinosaur nesting ecology. *PeerJ* 6:e5144. [DOI](https://doi.org/10.7717/peerj.5144)
+- Yano JM, Yu K, Donaldson GP, et al. (2015). Indigenous bacteria from the gut microbiota regulate host serotonin biosynthesis. *Cell* 161:264–276. [DOI](https://doi.org/10.1016/j.cell.2015.02.047)
 - Yoshida K, Sanada-Morimura S, Huang S-H, Tokuda M (2019). Influences of two coexisting endosymbionts, CI-inducing *Wolbachia* and male-killing *Spiroplasma*, on the performance of their host *Laodelphax striatellus*. *Ecology and Evolution* 9:8214–8224. [DOI](https://doi.org/10.1002/ece3.5392)
 - Zaher H, Dantas RT, Hsiou AS, et al. (2022). The skull of *Sanajeh indicus*, a Cretaceous snake with an upper temporal bar, and the origin of ophidian wide-gaped feeding. *Zoological Journal of the Linnean Society* 197:656–697. [DOI](https://doi.org/10.1093/zoolinnean/zlac001)
 - Zhan X, Stamova B, Sharp FR (2018). Lipopolysaccharide associates with amyloid plaques, neurons and oligodendrocytes in Alzheimer's disease brain: a review. *Frontiers in Aging Neuroscience* 10:42. [DOI](https://doi.org/10.3389/fnagi.2018.00042)

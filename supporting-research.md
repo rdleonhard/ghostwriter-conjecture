@@ -39,6 +39,7 @@ A note on model provenance, at the author's request: the main paper (`evolutiona
 - [23. Antibiotics and fertility: four animals that stop breeding when their crew is killed](#23-antibiotics-and-fertility-four-animals-that-stop-breeding-when-their-crew-is-killed)
 - [24. The octopus that recodes itself: real environmental editing, by the animal's own enzyme](#24-the-octopus-that-recodes-itself-real-environmental-editing-by-the-animals-own-enzyme)
 - [25. Amphibians: an inherited crowd, an alga in the egg, and a hippocampus to search](#25-amphibians-an-inherited-crowd-an-alga-in-the-egg-and-a-hippocampus-to-search)
+- [26. From fish to frog, and a prediction about cravings](#26-from-fish-to-frog-and-a-prediction-about-cravings)
 - [References](#references)
 
 ## 1. The hypothesis this entry was run on
@@ -631,6 +632,44 @@ Frogs are not Precambrian. The oldest stem frogs, *Triadobatrachus* from Madagas
 
 That any amphibian has an editor, or a single inherited bacterial resident of any kind. Nobody appears to have looked for one in a frog's medial pallium or germline. The author's reading of the frogs in his pool has nothing published behind it that these searches found: no paper on pool chlorine and frogs was located, and the ordinary explanation, stated here from general knowledge, is that amphibian skin absorbs what is in the water. His reading is testable without chlorine, by clearing the skin bacteria with an antibiotic and observing whether the animal goes still. All papers in this section were read as abstracts only.
 
+## 26. From fish to frog, and a prediction about cravings
+
+**The author's question and statement, 26 December 2026, in his words.** "What were the evolutionary antecedents to amphibians?" Then, after the answer: "Perhaps one took to the land and one took to perch on green alga, and maybe one took it with him with the alga. One interesting thing I'm able to better articulate now is that I'm tracing the food cravings to the microbiome. The substrate doesn't matter except that it provides food and other survival to the microbes. So Ros gets hungry and starts to adapt to what he can find, and the hull will move along. So one specific prediction we'd make is that the substrate would be willing to suffer great risk and seemingly no reward if it meant that essential crew needed it. So we'd run into issues like 'why on earth would the complex life do that?' and the answer could simply be 'because the microbe needed it'. I can't think of a concrete example, but it'd look something like an animal traveling up a mountain in order to lick something that derived from red sea weed. It's fine to say 'well maybe that's just essential to its diet,' but that doesn't really explain anything. My conjecture explains the 'why?', and does so within the framework of Darwinian evolutionary."
+
+### The line that leads to amphibians
+
+- **Lobe-finned fish.** The relationship of limbed vertebrates to lobe-finned fish is described as well established. *Tiktaalik*, a lobe-finned fish from the Late Devonian of Arctic Canada, kept scales and fin rays but had a mobile neck, a functional wrist joint and a modified ear region, and its features and setting suggest life in shallow-water, marginal and subaerial habitats ([Daeschler et al. 2006](https://doi.org/10.1038/nature04639)).
+- **The first limbed animals.** The earliest body fossils of tetrapods are Late Devonian, preceded by transitional forms such as *Panderichthys* and *Tiktaalik* that still have paired fins. Trackways from marine tidal flat sediments in Poland are about 18 million years older than those body fossils and 10 million years older than the oldest of the transitional fish, which the authors say forces a reassessment of the timing and setting of the transition ([Niedźwiedzki et al. 2010](https://doi.org/10.1038/nature08623)).
+- **An early fork.** Early tetrapods split deeply into a line related to modern amphibians and a line related to amniotes, with crown amphibians nested within the dissorophoid temnospondyls ([Ruta et al. 2003](https://doi.org/10.1017/s1464793102006103)). Amphibians are therefore the sister branch to reptiles, birds and mammals, not their ancestors.
+- **Towards frogs and salamanders.** The origin of living amphibians is called one of the most controversial questions in vertebrate evolution, with three competing hypotheses. An amphibamid temnospondyl from the Early Permian of Texas carries a mosaic of frog and salamander characters and sits close to their divergence ([Anderson et al. 2008](https://doi.org/10.1038/nature06865)). The Triassic stem frogs are in section 25.
+
+**On "one took to the land and one took to perch on green alga".** The fork in the record is between the amphibian line and the amniote line, both already on land or at its edge. Nothing in these papers bears on an alga being carried along. The salamander alga of section 25 is a living association in one species and has no fossil record that these searches found.
+
+### The prediction about cravings
+
+**It is already a published hypothesis in its general form.** A review argues that gut microbes are under selective pressure to manipulate host eating behaviour to increase their own fitness, sometimes at the expense of host fitness, by generating cravings for foods they specialise on or by inducing dysphoria until such foods are eaten. It also reviews the alternative explanations ([Alcock, Maley & Aktipis 2014](https://doi.org/10.1002/bies.201400071)). Athena Aktipis is the author of the cancer-as-cheating work cited in the main paper.
+
+**Two experiments show microbes changing what an animal chooses to eat.**
+
+- Germ-free mice given the gut microbiota of three rodent species with different foraging strategies then chose diets of different protein-to-carbohydrate ratio, and bacterial genes for tryptophan metabolism correlated with later voluntary carbohydrate intake. The authors conclude that the gut microbiome can influence host diet selection ([Trevelline & Kohl 2022](https://doi.org/10.1073/pnas.2117537119)).
+- In *Drosophila*, removing any single essential amino acid from the diet raises the appetite for yeast, and two commensal bacteria acting together abolish that appetite and rescue reproduction, apparently not by supplying the missing amino acid ([Leitão-Gonçalves et al. 2017](https://doi.org/10.1371/journal.pbio.2000862)).
+
+**The mountain and the lick.** Elk and mule deer visit natural mineral licks and eat soil there, and the authors attribute visitation to the animals seeking supplemental sodium. The licks concentrate animals and so raise the risk of transmitting chronic wasting disease ([Lavelle et al. 2014](https://doi.org/10.1007/s10653-014-9600-0)). That is an animal accepting a risk for a mineral. It does not help the author as it stands, because sodium is something the animal's own cells need.
+
+### Claude's note on what the prediction has to forbid
+
+"Because the microbe needed it" is no more of an explanation than "because the diet required it" unless it predicts something the other does not. Three forms would:
+
+1. **The craving moves with the microbes.** Transfer the microbiota and the appetite transfers, as in the mouse experiment. Clear the microbes and the appetite goes.
+2. **The thing sought is of no use to the host's own cells.** A risky appetite for a nutrient only the resident can metabolise would discriminate. An appetite for sodium, protein or anything the host itself requires would not.
+3. **The inherited resident, not the gut crowd.** The experiments above concern gut communities acquired after birth. The author's claim is about essential crew. No study found here tests a food preference against an inherited symbiont.
+
+One point of Darwinian logic belongs here. A microbe that drives its host into fatal risk dies with it unless it has already moved on. The published hypothesis expects manipulation at the host's expense for that reason mainly where microbes transmit between hosts. An inherited resident's interests are tied to the host's reproduction, so on the author's own premises its cravings should be costly only up to the point where the host still breeds.
+
+### What this section does not establish
+
+That any animal has been shown to take a risk for a nutrient its microbes need and it does not. No example of the kind the author describes, with a source derived from red algae, was looked for or found. All papers in this section were read as abstracts only.
+
 ## How this page was made
 
 The literature below was located with PubMed and Europe PMC searches and verified against Crossref for author, year, title, journal and DOI before being written down. Every DOI on this page was checked programmatically on 23 December 2026. Two figures that could not be re-verified against a citation are flagged in place as unverified rather than cited. Full texts were read where openly available; where only an abstract was available, the claim drawn from it is limited to what the abstract states.
@@ -640,9 +679,12 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 ## References
 
 
+
 - Abby SS, Rocha EPC (2012). The non-flagellar type III secretion system evolved from the bacterial flagellum and diversified into host-cell adapted systems. *PLoS Genetics* 8:e1002983. [DOI](https://doi.org/10.1371/journal.pgen.1002983)
 - Alam U, Medlock J, Brelsfoard C, et al. (2011). *Wolbachia* symbiont infections induce strong cytoplasmic incompatibility in the tsetse fly *Glossina morsitans*. *PLoS Pathogens* 7:e1002415. [DOI](https://doi.org/10.1371/journal.ppat.1002415)
+- Alcock J, Maley CC, Aktipis CA (2014). Is eating behavior manipulated by the gastrointestinal microbiota? Evolutionary pressures and potential mechanisms. *BioEssays* 36:940–949. [DOI](https://doi.org/10.1002/bies.201400071)
 - Altizer S, Bartel R, Han BA (2011). Animal migration and infectious disease risk. *Science* 331:296–302. [DOI](https://doi.org/10.1126/science.1194694)
+- Anderson JS, Reisz RR, Scott D, Fröbisch NB, Sumida SS (2008). A stem batrachian from the Early Permian of Texas and the origin of frogs and salamanders. *Nature* 453:515–518. [DOI](https://doi.org/10.1038/nature06865)
 - Asante EA, Smidak M, Grimshaw A, et al. (2015). A naturally occurring variant of the human prion protein completely prevents prion disease. *Nature* 522:478–481. [DOI](https://doi.org/10.1038/nature14510)
 - Atoji Y, Wild JM (2016). Proposed homology of the dorsomedial subdivision and V-shaped layer of the avian hippocampus to Ammon's horn and dentate gyrus, respectively. *Hippocampus* 26:1608–1617. [DOI](https://doi.org/10.1002/hipo.22660)
 - Auvray F, Perrat A, Arimizu Y, et al. (2021). Insights into the acquisition of the pks island and production of colibactin in the *Escherichia coli* population. *Microbial Genomics* 7:000579. [DOI](https://doi.org/10.1099/mgen.0.000579)
@@ -664,6 +706,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Cook MI, Beissinger SR, Toranzos GA, Arendt WJ (2005). Incubation reduces microbial growth on eggshells and the opportunity for trans-shell infection. *Ecology Letters* 8:532–537. [DOI](https://doi.org/10.1111/j.1461-0248.2005.00748.x)
 - Cook MI, Beissinger SR, Toranzos GA, Rodriguez RA, Arendt WJ (2003). Trans-shell infection by pathogenic micro-organisms reduces the shelf life of non-incubated bird's eggs: a constraint on the onset of incubation? *Proceedings of the Royal Society B* 270:2233–2240. [DOI](https://doi.org/10.1098/rspb.2003.2508)
 - D'Alba L, Torres R, Waterhouse GIN, Eliason C, Hauber ME, Shawkey MD (2016). The evolution of eggshell cuticle in relation to nesting ecology. *Proceedings of the Royal Society B* 283:20160687. [DOI](https://doi.org/10.1098/rspb.2016.0687)
+- Daeschler EB, Shubin NH, Jenkins FA (2006). A Devonian tetrapod-like fish and the evolution of the tetrapod body plan. *Nature* 440:757–763. [DOI](https://doi.org/10.1038/nature04639)
 - De Buck J, Van Immerseel F, Haesebrouck F, Ducatelle R (2004). Tubular glands of the isthmus are the predominant colonization site of *Salmonella* Enteritidis in the upper oviduct of laying hens. *Poultry Science* 83:352–358. [DOI](https://doi.org/10.1093/ps/83.3.352)
 - Del Bel Belluz L, Guidi R, Pateras IS, et al. (2016). The typhoid toxin promotes host survival and the establishment of a persistent asymptomatic infection. *PLoS Pathogens* 12:e1005528. [DOI](https://doi.org/10.1371/journal.ppat.1005528)
 - dos Reis M, Inoue J, Hasegawa M, Asher RJ, Donoghue PCJ, Yang Z (2012). Phylogenomic datasets provide both precision and accuracy in estimating the timescale of placental mammal phylogeny. *Proceedings of the Royal Society B* 279:3491–3500. [DOI](https://doi.org/10.1098/rspb.2012.0683)
@@ -697,7 +740,9 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Kowarsky M, Camunas-Soler J, Kertesz M, et al. (2017). Numerous uncharacterized and highly divergent microbes which colonize humans are revealed by circulating cell-free DNA. *PNAS* 114:9623–9628. [DOI](https://doi.org/10.1073/pnas.1707009114)
 - Kumar DKV, Choi SH, Washicosky KJ, et al. (2016). Amyloid-β peptide protects against microbial infection in mouse and worm models of Alzheimer's disease. *Science Translational Medicine* 8:340ra72. [DOI](https://doi.org/10.1126/scitranslmed.aaf1059)
 - Landman WJM, Bogaard AEJM van den, Doornenbal P, Tooten PCJ, Elbers ARW, Gruys E (2000). Contamination of Marek's disease vaccine suspensions with *Enterococcus faecalis* and its possible role in amyloid arthropathy. *Avian Pathology* 29:21–25. [DOI](https://doi.org/10.1080/03079450094234)
+- Lavelle MJ, Phillips GE, Fischer JW, et al. (2014). Mineral licks: motivational factors for visitation and accompanying disease risk at communal use sites of elk and deer. *Environmental Geochemistry and Health* 36:1049–1061. [DOI](https://doi.org/10.1007/s10653-014-9600-0)
 - Lee J, et al. (2025). Structurally diverse viral inhibitors converge on a shared mechanism to stall the antigen transporter TAP. *PNAS* 122:e2516676122. [DOI](https://doi.org/10.1073/pnas.2516676122)
+- Leitão-Gonçalves R, Carvalho-Santos Z, Francisco AP, et al. (2017). Commensal bacteria and essential amino acids control food choice behavior and reproduction. *PLoS Biology* 15:e2000862. [DOI](https://doi.org/10.1371/journal.pbio.2000862)
 - Link CD (2021). Is there a brain microbiome? *Neuroscience Insights* 16:26331055211018709. [DOI](https://doi.org/10.1177/26331055211018709)
 - Liu Y, Jones CD, Day LB, Summers K, Burmeister SS (2020). Cognitive phenotype and differential gene expression in a hippocampal homologue in two species of frog. *Integrative and Comparative Biology* 60:1007–1023. [DOI](https://doi.org/10.1093/icb/icaa032)
 - Login FH, Balmand S, Vallier A, Vincent-Monégat C, Vigneron A, Weiss-Gayet M, Rochat D, Heddi A (2011). Antimicrobial peptides keep insect endosymbionts under control. *Science* 334:362–365. [DOI](https://doi.org/10.1126/science.1209728)
@@ -715,6 +760,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Miura H, et al. (2025). Inherited chromosomally integrated HHV-6: diagnosis and clinical features. *Pediatric Infectious Disease Journal*. [DOI](https://doi.org/10.1097/INF.0000000000004890)
 - Murdoch ME (2010). Onchodermatitis. *Current Opinion in Infectious Diseases* 23:124–131. [DOI](https://doi.org/10.1097/QCO.0b013e328336a256)
 - Nakayama Y, Kamiie J, Watanabe G, Suzuki K, Murakami T (2017). Spontaneous, experimentally induced, and transmissible AA amyloidosis in Japanese quail (*Coturnix japonica*). *Veterinary Pathology* 54:912–921. [DOI](https://doi.org/10.1177/0300985817723692)
+- Niedźwiedzki G, Szrek P, Narkiewicz K, Narkiewicz M, Ahlberg PE (2010). Tetrapod trackways from the early Middle Devonian period of Poland. *Nature* 463:43–48. [DOI](https://doi.org/10.1038/nature08623)
 - Oh JJ, et al. (2024). The anti-apoptotic function of HSV-1 LAT in neuronal cell cultures but not its function during reactivation correlates with expression of two small non-coding RNAs. *PLoS Pathogens* 20:e1012307. [DOI](https://doi.org/10.1371/journal.ppat.1012307)
 - Okamura M, Kamijima Y, Miyamoto T, Tani H, Sasai K, Baba E (2001). Differences among six *Salmonella* serovars in abilities to colonize reproductive organs and to contaminate eggs in laying hens. *Avian Diseases* 45(1):61–69. PMID 11332500. *(No DOI located; cite by PMID.)*
 - Orr MT, Edelmann KH, Vieira J, Corey L, Raulet DH, Wilson CB (2005). Inhibition of MHC class I is a virulence factor in herpes simplex virus infection of mice. *PLoS Pathogens* 1:e7. [DOI](https://doi.org/10.1371/journal.ppat.0010007)
@@ -726,6 +772,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Radolf JD, Strle K, Lemieux JE, Strle F (2021). Lyme disease in humans. *Current Issues in Molecular Biology* 42:333–384. [DOI](https://doi.org/10.21775/cimb.042.333)
 - Rana S, et al. (2021). Activation of epigenetic regulator KDM6B by *Salmonella* Typhimurium enables chronic infections. *Gut Microbes* 13:1986665. [DOI](https://doi.org/10.1080/19490976.2021.1986665)
 - Rook N, Letzner S, Packheiser J, Güntürkün O, Beste C (2023). Neuronal circuits within the homing pigeon hippocampal formation. *Journal of Comparative Neurology* 531:790–813. [DOI](https://doi.org/10.1002/cne.25462)
+- Ruta M, Coates MI, Quicke DLJ (2003). Early tetrapod relationships revisited. *Biological Reviews* 78:251–345. [DOI](https://doi.org/10.1017/s1464793102006103)
 - Saadatpour F, et al. (2025). Neuroprotection effect of HSV-1 LAT-derived miR-H2 and miR-H3 associated with Tau and alpha-synuclein downregulation. *Brain Research Bulletin* 231:111506. [DOI](https://doi.org/10.1016/j.brainresbull.2025.111506)
 - Sarker A, et al. (2025). NK and T cell evasion mechanism of human cytomegalovirus. *Archives of Virology* 170:259. [DOI](https://doi.org/10.1007/s00705-025-06457-5)
 - Sarmiento-Ramírez JM, Abella E, Martín MP, Tellería MT, López-Jurado LF, Marco A, Diéguez-Uribeondo J (2010). *Fusarium solani* is responsible for mass mortalities in nests of loggerhead sea turtle, *Caretta caretta*, in Boavista, Cape Verde. *FEMS Microbiology Letters* 312:192–200. [DOI](https://doi.org/10.1111/j.1574-6968.2010.02116.x)
@@ -746,6 +793,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Teitelbaum CS, Huang S, Hall RJ, Altizer S (2018). Migratory behaviour predicts greater parasite diversity in ungulates. *Proceedings of the Royal Society B* 285:20180089. [DOI](https://doi.org/10.1098/rspb.2018.0089)
 - Thiagarajan D, Saeed AM, Asem EK (1994). Mechanism of transovarian transmission of *Salmonella enteritidis* in laying hens. *Poultry Science* 73:89–98. [DOI](https://doi.org/10.3382/ps.0730089)
 - Thomson NR, Clayton DJ, Windhorst D, et al. (2008). Comparative genome analysis of *Salmonella* Enteritidis PT4 and *Salmonella* Gallinarum 287/91 provides insights into evolutionary and host adaptation pathways. *Genome Research* 18:1624–1637. [DOI](https://doi.org/10.1101/gr.077404.108)
+- Trevelline BK, Kohl KD (2022). The gut microbiome influences host diet selection behavior. *PNAS* 119:e2117537119. [DOI](https://doi.org/10.1073/pnas.2117537119)
 - Tsai CJ, Sun Pan B (2012). Identification of sulfoglycolipid bioactivities and characteristic fatty acids of marine macroalgae. *Journal of Agricultural and Food Chemistry* 60:8404–8410. [DOI](https://doi.org/10.1021/jf302241d)
 - Voss G, Rosenthal JJC (2023). High-level RNA editing diversifies the coleoid cephalopod brain proteome. *Briefings in Functional Genomics* 22:525–532. [DOI](https://doi.org/10.1093/bfgp/elad034)
 - Wang C, Lau CY, Ma F, Zheng C (2021). Genome-wide screen identifies curli amyloid fibril as a bacterial component promoting host neurodegeneration. *PNAS* 118:e2106504118. [DOI](https://doi.org/10.1073/pnas.2106504118)

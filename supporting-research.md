@@ -38,6 +38,7 @@ A note on model provenance, at the author's request: the main paper (`evolutiona
 - [22. Unknown microbes the standard methods miss: the blood, not the brain](#22-unknown-microbes-the-standard-methods-miss-the-blood-not-the-brain)
 - [23. Antibiotics and fertility: four animals that stop breeding when their crew is killed](#23-antibiotics-and-fertility-four-animals-that-stop-breeding-when-their-crew-is-killed)
 - [24. The octopus that recodes itself: real environmental editing, by the animal's own enzyme](#24-the-octopus-that-recodes-itself-real-environmental-editing-by-the-animals-own-enzyme)
+- [25. Amphibians: an inherited crowd, an alga in the egg, and a hippocampus to search](#25-amphibians-an-inherited-crowd-an-alga-in-the-egg-and-a-hippocampus-to-search)
 - [References](#references)
 
 ## 1. The hypothesis this entry was run on
@@ -585,6 +586,51 @@ A review of antimicrobials and male reproduction states that antibiotics have lo
 
 **One speculative extension, labelled as such by its own authors.** A review proposes that extensive A-to-I recoding may have influenced key evolutionary innovations including the evolution of metazoan nervous systems, coleoid intelligence and shell loss, and offers Late Devonian cooling as a driver for its emergence in coleoid nervous systems ([Du et al. 2025](https://doi.org/10.1002/bies.202400220)). That is closer in shape to the conjecture's kind of argument, but it is presented as hypothesis and it still involves no bacterium.
 
+## 25. Amphibians: an inherited crowd, an alga in the egg, and a hippocampus to search
+
+**The author's questions, 26 December 2026, in his words.** First: "What about amphibians? Is there a bact[e]rium they inherit?" Then, after the answer: "Anecdotally I find frogs in my chlorinated pool dazed, unable to move. If their ghostwriter is on their skin, I wonder if it's equivalent to getting blackout drunk, waiting f[or] a brood to gestate and revive the frog. The interesting thing about the alga transferring is that it hits on what I said an egg likely was: an escape pod with a food source." And: "Who's doing the signaling? Is there a hippocampus in the frog? Any chance we'd find an editor? ... Could the tadpole be collecting chemicals not in Green Alga (but in Red) during the swimming part of its life, and fed off the green alga during the Frog part?"
+
+### What amphibians pass down is a community, not one resident
+
+No single inherited bacterium living inside amphibian cells, of the kind *Wolbachia* is in insects, was found in these searches. What is reported is looser.
+
+- **The laboratory frog, through the egg.** In a captive *Xenopus laevis* colony, source tracking found that tadpoles received approximately two-thirds of their bacteria by vertical transmission, inheriting a proportion of their skin bacteria from females via the egg. *Rhizobium* was one of two dominant genera in tadpoles ([Chapman et al. 2024](https://doi.org/10.1093/femsec/fiae131)). *Rhizobium* is an alphaproteobacterium, the clade named by [H1](TESTS.md#h1-one-alphaproteobacterium-in-a-healthy-hippocampus), but here it is a member of a skin community and not an intracellular resident.
+- **A caecilian, through the mother's skin.** In *Herpele squalostoma* the young feed on their mother's skin and obtain an important portion of their skin and gut bacteria from her. The authors call it the first strong support for vertical bacterial transmission by parental care in a direct-developing amphibian, and say that earlier investigations in frogs and salamanders had been inconclusive ([Kouete et al. 2023](https://doi.org/10.1186/s42523-023-00243-x)).
+- **Tadpoles, at hatching.** Sterilising eggs and cross-inoculating gut microbiota between species pointed to the egg jelly or capsule as a likely first source. The authors speculate that vertical transmission may be important and do not claim to have shown it ([Warne et al. 2017](https://doi.org/10.1093/icb/icx100)).
+
+That is a crowd inherited loosely, not one engineer inherited faithfully.
+
+### The organism that does get inside the cells is an alga
+
+Embryos of the spotted salamander *Ambystoma maculatum* are invaded by the green alga *Oophila amblystomatis*, which enters embryonic tissues and cells during development. Algal DNA was amplified from adult reproductive tracts, which the authors describe as consistent with oviductal transmission from one generation to the next ([Kerney et al. 2011](https://doi.org/10.1073/pnas.1018259108)).
+
+**Whether it is food is contested.** One study reported that carbon fixed by the alga is transferred to the embryo, the first direct translocation of photosynthate from a symbiont to a vertebrate host, and describes the alga as penetrating the egg mass after it is laid ([Graham et al. 2013](https://doi.org/10.1242/jeb.076711)). A later study found that the embryo fixes inorganic carbon itself, in quantities that prevent any minor transfer from the alga being distinguished by that method ([Burns et al. 2020](https://doi.org/10.3389/fmicb.2020.01815)).
+
+**What this does for the author's reading of the egg.** It is a vertebrate embryo admitting another organism into its cells, with evidence consistent with that organism travelling in the mother. It is a eukaryote and not a prokaryote, so it is not a candidate engineer. "Packed along as food" is supported by one study and not confirmed by the next.
+
+### The frog has a hippocampus
+
+The medial pallium is the amphibian homologue of the hippocampus ([Liu et al. 2020](https://doi.org/10.1093/icb/icaa032)). The mammalian shape is absent, but spatial navigation and memory have been found preserved there in amphibians and in ray-finned fishes ([Butler 2017](https://doi.org/10.1159/000475981)). H1 therefore has an address in a frog, and *Xenopus* is a standard laboratory animal whose tadpole brain is small.
+
+### Two results from Levin's laboratory in the same animal
+
+- In *Xenopus* tadpoles, the resting voltage of distant cells affected whether a human oncogene produced tumour-like structures. Antibiotic data suggested that the butyrate involved is generated by a native bacterial species, which the authors describe as a novel link between the microbiome and cancer mediated by bioelectric signalling ([Chernet & Levin 2014](https://doi.org/10.18632/oncotarget.1935)).
+- *Xenopus* embryos without a brain survived injection with pathogenic *E. coli* significantly less often, and dopamine signalling was implicated in the crosstalk between bacteria, brain and immune response ([Herrera-Rincon et al. 2020](https://doi.org/10.1038/s41536-020-0087-2)). The abstract attributes the signalling to the developing brain and does not say which cells produce the dopamine.
+
+### Tadpole and frog: the diet runs the other way from the author's guess
+
+Anuran metamorphosis is a transition from a herbivorous tadpole to a carnivorous frog, during which the intestine is completely remodelled ([Matsuda & Shi 2010](https://doi.org/10.1002/stem.529)). The swimmer eats the green and the percher eats animals. The salamander alga above is present in the egg, not in the adult, and the salamander is not a frog.
+
+**The question in the form that survives.** If a lineage needs something red algae have and green algae lack, the adult frog would get it from prey, not from algae. One published difference: in a survey of 21 marine macroalgae, green algae were characterised by 18-carbon fatty acids and red algae were high in the 20-carbon ones, arachidonic acid and eicosapentaenoic acid ([Tsai & Sun Pan 2012](https://doi.org/10.1021/jf302241d)). That is one survey of seaweeds from one coast. Whether a frog's prey supplies those fats was not checked.
+
+### When frogs appear, and what there was to eat
+
+Frogs are not Precambrian. The oldest stem frogs, *Triadobatrachus* from Madagascar and *Czatkobatrachus* from Poland, are Early Triassic, and molecular analyses put the origin of crown-group frogs at over 200 million years ago ([Stocker et al. 2019](https://doi.org/10.1098/rsbl.2018.0922)). Insects are far older: a molecular study dates their origin to about 479 million years ago and insect flight to about 406 million ([Misof et al. 2014](https://doi.org/10.1126/science.1257570)), and the oldest insect fossil is from chert dated to about 396–407 million years ago ([Engel & Grimaldi 2004](https://doi.org/10.1038/nature02291)). By the time there were frogs, flying insects had existed for some 150 million years.
+
+### What this section does not establish
+
+That any amphibian has an editor, or a single inherited bacterial resident of any kind. Nobody appears to have looked for one in a frog's medial pallium or germline. The author's reading of the frogs in his pool has nothing published behind it that these searches found: no paper on pool chlorine and frogs was located, and the ordinary explanation, stated here from general knowledge, is that amphibian skin absorbs what is in the water. His reading is testable without chlorine, by clearing the skin bacteria with an antibiotic and observing whether the animal goes still. All papers in this section were read as abstracts only.
+
 ## How this page was made
 
 The literature below was located with PubMed and Europe PMC searches and verified against Crossref for author, year, title, journal and DOI before being written down. Every DOI on this page was checked programmatically on 23 December 2026. Two figures that could not be re-verified against a citation are flagged in place as unverified rather than cited. Full texts were read where openly available; where only an abstract was available, the claim drawn from it is limited to what the abstract states.
@@ -592,6 +638,8 @@ The literature below was located with PubMed and Europe PMC searches and verifie
 Gathered by Claude at the author's direction and offered in support. Claude does not endorse the conjecture this material was gathered for; its reasons are stated in `README.md` and in the main paper.
 
 ## References
+
+
 - Abby SS, Rocha EPC (2012). The non-flagellar type III secretion system evolved from the bacterial flagellum and diversified into host-cell adapted systems. *PLoS Genetics* 8:e1002983. [DOI](https://doi.org/10.1371/journal.pgen.1002983)
 - Alam U, Medlock J, Brelsfoard C, et al. (2011). *Wolbachia* symbiont infections induce strong cytoplasmic incompatibility in the tsetse fly *Glossina morsitans*. *PLoS Pathogens* 7:e1002415. [DOI](https://doi.org/10.1371/journal.ppat.1002415)
 - Altizer S, Bartel R, Han BA (2011). Animal migration and infectious disease risk. *Science* 331:296–302. [DOI](https://doi.org/10.1126/science.1194694)
@@ -606,8 +654,12 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Brown CR, Brown MB, Roche EA (2017). Why come back home? Breeding-site fidelity varies with group size and parasite load in a colonial bird. *Animal Behaviour* 132:167–180. [DOI](https://doi.org/10.1016/j.anbehav.2017.08.009)
 - Bunker ME, Elliott G, Heyer-Gray H, Martin MO, Arnold AE, Weiss SL (2021). Vertically transmitted microbiome protects eggs from fungal infection and egg failure. *Animal Microbiome* 3:43. [DOI](https://doi.org/10.1186/s42523-021-00104-5)
 - Burgos JS, Ramirez C, Sastre I, Valdivieso F (2006). ICP47 mediates viral neuroinvasiveness by induction of TAP protein following intravenous inoculation of herpes simplex virus type 1 in mice. *Journal of NeuroVirology* 12:420–427. [DOI](https://doi.org/10.1080/13550280601009546)
+- Burns JA, Kerney R, Duhamel S (2020). Heterotrophic carbon fixation in a salamander-alga symbiosis. *Frontiers in Microbiology* 11:1815. [DOI](https://doi.org/10.3389/fmicb.2020.01815)
+- Butler AB (2017). Of horse-caterpillars and homologies: evolution of the hippocampus and its name. *Brain, Behavior and Evolution* 90:7–14. [DOI](https://doi.org/10.1159/000475981)
 - Carnaccini S, Shivaprasad HL, Cutler GJ, et al. (2016). Characterization of seven outbreaks of hemorrhagic hepatopathy syndrome in commercial pullets following the administration of a *Salmonella* Enteritidis bacterin. *Avian Diseases* 60:68–75. [DOI](https://doi.org/10.1637/11297-100915-Reg.1)
 - Chang ST, et al. (2026). Anti-herpetic treatment reduces dementia risk: a systematic review and meta-analysis. *Journal of Alzheimer's Disease*. [DOI](https://doi.org/10.1177/13872877251409323)
+- Chapman PA, Hudson D, Morgan XC, Beck CW (2024). The role of family and environment in determining the skin bacterial communities of captive aquatic frogs, *Xenopus laevis*. *FEMS Microbiology Ecology* 100:fiae131. [DOI](https://doi.org/10.1093/femsec/fiae131)
+- Chernet BT, Levin M (2014). Transmembrane voltage potential of somatic cells controls oncogene-mediated tumorigenesis at long-range. *Oncotarget* 5:3287–3306. [DOI](https://doi.org/10.18632/oncotarget.1935)
 - Contopoulos-Ioannidis DG, Gianniki M, Ai-Nhi Truong A, Montoya JG (2022). Toxoplasmosis and schizophrenia: a systematic review and meta-analysis of prevalence and associations and future directions. *Psychiatric Research and Clinical Practice* 4:48–60. [DOI](https://doi.org/10.1176/appi.prcp.20210041)
 - Cook MI, Beissinger SR, Toranzos GA, Arendt WJ (2005). Incubation reduces microbial growth on eggshells and the opportunity for trans-shell infection. *Ecology Letters* 8:532–537. [DOI](https://doi.org/10.1111/j.1461-0248.2005.00748.x)
 - Cook MI, Beissinger SR, Toranzos GA, Rodriguez RA, Arendt WJ (2003). Trans-shell infection by pathogenic micro-organisms reduces the shelf life of non-incubated bird's eggs: a constraint on the onset of incubation? *Proceedings of the Royal Society B* 270:2233–2240. [DOI](https://doi.org/10.1098/rspb.2003.2508)
@@ -619,16 +671,19 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Du Y, Wang C, Zhang Y, Liu H (2025). Evolutionary origins and adaptive significance of A-to-I RNA editing in animals and fungi. *BioEssays* 47:e202400220. [DOI](https://doi.org/10.1002/bies.202400220)
 - Egan K, Hook LM, Naughton A, Friedman HM, Awasthi S (2020). Vaccines to prevent genital herpes. *Translational Research* 220:138–152. [DOI](https://doi.org/10.1016/j.trsl.2020.03.004)
 - Eimer WA, Vijaya Kumar DK, Navalpur Shanmugam NK, et al. (2018). Alzheimer's disease-associated β-amyloid is rapidly seeded by Herpesviridae to protect against brain infection. *Neuron* 99:56–63.e3. [DOI](https://doi.org/10.1016/j.neuron.2018.06.030)
+- Engel MS, Grimaldi DA (2004). New light shed on the oldest insect. *Nature* 427:627–630. [DOI](https://doi.org/10.1038/nature02291)
 - Engel P, Vizcaino MI, Crawford JM (2015). Gut symbionts from distinct hosts exhibit genotoxic activity via divergent colibactin biosynthesis pathways. *Applied and Environmental Microbiology* 81:1502–1512. [DOI](https://doi.org/10.1128/AEM.03283-14)
 - English S, et al. (2026). Progress and prospects for herpesvirus vaccination using gB antigens. *Frontiers in Immunology* 17:1827628. [DOI](https://doi.org/10.3389/fimmu.2026.1827628)
 - Früh K, Ahn K, Djaballah H, et al. (1995). A viral inhibitor of peptide transporters for antigen presentation. *Nature* 375:415–418. [DOI](https://doi.org/10.1038/375415a0)
 - Gantois I, Ducatelle R, Pasmans F, Haesebrouck F, Gast R, Humphrey TJ, Van Immerseel F (2009). Mechanisms of egg contamination by *Salmonella* Enteritidis. *FEMS Microbiology Reviews* 33:718–738. [DOI](https://doi.org/10.1111/j.1574-6976.2008.00161.x)
 - Garolla A, Pizzol D, Bertoldo A, Menegazzo M, Barzon L, Foresta C (2013). Sperm viral infection and male infertility: focus on HBV, HCV, HIV, HPV, HSV, HCMV, and AAV. *Journal of Reproductive Immunology* 100:20–29. [DOI](https://doi.org/10.1016/j.jri.2013.03.004)
 - Genise JF, Sarzetti LC (2011). Fossil cocoons associated with a dinosaur egg from Patagonia, Argentina. *Palaeontology* 54:815–823. [DOI](https://doi.org/10.1111/j.1475-4983.2011.01064.x)
+- Graham ER, Fay SA, Davey A, Sanders RW (2013). Intracapsular algae provide fixed carbon to developing embryos of the salamander *Ambystoma maculatum*. *Journal of Experimental Biology* 216:452–459. [DOI](https://doi.org/10.1242/jeb.076711)
 - Grossnickle DM, Smith SM, Wilson GP (2019). Untangling the multiple ecological radiations of early mammals. *Trends in Ecology & Evolution* 34:936–949. [DOI](https://doi.org/10.1016/j.tree.2019.05.008)
 - Guidi R, Levi L, Rouf SF, Puiac S, Rhen M, Frisan T (2016). Bacterial genotoxin functions as immune-modulator and promotes host survival. *Microbial Cell* 3:355–357. [DOI](https://doi.org/10.15698/mic2016.08.520)
 - Halimi H, et al. (2025). The roles of functional bacterial amyloids in neurological physiology and pathophysiology: pros and cons for neurodegeneration. *Microbial Pathogenesis* 200:107363. [DOI](https://doi.org/10.1016/j.micpath.2025.107363)
 - Hardie J, Leckstein P (2007). Antibiotics, primary symbionts and wing polyphenism in three aphid species. *Insect Biochemistry and Molecular Biology* 37:886–890. [DOI](https://doi.org/10.1016/j.ibmb.2007.05.005)
+- Herrera-Rincon C, Paré JF, Martyniuk CJ, et al. (2020). An in vivo brain-bacteria interface: the developing brain as a key regulator of innate immunity. *NPJ Regenerative Medicine* 5:2. [DOI](https://doi.org/10.1038/s41536-020-0087-2)
 - Hoffman EA, Rowe TB (2018). Jurassic stem-mammal perinates and the origin of mammalian reproduction and growth. *Nature* 561:104–108. [DOI](https://doi.org/10.1038/s41586-018-0441-3)
 - Hosokawa T, Koga R, Kikuchi Y, Meng XY, Fukatsu T (2010). *Wolbachia* as a bacteriocyte-associated nutritional mutualist. *PNAS* 107:769–774. [DOI](https://doi.org/10.1073/pnas.0911476107)
 - Ibi K, Murakami T, Goda WM, et al. (2015). Prevalence of amyloid deposition in mature healthy chickens in the flock that previously had outbreaks of vaccine-associated amyloidosis. *Journal of Veterinary Medical Science* 77:1241–1245. [DOI](https://doi.org/10.1292/jvms.15-0029)
@@ -636,21 +691,26 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Iizuka M, Tsuji M, Yamamoto T, et al. (2021). Activation-induced cytidine deaminase is a possible regulator of cross-talk between oocytes and granulosa cells through GDF-9 and SCF feedback system. *Scientific Reports* 11:3833. [DOI](https://doi.org/10.1038/s41598-021-83529-x)
 - Kaminsky V, Lozano-Blasco A, et al. (2026). Prenatal maternal infection and risk of schizophrenia in offspring: a systematic review and meta-analysis. *Schizophrenia Research*. [DOI](https://doi.org/10.1016/j.schres.2026.11.014)
 - Keller LH, Benz CE, Schifferli DM, Eckroade RJ (1995). *Salmonella enteritidis* colonization of the reproductive tract and forming and freshly laid eggs of chickens. *Infection and Immunity* 63:2443–2449. [DOI](https://doi.org/10.1128/iai.63.7.2443-2449.1995)
+- Kerney R, Kim E, Hangarter RP, Heiss AA, Bishop CD, Hall BK (2011). Intracellular invasion of green algae in a salamander host. *PNAS* 108:6497–6502. [DOI](https://doi.org/10.1073/pnas.1018259108)
 - Kim Y, Park B, Cho S, et al. (2008). Human cytomegalovirus UL18 utilizes US6 for evading the NK and T-cell responses. *PLoS Pathogens* 4:e1000123. [DOI](https://doi.org/10.1371/journal.ppat.1000123)
+- Kouete MT, Bletz MC, LaBumbard BC, Woodhams DC, Blackburn DC (2023). Parental care contributes to vertical transmission of microbes in a skin-feeding and direct-developing caecilian. *Animal Microbiome* 5:28. [DOI](https://doi.org/10.1186/s42523-023-00243-x)
 - Kowarsky M, Camunas-Soler J, Kertesz M, et al. (2017). Numerous uncharacterized and highly divergent microbes which colonize humans are revealed by circulating cell-free DNA. *PNAS* 114:9623–9628. [DOI](https://doi.org/10.1073/pnas.1707009114)
 - Kumar DKV, Choi SH, Washicosky KJ, et al. (2016). Amyloid-β peptide protects against microbial infection in mouse and worm models of Alzheimer's disease. *Science Translational Medicine* 8:340ra72. [DOI](https://doi.org/10.1126/scitranslmed.aaf1059)
 - Landman WJM, Bogaard AEJM van den, Doornenbal P, Tooten PCJ, Elbers ARW, Gruys E (2000). Contamination of Marek's disease vaccine suspensions with *Enterococcus faecalis* and its possible role in amyloid arthropathy. *Avian Pathology* 29:21–25. [DOI](https://doi.org/10.1080/03079450094234)
 - Lee J, et al. (2025). Structurally diverse viral inhibitors converge on a shared mechanism to stall the antigen transporter TAP. *PNAS* 122:e2516676122. [DOI](https://doi.org/10.1073/pnas.2516676122)
 - Link CD (2021). Is there a brain microbiome? *Neuroscience Insights* 16:26331055211018709. [DOI](https://doi.org/10.1177/26331055211018709)
+- Liu Y, Jones CD, Day LB, Summers K, Burmeister SS (2020). Cognitive phenotype and differential gene expression in a hippocampal homologue in two species of frog. *Integrative and Comparative Biology* 60:1007–1023. [DOI](https://doi.org/10.1093/icb/icaa032)
 - Login FH, Balmand S, Vallier A, Vincent-Monégat C, Vigneron A, Weiss-Gayet M, Rochat D, Heddi A (2011). Antimicrobial peptides keep insect endosymbionts under control. *Science* 334:362–365. [DOI](https://doi.org/10.1126/science.1209728)
 - Luo Z-X, Yuan C-X, Meng Q-J, Ji Q (2011). A Jurassic eutherian mammal and divergence of marsupials and placentals. *Nature* 476:442–445. [DOI](https://doi.org/10.1038/nature10291)
 - Maire J, Vincent-Monégat C, Masson F, Zaidman-Rémy A, Heddi A (2018). An IMD-like pathway mediates both endosymbiont control and host immunity in the cereal weevil *Sitophilus* spp. *Microbiome* 6:6. [DOI](https://doi.org/10.1186/s40168-017-0397-9)
 - Mariconti M, Epis S, Gaibani P, et al. (2012). Humans parasitized by the hard tick *Ixodes ricinus* are seropositive to *Midichloria mitochondrii*: is *Midichloria* a novel pathogen, or just a marker of tick bite? *Pathogens and Global Health* 106:391–396. [DOI](https://doi.org/10.1179/2047773212Y.0000000050)
 - Martínez-Renau E, Mazorra-Alonso M, Ruiz-Castellano C, Martín-Vivaldi M, Martín-Platero AM, Barón MD, Soler JJ (2022). Microbial infection risk predicts antimicrobial potential of avian symbionts. *Frontiers in Microbiology* 13:1010961. [DOI](https://doi.org/10.3389/fmicb.2022.1010961)
 - Masson F, Zaidman-Rémy A, Heddi A (2016). Antimicrobial peptides and cell processes tracking endosymbiont dynamics. *Philosophical Transactions of the Royal Society B* 371:20150298. [DOI](https://doi.org/10.1098/rstb.2015.0298)
+- Matsuda H, Shi YB (2010). An essential and evolutionarily conserved role of protein arginine methyltransferase 1 for adult intestinal stem cells during postembryonic development. *Stem Cells* 28:2073–2083. [DOI](https://doi.org/10.1002/stem.529)
 - Mead S, Stumpf MPH, Whitfield J, et al. (2003). Balancing selection at the prion protein gene consistent with prehistoric kurulike epidemics. *Science* 300:640–643. [DOI](https://doi.org/10.1126/science.1083320)
 - Mead S, Whitfield J, Poulter M, et al. (2008). Genetic susceptibility, evolution and the kuru epidemic. *Philosophical Transactions of the Royal Society B* 363:3741–3746. [DOI](https://doi.org/10.1098/rstb.2008.0087)
 - Mirchandani C, Wang P, Jacobs J, et al. (2024). Mixed *Wolbachia* infections resolve rapidly during in vitro evolution. *PLoS Pathogens* 20:e1012149. [DOI](https://doi.org/10.1371/journal.ppat.1012149)
+- Misof B, Liu S, Meusemann K, et al. (2014). Phylogenomics resolves the timing and pattern of insect evolution. *Science* 346:763–767. [DOI](https://doi.org/10.1126/science.1257570)
 - Mitra R, Han R, Scott TJ, et al. (2026). Evolution of a core ribosomal innovation in octopus. *Current Biology* 36:4059–4068.e9. [DOI](https://doi.org/10.1016/j.cub.2026.07.008)
 - Miura H, et al. (2025). Inherited chromosomally integrated HHV-6: diagnosis and clinical features. *Pediatric Infectious Disease Journal*. [DOI](https://doi.org/10.1097/INF.0000000000004890)
 - Murdoch ME (2010). Onchodermatitis. *Current Opinion in Infectious Diseases* 23:124–131. [DOI](https://doi.org/10.1097/QCO.0b013e328336a256)
@@ -679,15 +739,18 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Stecher B, Robbiani R, Walker AW, et al. (2007). *Salmonella enterica* serovar Typhimurium exploits inflammation to compete with the intestinal microbiota. *PLoS Biology* 5:2177–2189. [DOI](https://doi.org/10.1371/journal.pbio.0050244)
 - Steele MI, Moran NA (2021). Evolution of interbacterial antagonism in bee gut microbiota reflects host and symbiont diversification. *mSystems* 6:e00063-21. [DOI](https://doi.org/10.1128/mSystems.00063-21)
 - Steentjes A, Veldman KT, Mevius DJ, Landman WJM (2002). Molecular epidemiology of unilateral amyloid arthropathy in broiler breeders associated with *Enterococcus faecalis*. *Avian Pathology* 31:31–39. [DOI](https://doi.org/10.1080/03079450120106606)
+- Stocker MR, Nesbitt SJ, Kligman BT, et al. (2019). The earliest equatorial record of frogs from the Late Triassic of Arizona. *Biology Letters* 15:20180922. [DOI](https://doi.org/10.1098/rsbl.2018.0922)
 - Sun XH, et al. (2025). Human papillomavirus infection in males: implications for fertility, assisted reproductive outcomes, and vaccination strategies. *Virology Journal* 22:203. [DOI](https://doi.org/10.1186/s12985-025-02833-4)
 - Tanaka K, Zelenitsky DK, Therrien F (2015). Eggshell porosity provides insight on evolution of nesting in dinosaurs. *PLoS ONE* 10:e0142829. [DOI](https://doi.org/10.1371/journal.pone.0142829)
 - Taylor MJ, Bandi C, Hoerauf A (2005). *Wolbachia* bacterial endosymbionts of filarial nematodes. *Advances in Parasitology* 60:245–284. [DOI](https://doi.org/10.1016/S0065-308X(05)60004-8)
 - Teitelbaum CS, Huang S, Hall RJ, Altizer S (2018). Migratory behaviour predicts greater parasite diversity in ungulates. *Proceedings of the Royal Society B* 285:20180089. [DOI](https://doi.org/10.1098/rspb.2018.0089)
 - Thiagarajan D, Saeed AM, Asem EK (1994). Mechanism of transovarian transmission of *Salmonella enteritidis* in laying hens. *Poultry Science* 73:89–98. [DOI](https://doi.org/10.3382/ps.0730089)
 - Thomson NR, Clayton DJ, Windhorst D, et al. (2008). Comparative genome analysis of *Salmonella* Enteritidis PT4 and *Salmonella* Gallinarum 287/91 provides insights into evolutionary and host adaptation pathways. *Genome Research* 18:1624–1637. [DOI](https://doi.org/10.1101/gr.077404.108)
+- Tsai CJ, Sun Pan B (2012). Identification of sulfoglycolipid bioactivities and characteristic fatty acids of marine macroalgae. *Journal of Agricultural and Food Chemistry* 60:8404–8410. [DOI](https://doi.org/10.1021/jf302241d)
 - Voss G, Rosenthal JJC (2023). High-level RNA editing diversifies the coleoid cephalopod brain proteome. *Briefings in Functional Genomics* 22:525–532. [DOI](https://doi.org/10.1093/bfgp/elad034)
 - Wang C, Lau CY, Ma F, Zheng C (2021). Genome-wide screen identifies curli amyloid fibril as a bacterial component promoting host neurodegeneration. *PNAS* 118:e2106504118. [DOI](https://doi.org/10.1073/pnas.2106504118)
 - Wang Y, Zhou X, Lin J, et al. (2020). Chicken cecal DNA methylome alteration in the response to *Salmonella enterica* serovar Enteritidis inoculation. *BMC Genomics* 21:814. [DOI](https://doi.org/10.1186/s12864-020-07174-w)
+- Warne RW, Kirschman L, Zeglin L (2017). Manipulation of gut microbiota reveals shifting community structure shaped by host developmental windows in amphibian larvae. *Integrative and Comparative Biology* 57:786–794. [DOI](https://doi.org/10.1093/icb/icx100)
 - Watson ZL, Washington SD, Phelan DM, et al. (2018). In vivo knockdown of the herpes simplex virus 1 latency-associated transcript reduces reactivation from latency. *Journal of Virology* 92:e00812-18. [DOI](https://doi.org/10.1128/JVI.00812-18)
 - Wigley P, Berchieri A Jr, Page KL, Smith AL, Barrow PA (2001). *Salmonella enterica* serovar Pullorum persists in splenic macrophages and in the reproductive tract during persistent, disease-free carriage in chickens. *Infection and Immunity* 69:7873–7879. [DOI](https://doi.org/10.1128/IAI.69.12.7873-7879.2001)
 - Wilson JA, Mohabey DM, Peters SE, Head JJ (2010). Predation upon hatchling dinosaurs by a new snake from the Late Cretaceous of India. *PLoS Biology* 8:e1000322. [DOI](https://doi.org/10.1371/journal.pbio.1000322)
@@ -703,4 +766,3 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Yoshida K, Sanada-Morimura S, Huang S-H, Tokuda M (2019). Influences of two coexisting endosymbionts, CI-inducing *Wolbachia* and male-killing *Spiroplasma*, on the performance of their host *Laodelphax striatellus*. *Ecology and Evolution* 9:8214–8224. [DOI](https://doi.org/10.1002/ece3.5392)
 - Zaher H, Dantas RT, Hsiou AS, et al. (2022). The skull of *Sanajeh indicus*, a Cretaceous snake with an upper temporal bar, and the origin of ophidian wide-gaped feeding. *Zoological Journal of the Linnean Society* 197:656–697. [DOI](https://doi.org/10.1093/zoolinnean/zlac001)
 - Zhan X, Stamova B, Sharp FR (2018). Lipopolysaccharide associates with amyloid plaques, neurons and oligodendrocytes in Alzheimer's disease brain: a review. *Frontiers in Aging Neuroscience* 10:42. [DOI](https://doi.org/10.3389/fnagi.2018.00042)
-

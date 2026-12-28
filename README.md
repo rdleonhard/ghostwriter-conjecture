@@ -341,6 +341,8 @@ Full methods, caveats and per-genome calls are in [`analysis/anaplasmataceae-def
 
 ## The objections it has to survive
 
+**[Presupposing the Egregore, and Presupposing the Egg](PRESUPPOSING.md)** names and defines the two errors the author finds in the standard account: treating the body as already an individual, and treating reproduction through one cell as given.
+
 **[The record so far](RECORD.md)** lists every objection raised in this project and every check run, with what became of each: the objections of Claude's that were wrong or withdrawn, those still open, the checks that went against a prediction, and the step in the argument Claude does not accept. As of 23 December 2026 nothing found falsifies the conjecture as the author states it, and nothing has tested it.
 
 The paper lists eleven and engages each. Four are aimed at the central claim and seven at the mechanism.
@@ -420,6 +422,7 @@ README.md                                  the conjecture, in plain words
 TESTS.md                                   the fourteen hypotheses and how to test each
 ETHICS.md                                  standing rules for handling the engineer, if it is found
 RECORD.md                                  every objection and check so far, and what became of each
+PRESUPPOSING.md                            two named errors: Presupposing the Egregore, and Presupposing the Egg
 evolutionary_mechanism.md                  the paper, 12 sections and references
 analysis/anaplasmataceae-defence-survey/
     README.md                              methods, caveats, composition of the 790

@@ -35,7 +35,7 @@
 |---|---|---|
 | Sterile *Volvox* builds a body with two cell types | Building a body from genes already present is development, not evolution. The genes are older than the trait | Open. No sterile line has been watched for a new adaptation |
 | Laboratory yeast become joined clusters, then larger and tougher ones, with no bacteria added | Whatever changed came from what the genome already held. He sets three checks and a point at which the conjecture "dies in humiliation" | Open. None of the three checks has been run |
-| A body grown from one cell is a clone | That presupposes the egg, which is the thing to be explained | Open. Section 5 |
+| A body grown from one cell is a clone | That presupposes the egg, which is the thing to be explained. Named and defined on 28 December as [Presupposing the Egg](PRESUPPOSING.md#presupposing-the-egg) | Open. Section 5 |
 | Cod antifreeze arose from the fish's own non-coding DNA | The author says this appears to count against him, and stakes the conjecture on cod carrying bacteria that pass from mother to offspring | Open. Not checked |
 | The blind watchmaker; the RAG recombinase kept out of the germline; *Wolbachia* is not known to edit; the information problem; the lag problem; parsimony | Engaged in [section 11 of the paper](evolutionary_mechanism.md#11-what-the-conjecture-must-overcome) | Open |
 

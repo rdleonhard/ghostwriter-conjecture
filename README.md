@@ -436,7 +436,7 @@ analysis/colony-model/
 docs/index.html                            the interactive page, one file, no dependencies
 figures/                                   README figures, light and dark
 journal/                                   dated personal notes and speculation, not part of the argument
-media/                                     explainer previews and share card, and the narration of the film for biologists
+media/                                     share card, and the narration of the explainer film
 CITATION.cff                               citation metadata
 ```
 

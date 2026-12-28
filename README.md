@@ -7,16 +7,11 @@ Robert Donald Leonhard, J.D., LL.M. · working paper · posted 3 October 2026, r
 [![Status](https://img.shields.io/badge/status-conjecture%2C%20untested-8a8f98)](#what-would-prove-it-wrong)
 [![Help test it](https://img.shields.io/badge/help%20test%20it-14%20open%20hypotheses-f47230)](TESTS.md)
 [![Read the paper](https://img.shields.io/badge/paper-read%20the%20full%20text-257de0)](evolutionary_mechanism.md)
-[![Watch the explainer](https://img.shields.io/badge/explainer-4%20min%20on%20YouTube-e0392b?logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=X0TY-Jby2uc)
-[![For biologists](https://img.shields.io/badge/for%20biologists-5%20min%20on%20YouTube-e0392b?logo=youtube&logoColor=white)](https://youtu.be/gg8wiMg43hs)
+[![Watch the explainer](https://img.shields.io/badge/explainer-5%20min%20on%20YouTube-e0392b?logo=youtube&logoColor=white)](https://youtu.be/gg8wiMg43hs)
 [![Interactive page](https://img.shields.io/badge/interactive-explore%20it-6a4ce2)](https://rdleonhard.github.io/ghostwriter-conjecture/)
 [![Genomes surveyed](https://img.shields.io/badge/genomes%20surveyed-790-00a888)](analysis/anaplasmataceae-defence-survey/)
 
-<p align="center"><a href="https://www.youtube.com/watch?v=X0TY-Jby2uc"><img src="media/ghostwriter-conjecture-preview.webp" alt="The Ghostwriter Conjecture: a four-minute animated explainer. Click to watch on YouTube." width="100%"></a></p>
-
-<p align="center"><b><a href="https://www.youtube.com/watch?v=X0TY-Jby2uc">▶ Watch "The Ghostwriter Conjecture" with narration and captions (4:19)</a></b><br><sub>The preview above is a silent selection of scenes. The video labels what is published, what is conjecture and what is untested, and includes Claude's pushback with the author's replies.</sub></p>
-
-<p align="center"><a href="https://youtu.be/gg8wiMg43hs"><img src="https://img.youtube.com/vi/gg8wiMg43hs/hqdefault.jpg" alt="The Ghostwriter Conjecture, for biologists: a five-minute animated explainer. Click to watch on YouTube." width="60%"></a></p>
+<p align="center"><a href="https://youtu.be/gg8wiMg43hs"><img src="https://img.youtube.com/vi/gg8wiMg43hs/hqdefault.jpg" alt="The Ghostwriter Conjecture, for biologists: a five-minute animated explainer. Click to watch on YouTube." width="100%"></a></p>
 
 <p align="center"><b><a href="https://youtu.be/gg8wiMg43hs">▶ Watch "The Ghostwriter Conjecture, for biologists" with narration and captions (4:45)</a></b><br><sub>Made 28 December 2026 for readers who know the standard account. It sets out the argument in order: the mesh, Presupposing the Egregore, Presupposing the Egg, the two claims and two of the tests. At the author's direction it has no pushback scene; it says once that Necessity has not been tested and Authorship has not been observed, and lines tagged "Published" report what researchers have found. The objections are in <a href="evolutionary_mechanism.md">the paper</a> and <a href="RECORD.md">the record</a>. Narration: <a href="media/ghostwriter-for-biologists-script.md">media/ghostwriter-for-biologists-script.md</a>.</sub></p>
 

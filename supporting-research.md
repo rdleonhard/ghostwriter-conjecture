@@ -1171,6 +1171,46 @@ Two limits. A statistical critique calculated that so uniform a run of successes
 
 **Not established.** That any of this bears on the Dread, on antennae or on smell receptors. The onion and nightshade example has no support.
 
+### What is worth remembering: the archive
+
+*The author, 29 December 2026:* "What is a memory worth remembering? Trauma, certainly. It's what we remember most. The last picture of a dying hull ... The right antenna collapsed. That's what collapsed first. What does that mean? What pattern does it fit? What else did we see? ... We need complete recall here, more than anything else in life. What happened? What went wrong? Pondering it, reenact it, learn from it. What are the mechanics of memory? You could take a light-sensitive microbe, focus a lens on it, then burn and scar its skin then a sensor goes down. Store its body next to you. As the bodies stack up, categorize them: right sensor went down; left sensor went down. Review them, notice patterns."
+
+**A stacked, ordered archive in prokaryotes.** After a virus attacks, bacteria insert a fragment of its DNA into their own genome, and adding or removing a fragment changes which virus they resist ([Barrangou et al. 2007](https://doi.org/10.1126/science.1138140)). New fragments go in at one end of the array ([Yoganand et al. 2017](https://doi.org/10.1093/nar/gkw1151)). The far end is older, and the array has been read as a chronological history of infections ([Davis et al. 2018](https://doi.org/10.1128/mBio.01280-18); [López-Beltrán et al. 2024](https://doi.org/10.1093/ismejo/wrae134)).
+
+**A mark left by light.** A brief light stimulus leaves a change in membrane potential in the exposed cells of a bacterial biofilm that persists for hours and forms a spatial pattern. The authors suggest a parallel between bacteria and neurons ([Yang et al. 2020](https://doi.org/10.1016/j.cels.2020.04.002)).
+
+**Re-enactment.** During non-REM sleep and quiet states the hippocampus replays fragments of waking activity in compressed form, and disrupting this interferes with memory ([Buzsáki 2015](https://doi.org/10.1002/hipo.22488)). Sleep spindles, which follow the replay, make the networks unresponsive to outside input ([Peyrache & Seibt 2020](https://doi.org/10.1098/rstb.2019.0230)). Claude noted the fit with the author's account of sleep as the order to stop and sink (section 31).
+
+**Trauma.** Emotionally arousing events give more vivid and longer-lasting memories, sometimes from one experience. The adrenal stress hormones, epinephrine and the glucocorticoids, act through the amygdala to strengthen storage in other regions ([McGaugh 2004](https://doi.org/10.1146/annurev.neuro.27.070203.144157); [McIntyre et al. 2003](https://doi.org/10.1111/j.1749-6632.2003.tb07088.x)). Cortisol is also the hormone named in the deaths of the salmon and the male *Antechinus* (section 34). That link is Claude's† and is untested.
+
+**A memory gene from a virus-like element.** Arc, essential for long-lasting information storage in the mammalian brain, derives from a retrotransposon. It assembles into virus-like capsids that enclose RNA and carry it from neurons to other cells ([Pastuzyn et al. 2018](https://doi.org/10.1016/j.cell.2017.12.024)). The worm's inherited avoidance, above, travels in particles of the same kind.
+
+**What is not shown.**
+
+- A stored cell body serving as a memory record in any animal.
+- That replay favours the traumatic over the ordinary.
+- That the bacterial archive has anything to do with animal memory. The parallel is one of design and not of descent.
+
+### The thread
+
+*The author:* "There must be some kind of biofilm made instead of a microbe, like maybe a microbe waits by the lens and spins a thread that captures light and some of the thread gets stored, while others do not. A case of trauma would preserve and possibly maintain and/or replicate any thread created during trauma."
+
+**A self-copying thread proposed as the store.** Memory lasts years while the proteins that initiate it turn over in days ([Majumdar et al. 2012](https://doi.org/10.1016/j.cell.2012.01.004)). A neuronal protein of the sea slug *Aplysia* has prion-like properties when tested in yeast: it takes a self-perpetuating form, and the authors hypothesised that conversion to that form in stimulated synapses maintains long-term change ([Si et al. 2003](https://doi.org/10.1016/s0092-8674(03)01020-1)). The fruit fly's version, Orb2, forms amyloid-like oligomers at the synapse; a mutation that reduces them leaves memory intact to 24 hours and abolishes it beyond 48 ([Majumdar et al. 2012](https://doi.org/10.1016/j.cell.2012.01.004)). Filaments purified from fly heads have been imaged at 2.6 ångström. Forming the filament switches the protein from repressing translation to activating it, and the filament seeds more of itself ([Hervas et al. 2020](https://doi.org/10.1126/science.aba3526)).
+
+**Bacteria spin the same kind of thread.** *Escherichia coli* builds amyloid fibres, curli, with dedicated machinery ([Chapman et al. 2002](https://doi.org/10.1126/science.1067484)). In *Bacillus subtilis* amyloid fibres of the protein TasA are a main component of the biofilm matrix and hold the cells together ([Romero et al. 2010](https://doi.org/10.1073/pnas.0910560107)). The stated role is structural.
+
+**Some is stored and some is not.** A weak stimulus leaves a tag at the synapse that decays in under three hours. If a strong stimulus reaches the same neurons close in time, the weak change is made lasting as well ([Frey & Morris 1997](https://doi.org/10.1038/385533a0)). The strong event may come shortly before or after ([Redondo et al. 2010](https://doi.org/10.1523/JNEUROSCI.3140-09.2010)). In rats, weak training that gives only short-term memory becomes long-term memory if a novel experience occurs close in time ([Moncada & Viola 2007](https://doi.org/10.1523/JNEUROSCI.1083-07.2007)). In humans, neutral pictures seen earlier were remembered better when other pictures of the same category were later paired with a shock, and the effect appeared only after a consolidation period ([Dunsmoor et al. 2015](https://doi.org/10.1038/nature14106)).
+
+**What is not shown.**
+
+- Any link between the bacterial thread and the neuronal thread, by descent or otherwise.
+- Any link between the self-copying thread and the keep-or-discard rule.
+- The memory role of the thread beyond the authors' own words: "hypothesize", "support the idea", "putative". Self-copying was shown in yeast and in purified filaments, not observed in a living synapse.
+- The thread in any backboned animal. The evidence is from the sea slug and the fly, which sit below the Alchemist on the ladder of section 35.
+- Any tie between the thread and trauma, or between the thread and light.
+
+*The author, on these lists:* "Your 'what is not shown' is great because it allows us to predict." Each item above is a gap from which a prediction could be drawn. None has been worded.
+
 ## How this page was made
 
 The literature below was located with PubMed and Europe PMC searches and verified against Crossref for author, year, title, journal and DOI before being written down. Every DOI on the page as it stood on 23 December 2026 was checked programmatically that day. Sections added after that date carry their own dates, and their sources were checked against PubMed when they were written. On 28 December 2026 the reference list was checked against the text, and four papers cited in the text but missing from the list were added. The same day all 170 DOIs on the page were resolved against Crossref and compared with the reference list by first author, year and title. Every one resolves to the paper cited, and every title in the list matches. Crossref records a published correction or erratum for two papers cited here whose corrections Claude has not read: Yano et al. 2015 and the curli paper in *PNAS* 2021. Two figures that could not be re-verified against a citation are flagged in place as unverified rather than cited. Full texts were read where openly available; where only an abstract was available, the claim drawn from it is limited to what the abstract states.
@@ -1197,6 +1237,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Atoji Y, Wild JM (2016). Proposed homology of the dorsomedial subdivision and V-shaped layer of the avian hippocampus to Ammon's horn and dentate gyrus, respectively. *Hippocampus* 26:1608–1617. [DOI](https://doi.org/10.1002/hipo.22660)
 - Auvray F, Perrat A, Arimizu Y, et al. (2021). Insights into the acquisition of the pks island and production of colibactin in the *Escherichia coli* population. *Microbial Genomics* 7:000579. [DOI](https://doi.org/10.1099/mgen.0.000579)
 - Barker IK, Carbonell PL, Bradley AJ (1981). Cytomegalovirus infection of the prostate in the dasyurid marsupials, *Phascogale tapoatafa* and *Antechinus stuartii*. *Journal of Wildlife Diseases* 17:433–441. [DOI](https://doi.org/10.7589/0090-3558-17.3.433)
+- Barrangou R, Fremaux C, Deveau H, et al. (2007). CRISPR provides acquired resistance against viruses in prokaryotes. *Science* 315:1709–1712. [DOI](https://doi.org/10.1126/science.1138140)
 - Bartel RA, Oberhauser KS, de Roode JC, Altizer SM (2011). Monarch butterfly migration and parasite transmission in eastern North America. *Ecology* 92:342–351. [DOI](https://doi.org/10.1890/10-0489.1)
 - Belshe RB, Leone PA, Bernstein DI, et al. (2012). Efficacy results of a trial of a herpes simplex vaccine. *New England Journal of Medicine* 366:34–43. [DOI](https://doi.org/10.1056/NEJMoa1103151)
 - Bernstein DI, Flechtner JB, McNeil LK, et al. (2019). Therapeutic HSV-2 vaccine decreases recurrent virus shedding and recurrent genital herpes disease. *Vaccine* 37:3443–3450. [DOI](https://doi.org/10.1016/j.vaccine.2019.05.009)
@@ -1209,10 +1250,12 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Burgos JS, Ramirez C, Sastre I, Valdivieso F (2006). ICP47 mediates viral neuroinvasiveness by induction of TAP protein following intravenous inoculation of herpes simplex virus type 1 in mice. *Journal of NeuroVirology* 12:420–427. [DOI](https://doi.org/10.1080/13550280601009546)
 - Burns JA, Kerney R, Duhamel S (2020). Heterotrophic carbon fixation in a salamander-alga symbiosis. *Frontiers in Microbiology* 11:1815. [DOI](https://doi.org/10.3389/fmicb.2020.01815)
 - Butler AB (2017). Of horse-caterpillars and homologies: evolution of the hippocampus and its name. *Brain, Behavior and Evolution* 90:7–14. [DOI](https://doi.org/10.1159/000475981)
+- Buzsáki G (2015). Hippocampal sharp wave-ripple: a cognitive biomarker for episodic memory and planning. *Hippocampus* 25:1073–1188. [DOI](https://doi.org/10.1002/hipo.22488)
 - Carnaccini S, Shivaprasad HL, Cutler GJ, et al. (2016). Characterization of seven outbreaks of hemorrhagic hepatopathy syndrome in commercial pullets following the administration of a *Salmonella* Enteritidis bacterin. *Avian Diseases* 60:68–75. [DOI](https://doi.org/10.1637/11297-100915-Reg.1)
 - Carter-Franklin JN, Butler A (2004). Vanadium bromoperoxidase-catalyzed biosynthesis of halogenated marine natural products. *Journal of the American Chemical Society* 126:15060–15066. [DOI](https://doi.org/10.1021/ja047925p)
 - Carvalho M, Schwudke D, Sampaio JL, et al. (2010). Survival strategies of a sterol auxotroph. *Development* 137:3675–3685. [DOI](https://doi.org/10.1242/dev.044560)
 - Chang ST, et al. (2026). Anti-herpetic treatment reduces dementia risk: a systematic review and meta-analysis. *Journal of Alzheimer's Disease*. [DOI](https://doi.org/10.1177/13872877251409323)
+- Chapman MR, Robinson LS, Pinkner JS, et al. (2002). Role of *Escherichia coli* curli operons in directing amyloid fiber formation. *Science* 295:851–855. [DOI](https://doi.org/10.1126/science.1067484)
 - Chapman PA, Hudson D, Morgan XC, Beck CW (2024). The role of family and environment in determining the skin bacterial communities of captive aquatic frogs, *Xenopus laevis*. *FEMS Microbiology Ecology* 100:fiae131. [DOI](https://doi.org/10.1093/femsec/fiae131)
 - Chekan JR, McKinnie SMK, Moore ML, Poplawski SG, Michael TP, Moore BS (2019). Scalable biosynthesis of the seaweed neurochemical, kainic acid. *Angewandte Chemie International Edition* 58:8454–8457. [DOI](https://doi.org/10.1002/anie.201902910)
 - Chernet BT, Levin M (2014). Transmembrane voltage potential of somatic cells controls oncogene-mediated tumorigenesis at long-range. *Oncotarget* 5:3287–3306. [DOI](https://doi.org/10.18632/oncotarget.1935)
@@ -1224,6 +1267,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Croft MT, Lawrence AD, Raux-Deery E, Warren MJ, Smith AG (2005). Algae acquire vitamin B12 through a symbiotic relationship with bacteria. *Nature* 438:90–93. [DOI](https://doi.org/10.1038/nature04056)
 - D'Alba L, Torres R, Waterhouse GIN, Eliason C, Hauber ME, Shawkey MD (2016). The evolution of eggshell cuticle in relation to nesting ecology. *Proceedings of the Royal Society B* 283:20160687. [DOI](https://doi.org/10.1098/rspb.2016.0687)
 - Daeschler EB, Shubin NH, Jenkins FA (2006). A Devonian tetrapod-like fish and the evolution of the tetrapod body plan. *Nature* 440:757–763. [DOI](https://doi.org/10.1038/nature04639)
+- Davis EW, Tabima JF, Weisberg AJ, et al. (2018). Evolution of the U.S. Biological Select Agent *Rathayibacter toxicus*. *mBio* 9(4). [DOI](https://doi.org/10.1128/mBio.01280-18)
 - De Buck J, Van Immerseel F, Haesebrouck F, Ducatelle R (2004). Tubular glands of the isthmus are the predominant colonization site of *Salmonella* Enteritidis in the upper oviduct of laying hens. *Poultry Science* 83:352–358. [DOI](https://doi.org/10.1093/ps/83.3.352)
 - Del Bel Belluz L, Guidi R, Pateras IS, et al. (2016). The typhoid toxin promotes host survival and the establishment of a persistent asymptomatic infection. *PLoS Pathogens* 12:e1005528. [DOI](https://doi.org/10.1371/journal.ppat.1005528)
 - Dewan A, Pacifico R, Zhan R, et al. (2013). Non-redundant coding of aversive odours in the main olfactory pathway. *Nature* 497:486–489. [DOI](https://doi.org/10.1038/nature12114)
@@ -1232,6 +1276,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - dos Reis M, Inoue J, Hasegawa M, Asher RJ, Donoghue PCJ, Yang Z (2012). Phylogenomic datasets provide both precision and accuracy in estimating the timescale of placental mammal phylogeny. *Proceedings of the Royal Society B* 279:3491–3500. [DOI](https://doi.org/10.1098/rspb.2012.0683)
 - Drobnis EZ, Nangia AK (2017). Antimicrobials and male reproduction. *Advances in Experimental Medicine and Biology* 1034:131–161. [DOI](https://doi.org/10.1007/978-3-319-69535-8_10)
 - Du Y, Wang C, Zhang Y, Liu H (2025). Evolutionary origins and adaptive significance of A-to-I RNA editing in animals and fungi. *BioEssays* 47:e202400220. [DOI](https://doi.org/10.1002/bies.202400220)
+- Dunsmoor JE, Murty VP, Davachi L, et al. (2015). Emotional learning selectively and retroactively strengthens memories for related events. *Nature* 520:345–348. [DOI](https://doi.org/10.1038/nature14106)
 - Durmaz Y, Monteiro M, Koru E, Bandarra N (2007). Concentration of sterols of *Porphyridium cruentum* biomass at stationary phase. *Pakistan Journal of Biological Sciences* 10:1144–1146. [DOI](https://doi.org/10.3923/pjbs.2007.1144.1146)
 - Egan K, Hook LM, Naughton A, Friedman HM, Awasthi S (2020). Vaccines to prevent genital herpes. *Translational Research* 220:138–152. [DOI](https://doi.org/10.1016/j.trsl.2020.03.004)
 - Eimer WA, Vijaya Kumar DK, Navalpur Shanmugam NK, et al. (2018). Alzheimer's disease-associated β-amyloid is rapidly seeded by Herpesviridae to protect against brain infection. *Neuron* 99:56–63.e3. [DOI](https://doi.org/10.1016/j.neuron.2018.06.030)
@@ -1243,6 +1288,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Fisher DO, Salguero-Gómez R (2026). Evidence for adaptive explanations of semelparity in animals. *Biological Reviews* 101:2716–2734. [DOI](https://doi.org/10.1002/brv.70197)
 - Foellmer MW, Fairbairn DJ (2003). Spontaneous male death during copulation in an orb-weaving spider. *Proceedings of the Royal Society B* 270 Suppl 2:S183–S185. [DOI](https://doi.org/10.1098/rsbl.2003.0042)
 - Francis G (2014). Too much success for recent groundbreaking epigenetic experiments. *Genetics* 198:449–451. [DOI](https://doi.org/10.1534/genetics.114.163998)
+- Frey U, Morris RG (1997). Synaptic tagging and long-term potentiation. *Nature* 385:533–536. [DOI](https://doi.org/10.1038/385533a0)
 - Froesch D (1979). Antigen-induced secretion in the optic gland of *Octopus vulgaris*. *Proceedings of the Royal Society of London B* 205:379–384. [DOI](https://doi.org/10.1098/rspb.1979.0071)
 - Früh K, Ahn K, Djaballah H, et al. (1995). A viral inhibitor of peptide transporters for antigen presentation. *Nature* 375:415–418. [DOI](https://doi.org/10.1038/375415a0)
 - Gainey DP, Shubin AV, Hunter CP (2025). Reported transgenerational responses to *Pseudomonas aeruginosa* in *Caenorhabditis elegans* are not robust. *eLife* 13:RP100254. [DOI](https://doi.org/10.7554/eLife.100254)
@@ -1260,6 +1306,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Heller A (2008). Apoptosis-inducing high NO concentrations are not sustained either in nascent or in developed cancers. *ChemMedChem* 3:1493–1499. [DOI](https://doi.org/10.1002/cmdc.200800257)
 - Herhold HW, Davis SR, Millena RJA, Eichert A, Markee A, Grimaldi DA (2026). Convergence of alimentary air inflation and adult non-feeding in insects, and possible adaptive functions. *PLoS ONE* 21:e0351543. [DOI](https://doi.org/10.1371/journal.pone.0351543)
 - Herrera-Rincon C, Paré JF, Martyniuk CJ, et al. (2020). An in vivo brain-bacteria interface: the developing brain as a key regulator of innate immunity. *NPJ Regenerative Medicine* 5:2. [DOI](https://doi.org/10.1038/s41536-020-0087-2)
+- Hervas R, Rau MJ, Park Y, et al. (2020). Cryo-EM structure of a neuronal functional amyloid implicated in memory persistence in *Drosophila*. *Science* 367:1230–1234. [DOI](https://doi.org/10.1126/science.aba3526)
 - Hoffman EA, Rowe TB (2018). Jurassic stem-mammal perinates and the origin of mammalian reproduction and growth. *Nature* 561:104–108. [DOI](https://doi.org/10.1038/s41586-018-0441-3)
 - Hosokawa T, Koga R, Kikuchi Y, Meng XY, Fukatsu T (2010). *Wolbachia* as a bacteriocyte-associated nutritional mutualist. *PNAS* 107:769–774. [DOI](https://doi.org/10.1073/pnas.0911476107)
 - Ibi K, Murakami T, Goda WM, et al. (2015). Prevalence of amyloid deposition in mature healthy chickens in the flock that previously had outbreaks of vaccine-associated amyloidosis. *Journal of Veterinary Medical Science* 77:1241–1245. [DOI](https://doi.org/10.1292/jvms.15-0029)
@@ -1294,12 +1341,16 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - London ED, Klemm N, Coyle JT (1980). Phylogenetic distribution of [3H]kainic acid receptor binding sites in neuronal tissue. *Brain Research* 192:463–476. [DOI](https://doi.org/10.1016/0006-8993(80)90897-5)
 - Lopes G, Sousa C, Bernardo J, et al. (2011). Sterol profiles in 18 macroalgae of the Portuguese coast. *Journal of Phycology* 47:1210–1218. [DOI](https://doi.org/10.1111/j.1529-8817.2011.01028.x)
 - Luo Z-X, Yuan C-X, Meng Q-J, Ji Q (2011). A Jurassic eutherian mammal and divergence of marsupials and placentals. *Nature* 476:442–445. [DOI](https://doi.org/10.1038/nature10291)
+- López-Beltrán A, Botelho J, Iranzo J (2024). Dynamics of CRISPR-mediated virus-host interactions in the human gut microbiome. *The ISME Journal* 18(1). [DOI](https://doi.org/10.1093/ismejo/wrae134)
 - Maire J, Vincent-Monégat C, Masson F, Zaidman-Rémy A, Heddi A (2018). An IMD-like pathway mediates both endosymbiont control and host immunity in the cereal weevil *Sitophilus* spp. *Microbiome* 6:6. [DOI](https://doi.org/10.1186/s40168-017-0397-9)
+- Majumdar A, Cesario WC, White-Grindley E, et al. (2012). Critical role of amyloid-like oligomers of *Drosophila* Orb2 in the persistence of memory. *Cell* 148:515–529. [DOI](https://doi.org/10.1016/j.cell.2012.01.004)
 - Mariconti M, Epis S, Gaibani P, et al. (2012). Humans parasitized by the hard tick *Ixodes ricinus* are seropositive to *Midichloria mitochondrii*: is *Midichloria* a novel pathogen, or just a marker of tick bite? *Pathogens and Global Health* 106:391–396. [DOI](https://doi.org/10.1179/2047773212Y.0000000050)
 - Martínez-Renau E, Mazorra-Alonso M, Ruiz-Castellano C, Martín-Vivaldi M, Martín-Platero AM, Barón MD, Soler JJ (2022). Microbial infection risk predicts antimicrobial potential of avian symbionts. *Frontiers in Microbiology* 13:1010961. [DOI](https://doi.org/10.3389/fmicb.2022.1010961)
 - Masson F, Zaidman-Rémy A, Heddi A (2016). Antimicrobial peptides and cell processes tracking endosymbiont dynamics. *Philosophical Transactions of the Royal Society B* 371:20150298. [DOI](https://doi.org/10.1098/rstb.2015.0298)
 - Matsuda H, Shi YB (2010). An essential and evolutionarily conserved role of protein arginine methyltransferase 1 for adult intestinal stem cells during postembryonic development. *Stem Cells* 28:2073–2083. [DOI](https://doi.org/10.1002/stem.529)
 - McCall AS, Cummings CF, Bhave G, Vanacore R, Page-McCaw A, Hudson BG (2014). Bromine is an essential trace element for assembly of collagen IV scaffolds in tissue development and architecture. *Cell* 157:1380–1392. [DOI](https://doi.org/10.1016/j.cell.2014.05.009)
+- McGaugh JL (2004). The amygdala modulates the consolidation of memories of emotionally arousing experiences. *Annual Review of Neuroscience* 27:1–28. [DOI](https://doi.org/10.1146/annurev.neuro.27.070203.144157)
+- McIntyre CK, Power AE, Roozendaal B, McGaugh JL (2003). Role of the basolateral amygdala in memory consolidation. *Annals of the New York Academy of Sciences* 985:273–293. [DOI](https://doi.org/10.1111/j.1749-6632.2003.tb07088.x)
 - McLarnon JG, Quastel DM (1988). A voltage clamp study of the glutamate responsive neuromuscular junction in *Drosophila melanogaster*. *Canadian Journal of Physiology and Pharmacology* 66:321–327. [DOI](https://doi.org/10.1139/y88-055)
 - Mead S, Stumpf MPH, Whitfield J, et al. (2003). Balancing selection at the prion protein gene consistent with prehistoric kurulike epidemics. *Science* 300:640–643. [DOI](https://doi.org/10.1126/science.1083320)
 - Mead S, Whitfield J, Poulter M, et al. (2008). Genetic susceptibility, evolution and the kuru epidemic. *Philosophical Transactions of the Royal Society B* 363:3741–3746. [DOI](https://doi.org/10.1098/rstb.2008.0087)
@@ -1307,6 +1358,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Misof B, Liu S, Meusemann K, et al. (2014). Phylogenomics resolves the timing and pattern of insect evolution. *Science* 346:763–767. [DOI](https://doi.org/10.1126/science.1257570)
 - Mitra R, Han R, Scott TJ, et al. (2026). Evolution of a core ribosomal innovation in octopus. *Current Biology* 36:4059–4068.e9. [DOI](https://doi.org/10.1016/j.cub.2026.07.008)
 - Miura H, et al. (2025). Inherited chromosomally integrated HHV-6: diagnosis and clinical features. *Pediatric Infectious Disease Journal*. [DOI](https://doi.org/10.1097/INF.0000000000004890)
+- Moncada D, Viola H (2007). Induction of long-term memory by exposure to novelty requires protein synthesis: evidence for a behavioral tagging. *Journal of Neuroscience* 27:7476–7481. [DOI](https://doi.org/10.1523/JNEUROSCI.1083-07.2007)
 - Moore RS, Kaletsky R, Lesnik C, et al. (2021). The role of the Cer1 transposon in horizontal transfer of transgenerational memory. *Cell* 184:4697–4712.e18. [DOI](https://doi.org/10.1016/j.cell.2021.07.022)
 - Moore RS, Kaletsky R, Murphy CT (2019). Piwi/PRG-1 Argonaute and TGF-β mediate transgenerational learned pathogenic avoidance. *Cell* 177:1827–1841.e12. [DOI](https://doi.org/10.1016/j.cell.2019.05.024)
 - Murdoch ME (2010). Onchodermatitis. *Current Opinion in Infectious Diseases* 23:124–131. [DOI](https://doi.org/10.1097/QCO.0b013e328336a256)
@@ -1320,7 +1372,9 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Orr MT, Edelmann KH, Vieira J, Corey L, Raulet DH, Wilson CB (2005). Inhibition of MHC class I is a virulence factor in herpes simplex virus infection of mice. *PLoS Pathogens* 1:e7. [DOI](https://doi.org/10.1371/journal.ppat.0010007)
 - Panossian B, Kolp MR, Wu T, et al. (2026). Phenotypic divergence is driven by mobile genetic elements in a heritable insect symbiont. *PNAS* 123:e2607226123. [DOI](https://doi.org/10.1073/pnas.2607226123)
 - Pantry SN, Medveczky PG (2017). Latency, integration, and reactivation of human herpesvirus-6. *Viruses* 9:194. [DOI](https://doi.org/10.3390/v9070194)
+- Pastuzyn ED, Day CE, Kearns RB, et al. (2018). The neuronal gene *Arc* encodes a repurposed retrotransposon Gag protein that mediates intercellular RNA transfer. *Cell* 172:275–288.e18. [DOI](https://doi.org/10.1016/j.cell.2017.12.024)
 - Petrakis V, et al. (2026). Real-world effectiveness and safety profile of recombinant zoster vaccine (RZV) among high-risk adult populations in Greece. *Virology* 614:111171. [DOI](https://doi.org/10.1016/j.virol.2026.111171)
+- Peyrache A, Seibt J (2020). A mechanism for learning with sleep spindles. *Philosophical Transactions of the Royal Society B* 375:20190230. [DOI](https://doi.org/10.1098/rstb.2019.0230)
 - Prod'homme V, Tomasec P, Montag C, et al. (2012). Human cytomegalovirus UL40 signal peptide regulates cell surface expression of the NK cell ligands HLA-E and gpUL18. *Journal of Immunology* 188:2794–2804. [DOI](https://doi.org/10.4049/jimmunol.1102068)
 - Rabsch W, Hargis BM, Tsolis RM, Kingsley RA, Hinz K-H, Tschäpe H, Bäumler AJ (2000). Competitive exclusion of *Salmonella* Enteritidis by *Salmonella* Gallinarum in poultry. *Emerging Infectious Diseases* 6:443–448. [DOI](https://doi.org/10.3201/eid0605.000501)
 - Radolf JD, Strle K, Lemieux JE, Strle F (2021). Lyme disease in humans. *Current Issues in Molecular Biology* 42:333–384. [DOI](https://doi.org/10.21775/cimb.042.333)
@@ -1328,7 +1382,9 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Ramsdell JS, Gulland FM (2014). Domoic acid epileptic disease. *Marine Drugs* 12:1185–1207. [DOI](https://doi.org/10.3390/md12031185)
 - Rana S, et al. (2021). Activation of epigenetic regulator KDM6B by *Salmonella* Typhimurium enables chronic infections. *Gut Microbes* 13:1986665. [DOI](https://doi.org/10.1080/19490976.2021.1986665)
 - Rasmussen TB, Manefield M, Andersen JB, et al. (2000). How *Delisea pulchra* furanones affect quorum sensing and swarming motility in *Serratia liquefaciens* MG1. *Microbiology* 146:3237–3244. [DOI](https://doi.org/10.1099/00221287-146-12-3237)
+- Redondo RL, Okuno H, Spooner PA, et al. (2010). Synaptic tagging and capture: differential role of distinct calcium/calmodulin kinases in protein synthesis-dependent long-term potentiation. *Journal of Neuroscience* 30:4981–4989. [DOI](https://doi.org/10.1523/JNEUROSCI.3140-09.2010)
 - Robertson OH (1961). Prolongation of the life span of kokanee salmon (*Oncorhynchus nerka kennerlyi*) by castration before beginning of gonad development. *Proceedings of the National Academy of Sciences USA* 47:609–621. [DOI](https://doi.org/10.1073/pnas.47.4.609)
+- Romero D, Aguilar C, Losick R, Kolter R (2010). Amyloid fibers provide structural integrity to *Bacillus subtilis* biofilms. *Proceedings of the National Academy of Sciences USA* 107:2230–2234. [DOI](https://doi.org/10.1073/pnas.0910560107)
 - Rook N, Letzner S, Packheiser J, Güntürkün O, Beste C (2023). Neuronal circuits within the homing pigeon hippocampal formation. *Journal of Comparative Neurology* 531:790–813. [DOI](https://doi.org/10.1002/cne.25462)
 - Russo V, Udroiu I, Cianfanelli V, et al. (2026). Conditional senescence and longevity mechanisms in early-branching metazoans: insights from *Hydra*. *Current Issues in Molecular Biology* 48(9):956. [DOI](https://doi.org/10.3390/cimb48090956)
 - Ruta M, Coates MI, Quicke DLJ (2003). Early tetrapod relationships revisited. *Biological Reviews* 78:251–345. [DOI](https://doi.org/10.1017/s1464793102006103)
@@ -1346,6 +1402,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Shaw AK, Binning SA (2016). Migratory recovery from infection as a selective pressure for the evolution of migration. *The American Naturalist* 187:491–501. [DOI](https://doi.org/10.1086/685386)
 - Shen LR, Lai CQ, Feng X, et al. (2010). *Drosophila* lacks C20 and C22 PUFAs. *Journal of Lipid Research* 51:2985–2992. [DOI](https://doi.org/10.1194/jlr.M008524)
 - Shine R (2002). Reconstructing an adaptationist scenario: what selective forces favor the evolution of viviparity in montane reptiles? *The American Naturalist* 160:582–593. [DOI](https://doi.org/10.1086/342815)
+- Si K, Lindquist S, Kandel ER (2003). A neuronal isoform of the *Aplysia* CPEB has prion-like properties. *Cell* 115:879–891. [DOI](https://doi.org/10.1016/s0092-8674(03)01020-1)
 - Siboni N, Abrego D, Seneca F, et al. (2012). Using bacterial extract along with differential gene expression in *Acropora millepora* larvae to decouple the processes of attachment and metamorphosis. *PLoS ONE* 7:e37774. [DOI](https://doi.org/10.1371/journal.pone.0037774)
 - Slungaard A, Mahoney JR (1991). Bromide-dependent toxicity of eosinophil peroxidase for endothelium and isolated working rat hearts: a model for eosinophilic endocarditis. *Journal of Experimental Medicine* 173:117–126. [DOI](https://doi.org/10.1084/jem.173.1.117)
 - Song Y, Powell JE, Wong JWH, et al. (2026). Colibactin produced by a honeybee gut symbiont mediates pathogen defence. *Nature Microbiology* 11:2408–2422. [DOI](https://doi.org/10.1038/s41564-026-02438-9)
@@ -1386,9 +1443,11 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Wood ML, Veal CD, Neumann R, et al. (2021). Variation in human herpesvirus 6B telomeric integration, excision, and transmission between tissues and individuals. *eLife* 10:e70452. [DOI](https://doi.org/10.7554/eLife.70452)
 - Wozniak MA, Mee AP, Itzhaki RF (2009). Herpes simplex virus type 1 DNA is located within Alzheimer's disease amyloid plaques. *Journal of Pathology* 217:131–138. [DOI](https://doi.org/10.1002/path.2449)
 - Yan Q, Wu X, Zhou P, et al. (2022). HERV-W envelope triggers abnormal dopaminergic neuron process through DRD2/PP2A/AKT1/GSK3 for schizophrenia risk. *Viruses* 14:145. [DOI](https://doi.org/10.3390/v14010145)
+- Yang CY, Bialecka-Fornal M, Weatherwax C, et al. (2020). Encoding membrane-potential-based memory within a microbial community. *Cell Systems* 10:417–423.e3. [DOI](https://doi.org/10.1016/j.cels.2020.04.002)
 - Yang K, Xie K, Zhu Y-X, Huo S-M, Hoffmann A, Hong X-Y (2020). *Wolbachia* dominate *Spiroplasma* in the co-infected spider mite *Tetranychus truncatus*. *Insect Molecular Biology* 29:19–37. [DOI](https://doi.org/10.1111/imb.12607)
 - Yang T-R, Chen Y-H, Wiemann J, Spiering B, Sander PM (2018). Fossil eggshell cuticle elucidates dinosaur nesting ecology. *PeerJ* 6:e5144. [DOI](https://doi.org/10.7717/peerj.5144)
 - Yano JM, Yu K, Donaldson GP, et al. (2015). Indigenous bacteria from the gut microbiota regulate host serotonin biosynthesis. *Cell* 161:264–276. [DOI](https://doi.org/10.1016/j.cell.2015.02.047)
+- Yoganand KN, Sivathanu R, Nimkar S, Anand B (2017). Asymmetric positioning of Cas1-2 complex and Integration Host Factor induced DNA bending guide the unidirectional homing of protospacer in CRISPR-Cas type I-E system. *Nucleic Acids Research* 45:367–381. [DOI](https://doi.org/10.1093/nar/gkw1151)
 - Yoon K-H, Lee TY, Moon J-H, et al. (2020). Consumption of oleic acid during matriphagy in free-living nematodes alleviates the toxic effects of the bacterial metabolite violacein. *Scientific Reports* 10:8087. [DOI](https://doi.org/10.1038/s41598-020-64953-x)
 - Yoshida K, Fujisawa T, Hwang JS, Ikeo K, Gojobori T (2006). Degeneration after sexual differentiation in hydra and its relevance to the evolution of aging. *Gene* 385:64–70. [DOI](https://doi.org/10.1016/j.gene.2006.06.031)
 - Yoshida K, Sanada-Morimura S, Huang S-H, Tokuda M (2019). Influences of two coexisting endosymbionts, CI-inducing *Wolbachia* and male-killing *Spiroplasma*, on the performance of their host *Laodelphax striatellus*. *Ecology and Evolution* 9:8214–8224. [DOI](https://doi.org/10.1002/ece3.5392)

@@ -49,6 +49,7 @@ A note on model provenance, at the author's request: the main paper (`evolutiona
 - [33. Naming the strategies: a ladder for collecting Pros](#33-naming-the-strategies-a-ladder-for-collecting-pros)
 - [34. Death on order after reproduction: the octopus, eight more cases, and a prediction not yet tested](#34-death-on-order-after-reproduction-the-octopus-eight-more-cases-and-a-prediction-not-yet-tested)
 - [35. Grades of the climb: a ladder from Neophyte to the hippocampus](#35-grades-of-the-climb-a-ladder-from-neophyte-to-the-hippocampus)
+- [36. Memory: sensors, the bark, and whether a learned smell is inherited](#36-memory-sensors-the-bark-and-whether-a-learned-smell-is-inherited)
 - [References](#references)
 
 ## 1. The hypothesis this entry was run on
@@ -1105,6 +1106,71 @@ Claude checked insect physiology against the ladder on PubMed, reading abstracts
 
 Starfish and sea urchins were added by Claude only because they are on the backboned side of the tree and have no iodine organ (*general knowledge*). No row of the animal column has been tested.
 
+## 36. Memory: sensors, the bark, and whether a learned smell is inherited
+
+This section records an exchange of 28 and 29 December 2026. Papers were read as abstracts on PubMed. Two predictions are stated and neither has been worded finally or searched.
+
+### The author's picture
+
+"The simpl[e]st form would be ascending upward with sensitive Pros, each specialized at detecting a chemical. These would look like antennas, attached via some Yuke-made tube down to the ghost. The ghost would use if-then logic, in its simplest form, where, for example, 'if the bromine microbe sensor "barks", then I go over to this side. If the red light sensor barks, I go over to this side.' The other microbes release chemical signals to the yuke colony: Stop! Contract! Sink! Similar to how the microbes farm the yuke colony, they farm the memory as well. It is like their artifi[c]ial intelligence, in that it[']s an intelligence not of their species that they've come to rely on."
+
+On antennae: "I'd rec[k]on they'd be (1) bacterial in origin, and (2) used to detect something the Dread emitted (or evolved from that to something more practical)."
+
+On smell and the arms race: "The evolution would end up looking like something similar to whatever causes smell, which I rec[k]on is like a lot of tiny antenna with tips that are also bacterial in origin ... a certain tip would 'bark', triggering a memory ass[o]ciated with that bark. This goes to show where the arms race was really heating up prior to the Dread attacking memory itself. The memory was getting really good, beyond the re[f]lex. That means the Dread was cycling things, tricking the other animals, adapting to their 'sit and wait' strategy. The memory was the adaption. It remembered the last trick that sunk the previous colony. The crew escaped in the pod, built a new hull, then came back prepared."
+
+*His questions:* "Do these get passed on to the next generation? Is that why children smell the sul[f]ur from rough-chopped onions and remember generations ago getting sick from nightshade?"
+
+### Claude's arrangement of the picture
+
+| Part | The author's account |
+|---|---|
+| Sensor | A Pro specialised to one chemical or one colour of light, at the tip of an antenna |
+| Wire | A tube made by the Yuke, running from the sensor to the Ghost |
+| Logic | The Ghost's if-then rules |
+| Orders | Signals from other microbes to the Yuke colony: stop, contract, sink |
+
+**Where memory begins†.** "If the sensor barks, go this way" needs no stored state and is a reflex. Memory starts when the answer depends on an earlier bark. Claude suggested three steps: reflex; timer, as in the author's "stay exactly this far away for this amount of time" (section 31); and association, where a bark once followed by harm is answered sooner. On the ladder of section 35 the hippocampus grade would be the third step.
+
+### The two predictions, not yet worded
+
+Claude said each needs tightening before a search. *The author:* "we'll fix the wording later."
+
+- **"Bacterial in origin"** could mean that live bacteria in the antenna do the detecting, that the detecting molecules are the animal's own with genes that came from bacteria, or that the organ began as housing for bacteria.
+- **"Something the Dread emitted (or evolved from that ...)"** cannot fail as written, because the bracket covers every other case. A form offered by Claude and not agreed: in animals with antennae, the oldest family of chemical detectors in the antenna, the one shared across the most groups, responds to halogen compounds of the kind red algae release.
+
+Neither has been searched.
+
+### Is a learned smell inherited? The worm
+
+- **What is inherited.** *Caenorhabditis elegans* learns to avoid the harmful bacterium *Pseudomonas aeruginosa* and passes the avoidance to its progeny through the fourth generation, through either the male or the female germline ([Moore et al. 2019](https://doi.org/10.1016/j.cell.2019.05.024)).
+- **What the worm reads.** One exposure to purified small RNAs from the bacterium produces the avoidance in the treated worms and in four generations of progeny. A single bacterial non-coding RNA, P11, is necessary and sufficient. The germline and one sensory neuron are required ([Kaletsky et al. 2020](https://doi.org/10.1038/s41586-020-2699-5)).
+- **Other bacteria.** *P. vranovensis*, from the worm's natural microbiota, and *P. fluorescens* do the same with small RNAs of their own. The first of these RNAs also causes avoidance of a beneficial bacterium, which the authors call potentially maladaptive and a possible reason the memory is reversed after a few generations ([Sengupta et al. 2024](https://doi.org/10.1371/journal.pgen.1011178); [Seto et al. 2025](https://doi.org/10.1126/sciadv.adt3850)).
+- **Transfer between individuals.** The memory passes to naive worms through virus-like particles encoded by the Cer1 retrotransposon ([Moore et al. 2021](https://doi.org/10.1016/j.cell.2021.07.022)).
+
+**The dispute.** A second laboratory could not consistently detect the avoidance beyond the first generation of progeny, and confirmed it in that generation ([Gainey et al. 2025](https://doi.org/10.7554/eLife.100254)). The originating laboratory replied that the full inheritance appears only under growth conditions in which the bacterium makes P11 ([Kaletsky et al. 2025](https://doi.org/10.7554/eLife.105673)). A third laboratory found the avoidance in the first and second generations of progeny, at reduced strength ([Akinosho et al. 2025](https://doi.org/10.7554/eLife.107034)). Every four-generation result comes from one laboratory.
+
+### The mouse
+
+Mice trained to fear the odour acetophenone had first- and second-generation descendants with increased behavioural sensitivity to that odour and not to others, and an enlarged pathway for its receptor. IVF and cross-fostering pointed to inheritance through the gametes ([Dias & Ressler 2014](https://doi.org/10.1038/nn.3594)).
+
+Two limits. A statistical critique calculated that so uniform a run of successes had a probability of 0.004 ([Francis 2014](https://doi.org/10.1534/genetics.114.163998)). And an independent laboratory found more odour-encoding sensory neurons in the untrained offspring of trained mice, and no active aversion to the odour in those offspring ([Liff et al. 2026](https://doi.org/10.7554/eLife.92882)).
+
+**Claude's reading.** What is inherited in the mouse looks like a sharper sensor for the odour and not the memory that it is harmful.
+
+### Onions and nightshade
+
+- **Onion is irritation and not smell.** The pungent compounds of onion and garlic activate TRPA1 and TRPV1, channels of pain-sensing nerve cells ([Salazar et al. 2008](https://doi.org/10.1038/nn2056)). No source was found that names the detector of the tear-causing compound itself.
+- **Unlearned aversions exist.** Deleting one receptor gene, Taar4, removes the mouse's aversion to predator urine odour ([Dewan et al. 2013](https://doi.org/10.1038/nature12114)).
+- **Nothing connects the two.** No paper found shows that an unlearned aversion began as an ancestor's learned one. Nothing found concerns humans, or more than four generations.
+
+### Bearing on the conjecture
+
+**For it.** The worm shows the step the author describes: what one generation learned about a harmful microbe reaches the next through the germline, and the signal is bacterial.
+
+**The difference.** In the worm the bacterium being read is the enemy and not a member of the crew, and the sensor is the worm's own nerve cell reading a foreign RNA. That is not a crew Pro at the tip of an antenna.
+
+**Not established.** That any of this bears on the Dread, on antennae or on smell receptors. The onion and nightshade example has no support.
+
 ## How this page was made
 
 The literature below was located with PubMed and Europe PMC searches and verified against Crossref for author, year, title, journal and DOI before being written down. Every DOI on the page as it stood on 23 December 2026 was checked programmatically that day. Sections added after that date carry their own dates, and their sources were checked against PubMed when they were written. On 28 December 2026 the reference list was checked against the text, and four papers cited in the text but missing from the list were added. The same day all 170 DOIs on the page were resolved against Crossref and compared with the reference list by first author, year and title. Every one resolves to the paper cited, and every title in the list matches. Crossref records a published correction or erratum for two papers cited here whose corrections Claude has not read: Yano et al. 2015 and the curli paper in *PNAS* 2021. Two figures that could not be re-verified against a citation are flagged in place as unverified rather than cited. Full texts were read where openly available; where only an abstract was available, the claim drawn from it is limited to what the abstract states.
@@ -1120,6 +1186,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 
 
 - Abby SS, Rocha EPC (2012). The non-flagellar type III secretion system evolved from the bacterial flagellum and diversified into host-cell adapted systems. *PLoS Genetics* 8:e1002983. [DOI](https://doi.org/10.1371/journal.pgen.1002983)
+- Akinosho A, Alexander J, Floyd K, Vidal-Gadea AG (2025). Independent validation of transgenerational inheritance of learned pathogen avoidance in *Caenorhabditis elegans*. *eLife* 14. [DOI](https://doi.org/10.7554/eLife.107034)
 - Alam U, Medlock J, Brelsfoard C, et al. (2011). *Wolbachia* symbiont infections induce strong cytoplasmic incompatibility in the tsetse fly *Glossina morsitans*. *PLoS Pathogens* 7:e1002415. [DOI](https://doi.org/10.1371/journal.ppat.1002415)
 - Alcock J, Maley CC, Aktipis CA (2014). Is eating behavior manipulated by the gastrointestinal microbiota? Evolutionary pressures and potential mechanisms. *BioEssays* 36:940–949. [DOI](https://doi.org/10.1002/bies.201400071)
 - Altizer S, Bartel R, Han BA (2011). Animal migration and infectious disease risk. *Science* 331:296–302. [DOI](https://doi.org/10.1126/science.1194694)
@@ -1159,7 +1226,9 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Daeschler EB, Shubin NH, Jenkins FA (2006). A Devonian tetrapod-like fish and the evolution of the tetrapod body plan. *Nature* 440:757–763. [DOI](https://doi.org/10.1038/nature04639)
 - De Buck J, Van Immerseel F, Haesebrouck F, Ducatelle R (2004). Tubular glands of the isthmus are the predominant colonization site of *Salmonella* Enteritidis in the upper oviduct of laying hens. *Poultry Science* 83:352–358. [DOI](https://doi.org/10.1093/ps/83.3.352)
 - Del Bel Belluz L, Guidi R, Pateras IS, et al. (2016). The typhoid toxin promotes host survival and the establishment of a persistent asymptomatic infection. *PLoS Pathogens* 12:e1005528. [DOI](https://doi.org/10.1371/journal.ppat.1005528)
+- Dewan A, Pacifico R, Zhan R, et al. (2013). Non-redundant coding of aversive odours in the main olfactory pathway. *Nature* 497:486–489. [DOI](https://doi.org/10.1038/nature12114)
 - Di Fiore A, Nesca A, D'Armiento M (2012). Thyroid phylogeny: from seaweeds to man [in Italian]. *La Clinica Terapeutica* 163:e73–76. PMID 22555839; no DOI listed.
+- Dias BG, Ressler KJ (2014). Parental olfactory experience influences behavior and neural structure in subsequent generations. *Nature Neuroscience* 17:89–96. [DOI](https://doi.org/10.1038/nn.3594)
 - dos Reis M, Inoue J, Hasegawa M, Asher RJ, Donoghue PCJ, Yang Z (2012). Phylogenomic datasets provide both precision and accuracy in estimating the timescale of placental mammal phylogeny. *Proceedings of the Royal Society B* 279:3491–3500. [DOI](https://doi.org/10.1098/rspb.2012.0683)
 - Drobnis EZ, Nangia AK (2017). Antimicrobials and male reproduction. *Advances in Experimental Medicine and Biology* 1034:131–161. [DOI](https://doi.org/10.1007/978-3-319-69535-8_10)
 - Du Y, Wang C, Zhang Y, Liu H (2025). Evolutionary origins and adaptive significance of A-to-I RNA editing in animals and fungi. *BioEssays* 47:e202400220. [DOI](https://doi.org/10.1002/bies.202400220)
@@ -1173,8 +1242,10 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Fidler AL, Vanacore RM, Chetyrkin SV, et al. (2014). A unique covalent bond in basement membrane is a primordial innovation for tissue evolution. *PNAS* 111:331–336. [DOI](https://doi.org/10.1073/pnas.1318499111)
 - Fisher DO, Salguero-Gómez R (2026). Evidence for adaptive explanations of semelparity in animals. *Biological Reviews* 101:2716–2734. [DOI](https://doi.org/10.1002/brv.70197)
 - Foellmer MW, Fairbairn DJ (2003). Spontaneous male death during copulation in an orb-weaving spider. *Proceedings of the Royal Society B* 270 Suppl 2:S183–S185. [DOI](https://doi.org/10.1098/rsbl.2003.0042)
+- Francis G (2014). Too much success for recent groundbreaking epigenetic experiments. *Genetics* 198:449–451. [DOI](https://doi.org/10.1534/genetics.114.163998)
 - Froesch D (1979). Antigen-induced secretion in the optic gland of *Octopus vulgaris*. *Proceedings of the Royal Society of London B* 205:379–384. [DOI](https://doi.org/10.1098/rspb.1979.0071)
 - Früh K, Ahn K, Djaballah H, et al. (1995). A viral inhibitor of peptide transporters for antigen presentation. *Nature* 375:415–418. [DOI](https://doi.org/10.1038/375415a0)
+- Gainey DP, Shubin AV, Hunter CP (2025). Reported transgenerational responses to *Pseudomonas aeruginosa* in *Caenorhabditis elegans* are not robust. *eLife* 13:RP100254. [DOI](https://doi.org/10.7554/eLife.100254)
 - Gantois I, Ducatelle R, Pasmans F, Haesebrouck F, Gast R, Humphrey TJ, Van Immerseel F (2009). Mechanisms of egg contamination by *Salmonella* Enteritidis. *FEMS Microbiology Reviews* 33:718–738. [DOI](https://doi.org/10.1111/j.1574-6976.2008.00161.x)
 - Garolla A, Pizzol D, Bertoldo A, Menegazzo M, Barzon L, Foresta C (2013). Sperm viral infection and male infertility: focus on HBV, HCV, HIV, HPV, HSV, HCMV, and AAV. *Journal of Reproductive Immunology* 100:20–29. [DOI](https://doi.org/10.1016/j.jri.2013.03.004)
 - Genise JF, Sarzetti LC (2011). Fossil cocoons associated with a dinosaur egg from Patagonia, Argentina. *Palaeontology* 54:815–823. [DOI](https://doi.org/10.1111/j.1475-4983.2011.01064.x)
@@ -1197,6 +1268,8 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Jeon KW (1972). Development of cellular dependence on infective organisms: micrurgical studies in amoebas. *Science* 176:1122–1123. [DOI](https://doi.org/10.1126/science.176.4039.1122)
 - Jing X, Behmer ST (2020). Insect sterol nutrition: physiological mechanisms, ecology, and applications. *Annual Review of Entomology* 65:251–271. [DOI](https://doi.org/10.1146/annurev-ento-011019-025017)
 - Jonsson T, Atwal JK, Steinberg S, et al. (2012). A mutation in *APP* protects against Alzheimer's disease and age-related cognitive decline. *Nature* 488:96–99. [DOI](https://doi.org/10.1038/nature11283)
+- Kaletsky R, Moore RS, Sengupta T, et al. (2025). Molecular requirements for *C. elegans* transgenerational epigenetic inheritance of pathogen avoidance. *eLife* 14. [DOI](https://doi.org/10.7554/eLife.105673)
+- Kaletsky R, Moore RS, Vrla GD, et al. (2020). *C. elegans* interprets bacterial non-coding RNAs to learn pathogenic avoidance. *Nature* 586:445–451. [DOI](https://doi.org/10.1038/s41586-020-2699-5)
 - Kaminsky V, Lozano-Blasco A, et al. (2026). Prenatal maternal infection and risk of schizophrenia in offspring: a systematic review and meta-analysis. *Schizophrenia Research*. [DOI](https://doi.org/10.1016/j.schres.2026.11.014)
 - Keller LH, Benz CE, Schifferli DM, Eckroade RJ (1995). *Salmonella enteritidis* colonization of the reproductive tract and forming and freshly laid eggs of chickens. *Infection and Immunity* 63:2443–2449. [DOI](https://doi.org/10.1128/iai.63.7.2443-2449.1995)
 - Kern CC, Townsend S, Salzmann A, et al. (2021). *C. elegans* feed yolk to their young in a form of primitive lactation. *Nature Communications* 12:5801. [DOI](https://doi.org/10.1038/s41467-021-25821-y)
@@ -1213,6 +1286,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Leitão-Gonçalves R, Carvalho-Santos Z, Francisco AP, et al. (2017). Commensal bacteria and essential amino acids control food choice behavior and reproduction. *PLoS Biology* 15:e2000862. [DOI](https://doi.org/10.1371/journal.pbio.2000862)
 - Lesné S, Koh MT, Kotilinek L, et al. (2006). A specific amyloid-β protein assembly in the brain impairs memory. *Nature* 440:352–357. Retracted 2024. [DOI](https://doi.org/10.1038/nature04533)
 - Lesné S, Koh MT, Kotilinek L, et al. (2024). Retraction note: A specific amyloid-β protein assembly in the brain impairs memory. *Nature* 631:240. [DOI](https://doi.org/10.1038/s41586-024-07691-8)
+- Liff CW, Ayman YR, Jaeger ECB, et al. (2026). Fear conditioning biases olfactory sensory neuron frequencies across generations. *eLife* 12:RP92882. [DOI](https://doi.org/10.7554/eLife.92882)
 - Lindoo SJ, Noodén LD (1977). Studies on the behavior of the senescence signal in Anoka soybeans. *Plant Physiology* 59:1136–1140. [DOI](https://doi.org/10.1104/pp.59.6.1136)
 - Link CD (2021). Is there a brain microbiome? *Neuroscience Insights* 16:26331055211018709. [DOI](https://doi.org/10.1177/26331055211018709)
 - Liu Y, Jones CD, Day LB, Summers K, Burmeister SS (2020). Cognitive phenotype and differential gene expression in a hippocampal homologue in two species of frog. *Integrative and Comparative Biology* 60:1007–1023. [DOI](https://doi.org/10.1093/icb/icaa032)
@@ -1233,6 +1307,8 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Misof B, Liu S, Meusemann K, et al. (2014). Phylogenomics resolves the timing and pattern of insect evolution. *Science* 346:763–767. [DOI](https://doi.org/10.1126/science.1257570)
 - Mitra R, Han R, Scott TJ, et al. (2026). Evolution of a core ribosomal innovation in octopus. *Current Biology* 36:4059–4068.e9. [DOI](https://doi.org/10.1016/j.cub.2026.07.008)
 - Miura H, et al. (2025). Inherited chromosomally integrated HHV-6: diagnosis and clinical features. *Pediatric Infectious Disease Journal*. [DOI](https://doi.org/10.1097/INF.0000000000004890)
+- Moore RS, Kaletsky R, Lesnik C, et al. (2021). The role of the Cer1 transposon in horizontal transfer of transgenerational memory. *Cell* 184:4697–4712.e18. [DOI](https://doi.org/10.1016/j.cell.2021.07.022)
+- Moore RS, Kaletsky R, Murphy CT (2019). Piwi/PRG-1 Argonaute and TGF-β mediate transgenerational learned pathogenic avoidance. *Cell* 177:1827–1841.e12. [DOI](https://doi.org/10.1016/j.cell.2019.05.024)
 - Murdoch ME (2010). Onchodermatitis. *Current Opinion in Infectious Diseases* 23:124–131. [DOI](https://doi.org/10.1097/QCO.0b013e328336a256)
 - Nakayama Y, Kamiie J, Watanabe G, Suzuki K, Murakami T (2017). Spontaneous, experimentally induced, and transmissible AA amyloidosis in Japanese quail (*Coturnix japonica*). *Veterinary Pathology* 54:912–921. [DOI](https://doi.org/10.1177/0300985817723692)
 - Naylor R, Richardson SJ, McAllan BM (2008). Boom and bust: a review of the physiology of the marsupial genus *Antechinus*. *Journal of Comparative Physiology B* 178:545–562. [DOI](https://doi.org/10.1007/s00360-007-0250-8)
@@ -1257,6 +1333,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Russo V, Udroiu I, Cianfanelli V, et al. (2026). Conditional senescence and longevity mechanisms in early-branching metazoans: insights from *Hydra*. *Current Issues in Molecular Biology* 48(9):956. [DOI](https://doi.org/10.3390/cimb48090956)
 - Ruta M, Coates MI, Quicke DLJ (2003). Early tetrapod relationships revisited. *Biological Reviews* 78:251–345. [DOI](https://doi.org/10.1017/s1464793102006103)
 - Saadatpour F, et al. (2025). Neuroprotection effect of HSV-1 LAT-derived miR-H2 and miR-H3 associated with Tau and alpha-synuclein downregulation. *Brain Research Bulletin* 231:111506. [DOI](https://doi.org/10.1016/j.brainresbull.2025.111506)
+- Salazar H, Llorente I, Jara-Oseguera A, et al. (2008). A single N-terminal cysteine in TRPV1 determines activation by pungent compounds from onion and garlic. *Nature Neuroscience* 11:255–261. [DOI](https://doi.org/10.1038/nn2056)
 - Sarker A, et al. (2025). NK and T cell evasion mechanism of human cytomegalovirus. *Archives of Virology* 170:259. [DOI](https://doi.org/10.1007/s00705-025-06457-5)
 - Sarmiento-Ramírez JM, Abella E, Martín MP, Tellería MT, López-Jurado LF, Marco A, Diéguez-Uribeondo J (2010). *Fusarium solani* is responsible for mass mortalities in nests of loggerhead sea turtle, *Caretta caretta*, in Boavista, Cape Verde. *FEMS Microbiology Letters* 312:192–200. [DOI](https://doi.org/10.1111/j.1574-6968.2010.02116.x)
 - Sarmiento-Ramírez JM, van der Voort M, Raaijmakers JM, Diéguez-Uribeondo J (2014). Global distribution of two fungal pathogens threatening endangered sea turtles. *PLoS ONE* 9:e85853. [DOI](https://doi.org/10.1371/journal.pone.0085853)
@@ -1264,6 +1341,8 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Satterfield DA, Maerz JC, Altizer S (2015). Loss of migratory behaviour increases infection risk for a butterfly host. *Proceedings of the Royal Society B* 282:20141734. [DOI](https://doi.org/10.1098/rspb.2014.1734)
 - Schubert T, Adrian L, Sawers RG, Diekert G (2018). Organohalide respiratory chains: composition, topology and key enzymes. *FEMS Microbiology Ecology* 94:fiy035. [DOI](https://doi.org/10.1093/femsec/fiy035)
 - Schäberle TF, Schiefer A, Schmitz A, König GM, Hoerauf A, Pfarr K (2014). Corallopyronin A — a promising antibiotic for treatment of filariasis. *International Journal of Medical Microbiology* 304:72–78. [DOI](https://doi.org/10.1016/j.ijmm.2013.08.010)
+- Sengupta T, St Ange J, Kaletsky R, et al. (2024). A natural bacterial pathogen of *C. elegans* uses a small RNA to induce transgenerational inheritance of learned avoidance. *PLoS Genetics* 20:e1011178. [DOI](https://doi.org/10.1371/journal.pgen.1011178)
+- Seto RJ, Brown R, Kaletsky R, et al. (2025). *C. elegans* transgenerational avoidance of *P. fluorescens* is mediated by the Pfs1 sRNA and *vab-1*. *Science Advances* 11:eadt3850. [DOI](https://doi.org/10.1126/sciadv.adt3850)
 - Shaw AK, Binning SA (2016). Migratory recovery from infection as a selective pressure for the evolution of migration. *The American Naturalist* 187:491–501. [DOI](https://doi.org/10.1086/685386)
 - Shen LR, Lai CQ, Feng X, et al. (2010). *Drosophila* lacks C20 and C22 PUFAs. *Journal of Lipid Research* 51:2985–2992. [DOI](https://doi.org/10.1194/jlr.M008524)
 - Shine R (2002). Reconstructing an adaptationist scenario: what selective forces favor the evolution of viviparity in montane reptiles? *The American Naturalist* 160:582–593. [DOI](https://doi.org/10.1086/342815)

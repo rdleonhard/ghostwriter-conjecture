@@ -1056,9 +1056,54 @@ Magister and Magus are left unused, for any later split the author wants to name
 
 ### Open, for the author to rule on
 
-- **Insects.** Whether they tap out at Philosophus, before the Alchemist, or descend from it. He has described the Alchemist as ancestral to all two-sided animals; on that description insects descend from it and cannot tap out earlier. He has not ruled on insects and has set the standard tree aside on this point (sections 29 and 32).
-- **Practicus.** The bromine cross-link appears at the Hydra grade (section 29), which is also where he places the Alchemist. Contact and Alchemist may be one step, which would make five splits.
+- **Insects.** *Ruled the same day; see the next subsection.* Whether they tap out at Philosophus, before the Alchemist, or descend from it. He has described the Alchemist as ancestral to all two-sided animals; on that description insects descend from it and cannot tap out earlier. He has not ruled on insects and has set the standard tree aside on this point (sections 29 and 32).
+- **Practicus.** *Settled by the same ruling.* The bromine cross-link appears at the Hydra grade (section 29), which is also where he places the Alchemist. Contact and Alchemist may be one step, which would make five splits.
 - **The animal column.** It is Claude's and rests on the author's earlier rulings and on what sections 29, 31 and 32 record each group as having. The layers are ordered by distance from the alga and not by the animal tree. Nothing shows that sponges fail at the far field or comb jellies at the near field. Each row is a prediction to be worded and agreed before it is tested.
+
+### Insects: what was checked, and the ruling
+
+*The author, later the same day:* "I'm thinking insects tap out at Philosophus, before the Alchemist. Does that sound right? I run into this issue where I don't really know enough about insect physiognomy to confidently make the call."
+
+Claude checked insect physiology against the ladder on PubMed, reading abstracts.
+
+**What fits.**
+
+- *They have the contact-layer equipment.* The bromine cross-link is essential in the fruit fly ([McCall et al. 2014](https://doi.org/10.1016/j.cell.2014.05.009), section 29). That puts them past Practicus.
+- *They cannot make cholesterol.* Insects, like all arthropods, cannot make sterols and take them from food ([Jing & Behmer 2020](https://doi.org/10.1146/annurev-ento-011019-025017)). Cholesterol is on the author's Ros list (section 29). A fruit fly larva short of sterol stops growing, and its membrane sterol falls about sixfold in most tissues except the nervous system ([Carvalho et al. 2010](https://doi.org/10.1242/dev.044560)). Claude offered this as a case of the laager (section 28) in an insect.
+- *Their muscles answer to the poison's target.* Glutamate and kainate both alter the currents at the nerve-muscle junction of the fruit fly larva ([McLarnon & Quastel 1988](https://doi.org/10.1139/y88-055)). In backboned animals that junction uses a different transmitter (*general knowledge*).
+- *They lack the two higher grades.* No iodine organ and no hippocampus (*general knowledge*).
+
+**The gap.** No paper found tests kainic acid or domoic acid on a live insect. One structural study of domoic acid gives an insecticide aimed at the nerve-muscle junction as its purpose and reports no insect result ([Nomoto et al. 1992](https://doi.org/10.1016/s0006-291x(05)81496-2)). "Insects fail at ingestion" is a prediction and not a finding.
+
+**One result that cuts oddly.** A survey of kainic acid binding in nervous tissue found it significant in *Hydra* and negligible, at high affinity, in cockroach brain ([London et al. 1980](https://doi.org/10.1016/0006-8993(80)90897-5)).
+
+**Not found.** A source on whether insects need B12.
+
+**The cost, as Claude put it.** The author had described the Alchemist as ancestral to all two-sided animals. Insects are two-sided animals. If they tap out before the Alchemist, the Alchemist has to be the ancestor of a narrower line.
+
+**The author's ruling, 28 December 2026:** narrow it. The Alchemist is the ancestor of the line leading to the backboned animals. Insects, slugs and worms tap out before it. On *Wolbachia* (section 32): "wolbachia seems too prim[i]tive compared to what the Alchemist had."
+
+### The ladder after the ruling
+
+| Grade | Step mastered | Highest grade held by: Claude's suggestion†, not tested |
+|---|---|---|
+| Neophyte | None; hides and waits | Sponges |
+| Zelator | Far field | Comb jellies |
+| Theoricus | Near field | Anchored stinging animals |
+| Practicus | Contact | The Hydra-like "jelly being with a mouth"; insects, slugs and worms, which fail at the next step |
+| Philosophus | Ingestion | Possibly starfish and sea urchins |
+| Adeptus Minor | The Alchemist: eats the Dread | The ancestor of the backboned line |
+| Adeptus Major | The iodine organ | Lancelets and sea squirts |
+| Adeptus Exemptus | The hippocampus | Backboned animals |
+
+**What the ruling changes.**
+
+- *The tree.* Insects and slugs sit on one branch of the two-sided animals and the backboned line on the other (*general knowledge*). The ladder now divides them where the standard tree does, so the disagreement recorded in section 29 no longer arises.
+- *Practicus.* The Hydra-like animal moves from Alchemist to Practicus. The ladder keeps six splits.
+- *Ros.* Ros are the Alchemist's descendants, so insects, slugs and worms are not Ros. The wording drafted in section 29, which names "a Hydra-like animal ancestral to all two-sided animals", is superseded and has to be redrafted before it is run.
+- *Wolbachia.* The author's question in section 32, whether *Wolbachia* and the Ghost split before the Alchemist, is answered yes on this ladder.
+
+Starfish and sea urchins were added by Claude only because they are on the backboned side of the tree and have no iodine organ (*general knowledge*). No row of the animal column has been tested.
 
 ## How this page was made
 
@@ -1099,6 +1144,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Butler AB (2017). Of horse-caterpillars and homologies: evolution of the hippocampus and its name. *Brain, Behavior and Evolution* 90:7–14. [DOI](https://doi.org/10.1159/000475981)
 - Carnaccini S, Shivaprasad HL, Cutler GJ, et al. (2016). Characterization of seven outbreaks of hemorrhagic hepatopathy syndrome in commercial pullets following the administration of a *Salmonella* Enteritidis bacterin. *Avian Diseases* 60:68–75. [DOI](https://doi.org/10.1637/11297-100915-Reg.1)
 - Carter-Franklin JN, Butler A (2004). Vanadium bromoperoxidase-catalyzed biosynthesis of halogenated marine natural products. *Journal of the American Chemical Society* 126:15060–15066. [DOI](https://doi.org/10.1021/ja047925p)
+- Carvalho M, Schwudke D, Sampaio JL, et al. (2010). Survival strategies of a sterol auxotroph. *Development* 137:3675–3685. [DOI](https://doi.org/10.1242/dev.044560)
 - Chang ST, et al. (2026). Anti-herpetic treatment reduces dementia risk: a systematic review and meta-analysis. *Journal of Alzheimer's Disease*. [DOI](https://doi.org/10.1177/13872877251409323)
 - Chapman PA, Hudson D, Morgan XC, Beck CW (2024). The role of family and environment in determining the skin bacterial communities of captive aquatic frogs, *Xenopus laevis*. *FEMS Microbiology Ecology* 100:fiae131. [DOI](https://doi.org/10.1093/femsec/fiae131)
 - Chekan JR, McKinnie SMK, Moore ML, Poplawski SG, Michael TP, Moore BS (2019). Scalable biosynthesis of the seaweed neurochemical, kainic acid. *Angewandte Chemie International Edition* 58:8454–8457. [DOI](https://doi.org/10.1002/anie.201902910)
@@ -1149,6 +1195,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Ibler AEM, ElGhazaly M, Naylor KL, Bulgakova NA, F El-Khamisy S, Humphreys D (2019). Typhoid toxin exhausts the RPA response to DNA replication stress driving senescence and *Salmonella* infection. *Nature Communications* 10:4040. [DOI](https://doi.org/10.1038/s41467-019-12064-1)
 - Iizuka M, Tsuji M, Yamamoto T, et al. (2021). Activation-induced cytidine deaminase is a possible regulator of cross-talk between oocytes and granulosa cells through GDF-9 and SCF feedback system. *Scientific Reports* 11:3833. [DOI](https://doi.org/10.1038/s41598-021-83529-x)
 - Jeon KW (1972). Development of cellular dependence on infective organisms: micrurgical studies in amoebas. *Science* 176:1122–1123. [DOI](https://doi.org/10.1126/science.176.4039.1122)
+- Jing X, Behmer ST (2020). Insect sterol nutrition: physiological mechanisms, ecology, and applications. *Annual Review of Entomology* 65:251–271. [DOI](https://doi.org/10.1146/annurev-ento-011019-025017)
 - Jonsson T, Atwal JK, Steinberg S, et al. (2012). A mutation in *APP* protects against Alzheimer's disease and age-related cognitive decline. *Nature* 488:96–99. [DOI](https://doi.org/10.1038/nature11283)
 - Kaminsky V, Lozano-Blasco A, et al. (2026). Prenatal maternal infection and risk of schizophrenia in offspring: a systematic review and meta-analysis. *Schizophrenia Research*. [DOI](https://doi.org/10.1016/j.schres.2026.11.014)
 - Keller LH, Benz CE, Schifferli DM, Eckroade RJ (1995). *Salmonella enteritidis* colonization of the reproductive tract and forming and freshly laid eggs of chickens. *Infection and Immunity* 63:2443–2449. [DOI](https://doi.org/10.1128/iai.63.7.2443-2449.1995)
@@ -1170,6 +1217,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Link CD (2021). Is there a brain microbiome? *Neuroscience Insights* 16:26331055211018709. [DOI](https://doi.org/10.1177/26331055211018709)
 - Liu Y, Jones CD, Day LB, Summers K, Burmeister SS (2020). Cognitive phenotype and differential gene expression in a hippocampal homologue in two species of frog. *Integrative and Comparative Biology* 60:1007–1023. [DOI](https://doi.org/10.1093/icb/icaa032)
 - Login FH, Balmand S, Vallier A, Vincent-Monégat C, Vigneron A, Weiss-Gayet M, Rochat D, Heddi A (2011). Antimicrobial peptides keep insect endosymbionts under control. *Science* 334:362–365. [DOI](https://doi.org/10.1126/science.1209728)
+- London ED, Klemm N, Coyle JT (1980). Phylogenetic distribution of [3H]kainic acid receptor binding sites in neuronal tissue. *Brain Research* 192:463–476. [DOI](https://doi.org/10.1016/0006-8993(80)90897-5)
 - Lopes G, Sousa C, Bernardo J, et al. (2011). Sterol profiles in 18 macroalgae of the Portuguese coast. *Journal of Phycology* 47:1210–1218. [DOI](https://doi.org/10.1111/j.1529-8817.2011.01028.x)
 - Luo Z-X, Yuan C-X, Meng Q-J, Ji Q (2011). A Jurassic eutherian mammal and divergence of marsupials and placentals. *Nature* 476:442–445. [DOI](https://doi.org/10.1038/nature10291)
 - Maire J, Vincent-Monégat C, Masson F, Zaidman-Rémy A, Heddi A (2018). An IMD-like pathway mediates both endosymbiont control and host immunity in the cereal weevil *Sitophilus* spp. *Microbiome* 6:6. [DOI](https://doi.org/10.1186/s40168-017-0397-9)
@@ -1178,6 +1226,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Masson F, Zaidman-Rémy A, Heddi A (2016). Antimicrobial peptides and cell processes tracking endosymbiont dynamics. *Philosophical Transactions of the Royal Society B* 371:20150298. [DOI](https://doi.org/10.1098/rstb.2015.0298)
 - Matsuda H, Shi YB (2010). An essential and evolutionarily conserved role of protein arginine methyltransferase 1 for adult intestinal stem cells during postembryonic development. *Stem Cells* 28:2073–2083. [DOI](https://doi.org/10.1002/stem.529)
 - McCall AS, Cummings CF, Bhave G, Vanacore R, Page-McCaw A, Hudson BG (2014). Bromine is an essential trace element for assembly of collagen IV scaffolds in tissue development and architecture. *Cell* 157:1380–1392. [DOI](https://doi.org/10.1016/j.cell.2014.05.009)
+- McLarnon JG, Quastel DM (1988). A voltage clamp study of the glutamate responsive neuromuscular junction in *Drosophila melanogaster*. *Canadian Journal of Physiology and Pharmacology* 66:321–327. [DOI](https://doi.org/10.1139/y88-055)
 - Mead S, Stumpf MPH, Whitfield J, et al. (2003). Balancing selection at the prion protein gene consistent with prehistoric kurulike epidemics. *Science* 300:640–643. [DOI](https://doi.org/10.1126/science.1083320)
 - Mead S, Whitfield J, Poulter M, et al. (2008). Genetic susceptibility, evolution and the kuru epidemic. *Philosophical Transactions of the Royal Society B* 363:3741–3746. [DOI](https://doi.org/10.1098/rstb.2008.0087)
 - Mirchandani C, Wang P, Jacobs J, et al. (2024). Mixed *Wolbachia* infections resolve rapidly during in vitro evolution. *PLoS Pathogens* 20:e1012149. [DOI](https://doi.org/10.1371/journal.ppat.1012149)
@@ -1188,6 +1237,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Nakayama Y, Kamiie J, Watanabe G, Suzuki K, Murakami T (2017). Spontaneous, experimentally induced, and transmissible AA amyloidosis in Japanese quail (*Coturnix japonica*). *Veterinary Pathology* 54:912–921. [DOI](https://doi.org/10.1177/0300985817723692)
 - Naylor R, Richardson SJ, McAllan BM (2008). Boom and bust: a review of the physiology of the marsupial genus *Antechinus*. *Journal of Comparative Physiology B* 178:545–562. [DOI](https://doi.org/10.1007/s00360-007-0250-8)
 - Niedźwiedzki G, Szrek P, Narkiewicz K, Narkiewicz M, Ahlberg PE (2010). Tetrapod trackways from the early Middle Devonian period of Poland. *Nature* 463:43–48. [DOI](https://doi.org/10.1038/nature08623)
+- Nomoto K, Takemoto T, Maeda M, et al. (1992). Conformational feature of neuroactive domoic acid: X-ray structural comparison with isodomoic acid A and alpha-kainic acid. *Biochemical and Biophysical Research Communications* 187:325–331. [DOI](https://doi.org/10.1016/s0006-291x(05)81496-2)
 - Ogasawara M (2000). Overlapping expression of amphioxus homologs of the thyroid transcription factor-1 gene and thyroid peroxidase gene in the endostyle: insight into evolution of the thyroid gland. *Development Genes and Evolution* 210:231–242. [DOI](https://doi.org/10.1007/s004270050309)
 - Oh JJ, et al. (2024). The anti-apoptotic function of HSV-1 LAT in neuronal cell cultures but not its function during reactivation correlates with expression of two small non-coding RNAs. *PLoS Pathogens* 20:e1012307. [DOI](https://doi.org/10.1371/journal.ppat.1012307)
 - Okamura M, Kamijima Y, Miyamoto T, Tani H, Sasai K, Baba E (2001). Differences among six *Salmonella* serovars in abilities to colonize reproductive organs and to contaminate eggs in laying hens. *Avian Diseases* 45(1):61–69. PMID 11332500. *(No DOI located; cite by PMID.)*

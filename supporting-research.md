@@ -50,6 +50,7 @@ A note on model provenance, at the author's request: the main paper (`evolutiona
 - [34. Death on order after reproduction: the octopus, eight more cases, and a prediction not yet tested](#34-death-on-order-after-reproduction-the-octopus-eight-more-cases-and-a-prediction-not-yet-tested)
 - [35. Grades of the climb: a ladder from Neophyte to the hippocampus](#35-grades-of-the-climb-a-ladder-from-neophyte-to-the-hippocampus)
 - [36. Memory: sensors, the bark, and whether a learned smell is inherited](#36-memory-sensors-the-bark-and-whether-a-learned-smell-is-inherited)
+- [37. Guil: the Ghost and his dogs, and five predictions put to the record](#37-guil-the-ghost-and-his-dogs-and-five-predictions-put-to-the-record)
 - [References](#references)
 
 ## 1. The hypothesis this entry was run on
@@ -1211,6 +1212,121 @@ Two limits. A statistical critique calculated that so uniform a run of successes
 
 *The author, on these lists:* "Your 'what is not shown' is great because it allows us to predict." Each item above is a gap from which a prediction could be drawn. None has been worded.
 
+## 37. Guil: the Ghost and his dogs, and five predictions put to the record
+
+This section records an exchange of 29 December 2026. It names the memory system of section 36, states five predictions in wording agreed with the author before any search was run, and reports what PubMed holds for and against each. Papers were read as abstracts. Suggestions made by Claude are marked †.
+
+### The picture
+
+*The author:* "Imagine the ascent as Ghost with about 20 sea dogs, which [are] bred to smell and bark when [one] senses 'something', a chemical, shadow, light, etc. Ghost is recording everything like a Ring camera, but he can't afford to store all the memory. So the one he chooses to store is when the 'emergency button' gets pressed. At that point, he remembers exactly which dog barked: shadow. Or: iodine. He names them based on what they detect." And: "Memory is costly. Dogs are costly. That's my reasoning."
+
+On what the dogs are: "the mechanics are bacterial. If it's a protein or something that's made by a bact[e]ria that would work too ... There could also be a situation where some are dogs (bacteria), and some are proteins."
+
+On the premise behind this: "we're operating under the assumption that yukes can't evolve past a mesh. Therefore, any kind of specialized mechanism is bacterial in origin, not evolved from a mesh of yukes."
+
+On sexual reproduction: "A lot of the 'dogs' are looking for signs of fertility. Many species were well fed, but developed as a result of strategies and counter strategies amongst male and female. Here the trauma shares its memory with love lost and won."
+
+On silence: "dogs go silent after a while."
+
+### The name
+
+The author asked for a name tying the Rosicrucian theme to Shakespeare. Claude suggested† **the Guildenstern**, **Guil** for short, after the courtier paired with Rosencrantz in *Hamlet*. The author adopted it: "Let's go with Guil. It's (what becomes) Ghost and his dogs on a sea chariot. This becomes the hippocampus and olfactory."
+
+| Term | Meaning |
+|---|---|
+| Guil | The memory system as a whole: the Ghost, his dogs and the store |
+| A dog | One kind of sensor, named for what it detects |
+| The gangline† | The line from the dogs to the Ghost (the Yuke-made tube of section 36) |
+| The bark | A sensor firing |
+| The store | The record of which dog barked when the emergency came |
+
+Ros (section 29) and Guil make the pair. The reasons given for the name were that Rosencrantz means "rose wreath" and sits close to Rosenkreuz; that Guildenstern means "golden star", which gives each dog a star; and that Tom Stoppard's play abbreviates the two as Ros and Guil. These are general knowledge and were not checked against a source.
+
+### Two predictions on the sea urchin
+
+*The author:* "I'm thinking of [the] sea urchin. The tips of their follicles are bacterial in origin. That's my first prediction. The amount of them [is] proportional to its memory. That's the second." "Follicles" was read as any of the urchin's three kinds of appendage: tube feet, spines and pedicellariae.
+
+**The tips.** Not supported as worded.
+
+- The disc at the tip of the tube foot is where opsin is concentrated, with sensory neurons at its edge ([Agca et al. 2011](https://doi.org/10.1002/cne.22724)), and the photoreceptor axons run to the animal's nervous system ([Ullrich-Lüter et al. 2011](https://doi.org/10.1073/pnas.1018495108)).
+- The urchin's expanded chemoreceptor families, expressed mostly in pedicellariae and tube feet, arose by duplication within the echinoid line ([Raible et al. 2006](https://doi.org/10.1016/j.ydbio.2006.08.070)).
+- Electron microscopy of the pedicellaria tip describes a pad of sensory cilia and reports no bacteria ([Oldfield 1975](https://doi.org/10.1007/BF00220184)).
+- In part for it: bacteria live under the cuticle in three urchin species, in a pattern that follows host phylogeny ([Kelly et al. 1995](https://doi.org/10.2307/1542459)). Spines carry a species-specific bacterial community shaped by the host's pigment genes ([Wessel et al. 2022](https://doi.org/10.1098/rspb.2022.1088); [Rodríguez-Barreras et al. 2023](https://doi.org/10.3390/microorganisms11020391)). The skeleton-building *msp130* genes are argued to have come from bacteria, by a transfer older than the urchin line ([Ettensohn 2014](https://doi.org/10.1111/ede.12074); [Chess et al. 2025](https://doi.org/10.1093/gbe/evaf028)). In a starfish the tube feet have their own bacterial community ([Høj et al. 2018](https://doi.org/10.1128/AEM.00181-18)).
+- Not examined by anyone: bacteria or bacterial genes at the tip of any urchin appendage, and whether an urchin cleared of bacteria still senses normally.
+
+The author's reply was that the follicle being the hull's is expected; the claim is about the sensor at its tip. The findings above on sensory cells and receptor genes concern that sensor.
+
+**The number.** Never tested.
+
+- No study relates appendage number to learning or memory in any echinoderm. One review says learning is documented in sea urchins and gives no detail in its abstract ([Freas & Cheng 2022](https://doi.org/10.3758/s13420-021-00492-3)). No primary experiment and no retention time was found.
+- Counts exist for newly metamorphosed juveniles of 31 species: 5 to 25 tube feet and 0 to 65 spines ([Emlet 2010](https://doi.org/10.1093/icb/icq073)).
+- Nearest results, on sensing: spine density predicted visual resolution in one species ([Yerramilli & Johnsen 2010](https://doi.org/10.1242/jeb.033159)); across 22 families it did not track habitat ([Notar et al. 2022](https://doi.org/10.1093/icb/icac119)); removing half the spines did not change covering behaviour ([Ziegenhorn 2016](https://doi.org/10.1371/journal.pone.0153581)).
+
+### Three predictions, as worded
+
+The author then explained that the dogs are kinds of sensor, and three wordings were agreed.
+
+> **1.** No kind of detector is the animal's own invention. Each one is either a living bacterium, a protein made by a bacterium living in the animal, or a protein whose family traces back to bacteria.
+
+> **2.** The number of kinds of detector a species has determines how many different signals it can learn to respond to. Add or remove a kind and the capacity changes with it.
+
+> **3.** Two kinds of event are enough, in a single occurrence, to store which detector fired: a threat to survival, and a mating won or lost. The same signal met without either is not stored.
+
+Food was left out of the third on purpose, so the wording implies that a single feeding stores less than a single threat or a single mating.
+
+### Prediction 1: result
+
+Holds for several families and fails for others.
+
+| Detector family | What the abstracts say | For the prediction |
+|---|---|---|
+| Pentameric ligand-gated channels (the nicotinic receptor family) | A functional member in a cyanobacterium; prokaryotic origin stated as established ([Bocquet et al. 2007](https://doi.org/10.1038/nature05371)) | Yes |
+| Ionotropic glutamate receptors, and the insect olfactory receptors derived from them | A cyanobacterial receptor proposed as the precursor ([Chen et al. 1999](https://doi.org/10.1038/45568)); the family is present in animals, plants and bacteria ([Croset et al. 2010](https://doi.org/10.1371/journal.pgen.1001064)) | Yes |
+| Cyclic-nucleotide-gated channels | Prokaryote homologs with 24 to 32% similarity ([Brams et al. 2014](https://doi.org/10.1073/pnas.1401917111)) | Yes |
+| Insect odorant receptors | A novelty of the insect ancestor, absent before insects ([Brand et al. 2018](https://doi.org/10.7554/eLife.38340)) | No |
+| The gustatory-receptor-like superfamily they belong to | Traced to the last common ancestor of eukaryotes; no prokaryotic homolog reported ([Benton et al. 2020](https://doi.org/10.7554/eLife.62507)) | No |
+| Animal opsins, and the vertebrate olfactory receptors in the same superfamily | Disputed: homologous with microbial rhodopsins ([Mackin et al. 2014](https://doi.org/10.1093/molbev/mst171)) or convergent ([Kojima & Sudo 2023](https://doi.org/10.1039/d2ra07073a)) | Open |
+
+The "living bacterium" arm found no support. Germ-free mice still respond to odorants ([François et al. 2016](https://doi.org/10.1038/srep24687)). The bobtail squid detects the light of its bacterial symbionts with its own opsin ([Tong et al. 2009](https://doi.org/10.1073/pnas.0904571106)).
+
+Limits: an abstract that does not mention prokaryotes is not proof that they lack a homolog. TRP channels, Piezo and the DEG/ENaC channels are described only in eukaryotes in the abstracts read, and the full papers were not checked. Taste receptors were not searched.
+
+### Prediction 2: result
+
+The second sentence holds. The first does not.
+
+- **Add a kind.** Mice given a human cone pigment gained a new learned colour discrimination ([Jacobs et al. 2007](https://doi.org/10.1126/science.1138838)). So did adult dichromat squirrel monkeys given a third opsin ([Mancuso et al. 2009](https://doi.org/10.1038/nature08401)).
+- **Remove a kind.** People with an impaired variant of one odorant receptor are less sensitive to its ligands alone ([Keller et al. 2007](https://doi.org/10.1038/nature06162)).
+- **Number against capacity.** Mantis shrimps have twelve photoreceptor types and discriminate wavelengths poorly ([Thoen et al. 2014](https://doi.org/10.1126/science.1245824)). Flies with one functional class of olfactory neuron still learn to discriminate odours ([DasGupta & Waddell 2008](https://doi.org/10.1016/j.cub.2008.08.071)). Across squirrel monkeys, macaques and humans the number of functional olfactory receptor genes is a poor predictor of discrimination ([Laska et al. 2005](https://doi.org/10.1093/chemse/bji013)).
+- **One result the other way.** The same laboratory found receptor gene number correlated with discrimination of enantiomer pairs across species, with elephants at the top ([Rizvanovic et al. 2013](https://doi.org/10.1093/chemse/bjs097)).
+
+No study counts how many signals a species can learn and sets the count against its detector kinds, so the exact wording is untested. What the evidence supports is narrower†: the kinds of detector decide what can be learned about, not how much.
+
+### Prediction 3: result
+
+| Clause | Result | Evidence |
+|---|---|---|
+| One threat is enough | Partly | One trial of contextual fear lasts 29 days in rats ([Bueno et al. 2017](https://doi.org/10.1016/j.physbeh.2017.01.011)). In *Aplysia* one tail shock gives memory under 30 minutes ([Sutton et al. 2002](https://doi.org/10.1101/lm.44802)). |
+| One mating won is enough | Yes, in one clear case | A female mouse forms a memory of her mate's pheromones in one trial, lasting weeks ([Brennan et al. 1990](https://doi.org/10.1126/science.2147078)). The same odour without mating is not stored ([Halem et al. 2001](https://pubmed.ncbi.nlm.nih.gov/11168544/)). |
+| One mating lost is enough | No | In *Drosophila* a rejected male remembers for hours; 24-hour memory needs extended training ([Abou Tayoun et al. 2012](https://doi.org/10.1371/journal.pone.0034665)). |
+| Food stores less | Contradicted | In *Drosophila* one two-minute sugar session gives memory lasting days, while aversive long-term memory needs repeated spaced sessions ([Krashes & Waddell 2008](https://doi.org/10.1523/JNEUROSCI.5333-07.2008)). |
+| Nothing is stored without either | Contradicted | Two minutes of contact with a juvenile is remembered by a mouse for a week ([Kogan et al. 2000](https://pubmed.ncbi.nlm.nih.gov/10706216/)). |
+
+In the author's favour: the mouse mating memory is one event, lasts weeks, is absent for the same odour without the event, and runs through the olfactory system. Weak training that gives only short-term memory becomes long-term when a novel experience falls close in time ([Ballarini et al. 2009](https://doi.org/10.1073/pnas.0907078106)), which is the emergency button with novelty in place of danger.
+
+### Not tested by anyone
+
+- A single rejection or loss of a mate followed by a long-term memory test, in any animal other than *Drosophila*.
+- Threat, mating and food compared as reinforcers for one cue in one species in one study.
+- The number of signals a species can learn, set against its number of detector kinds.
+- Whether adding an olfactory receptor creates a new learned discrimination, as adding an opsin does.
+- Bacteria or bacterial genes at the sensory tip of any sea urchin appendage.
+- Memory in sea urchins set against their number of appendages.
+
+### The author's response
+
+*The author, on the misses:* "look closer."
+
 ## How this page was made
 
 The literature below was located with PubMed and Europe PMC searches and verified against Crossref for author, year, title, journal and DOI before being written down. Every DOI on the page as it stood on 23 December 2026 was checked programmatically that day. Sections added after that date carry their own dates, and their sources were checked against PubMed when they were written. On 28 December 2026 the reference list was checked against the text, and four papers cited in the text but missing from the list were added. The same day all 170 DOIs on the page were resolved against Crossref and compared with the reference list by first author, year and title. Every one resolves to the paper cited, and every title in the list matches. Crossref records a published correction or erratum for two papers cited here whose corrections Claude has not read: Yano et al. 2015 and the curli paper in *PNAS* 2021. Two figures that could not be re-verified against a citation are flagged in place as unverified rather than cited. Full texts were read where openly available; where only an abstract was available, the claim drawn from it is limited to what the abstract states.
@@ -1226,6 +1342,8 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 
 
 - Abby SS, Rocha EPC (2012). The non-flagellar type III secretion system evolved from the bacterial flagellum and diversified into host-cell adapted systems. *PLoS Genetics* 8:e1002983. [DOI](https://doi.org/10.1371/journal.pgen.1002983)
+- Abou Tayoun AN, Pikielny C, Dolph PJ (2012). Roles of the *Drosophila* SK channel (dSK) in courtship memory. *PLoS ONE* 7:e34665. [DOI](https://doi.org/10.1371/journal.pone.0034665)
+- Agca C, Elhajj MC, Klein WH, et al. (2011). Neurosensory and neuromuscular organization in tube feet of the sea urchin *Strongylocentrotus purpuratus*. *Journal of Comparative Neurology* 519:3566–3579. [DOI](https://doi.org/10.1002/cne.22724)
 - Akinosho A, Alexander J, Floyd K, Vidal-Gadea AG (2025). Independent validation of transgenerational inheritance of learned pathogen avoidance in *Caenorhabditis elegans*. *eLife* 14. [DOI](https://doi.org/10.7554/eLife.107034)
 - Alam U, Medlock J, Brelsfoard C, et al. (2011). *Wolbachia* symbiont infections induce strong cytoplasmic incompatibility in the tsetse fly *Glossina morsitans*. *PLoS Pathogens* 7:e1002415. [DOI](https://doi.org/10.1371/journal.ppat.1002415)
 - Alcock J, Maley CC, Aktipis CA (2014). Is eating behavior manipulated by the gastrointestinal microbiota? Evolutionary pressures and potential mechanisms. *BioEssays* 36:940–949. [DOI](https://doi.org/10.1002/bies.201400071)
@@ -1236,16 +1354,23 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Asante EA, Smidak M, Grimshaw A, et al. (2015). A naturally occurring variant of the human prion protein completely prevents prion disease. *Nature* 522:478–481. [DOI](https://doi.org/10.1038/nature14510)
 - Atoji Y, Wild JM (2016). Proposed homology of the dorsomedial subdivision and V-shaped layer of the avian hippocampus to Ammon's horn and dentate gyrus, respectively. *Hippocampus* 26:1608–1617. [DOI](https://doi.org/10.1002/hipo.22660)
 - Auvray F, Perrat A, Arimizu Y, et al. (2021). Insights into the acquisition of the pks island and production of colibactin in the *Escherichia coli* population. *Microbial Genomics* 7:000579. [DOI](https://doi.org/10.1099/mgen.0.000579)
+- Ballarini F, Moncada D, Martinez MC, et al. (2009). Behavioral tagging is a general mechanism of long-term memory formation. *Proceedings of the National Academy of Sciences USA* 106:14599–14604. [DOI](https://doi.org/10.1073/pnas.0907078106)
 - Barker IK, Carbonell PL, Bradley AJ (1981). Cytomegalovirus infection of the prostate in the dasyurid marsupials, *Phascogale tapoatafa* and *Antechinus stuartii*. *Journal of Wildlife Diseases* 17:433–441. [DOI](https://doi.org/10.7589/0090-3558-17.3.433)
 - Barrangou R, Fremaux C, Deveau H, et al. (2007). CRISPR provides acquired resistance against viruses in prokaryotes. *Science* 315:1709–1712. [DOI](https://doi.org/10.1126/science.1138140)
 - Bartel RA, Oberhauser KS, de Roode JC, Altizer SM (2011). Monarch butterfly migration and parasite transmission in eastern North America. *Ecology* 92:342–351. [DOI](https://doi.org/10.1890/10-0489.1)
 - Belshe RB, Leone PA, Bernstein DI, et al. (2012). Efficacy results of a trial of a herpes simplex vaccine. *New England Journal of Medicine* 366:34–43. [DOI](https://doi.org/10.1056/NEJMoa1103151)
+- Benton R, Dessimoz C, Moi D (2020). A putative origin of the insect chemosensory receptor superfamily in the last common eukaryotic ancestor. *eLife* 9. [DOI](https://doi.org/10.7554/eLife.62507)
 - Bernstein DI, Flechtner JB, McNeil LK, et al. (2019). Therapeutic HSV-2 vaccine decreases recurrent virus shedding and recurrent genital herpes disease. *Vaccine* 37:3443–3450. [DOI](https://doi.org/10.1016/j.vaccine.2019.05.009)
 - Bernstein DI, Wald A, Warren T, et al. (2017). Therapeutic vaccine for genital herpes simplex virus-2 infection: findings from a randomized trial. *Journal of Infectious Diseases* 215:856–864. [DOI](https://doi.org/10.1093/infdis/jix004)
 - Birk MA, Liscovitch-Brauer N, Dominguez MJ, et al. (2023). Temperature-dependent RNA editing in octopus extensively recodes the neural proteome. *Cell* 186:2544–2555.e13. [DOI](https://doi.org/10.1016/j.cell.2023.05.004)
+- Bocquet N, Prado de Carvalho L, Cartaud J, et al. (2007). A prokaryotic proton-gated ion channel from the nicotinic acetylcholine receptor family. *Nature* 445:116–119. [DOI](https://doi.org/10.1038/nature05371)
+- Brams M, Kusch J, Spurny R, et al. (2014). Family of prokaryote cyclic nucleotide-modulated ion channels. *Proceedings of the National Academy of Sciences USA* 111:7855–7860. [DOI](https://doi.org/10.1073/pnas.1401917111)
+- Brand P, Robertson HM, Lin W, et al. (2018). The origin of the odorant receptor gene family in insects. *eLife* 7. [DOI](https://doi.org/10.7554/eLife.38340)
+- Brennan P, Kaba H, Keverne EB (1990). Olfactory recognition: a simple memory system. *Science* 250:1223–1226. [DOI](https://doi.org/10.1126/science.2147078)
 - Briani C, Dalla Torre C, Citton V, et al. (2013). Cobalamin deficiency: clinical picture and radiological findings. *Nutrients* 5:4521–4539. [DOI](https://doi.org/10.3390/nu5114521)
 - Brock DA, Douglas TE, Queller DC, Strassmann JE (2011). Primitive agriculture in a social amoeba. *Nature* 469:393–396. [DOI](https://doi.org/10.1038/nature09668)
 - Brown CR, Brown MB, Roche EA (2017). Why come back home? Breeding-site fidelity varies with group size and parasite load in a colonial bird. *Animal Behaviour* 132:167–180. [DOI](https://doi.org/10.1016/j.anbehav.2017.08.009)
+- Bueno APA, de Paiva JPQ, Corrêa MDS, et al. (2017). Corticosterone administration after a single-trial contextual fear conditioning does not influence the strength and specificity of recent and remote memory in rats. *Physiology & Behavior* 171:175–180. [DOI](https://doi.org/10.1016/j.physbeh.2017.01.011)
 - Bunker ME, Elliott G, Heyer-Gray H, Martin MO, Arnold AE, Weiss SL (2021). Vertically transmitted microbiome protects eggs from fungal infection and egg failure. *Animal Microbiome* 3:43. [DOI](https://doi.org/10.1186/s42523-021-00104-5)
 - Burgos JS, Ramirez C, Sastre I, Valdivieso F (2006). ICP47 mediates viral neuroinvasiveness by induction of TAP protein following intravenous inoculation of herpes simplex virus type 1 in mice. *Journal of NeuroVirology* 12:420–427. [DOI](https://doi.org/10.1080/13550280601009546)
 - Burns JA, Kerney R, Duhamel S (2020). Heterotrophic carbon fixation in a salamander-alga symbiosis. *Frontiers in Microbiology* 11:1815. [DOI](https://doi.org/10.3389/fmicb.2020.01815)
@@ -1258,15 +1383,19 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Chapman MR, Robinson LS, Pinkner JS, et al. (2002). Role of *Escherichia coli* curli operons in directing amyloid fiber formation. *Science* 295:851–855. [DOI](https://doi.org/10.1126/science.1067484)
 - Chapman PA, Hudson D, Morgan XC, Beck CW (2024). The role of family and environment in determining the skin bacterial communities of captive aquatic frogs, *Xenopus laevis*. *FEMS Microbiology Ecology* 100:fiae131. [DOI](https://doi.org/10.1093/femsec/fiae131)
 - Chekan JR, McKinnie SMK, Moore ML, Poplawski SG, Michael TP, Moore BS (2019). Scalable biosynthesis of the seaweed neurochemical, kainic acid. *Angewandte Chemie International Edition* 58:8454–8457. [DOI](https://doi.org/10.1002/anie.201902910)
+- Chen GQ, Cui C, Mayer ML, Gouaux E (1999). Functional characterization of a potassium-selective prokaryotic glutamate receptor. *Nature* 402:817–821. [DOI](https://doi.org/10.1038/45568)
 - Chernet BT, Levin M (2014). Transmembrane voltage potential of somatic cells controls oncogene-mediated tumorigenesis at long-range. *Oncotarget* 5:3287–3306. [DOI](https://doi.org/10.18632/oncotarget.1935)
+- Chess MM, Foley S, Ettensohn CA (2025). Horizontal transfer of *msp130* genes and the evolution of metazoan biocalcification. *Genome Biology and Evolution* 17(2). [DOI](https://doi.org/10.1093/gbe/evaf028)
 - Chhadva P, Lee T, Sarantopoulos CD, et al. (2015). Human tear serotonin levels correlate with symptoms and signs of dry eye. *Ophthalmology* 122:1675–1680. [DOI](https://doi.org/10.1016/j.ophtha.2015.04.010)
 - Contopoulos-Ioannidis DG, Gianniki M, Ai-Nhi Truong A, Montoya JG (2022). Toxoplasmosis and schizophrenia: a systematic review and meta-analysis of prevalence and associations and future directions. *Psychiatric Research and Clinical Practice* 4:48–60. [DOI](https://doi.org/10.1176/appi.prcp.20210041)
 - Cook MI, Beissinger SR, Toranzos GA, Arendt WJ (2005). Incubation reduces microbial growth on eggshells and the opportunity for trans-shell infection. *Ecology Letters* 8:532–537. [DOI](https://doi.org/10.1111/j.1461-0248.2005.00748.x)
 - Cook MI, Beissinger SR, Toranzos GA, Rodriguez RA, Arendt WJ (2003). Trans-shell infection by pathogenic micro-organisms reduces the shelf life of non-incubated bird's eggs: a constraint on the onset of incubation? *Proceedings of the Royal Society B* 270:2233–2240. [DOI](https://doi.org/10.1098/rspb.2003.2508)
 - Couch CE, Neal WT, Herron CL, Kent ML, Schreck CB, Peterson JT (2023). Gut microbiome composition associates with corticosteroid treatment, morbidity, and senescence in Chinook salmon (*Oncorhynchus tshawytscha*). *Scientific Reports* 13:2567. [DOI](https://doi.org/10.1038/s41598-023-29663-0)
 - Croft MT, Lawrence AD, Raux-Deery E, Warren MJ, Smith AG (2005). Algae acquire vitamin B12 through a symbiotic relationship with bacteria. *Nature* 438:90–93. [DOI](https://doi.org/10.1038/nature04056)
+- Croset V, Rytz R, Cummins SF, et al. (2010). Ancient protostome origin of chemosensory ionotropic glutamate receptors and the evolution of insect taste and olfaction. *PLoS Genetics* 6:e1001064. [DOI](https://doi.org/10.1371/journal.pgen.1001064)
 - D'Alba L, Torres R, Waterhouse GIN, Eliason C, Hauber ME, Shawkey MD (2016). The evolution of eggshell cuticle in relation to nesting ecology. *Proceedings of the Royal Society B* 283:20160687. [DOI](https://doi.org/10.1098/rspb.2016.0687)
 - Daeschler EB, Shubin NH, Jenkins FA (2006). A Devonian tetrapod-like fish and the evolution of the tetrapod body plan. *Nature* 440:757–763. [DOI](https://doi.org/10.1038/nature04639)
+- DasGupta S, Waddell S (2008). Learned odor discrimination in *Drosophila* without combinatorial odor maps in the antennal lobe. *Current Biology* 18:1668–1674. [DOI](https://doi.org/10.1016/j.cub.2008.08.071)
 - Davis EW, Tabima JF, Weisberg AJ, et al. (2018). Evolution of the U.S. Biological Select Agent *Rathayibacter toxicus*. *mBio* 9(4). [DOI](https://doi.org/10.1128/mBio.01280-18)
 - De Buck J, Van Immerseel F, Haesebrouck F, Ducatelle R (2004). Tubular glands of the isthmus are the predominant colonization site of *Salmonella* Enteritidis in the upper oviduct of laying hens. *Poultry Science* 83:352–358. [DOI](https://doi.org/10.1093/ps/83.3.352)
 - Del Bel Belluz L, Guidi R, Pateras IS, et al. (2016). The typhoid toxin promotes host survival and the establishment of a persistent asymptomatic infection. *PLoS Pathogens* 12:e1005528. [DOI](https://doi.org/10.1371/journal.ppat.1005528)
@@ -1281,13 +1410,17 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Egan K, Hook LM, Naughton A, Friedman HM, Awasthi S (2020). Vaccines to prevent genital herpes. *Translational Research* 220:138–152. [DOI](https://doi.org/10.1016/j.trsl.2020.03.004)
 - Eimer WA, Vijaya Kumar DK, Navalpur Shanmugam NK, et al. (2018). Alzheimer's disease-associated β-amyloid is rapidly seeded by Herpesviridae to protect against brain infection. *Neuron* 99:56–63.e3. [DOI](https://doi.org/10.1016/j.neuron.2018.06.030)
 - Eimer WA, Vijaya Kumar DK, Navalpur Shanmugam NK, et al. (2018). Erratum: Alzheimer's disease-associated β-amyloid is rapidly seeded by *Herpesviridae* to protect against brain infection. *Neuron* 100:1527–1532. [DOI](https://doi.org/10.1016/j.neuron.2018.11.043)
+- Emlet RB (2010). Morphological evolution of newly metamorphosed sea urchins: a phylogenetic and functional analysis. *Integrative and Comparative Biology* 50:571–588. [DOI](https://doi.org/10.1093/icb/icq073)
 - Engel MS, Grimaldi DA (2004). New light shed on the oldest insect. *Nature* 427:627–630. [DOI](https://doi.org/10.1038/nature02291)
 - Engel P, Vizcaino MI, Crawford JM (2015). Gut symbionts from distinct hosts exhibit genotoxic activity via divergent colibactin biosynthesis pathways. *Applied and Environmental Microbiology* 81:1502–1512. [DOI](https://doi.org/10.1128/AEM.03283-14)
 - English S, et al. (2026). Progress and prospects for herpesvirus vaccination using gB antigens. *Frontiers in Immunology* 17:1827628. [DOI](https://doi.org/10.3389/fimmu.2026.1827628)
+- Ettensohn CA (2014). Horizontal transfer of the *msp130* gene supported the evolution of metazoan biomineralization. *Evolution & Development* 16:139–148. [DOI](https://doi.org/10.1111/ede.12074)
 - Fidler AL, Vanacore RM, Chetyrkin SV, et al. (2014). A unique covalent bond in basement membrane is a primordial innovation for tissue evolution. *PNAS* 111:331–336. [DOI](https://doi.org/10.1073/pnas.1318499111)
 - Fisher DO, Salguero-Gómez R (2026). Evidence for adaptive explanations of semelparity in animals. *Biological Reviews* 101:2716–2734. [DOI](https://doi.org/10.1002/brv.70197)
 - Foellmer MW, Fairbairn DJ (2003). Spontaneous male death during copulation in an orb-weaving spider. *Proceedings of the Royal Society B* 270 Suppl 2:S183–S185. [DOI](https://doi.org/10.1098/rsbl.2003.0042)
 - Francis G (2014). Too much success for recent groundbreaking epigenetic experiments. *Genetics* 198:449–451. [DOI](https://doi.org/10.1534/genetics.114.163998)
+- François A, Grebert D, Rhimi M, et al. (2016). Olfactory epithelium changes in germfree mice. *Scientific Reports* 6:24687. [DOI](https://doi.org/10.1038/srep24687)
+- Freas CA, Cheng K (2022). Neuroecology beyond the brain: learning in Echinodermata. *Learning & Behavior* 50:20–36. [DOI](https://doi.org/10.3758/s13420-021-00492-3)
 - Frey U, Morris RG (1997). Synaptic tagging and long-term potentiation. *Nature* 385:533–536. [DOI](https://doi.org/10.1038/385533a0)
 - Froesch D (1979). Antigen-induced secretion in the optic gland of *Octopus vulgaris*. *Proceedings of the Royal Society of London B* 205:379–384. [DOI](https://doi.org/10.1098/rspb.1979.0071)
 - Früh K, Ahn K, Djaballah H, et al. (1995). A viral inhibitor of peptide transporters for antigen presentation. *Nature* 375:415–418. [DOI](https://doi.org/10.1038/375415a0)
@@ -1301,6 +1434,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Graham ER, Fay SA, Davey A, Sanders RW (2013). Intracapsular algae provide fixed carbon to developing embryos of the salamander *Ambystoma maculatum*. *Journal of Experimental Biology* 216:452–459. [DOI](https://doi.org/10.1242/jeb.076711)
 - Grossnickle DM, Smith SM, Wilson GP (2019). Untangling the multiple ecological radiations of early mammals. *Trends in Ecology & Evolution* 34:936–949. [DOI](https://doi.org/10.1016/j.tree.2019.05.008)
 - Guidi R, Levi L, Rouf SF, Puiac S, Rhen M, Frisan T (2016). Bacterial genotoxin functions as immune-modulator and promotes host survival. *Microbial Cell* 3:355–357. [DOI](https://doi.org/10.15698/mic2016.08.520)
+- Halem HA, Cherry JA, Baum MJ (2001). Central forebrain Fos responses to familiar male odours are attenuated in recently mated female mice. *European Journal of Neuroscience* 13:389–399. [PubMed](https://pubmed.ncbi.nlm.nih.gov/11168544/)
 - Halimi H, et al. (2025). The roles of functional bacterial amyloids in neurological physiology and pathophysiology: pros and cons for neurodegeneration. *Microbial Pathogenesis* 200:107363. [DOI](https://doi.org/10.1016/j.micpath.2025.107363)
 - Hardie J, Leckstein P (2007). Antibiotics, primary symbionts and wing polyphenism in three aphid species. *Insect Biochemistry and Molecular Biology* 37:886–890. [DOI](https://doi.org/10.1016/j.ibmb.2007.05.005)
 - Heller A (2008). Apoptosis-inducing high NO concentrations are not sustained either in nascent or in developed cancers. *ChemMedChem* 3:1493–1499. [DOI](https://doi.org/10.1002/cmdc.200800257)
@@ -1309,25 +1443,33 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Hervas R, Rau MJ, Park Y, et al. (2020). Cryo-EM structure of a neuronal functional amyloid implicated in memory persistence in *Drosophila*. *Science* 367:1230–1234. [DOI](https://doi.org/10.1126/science.aba3526)
 - Hoffman EA, Rowe TB (2018). Jurassic stem-mammal perinates and the origin of mammalian reproduction and growth. *Nature* 561:104–108. [DOI](https://doi.org/10.1038/s41586-018-0441-3)
 - Hosokawa T, Koga R, Kikuchi Y, Meng XY, Fukatsu T (2010). *Wolbachia* as a bacteriocyte-associated nutritional mutualist. *PNAS* 107:769–774. [DOI](https://doi.org/10.1073/pnas.0911476107)
+- Høj L, Levy N, Baillie BK, et al. (2018). Crown-of-thorns sea star *Acanthaster* cf. *solaris* has tissue-characteristic microbiomes with potential roles in health and reproduction. *Applied and Environmental Microbiology* 84(13). [DOI](https://doi.org/10.1128/AEM.00181-18)
 - Ibi K, Murakami T, Goda WM, et al. (2015). Prevalence of amyloid deposition in mature healthy chickens in the flock that previously had outbreaks of vaccine-associated amyloidosis. *Journal of Veterinary Medical Science* 77:1241–1245. [DOI](https://doi.org/10.1292/jvms.15-0029)
 - Ibler AEM, ElGhazaly M, Naylor KL, Bulgakova NA, F El-Khamisy S, Humphreys D (2019). Typhoid toxin exhausts the RPA response to DNA replication stress driving senescence and *Salmonella* infection. *Nature Communications* 10:4040. [DOI](https://doi.org/10.1038/s41467-019-12064-1)
 - Iizuka M, Tsuji M, Yamamoto T, et al. (2021). Activation-induced cytidine deaminase is a possible regulator of cross-talk between oocytes and granulosa cells through GDF-9 and SCF feedback system. *Scientific Reports* 11:3833. [DOI](https://doi.org/10.1038/s41598-021-83529-x)
+- Jacobs GH, Williams GA, Cahill H, et al. (2007). Emergence of novel color vision in mice engineered to express a human cone photopigment. *Science* 315:1723–1725. [DOI](https://doi.org/10.1126/science.1138838)
 - Jeon KW (1972). Development of cellular dependence on infective organisms: micrurgical studies in amoebas. *Science* 176:1122–1123. [DOI](https://doi.org/10.1126/science.176.4039.1122)
 - Jing X, Behmer ST (2020). Insect sterol nutrition: physiological mechanisms, ecology, and applications. *Annual Review of Entomology* 65:251–271. [DOI](https://doi.org/10.1146/annurev-ento-011019-025017)
 - Jonsson T, Atwal JK, Steinberg S, et al. (2012). A mutation in *APP* protects against Alzheimer's disease and age-related cognitive decline. *Nature* 488:96–99. [DOI](https://doi.org/10.1038/nature11283)
 - Kaletsky R, Moore RS, Sengupta T, et al. (2025). Molecular requirements for *C. elegans* transgenerational epigenetic inheritance of pathogen avoidance. *eLife* 14. [DOI](https://doi.org/10.7554/eLife.105673)
 - Kaletsky R, Moore RS, Vrla GD, et al. (2020). *C. elegans* interprets bacterial non-coding RNAs to learn pathogenic avoidance. *Nature* 586:445–451. [DOI](https://doi.org/10.1038/s41586-020-2699-5)
 - Kaminsky V, Lozano-Blasco A, et al. (2026). Prenatal maternal infection and risk of schizophrenia in offspring: a systematic review and meta-analysis. *Schizophrenia Research*. [DOI](https://doi.org/10.1016/j.schres.2026.11.014)
+- Keller A, Zhuang H, Chi Q, et al. (2007). Genetic variation in a human odorant receptor alters odour perception. *Nature* 449:468–472. [DOI](https://doi.org/10.1038/nature06162)
 - Keller LH, Benz CE, Schifferli DM, Eckroade RJ (1995). *Salmonella enteritidis* colonization of the reproductive tract and forming and freshly laid eggs of chickens. *Infection and Immunity* 63:2443–2449. [DOI](https://doi.org/10.1128/iai.63.7.2443-2449.1995)
+- Kelly MS, Barker MF, McKenzie JD, et al. (1995). The incidence and morphology of subcuticular bacteria in the echinoderm fauna of New Zealand. *Biological Bulletin* 189:91–105. [DOI](https://doi.org/10.2307/1542459)
 - Kern CC, Townsend S, Salzmann A, et al. (2021). *C. elegans* feed yolk to their young in a form of primitive lactation. *Nature Communications* 12:5801. [DOI](https://doi.org/10.1038/s41467-021-25821-y)
 - Kerney R, Kim E, Hangarter RP, Heiss AA, Bishop CD, Hall BK (2011). Intracellular invasion of green algae in a salamander host. *PNAS* 108:6497–6502. [DOI](https://doi.org/10.1073/pnas.1018259108)
 - Kicklighter CE, Kamio M, Nguyen L, Germann MW, Derby CD (2011). Mycosporine-like amino acids are multifunctional molecules in sea hares and their marine community. *PNAS* 108:11494–11499. [DOI](https://doi.org/10.1073/pnas.1103906108)
 - Kim KW, Roland C (2000). Trophic egg laying in the spider, *Amaurobius ferox*: mother-offspring interactions and functional value. *Behavioural Processes* 50:31–42. [DOI](https://doi.org/10.1016/s0376-6357(00)00091-7)
 - Kim Y, Park B, Cho S, et al. (2008). Human cytomegalovirus UL18 utilizes US6 for evading the NK and T-cell responses. *PLoS Pathogens* 4:e1000123. [DOI](https://doi.org/10.1371/journal.ppat.1000123)
+- Kogan JH, Frankland PW, Silva AJ (2000). Long-term memory underlying hippocampus-dependent social recognition in mice. *Hippocampus* 10:47–56. [PubMed](https://pubmed.ncbi.nlm.nih.gov/10706216/)
+- Kojima K, Sudo Y (2023). Convergent evolution of animal and microbial rhodopsins. *RSC Advances* 13:5367–5381. [DOI](https://doi.org/10.1039/d2ra07073a)
 - Kouete MT, Bletz MC, LaBumbard BC, Woodhams DC, Blackburn DC (2023). Parental care contributes to vertical transmission of microbes in a skin-feeding and direct-developing caecilian. *Animal Microbiome* 5:28. [DOI](https://doi.org/10.1186/s42523-023-00243-x)
 - Kowarsky M, Camunas-Soler J, Kertesz M, et al. (2017). Numerous uncharacterized and highly divergent microbes which colonize humans are revealed by circulating cell-free DNA. *PNAS* 114:9623–9628. [DOI](https://doi.org/10.1073/pnas.1707009114)
+- Krashes MJ, Waddell S (2008). Rapid consolidation to a radish and protein synthesis-dependent long-term memory after single-session appetitive olfactory conditioning in *Drosophila*. *Journal of Neuroscience* 28:3103–3113. [DOI](https://doi.org/10.1523/JNEUROSCI.5333-07.2008)
 - Kumar DKV, Choi SH, Washicosky KJ, et al. (2016). Amyloid-β peptide protects against microbial infection in mouse and worm models of Alzheimer's disease. *Science Translational Medicine* 8:340ra72. [DOI](https://doi.org/10.1126/scitranslmed.aaf1059)
 - Landman WJM, Bogaard AEJM van den, Doornenbal P, Tooten PCJ, Elbers ARW, Gruys E (2000). Contamination of Marek's disease vaccine suspensions with *Enterococcus faecalis* and its possible role in amyloid arthropathy. *Avian Pathology* 29:21–25. [DOI](https://doi.org/10.1080/03079450094234)
+- Laska M, Genzel D, Wieser A (2005). The number of functional olfactory receptor genes and the relative size of olfactory brain structures are poor predictors of olfactory discrimination performance with enantiomers. *Chemical Senses* 30:171–175. [DOI](https://doi.org/10.1093/chemse/bji013)
 - Lavelle MJ, Phillips GE, Fischer JW, et al. (2014). Mineral licks: motivational factors for visitation and accompanying disease risk at communal use sites of elk and deer. *Environmental Geochemistry and Health* 36:1049–1061. [DOI](https://doi.org/10.1007/s10653-014-9600-0)
 - Lee J, et al. (2025). Structurally diverse viral inhibitors converge on a shared mechanism to stall the antigen transporter TAP. *PNAS* 122:e2516676122. [DOI](https://doi.org/10.1073/pnas.2516676122)
 - Leitão-Gonçalves R, Carvalho-Santos Z, Francisco AP, et al. (2017). Commensal bacteria and essential amino acids control food choice behavior and reproduction. *PLoS Biology* 15:e2000862. [DOI](https://doi.org/10.1371/journal.pbio.2000862)
@@ -1342,8 +1484,10 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Lopes G, Sousa C, Bernardo J, et al. (2011). Sterol profiles in 18 macroalgae of the Portuguese coast. *Journal of Phycology* 47:1210–1218. [DOI](https://doi.org/10.1111/j.1529-8817.2011.01028.x)
 - Luo Z-X, Yuan C-X, Meng Q-J, Ji Q (2011). A Jurassic eutherian mammal and divergence of marsupials and placentals. *Nature* 476:442–445. [DOI](https://doi.org/10.1038/nature10291)
 - López-Beltrán A, Botelho J, Iranzo J (2024). Dynamics of CRISPR-mediated virus-host interactions in the human gut microbiome. *The ISME Journal* 18(1). [DOI](https://doi.org/10.1093/ismejo/wrae134)
+- Mackin KA, Roy RA, Theobald DL (2014). An empirical test of convergent evolution in rhodopsins. *Molecular Biology and Evolution* 31:85–95. [DOI](https://doi.org/10.1093/molbev/mst171)
 - Maire J, Vincent-Monégat C, Masson F, Zaidman-Rémy A, Heddi A (2018). An IMD-like pathway mediates both endosymbiont control and host immunity in the cereal weevil *Sitophilus* spp. *Microbiome* 6:6. [DOI](https://doi.org/10.1186/s40168-017-0397-9)
 - Majumdar A, Cesario WC, White-Grindley E, et al. (2012). Critical role of amyloid-like oligomers of *Drosophila* Orb2 in the persistence of memory. *Cell* 148:515–529. [DOI](https://doi.org/10.1016/j.cell.2012.01.004)
+- Mancuso K, Hauswirth WW, Li Q, et al. (2009). Gene therapy for red-green colour blindness in adult primates. *Nature* 461:784–787. [DOI](https://doi.org/10.1038/nature08401)
 - Mariconti M, Epis S, Gaibani P, et al. (2012). Humans parasitized by the hard tick *Ixodes ricinus* are seropositive to *Midichloria mitochondrii*: is *Midichloria* a novel pathogen, or just a marker of tick bite? *Pathogens and Global Health* 106:391–396. [DOI](https://doi.org/10.1179/2047773212Y.0000000050)
 - Martínez-Renau E, Mazorra-Alonso M, Ruiz-Castellano C, Martín-Vivaldi M, Martín-Platero AM, Barón MD, Soler JJ (2022). Microbial infection risk predicts antimicrobial potential of avian symbionts. *Frontiers in Microbiology* 13:1010961. [DOI](https://doi.org/10.3389/fmicb.2022.1010961)
 - Masson F, Zaidman-Rémy A, Heddi A (2016). Antimicrobial peptides and cell processes tracking endosymbiont dynamics. *Philosophical Transactions of the Royal Society B* 371:20150298. [DOI](https://doi.org/10.1098/rstb.2015.0298)
@@ -1366,9 +1510,11 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Naylor R, Richardson SJ, McAllan BM (2008). Boom and bust: a review of the physiology of the marsupial genus *Antechinus*. *Journal of Comparative Physiology B* 178:545–562. [DOI](https://doi.org/10.1007/s00360-007-0250-8)
 - Niedźwiedzki G, Szrek P, Narkiewicz K, Narkiewicz M, Ahlberg PE (2010). Tetrapod trackways from the early Middle Devonian period of Poland. *Nature* 463:43–48. [DOI](https://doi.org/10.1038/nature08623)
 - Nomoto K, Takemoto T, Maeda M, et al. (1992). Conformational feature of neuroactive domoic acid: X-ray structural comparison with isodomoic acid A and alpha-kainic acid. *Biochemical and Biophysical Research Communications* 187:325–331. [DOI](https://doi.org/10.1016/s0006-291x(05)81496-2)
+- Notar JC, Meja B, Johnsen S (2022). Testing mechanisms of vision: sea urchin spine density does not correlate with vision-related environmental characteristics. *Integrative and Comparative Biology*. [DOI](https://doi.org/10.1093/icb/icac119)
 - Ogasawara M (2000). Overlapping expression of amphioxus homologs of the thyroid transcription factor-1 gene and thyroid peroxidase gene in the endostyle: insight into evolution of the thyroid gland. *Development Genes and Evolution* 210:231–242. [DOI](https://doi.org/10.1007/s004270050309)
 - Oh JJ, et al. (2024). The anti-apoptotic function of HSV-1 LAT in neuronal cell cultures but not its function during reactivation correlates with expression of two small non-coding RNAs. *PLoS Pathogens* 20:e1012307. [DOI](https://doi.org/10.1371/journal.ppat.1012307)
 - Okamura M, Kamijima Y, Miyamoto T, Tani H, Sasai K, Baba E (2001). Differences among six *Salmonella* serovars in abilities to colonize reproductive organs and to contaminate eggs in laying hens. *Avian Diseases* 45(1):61–69. PMID 11332500. *(No DOI located; cite by PMID.)*
+- Oldfield SC (1975). Surface fine structure of the globiferous pedicellariae of the regular echinoid, *Psammechinus miliaris* Gmelin. *Cell and Tissue Research* 162:377–385. [DOI](https://doi.org/10.1007/BF00220184)
 - Orr MT, Edelmann KH, Vieira J, Corey L, Raulet DH, Wilson CB (2005). Inhibition of MHC class I is a virulence factor in herpes simplex virus infection of mice. *PLoS Pathogens* 1:e7. [DOI](https://doi.org/10.1371/journal.ppat.0010007)
 - Panossian B, Kolp MR, Wu T, et al. (2026). Phenotypic divergence is driven by mobile genetic elements in a heritable insect symbiont. *PNAS* 123:e2607226123. [DOI](https://doi.org/10.1073/pnas.2607226123)
 - Pantry SN, Medveczky PG (2017). Latency, integration, and reactivation of human herpesvirus-6. *Viruses* 9:194. [DOI](https://doi.org/10.3390/v9070194)
@@ -1378,12 +1524,15 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Prod'homme V, Tomasec P, Montag C, et al. (2012). Human cytomegalovirus UL40 signal peptide regulates cell surface expression of the NK cell ligands HLA-E and gpUL18. *Journal of Immunology* 188:2794–2804. [DOI](https://doi.org/10.4049/jimmunol.1102068)
 - Rabsch W, Hargis BM, Tsolis RM, Kingsley RA, Hinz K-H, Tschäpe H, Bäumler AJ (2000). Competitive exclusion of *Salmonella* Enteritidis by *Salmonella* Gallinarum in poultry. *Emerging Infectious Diseases* 6:443–448. [DOI](https://doi.org/10.3201/eid0605.000501)
 - Radolf JD, Strle K, Lemieux JE, Strle F (2021). Lyme disease in humans. *Current Issues in Molecular Biology* 42:333–384. [DOI](https://doi.org/10.21775/cimb.042.333)
+- Raible F, Tessmar-Raible K, Arboleda E, et al. (2006). Opsins and clusters of sensory G-protein-coupled receptors in the sea urchin genome. *Developmental Biology* 300:461–475. [DOI](https://doi.org/10.1016/j.ydbio.2006.08.070)
 - Raleigh MJ, McGuire MT, Brammer GL, Pollack DB, Yuwiler A (1991). Serotonergic mechanisms promote dominance acquisition in adult male vervet monkeys. *Brain Research* 559:181–190. [DOI](https://doi.org/10.1016/0006-8993(91)90001-c)
 - Ramsdell JS, Gulland FM (2014). Domoic acid epileptic disease. *Marine Drugs* 12:1185–1207. [DOI](https://doi.org/10.3390/md12031185)
 - Rana S, et al. (2021). Activation of epigenetic regulator KDM6B by *Salmonella* Typhimurium enables chronic infections. *Gut Microbes* 13:1986665. [DOI](https://doi.org/10.1080/19490976.2021.1986665)
 - Rasmussen TB, Manefield M, Andersen JB, et al. (2000). How *Delisea pulchra* furanones affect quorum sensing and swarming motility in *Serratia liquefaciens* MG1. *Microbiology* 146:3237–3244. [DOI](https://doi.org/10.1099/00221287-146-12-3237)
 - Redondo RL, Okuno H, Spooner PA, et al. (2010). Synaptic tagging and capture: differential role of distinct calcium/calmodulin kinases in protein synthesis-dependent long-term potentiation. *Journal of Neuroscience* 30:4981–4989. [DOI](https://doi.org/10.1523/JNEUROSCI.3140-09.2010)
+- Rizvanovic A, Amundin M, Laska M (2013). Olfactory discrimination ability of Asian elephants (*Elephas maximus*) for structurally related odorants. *Chemical Senses* 38:107–118. [DOI](https://doi.org/10.1093/chemse/bjs097)
 - Robertson OH (1961). Prolongation of the life span of kokanee salmon (*Oncorhynchus nerka kennerlyi*) by castration before beginning of gonad development. *Proceedings of the National Academy of Sciences USA* 47:609–621. [DOI](https://doi.org/10.1073/pnas.47.4.609)
+- Rodríguez-Barreras R, Dominicci-Maura A, Tosado-Rodríguez EL, et al. (2023). The epibiotic microbiota of wild Caribbean sea urchin spines is species specific. *Microorganisms* 11(2). [DOI](https://doi.org/10.3390/microorganisms11020391)
 - Romero D, Aguilar C, Losick R, Kolter R (2010). Amyloid fibers provide structural integrity to *Bacillus subtilis* biofilms. *Proceedings of the National Academy of Sciences USA* 107:2230–2234. [DOI](https://doi.org/10.1073/pnas.0910560107)
 - Rook N, Letzner S, Packheiser J, Güntürkün O, Beste C (2023). Neuronal circuits within the homing pigeon hippocampal formation. *Journal of Comparative Neurology* 531:790–813. [DOI](https://doi.org/10.1002/cne.25462)
 - Russo V, Udroiu I, Cianfanelli V, et al. (2026). Conditional senescence and longevity mechanisms in early-branching metazoans: insights from *Hydra*. *Current Issues in Molecular Biology* 48(9):956. [DOI](https://doi.org/10.3390/cimb48090956)
@@ -1413,15 +1562,19 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Sullivan RJ, Hagen EH, Hammerstein P (2008). Revealing the paradox of drug reward in human evolution. *Proceedings of the Royal Society B* 275:1231–1241. [DOI](https://doi.org/10.1098/rspb.2007.1673)
 - Sun S, White RR, Fischer KE, Zhang Z, Austad SN, Vijg J (2020). Inducible aging in *Hydra oligactis* implicates sexual reproduction, loss of stem cells, and genome maintenance as major pathways. *GeroScience* 42:1119–1132. [DOI](https://doi.org/10.1007/s11357-020-00214-z)
 - Sun XH, et al. (2025). Human papillomavirus infection in males: implications for fertility, assisted reproductive outcomes, and vaccination strategies. *Virology Journal* 22:203. [DOI](https://doi.org/10.1186/s12985-025-02833-4)
+- Sutton MA, Ide J, Masters SE, et al. (2002). Interaction between amount and pattern of training in the induction of intermediate- and long-term memory for sensitization in *Aplysia*. *Learning & Memory* 9:29–40. [DOI](https://doi.org/10.1101/lm.44802)
 - Tanaka K, Zelenitsky DK, Therrien F (2015). Eggshell porosity provides insight on evolution of nesting in dinosaurs. *PLoS ONE* 10:e0142829. [DOI](https://doi.org/10.1371/journal.pone.0142829)
 - Taylor MJ, Bandi C, Hoerauf A (2005). *Wolbachia* bacterial endosymbionts of filarial nematodes. *Advances in Parasitology* 60:245–284. [DOI](https://doi.org/10.1016/S0065-308X(05)60004-8)
 - Tebben J, Tapiolas DM, Motti CA, et al. (2011). Induction of larval metamorphosis of the coral *Acropora millepora* by tetrabromopyrrole isolated from a *Pseudoalteromonas* bacterium. *PLoS ONE* 6:e19082. [DOI](https://doi.org/10.1371/journal.pone.0019082)
 - Teitelbaum CS, Huang S, Hall RJ, Altizer S (2018). Migratory behaviour predicts greater parasite diversity in ungulates. *Proceedings of the Royal Society B* 285:20180089. [DOI](https://doi.org/10.1098/rspb.2018.0089)
 - Thiagarajan D, Saeed AM, Asem EK (1994). Mechanism of transovarian transmission of *Salmonella enteritidis* in laying hens. *Poultry Science* 73:89–98. [DOI](https://doi.org/10.3382/ps.0730089)
+- Thoen HH, How MJ, Chiou TH, et al. (2014). A different form of color vision in mantis shrimp. *Science* 343:411–413. [DOI](https://doi.org/10.1126/science.1245824)
 - Thomson NR, Clayton DJ, Windhorst D, et al. (2008). Comparative genome analysis of *Salmonella* Enteritidis PT4 and *Salmonella* Gallinarum 287/91 provides insights into evolutionary and host adaptation pathways. *Genome Research* 18:1624–1637. [DOI](https://doi.org/10.1101/gr.077404.108)
+- Tong D, Rozas NS, Oakley TH, et al. (2009). Evidence for light perception in a bioluminescent organ. *Proceedings of the National Academy of Sciences USA* 106:9836–9841. [DOI](https://doi.org/10.1073/pnas.0904571106)
 - Tosches MA, Bucher D, Vopalensky P, Arendt D (2014). Melatonin signaling controls circadian swimming behavior in marine zooplankton. *Cell* 159:46–57. [DOI](https://doi.org/10.1016/j.cell.2014.07.042)
 - Trevelline BK, Kohl KD (2022). The gut microbiome influences host diet selection behavior. *PNAS* 119:e2117537119. [DOI](https://doi.org/10.1073/pnas.2117537119)
 - Tsai CJ, Sun Pan B (2012). Identification of sulfoglycolipid bioactivities and characteristic fatty acids of marine macroalgae. *Journal of Agricultural and Food Chemistry* 60:8404–8410. [DOI](https://doi.org/10.1021/jf302241d)
+- Ullrich-Lüter EM, Dupont S, Arboleda E, et al. (2011). Unique system of photoreceptors in sea urchin tube feet. *Proceedings of the National Academy of Sciences USA* 108:8367–8372. [DOI](https://doi.org/10.1073/pnas.1018495108)
 - Ungerfeld EM, Cancino-Padilla N (2026). Interaction of vitamin B12 with bromoform, other halogenated methane analogues, and *Asparagopsis* on methanogenesis in mixed ruminal cultures. *Animal* 20:101994. [DOI](https://doi.org/10.1016/j.animal.2026.101994)
 - Vigneron A, Masson F, Vallier A, et al. (2014). Insects recycle endosymbionts when the benefit is over. *Current Biology* 24:2267–2273. [DOI](https://doi.org/10.1016/j.cub.2014.07.065)
 - Voss G, Rosenthal JJC (2023). High-level RNA editing diversifies the coleoid cephalopod brain proteome. *Briefings in Functional Genomics* 22:525–532. [DOI](https://doi.org/10.1093/bfgp/elad034)
@@ -1433,6 +1586,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Warne RW, Kirschman L, Zeglin L (2017). Manipulation of gut microbiota reveals shifting community structure shaped by host developmental windows in amphibian larvae. *Integrative and Comparative Biology* 57:786–794. [DOI](https://doi.org/10.1093/icb/icx100)
 - Watanabe F (2007). Vitamin B12 sources and bioavailability. *Experimental Biology and Medicine* 232:1266–1274. [DOI](https://doi.org/10.3181/0703-MR-67)
 - Watson ZL, Washington SD, Phelan DM, et al. (2018). In vivo knockdown of the herpes simplex virus 1 latency-associated transcript reduces reactivation from latency. *Journal of Virology* 92:e00812-18. [DOI](https://doi.org/10.1128/JVI.00812-18)
+- Wessel GM, Kiyomoto M, Reitzel AM, et al. (2022). Pigmentation biosynthesis influences the microbiome in sea urchins. *Proceedings of the Royal Society B* 289:20221088. [DOI](https://doi.org/10.1098/rspb.2022.1088)
 - Wigley P, Berchieri A Jr, Page KL, Smith AL, Barrow PA (2001). *Salmonella enterica* serovar Pullorum persists in splenic macrophages and in the reproductive tract during persistent, disease-free carriage in chickens. *Infection and Immunity* 69:7873–7879. [DOI](https://doi.org/10.1128/IAI.69.12.7873-7879.2001)
 - Wilson JA, Mohabey DM, Peters SE, Head JJ (2010). Predation upon hatchling dinosaurs by a new snake from the Late Cretaceous of India. *PLoS Biology* 8:e1000322. [DOI](https://doi.org/10.1371/journal.pbio.1000322)
 - Wilson JM, Erickson L, Levin M, Ailsworth SM, Commins SP, Platts-Mills TAE (2024). Tick bites, IgE to galactose-alpha-1,3-galactose and urticarial or anaphylactic reactions to mammalian meat: the alpha-gal syndrome. *Allergy* 79:1440–1454. [DOI](https://doi.org/10.1111/all.16003)
@@ -1447,9 +1601,11 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Yang K, Xie K, Zhu Y-X, Huo S-M, Hoffmann A, Hong X-Y (2020). *Wolbachia* dominate *Spiroplasma* in the co-infected spider mite *Tetranychus truncatus*. *Insect Molecular Biology* 29:19–37. [DOI](https://doi.org/10.1111/imb.12607)
 - Yang T-R, Chen Y-H, Wiemann J, Spiering B, Sander PM (2018). Fossil eggshell cuticle elucidates dinosaur nesting ecology. *PeerJ* 6:e5144. [DOI](https://doi.org/10.7717/peerj.5144)
 - Yano JM, Yu K, Donaldson GP, et al. (2015). Indigenous bacteria from the gut microbiota regulate host serotonin biosynthesis. *Cell* 161:264–276. [DOI](https://doi.org/10.1016/j.cell.2015.02.047)
+- Yerramilli D, Johnsen S (2010). Spatial vision in the purple sea urchin *Strongylocentrotus purpuratus* (Echinoidea). *Journal of Experimental Biology* 213:249–255. [DOI](https://doi.org/10.1242/jeb.033159)
 - Yoganand KN, Sivathanu R, Nimkar S, Anand B (2017). Asymmetric positioning of Cas1-2 complex and Integration Host Factor induced DNA bending guide the unidirectional homing of protospacer in CRISPR-Cas type I-E system. *Nucleic Acids Research* 45:367–381. [DOI](https://doi.org/10.1093/nar/gkw1151)
 - Yoon K-H, Lee TY, Moon J-H, et al. (2020). Consumption of oleic acid during matriphagy in free-living nematodes alleviates the toxic effects of the bacterial metabolite violacein. *Scientific Reports* 10:8087. [DOI](https://doi.org/10.1038/s41598-020-64953-x)
 - Yoshida K, Fujisawa T, Hwang JS, Ikeo K, Gojobori T (2006). Degeneration after sexual differentiation in hydra and its relevance to the evolution of aging. *Gene* 385:64–70. [DOI](https://doi.org/10.1016/j.gene.2006.06.031)
 - Yoshida K, Sanada-Morimura S, Huang S-H, Tokuda M (2019). Influences of two coexisting endosymbionts, CI-inducing *Wolbachia* and male-killing *Spiroplasma*, on the performance of their host *Laodelphax striatellus*. *Ecology and Evolution* 9:8214–8224. [DOI](https://doi.org/10.1002/ece3.5392)
 - Zaher H, Dantas RT, Hsiou AS, et al. (2022). The skull of *Sanajeh indicus*, a Cretaceous snake with an upper temporal bar, and the origin of ophidian wide-gaped feeding. *Zoological Journal of the Linnean Society* 197:656–697. [DOI](https://doi.org/10.1093/zoolinnean/zlac001)
 - Zhan X, Stamova B, Sharp FR (2018). Lipopolysaccharide associates with amyloid plaques, neurons and oligodendrocytes in Alzheimer's disease brain: a review. *Frontiers in Aging Neuroscience* 10:42. [DOI](https://doi.org/10.3389/fnagi.2018.00042)
+- Ziegenhorn MA (2016). Best dressed test: a study of the covering behavior of the collector urchin *Tripneustes gratilla*. *PLoS ONE* 11:e0153581. [DOI](https://doi.org/10.1371/journal.pone.0153581)

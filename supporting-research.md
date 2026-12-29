@@ -48,6 +48,7 @@ A note on model provenance, at the author's request: the main paper (`evolutiona
 - [32. Neophyte and Alchemist: the hippocampus as a split, the robust system, addiction, and Wolbachia](#32-neophyte-and-alchemist-the-hippocampus-as-a-split-the-robust-system-addiction-and-wolbachia)
 - [33. Naming the strategies: a ladder for collecting Pros](#33-naming-the-strategies-a-ladder-for-collecting-pros)
 - [34. Death on order after reproduction: the octopus, eight more cases, and a prediction not yet tested](#34-death-on-order-after-reproduction-the-octopus-eight-more-cases-and-a-prediction-not-yet-tested)
+- [35. Grades of the climb: a ladder from Neophyte to the hippocampus](#35-grades-of-the-climb-a-ladder-from-neophyte-to-the-hippocampus)
 - [References](#references)
 
 ## 1. The hypothesis this entry was run on
@@ -1017,6 +1018,47 @@ Two weaker items. Herpesviruses were found in the prostates of male *Antechinus*
 **The experiment†.** Wodinsky's operation supplies the comparison. Take brooding female octopuses with their optic glands intact, clear their bacteria in one group and leave the other untreated, and compare feeding and survival with those of animals whose glands were removed. The same design applies to *H. oligactis*, as already proposed under C4.
 
 **Limit of the search.** PubMed is thin on older fisheries and marine-station work. A salmon or cephalopod experiment from before about 1980 could exist and not appear.
+
+## 35. Grades of the climb: a ladder from Neophyte to the hippocampus
+
+This section records an exchange of 28 December 2026. It names the steps of the climb through the layers of the Dread (section 31). No literature search was run for it. The grade names were checked against web reference pages, linked below, and not against primary sources.
+
+### The author's questions
+
+"Can we figure out the different levels for the split offs in the ascension of the alchemist? ... Which species matches which levels? How many splits do we need?" He asked what followed the Neophyte in the original Bavarian Illuminati.
+
+### Two ladders
+
+The Bavarian Illuminati had no Neophyte. Their first grade was the Novice, followed by the Minerval and the Illuminatus Minor, the three Masonic grades, the Illuminatus Major and Illuminatus Dirigens, and then Priest, Regent, Magus and Rex ([Universal Freemasonry](https://www.universalfreemasonry.org/en/entry/illuminati-of-bavaria); [Freimaurer-Wiki](https://www.freimaurer-wiki.de/index.php/En:The_Bavarian_Illuminati)).
+
+"Neophyte" is the entry grade of the Golden Dawn, whose ladder is taken from the Rosicrucian societies: Zelator, Theoricus, Practicus and Philosophus, then Adeptus Minor, Adeptus Major and Adeptus Exemptus, then Magister and Magus ([Societas Rosicruciana in Anglia](https://en.wikipedia.org/wiki/Societas_Rosicruciana_in_Anglia); [OSOGD](https://osogd.org/?p=140)).
+
+Claude pointed out three fits with the author's account. The Rosicrucian ladder starts with the word he already uses and matches "Rosicrewship". It has four learning grades before the first adept, and his climb has four layers before the Alchemist. And the order the adept enters is called the Ruby Rose and Golden Cross.
+
+**The author's ruling, 28 December 2026:** the Rosicrucian names.
+
+### The ladder
+
+| Grade | Step in the climb | Who taps out here: Claude's suggestion†, not tested |
+|---|---|---|
+| Neophyte | Before the approach; hides and waits | Sponges, which the author counts as Pho |
+| Zelator | Far field: the drifting bromine compounds that attack B12 chemistry | Comb jellies |
+| Theoricus | Near field: the compounds that jam bacterial signalling | Anchored stinging animals such as corals and anemones |
+| Practicus | Contact: peroxide and reactive bromine, answered with taurine and the bromine cross-link | No candidate |
+| Philosophus | Ingestion: kainic acid acting on nerve cells | Insects, slugs and worms |
+| Adeptus Minor | The Alchemist: eats the Dread | The Hydra-like "jelly being with a mouth" |
+| Adeptus Major | The iodine organ | Lancelets and sea squirts |
+| Adeptus Exemptus | The hippocampus | Backboned animals |
+
+Magister and Magus are left unused, for any later split the author wants to name.
+
+**How many splits.** Six as the account stands: one tap-out for each of the four layers, then two after the Alchemist.
+
+### Open, for the author to rule on
+
+- **Insects.** Whether they tap out at Philosophus, before the Alchemist, or descend from it. He has described the Alchemist as ancestral to all two-sided animals; on that description insects descend from it and cannot tap out earlier. He has not ruled on insects and has set the standard tree aside on this point (sections 29 and 32).
+- **Practicus.** The bromine cross-link appears at the Hydra grade (section 29), which is also where he places the Alchemist. Contact and Alchemist may be one step, which would make five splits.
+- **The animal column.** It is Claude's and rests on the author's earlier rulings and on what sections 29, 31 and 32 record each group as having. The layers are ordered by distance from the alga and not by the animal tree. Nothing shows that sponges fail at the far field or comb jellies at the near field. Each row is a prediction to be worded and agreed before it is tested.
 
 ## How this page was made
 

@@ -47,6 +47,7 @@ A note on model provenance, at the author's request: the main paper (`evolutiona
 - [31. The approach to the Dread: poison by distance, light, sleep and memory](#31-the-approach-to-the-dread-poison-by-distance-light-sleep-and-memory)
 - [32. Neophyte and Alchemist: the hippocampus as a split, the robust system, addiction, and Wolbachia](#32-neophyte-and-alchemist-the-hippocampus-as-a-split-the-robust-system-addiction-and-wolbachia)
 - [33. Naming the strategies: a ladder for collecting Pros](#33-naming-the-strategies-a-ladder-for-collecting-pros)
+- [34. Death on order after reproduction: the octopus, eight more cases, and a prediction not yet tested](#34-death-on-order-after-reproduction-the-octopus-eight-more-cases-and-a-prediction-not-yet-tested)
 - [References](#references)
 
 ## 1. The hypothesis this entry was run on
@@ -955,6 +956,68 @@ About a third of wild strains of the social amoeba *Dictyostelium discoideum* ke
 - **Red light, blue light.** The author's name for steering by light. Serotonin is the precursor of melatonin (section 30), so the two signals are one pathway with a day form and a night form.
 - **Control over the substrate.** Claude suggested three grades to be defined separately: setting a level, switching a state, and editing the genome. Only the third is particular to the conjecture and is what tests H3 and H4 address.
 
+## 34. Death on order after reproduction: the octopus, eight more cases, and a prediction not yet tested
+
+This section records an exchange of 28 December 2026. It collects published cases, fixes the wording of one prediction, and reports a search that found no test of it. All papers were read as abstracts on PubMed.
+
+### The author's statement
+
+> "I think the octopus removing something and dying after reproducing is the perfect example of something that has no evolutionary benefit to the imagined egregore, but my view explains it."
+
+He offered it as a case of the laager (section 28) and as "a good place to test out my view's explanatory power." His claim on the record is C4 of the [claims register](journal/2026-12-20-claims-register.md): once the egg has left, the inherited microbes have the old hull destroyed.
+
+### The octopus
+
+The female lays, broods, stops eating and dies after the young hatch. With both optic glands removed after spawning she stops brooding, feeds again, grows and lives much longer ([Wodinsky 1977](https://doi.org/10.1126/science.198.4320.948)). After reproduction the glands raise several steroid pathways, among them one making 7-dehydrocholesterol and one making bile acid intermediates, and the decline includes repeated self-injury ([Wang et al. 2022](https://doi.org/10.1016/j.cub.2022.04.043); [Wang & Ragsdale 2018](https://doi.org/10.1242/jeb.185751)).
+
+Two points bear on the author's reading. Wodinsky's own suggested function was the control of population size, which is a benefit to the group. And the optic gland answers injected foreign proteins with a mass release of its secretion ([Froesch 1979](https://doi.org/10.1098/rspb.1979.0071)); that is a hint that the gland responds to foreign material and no more than a hint.
+
+### Eight more cases
+
+| Case | What happens | What stops or triggers it |
+|---|---|---|
+| Kokanee salmon | Death after one spawning | Castration before the gonads develop prolongs life ([Robertson 1961](https://doi.org/10.1073/pnas.47.4.609)) |
+| Soybean | Leaves die as the seeds fill | Removing the seeds early eliminates it; the signal reaches mainly the nearest leaves ([Lindoo & Noodén 1977](https://doi.org/10.1104/pp.59.6.1136)) |
+| *Caenorhabditis elegans* | The mother converts her gut into yolk and vents it; larvae eat it and grow | Promoted by insulin signalling ([Kern et al. 2021](https://doi.org/10.1038/s41467-021-25821-y)) |
+| *C. elegans*, poisoned | Mothers hatch the young inside and are eaten | Triggered by a bacterial toxin, violacein ([Yoon et al. 2020](https://doi.org/10.1038/s41598-020-64953-x)) |
+| *Hydra oligactis* | Does not age while budding; degenerates after turning sexual | A strain that stays asexual in the cold does not age ([Yoshida et al. 2006](https://doi.org/10.1016/j.gene.2006.06.031); [Sun et al. 2020](https://doi.org/10.1007/s11357-020-00214-z)) |
+| *Amaurobius ferox*, a spider | The young eat the mother | She first feeds them her second clutch as food eggs ([Kim & Roland 2000](https://doi.org/10.1016/s0376-6357(00)00091-7)) |
+| *Antechinus*, a marsupial | Every male dies after one breeding season | Death is by high free testosterone and cortisol ([Naylor et al. 2008](https://doi.org/10.1007/s00360-007-0250-8)) |
+| *Argiope aurantia*, a spider | The male's heart stops on inserting the second palp, attacked or not | Triggered by the act ([Foellmer & Fairbairn 2003](https://doi.org/10.1098/rsbl.2003.0042)) |
+
+Adult mayflies, and non-feeding adults in five other insect orders, have reduced or absent mouthparts and a gut filled with air ([Herhold et al. 2026](https://doi.org/10.1371/journal.pone.0351543)). That is a body built not to outlast reproduction, recorded here as a related case.
+
+### What the cases show, and what they do not: Claude's reading
+
+- **They show an order.** In the octopus, the salmon and the soybean, removing one organ cancels the death. The body was able to live on.
+- **They do not show who gives the order.** In every case the signal found so far is made by the animal's or the plant's own tissue. No paper read here names a microbe.
+- **The standard account is not a group account in most of them.** A 2026 review counts about 5,000 semelparous animal species and finds that the tested cases with semelparous females fit a model in which breeding is so risky that survival afterwards is unlikely ([Fisher & Salguero-Gómez 2026](https://doi.org/10.1002/brv.70197)).
+- **The male-only cases cut differently.** C4 says the hull is destroyed once the egg has left. Male antechinus and male spiders carry no egg, and that is where the same review finds sexual selection supported. The author has not yet answered for these.
+
+### The prediction
+
+Collecting cases cannot separate the two views, since both expect ordered death. Claude proposed this wording, and the author accepted it before any search for the answer was run:
+
+> In a species where removing an organ cancels death after reproduction, the death signal depends on an inherited microbe. Remove the microbe and leave the organ: the animal survives reproduction as it does when the organ is removed.
+
+### The search: no test found
+
+PubMed was searched the same day for the octopus and other cephalopods, Pacific salmon, *Hydra oligactis*, *Antechinus* and monocarpic plants, each paired with microbiome, symbiont, germ-free and antibiotic terms. About fifty abstracts were read.
+
+- **No experiment of the kind the prediction needs was found.** Nobody has cleared the microbes from an octopus, a salmon or any other organ-removal species and watched whether it survives reproduction.
+- **Nothing was found against it either.** No report of an animal dying on schedule with its microbes removed.
+- **Nothing describes bacteria in or near the octopus optic gland.**
+
+One study touches the question. In Chinook salmon, slow-release cortisol given to juveniles changed their gut microbes and shifted them toward those of senescent adults, and microbe composition tracked which fish sickened ([Couch et al. 2023](https://doi.org/10.1038/s41598-023-29663-0)). This runs from hormone to microbes, the reverse of what the prediction needs. The authors read it as susceptibility to opportunistic pathogens. It is a correlation, and the adult sample was small.
+
+Two weaker items. Herpesviruses were found in the prostates of male *Antechinus* during the die-off, more often in breeding animals and in animals given corticosteroid ([Barker et al. 1981](https://doi.org/10.7589/0090-3558-17.3.433); [Amery-Gale et al. 2014](https://doi.org/10.7589/2013-07-165)); these are viruses, not inherited bacteria, and neither paper says the virus causes the deaths. And a review says that microbe disruption accompanies the cold-induced decline of *H. oligactis* and may add to it, and that this still needs direct experiment ([Russo et al. 2026](https://doi.org/10.3390/cimb48090956)).
+
+**Result.** The prediction is untested. It is neither supported nor contradicted.
+
+**The experiment†.** Wodinsky's operation supplies the comparison. Take brooding female octopuses with their optic glands intact, clear their bacteria in one group and leave the other untreated, and compare feeding and survival with those of animals whose glands were removed. The same design applies to *H. oligactis*, as already proposed under C4.
+
+**Limit of the search.** PubMed is thin on older fisheries and marine-station work. A salmon or cephalopod experiment from before about 1980 could exist and not appear.
+
 ## How this page was made
 
 The literature below was located with PubMed and Europe PMC searches and verified against Crossref for author, year, title, journal and DOI before being written down. Every DOI on the page as it stood on 23 December 2026 was checked programmatically that day. Sections added after that date carry their own dates, and their sources were checked against PubMed when they were written. On 28 December 2026 the reference list was checked against the text, and four papers cited in the text but missing from the list were added. The same day all 170 DOIs on the page were resolved against Crossref and compared with the reference list by first author, year and title. Every one resolves to the paper cited, and every title in the list matches. Crossref records a published correction or erratum for two papers cited here whose corrections Claude has not read: Yano et al. 2015 and the curli paper in *PNAS* 2021. Two figures that could not be re-verified against a citation are flagged in place as unverified rather than cited. Full texts were read where openly available; where only an abstract was available, the claim drawn from it is limited to what the abstract states.
@@ -973,11 +1036,13 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Alam U, Medlock J, Brelsfoard C, et al. (2011). *Wolbachia* symbiont infections induce strong cytoplasmic incompatibility in the tsetse fly *Glossina morsitans*. *PLoS Pathogens* 7:e1002415. [DOI](https://doi.org/10.1371/journal.ppat.1002415)
 - Alcock J, Maley CC, Aktipis CA (2014). Is eating behavior manipulated by the gastrointestinal microbiota? Evolutionary pressures and potential mechanisms. *BioEssays* 36:940–949. [DOI](https://doi.org/10.1002/bies.201400071)
 - Altizer S, Bartel R, Han BA (2011). Animal migration and infectious disease risk. *Science* 331:296–302. [DOI](https://doi.org/10.1126/science.1194694)
+- Amery-Gale J, Vaz PK, Whiteley P, et al. (2014). Detection and identification of a gammaherpesvirus in *Antechinus* spp. in Australia. *Journal of Wildlife Diseases* 50:334–339. [DOI](https://doi.org/10.7589/2013-07-165)
 - Anderson JS, Reisz RR, Scott D, Fröbisch NB, Sumida SS (2008). A stem batrachian from the Early Permian of Texas and the origin of frogs and salamanders. *Nature* 453:515–518. [DOI](https://doi.org/10.1038/nature06865)
 - Anstey ML, Rogers SM, Ott SR, Burrows M, Simpson SJ (2009). Serotonin mediates behavioral gregarization underlying swarm formation in desert locusts. *Science* 323:627–630. [DOI](https://doi.org/10.1126/science.1165939)
 - Asante EA, Smidak M, Grimshaw A, et al. (2015). A naturally occurring variant of the human prion protein completely prevents prion disease. *Nature* 522:478–481. [DOI](https://doi.org/10.1038/nature14510)
 - Atoji Y, Wild JM (2016). Proposed homology of the dorsomedial subdivision and V-shaped layer of the avian hippocampus to Ammon's horn and dentate gyrus, respectively. *Hippocampus* 26:1608–1617. [DOI](https://doi.org/10.1002/hipo.22660)
 - Auvray F, Perrat A, Arimizu Y, et al. (2021). Insights into the acquisition of the pks island and production of colibactin in the *Escherichia coli* population. *Microbial Genomics* 7:000579. [DOI](https://doi.org/10.1099/mgen.0.000579)
+- Barker IK, Carbonell PL, Bradley AJ (1981). Cytomegalovirus infection of the prostate in the dasyurid marsupials, *Phascogale tapoatafa* and *Antechinus stuartii*. *Journal of Wildlife Diseases* 17:433–441. [DOI](https://doi.org/10.7589/0090-3558-17.3.433)
 - Bartel RA, Oberhauser KS, de Roode JC, Altizer SM (2011). Monarch butterfly migration and parasite transmission in eastern North America. *Ecology* 92:342–351. [DOI](https://doi.org/10.1890/10-0489.1)
 - Belshe RB, Leone PA, Bernstein DI, et al. (2012). Efficacy results of a trial of a herpes simplex vaccine. *New England Journal of Medicine* 366:34–43. [DOI](https://doi.org/10.1056/NEJMoa1103151)
 - Bernstein DI, Flechtner JB, McNeil LK, et al. (2019). Therapeutic HSV-2 vaccine decreases recurrent virus shedding and recurrent genital herpes disease. *Vaccine* 37:3443–3450. [DOI](https://doi.org/10.1016/j.vaccine.2019.05.009)
@@ -1000,6 +1065,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Contopoulos-Ioannidis DG, Gianniki M, Ai-Nhi Truong A, Montoya JG (2022). Toxoplasmosis and schizophrenia: a systematic review and meta-analysis of prevalence and associations and future directions. *Psychiatric Research and Clinical Practice* 4:48–60. [DOI](https://doi.org/10.1176/appi.prcp.20210041)
 - Cook MI, Beissinger SR, Toranzos GA, Arendt WJ (2005). Incubation reduces microbial growth on eggshells and the opportunity for trans-shell infection. *Ecology Letters* 8:532–537. [DOI](https://doi.org/10.1111/j.1461-0248.2005.00748.x)
 - Cook MI, Beissinger SR, Toranzos GA, Rodriguez RA, Arendt WJ (2003). Trans-shell infection by pathogenic micro-organisms reduces the shelf life of non-incubated bird's eggs: a constraint on the onset of incubation? *Proceedings of the Royal Society B* 270:2233–2240. [DOI](https://doi.org/10.1098/rspb.2003.2508)
+- Couch CE, Neal WT, Herron CL, Kent ML, Schreck CB, Peterson JT (2023). Gut microbiome composition associates with corticosteroid treatment, morbidity, and senescence in Chinook salmon (*Oncorhynchus tshawytscha*). *Scientific Reports* 13:2567. [DOI](https://doi.org/10.1038/s41598-023-29663-0)
 - Croft MT, Lawrence AD, Raux-Deery E, Warren MJ, Smith AG (2005). Algae acquire vitamin B12 through a symbiotic relationship with bacteria. *Nature* 438:90–93. [DOI](https://doi.org/10.1038/nature04056)
 - D'Alba L, Torres R, Waterhouse GIN, Eliason C, Hauber ME, Shawkey MD (2016). The evolution of eggshell cuticle in relation to nesting ecology. *Proceedings of the Royal Society B* 283:20160687. [DOI](https://doi.org/10.1098/rspb.2016.0687)
 - Daeschler EB, Shubin NH, Jenkins FA (2006). A Devonian tetrapod-like fish and the evolution of the tetrapod body plan. *Nature* 440:757–763. [DOI](https://doi.org/10.1038/nature04639)
@@ -1017,6 +1083,9 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Engel P, Vizcaino MI, Crawford JM (2015). Gut symbionts from distinct hosts exhibit genotoxic activity via divergent colibactin biosynthesis pathways. *Applied and Environmental Microbiology* 81:1502–1512. [DOI](https://doi.org/10.1128/AEM.03283-14)
 - English S, et al. (2026). Progress and prospects for herpesvirus vaccination using gB antigens. *Frontiers in Immunology* 17:1827628. [DOI](https://doi.org/10.3389/fimmu.2026.1827628)
 - Fidler AL, Vanacore RM, Chetyrkin SV, et al. (2014). A unique covalent bond in basement membrane is a primordial innovation for tissue evolution. *PNAS* 111:331–336. [DOI](https://doi.org/10.1073/pnas.1318499111)
+- Fisher DO, Salguero-Gómez R (2026). Evidence for adaptive explanations of semelparity in animals. *Biological Reviews* 101:2716–2734. [DOI](https://doi.org/10.1002/brv.70197)
+- Foellmer MW, Fairbairn DJ (2003). Spontaneous male death during copulation in an orb-weaving spider. *Proceedings of the Royal Society B* 270 Suppl 2:S183–S185. [DOI](https://doi.org/10.1098/rsbl.2003.0042)
+- Froesch D (1979). Antigen-induced secretion in the optic gland of *Octopus vulgaris*. *Proceedings of the Royal Society of London B* 205:379–384. [DOI](https://doi.org/10.1098/rspb.1979.0071)
 - Früh K, Ahn K, Djaballah H, et al. (1995). A viral inhibitor of peptide transporters for antigen presentation. *Nature* 375:415–418. [DOI](https://doi.org/10.1038/375415a0)
 - Gantois I, Ducatelle R, Pasmans F, Haesebrouck F, Gast R, Humphrey TJ, Van Immerseel F (2009). Mechanisms of egg contamination by *Salmonella* Enteritidis. *FEMS Microbiology Reviews* 33:718–738. [DOI](https://doi.org/10.1111/j.1574-6976.2008.00161.x)
 - Garolla A, Pizzol D, Bertoldo A, Menegazzo M, Barzon L, Foresta C (2013). Sperm viral infection and male infertility: focus on HBV, HCV, HIV, HPV, HSV, HCMV, and AAV. *Journal of Reproductive Immunology* 100:20–29. [DOI](https://doi.org/10.1016/j.jri.2013.03.004)
@@ -1030,6 +1099,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Halimi H, et al. (2025). The roles of functional bacterial amyloids in neurological physiology and pathophysiology: pros and cons for neurodegeneration. *Microbial Pathogenesis* 200:107363. [DOI](https://doi.org/10.1016/j.micpath.2025.107363)
 - Hardie J, Leckstein P (2007). Antibiotics, primary symbionts and wing polyphenism in three aphid species. *Insect Biochemistry and Molecular Biology* 37:886–890. [DOI](https://doi.org/10.1016/j.ibmb.2007.05.005)
 - Heller A (2008). Apoptosis-inducing high NO concentrations are not sustained either in nascent or in developed cancers. *ChemMedChem* 3:1493–1499. [DOI](https://doi.org/10.1002/cmdc.200800257)
+- Herhold HW, Davis SR, Millena RJA, Eichert A, Markee A, Grimaldi DA (2026). Convergence of alimentary air inflation and adult non-feeding in insects, and possible adaptive functions. *PLoS ONE* 21:e0351543. [DOI](https://doi.org/10.1371/journal.pone.0351543)
 - Herrera-Rincon C, Paré JF, Martyniuk CJ, et al. (2020). An in vivo brain-bacteria interface: the developing brain as a key regulator of innate immunity. *NPJ Regenerative Medicine* 5:2. [DOI](https://doi.org/10.1038/s41536-020-0087-2)
 - Hoffman EA, Rowe TB (2018). Jurassic stem-mammal perinates and the origin of mammalian reproduction and growth. *Nature* 561:104–108. [DOI](https://doi.org/10.1038/s41586-018-0441-3)
 - Hosokawa T, Koga R, Kikuchi Y, Meng XY, Fukatsu T (2010). *Wolbachia* as a bacteriocyte-associated nutritional mutualist. *PNAS* 107:769–774. [DOI](https://doi.org/10.1073/pnas.0911476107)
@@ -1040,8 +1110,10 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Jonsson T, Atwal JK, Steinberg S, et al. (2012). A mutation in *APP* protects against Alzheimer's disease and age-related cognitive decline. *Nature* 488:96–99. [DOI](https://doi.org/10.1038/nature11283)
 - Kaminsky V, Lozano-Blasco A, et al. (2026). Prenatal maternal infection and risk of schizophrenia in offspring: a systematic review and meta-analysis. *Schizophrenia Research*. [DOI](https://doi.org/10.1016/j.schres.2026.11.014)
 - Keller LH, Benz CE, Schifferli DM, Eckroade RJ (1995). *Salmonella enteritidis* colonization of the reproductive tract and forming and freshly laid eggs of chickens. *Infection and Immunity* 63:2443–2449. [DOI](https://doi.org/10.1128/iai.63.7.2443-2449.1995)
+- Kern CC, Townsend S, Salzmann A, et al. (2021). *C. elegans* feed yolk to their young in a form of primitive lactation. *Nature Communications* 12:5801. [DOI](https://doi.org/10.1038/s41467-021-25821-y)
 - Kerney R, Kim E, Hangarter RP, Heiss AA, Bishop CD, Hall BK (2011). Intracellular invasion of green algae in a salamander host. *PNAS* 108:6497–6502. [DOI](https://doi.org/10.1073/pnas.1018259108)
 - Kicklighter CE, Kamio M, Nguyen L, Germann MW, Derby CD (2011). Mycosporine-like amino acids are multifunctional molecules in sea hares and their marine community. *PNAS* 108:11494–11499. [DOI](https://doi.org/10.1073/pnas.1103906108)
+- Kim KW, Roland C (2000). Trophic egg laying in the spider, *Amaurobius ferox*: mother-offspring interactions and functional value. *Behavioural Processes* 50:31–42. [DOI](https://doi.org/10.1016/s0376-6357(00)00091-7)
 - Kim Y, Park B, Cho S, et al. (2008). Human cytomegalovirus UL18 utilizes US6 for evading the NK and T-cell responses. *PLoS Pathogens* 4:e1000123. [DOI](https://doi.org/10.1371/journal.ppat.1000123)
 - Kouete MT, Bletz MC, LaBumbard BC, Woodhams DC, Blackburn DC (2023). Parental care contributes to vertical transmission of microbes in a skin-feeding and direct-developing caecilian. *Animal Microbiome* 5:28. [DOI](https://doi.org/10.1186/s42523-023-00243-x)
 - Kowarsky M, Camunas-Soler J, Kertesz M, et al. (2017). Numerous uncharacterized and highly divergent microbes which colonize humans are revealed by circulating cell-free DNA. *PNAS* 114:9623–9628. [DOI](https://doi.org/10.1073/pnas.1707009114)
@@ -1052,6 +1124,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Leitão-Gonçalves R, Carvalho-Santos Z, Francisco AP, et al. (2017). Commensal bacteria and essential amino acids control food choice behavior and reproduction. *PLoS Biology* 15:e2000862. [DOI](https://doi.org/10.1371/journal.pbio.2000862)
 - Lesné S, Koh MT, Kotilinek L, et al. (2006). A specific amyloid-β protein assembly in the brain impairs memory. *Nature* 440:352–357. Retracted 2024. [DOI](https://doi.org/10.1038/nature04533)
 - Lesné S, Koh MT, Kotilinek L, et al. (2024). Retraction note: A specific amyloid-β protein assembly in the brain impairs memory. *Nature* 631:240. [DOI](https://doi.org/10.1038/s41586-024-07691-8)
+- Lindoo SJ, Noodén LD (1977). Studies on the behavior of the senescence signal in Anoka soybeans. *Plant Physiology* 59:1136–1140. [DOI](https://doi.org/10.1104/pp.59.6.1136)
 - Link CD (2021). Is there a brain microbiome? *Neuroscience Insights* 16:26331055211018709. [DOI](https://doi.org/10.1177/26331055211018709)
 - Liu Y, Jones CD, Day LB, Summers K, Burmeister SS (2020). Cognitive phenotype and differential gene expression in a hippocampal homologue in two species of frog. *Integrative and Comparative Biology* 60:1007–1023. [DOI](https://doi.org/10.1093/icb/icaa032)
 - Login FH, Balmand S, Vallier A, Vincent-Monégat C, Vigneron A, Weiss-Gayet M, Rochat D, Heddi A (2011). Antimicrobial peptides keep insect endosymbionts under control. *Science* 334:362–365. [DOI](https://doi.org/10.1126/science.1209728)
@@ -1071,6 +1144,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Miura H, et al. (2025). Inherited chromosomally integrated HHV-6: diagnosis and clinical features. *Pediatric Infectious Disease Journal*. [DOI](https://doi.org/10.1097/INF.0000000000004890)
 - Murdoch ME (2010). Onchodermatitis. *Current Opinion in Infectious Diseases* 23:124–131. [DOI](https://doi.org/10.1097/QCO.0b013e328336a256)
 - Nakayama Y, Kamiie J, Watanabe G, Suzuki K, Murakami T (2017). Spontaneous, experimentally induced, and transmissible AA amyloidosis in Japanese quail (*Coturnix japonica*). *Veterinary Pathology* 54:912–921. [DOI](https://doi.org/10.1177/0300985817723692)
+- Naylor R, Richardson SJ, McAllan BM (2008). Boom and bust: a review of the physiology of the marsupial genus *Antechinus*. *Journal of Comparative Physiology B* 178:545–562. [DOI](https://doi.org/10.1007/s00360-007-0250-8)
 - Niedźwiedzki G, Szrek P, Narkiewicz K, Narkiewicz M, Ahlberg PE (2010). Tetrapod trackways from the early Middle Devonian period of Poland. *Nature* 463:43–48. [DOI](https://doi.org/10.1038/nature08623)
 - Ogasawara M (2000). Overlapping expression of amphioxus homologs of the thyroid transcription factor-1 gene and thyroid peroxidase gene in the endostyle: insight into evolution of the thyroid gland. *Development Genes and Evolution* 210:231–242. [DOI](https://doi.org/10.1007/s004270050309)
 - Oh JJ, et al. (2024). The anti-apoptotic function of HSV-1 LAT in neuronal cell cultures but not its function during reactivation correlates with expression of two small non-coding RNAs. *PLoS Pathogens* 20:e1012307. [DOI](https://doi.org/10.1371/journal.ppat.1012307)
@@ -1086,7 +1160,9 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Ramsdell JS, Gulland FM (2014). Domoic acid epileptic disease. *Marine Drugs* 12:1185–1207. [DOI](https://doi.org/10.3390/md12031185)
 - Rana S, et al. (2021). Activation of epigenetic regulator KDM6B by *Salmonella* Typhimurium enables chronic infections. *Gut Microbes* 13:1986665. [DOI](https://doi.org/10.1080/19490976.2021.1986665)
 - Rasmussen TB, Manefield M, Andersen JB, et al. (2000). How *Delisea pulchra* furanones affect quorum sensing and swarming motility in *Serratia liquefaciens* MG1. *Microbiology* 146:3237–3244. [DOI](https://doi.org/10.1099/00221287-146-12-3237)
+- Robertson OH (1961). Prolongation of the life span of kokanee salmon (*Oncorhynchus nerka kennerlyi*) by castration before beginning of gonad development. *Proceedings of the National Academy of Sciences USA* 47:609–621. [DOI](https://doi.org/10.1073/pnas.47.4.609)
 - Rook N, Letzner S, Packheiser J, Güntürkün O, Beste C (2023). Neuronal circuits within the homing pigeon hippocampal formation. *Journal of Comparative Neurology* 531:790–813. [DOI](https://doi.org/10.1002/cne.25462)
+- Russo V, Udroiu I, Cianfanelli V, et al. (2026). Conditional senescence and longevity mechanisms in early-branching metazoans: insights from *Hydra*. *Current Issues in Molecular Biology* 48(9):956. [DOI](https://doi.org/10.3390/cimb48090956)
 - Ruta M, Coates MI, Quicke DLJ (2003). Early tetrapod relationships revisited. *Biological Reviews* 78:251–345. [DOI](https://doi.org/10.1017/s1464793102006103)
 - Saadatpour F, et al. (2025). Neuroprotection effect of HSV-1 LAT-derived miR-H2 and miR-H3 associated with Tau and alpha-synuclein downregulation. *Brain Research Bulletin* 231:111506. [DOI](https://doi.org/10.1016/j.brainresbull.2025.111506)
 - Sarker A, et al. (2025). NK and T cell evasion mechanism of human cytomegalovirus. *Archives of Virology* 170:259. [DOI](https://doi.org/10.1007/s00705-025-06457-5)
@@ -1107,6 +1183,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Steentjes A, Veldman KT, Mevius DJ, Landman WJM (2002). Molecular epidemiology of unilateral amyloid arthropathy in broiler breeders associated with *Enterococcus faecalis*. *Avian Pathology* 31:31–39. [DOI](https://doi.org/10.1080/03079450120106606)
 - Stocker MR, Nesbitt SJ, Kligman BT, et al. (2019). The earliest equatorial record of frogs from the Late Triassic of Arizona. *Biology Letters* 15:20180922. [DOI](https://doi.org/10.1098/rsbl.2018.0922)
 - Sullivan RJ, Hagen EH, Hammerstein P (2008). Revealing the paradox of drug reward in human evolution. *Proceedings of the Royal Society B* 275:1231–1241. [DOI](https://doi.org/10.1098/rspb.2007.1673)
+- Sun S, White RR, Fischer KE, Zhang Z, Austad SN, Vijg J (2020). Inducible aging in *Hydra oligactis* implicates sexual reproduction, loss of stem cells, and genome maintenance as major pathways. *GeroScience* 42:1119–1132. [DOI](https://doi.org/10.1007/s11357-020-00214-z)
 - Sun XH, et al. (2025). Human papillomavirus infection in males: implications for fertility, assisted reproductive outcomes, and vaccination strategies. *Virology Journal* 22:203. [DOI](https://doi.org/10.1186/s12985-025-02833-4)
 - Tanaka K, Zelenitsky DK, Therrien F (2015). Eggshell porosity provides insight on evolution of nesting in dinosaurs. *PLoS ONE* 10:e0142829. [DOI](https://doi.org/10.1371/journal.pone.0142829)
 - Taylor MJ, Bandi C, Hoerauf A (2005). *Wolbachia* bacterial endosymbionts of filarial nematodes. *Advances in Parasitology* 60:245–284. [DOI](https://doi.org/10.1016/S0065-308X(05)60004-8)
@@ -1123,6 +1200,8 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Walther DJ, Bader M (2003). A unique central tryptophan hydroxylase isoform. *Biochemical Pharmacology* 66:1673–1680. [DOI](https://doi.org/10.1016/s0006-2952(03)00556-2)
 - Wang C, Lau CY, Ma F, Zheng C (2021). Genome-wide screen identifies curli amyloid fibril as a bacterial component promoting host neurodegeneration. *PNAS* 118:e2106504118. [DOI](https://doi.org/10.1073/pnas.2106504118)
 - Wang Y, Zhou X, Lin J, et al. (2020). Chicken cecal DNA methylome alteration in the response to *Salmonella enterica* serovar Enteritidis inoculation. *BMC Genomics* 21:814. [DOI](https://doi.org/10.1186/s12864-020-07174-w)
+- Wang ZY, Pergande MR, Ragsdale CW, Cologna SM (2022). Steroid hormones of the octopus self-destruct system. *Current Biology* 32:2572–2579.e4. [DOI](https://doi.org/10.1016/j.cub.2022.04.043)
+- Wang ZY, Ragsdale CW (2018). Multiple optic gland signaling pathways implicated in octopus maternal behaviors and death. *Journal of Experimental Biology* 221:jeb185751. [DOI](https://doi.org/10.1242/jeb.185751)
 - Warne RW, Kirschman L, Zeglin L (2017). Manipulation of gut microbiota reveals shifting community structure shaped by host developmental windows in amphibian larvae. *Integrative and Comparative Biology* 57:786–794. [DOI](https://doi.org/10.1093/icb/icx100)
 - Watanabe F (2007). Vitamin B12 sources and bioavailability. *Experimental Biology and Medicine* 232:1266–1274. [DOI](https://doi.org/10.3181/0703-MR-67)
 - Watson ZL, Washington SD, Phelan DM, et al. (2018). In vivo knockdown of the herpes simplex virus 1 latency-associated transcript reduces reactivation from latency. *Journal of Virology* 92:e00812-18. [DOI](https://doi.org/10.1128/JVI.00812-18)
@@ -1131,6 +1210,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Wilson JM, Erickson L, Levin M, Ailsworth SM, Commins SP, Platts-Mills TAE (2024). Tick bites, IgE to galactose-alpha-1,3-galactose and urticarial or anaphylactic reactions to mammalian meat: the alpha-gal syndrome. *Allergy* 79:1440–1454. [DOI](https://doi.org/10.1111/all.16003)
 - Winger BM, Auteri GG, Pegan TM, Weeks BC (2019). A long winter for the Red Queen: rethinking the evolution of seasonal migration. *Biological Reviews* 94:737–752. [DOI](https://doi.org/10.1111/brv.12476)
 - Winter SE, Thiennimitr P, Winter MG, et al. (2010). Gut inflammation provides a respiratory electron acceptor for *Salmonella*. *Nature* 467:426–429. [DOI](https://doi.org/10.1038/nature09415)
+- Wodinsky J (1977). Hormonal inhibition of feeding and death in octopus: control by optic gland secretion. *Science* 198:948–951. [DOI](https://doi.org/10.1126/science.198.4320.948)
 - Wood ML, et al. (2025). Inherited chromosomally integrated human herpesvirus 6: regional variation in prevalence, association with angina, and identification of ancestral haplotypes. *Journal of Virology*. [DOI](https://doi.org/10.1128/jvi.02160-24)
 - Wood ML, Veal CD, Neumann R, et al. (2021). Variation in human herpesvirus 6B telomeric integration, excision, and transmission between tissues and individuals. *eLife* 10:e70452. [DOI](https://doi.org/10.7554/eLife.70452)
 - Wozniak MA, Mee AP, Itzhaki RF (2009). Herpes simplex virus type 1 DNA is located within Alzheimer's disease amyloid plaques. *Journal of Pathology* 217:131–138. [DOI](https://doi.org/10.1002/path.2449)
@@ -1138,6 +1218,8 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Yang K, Xie K, Zhu Y-X, Huo S-M, Hoffmann A, Hong X-Y (2020). *Wolbachia* dominate *Spiroplasma* in the co-infected spider mite *Tetranychus truncatus*. *Insect Molecular Biology* 29:19–37. [DOI](https://doi.org/10.1111/imb.12607)
 - Yang T-R, Chen Y-H, Wiemann J, Spiering B, Sander PM (2018). Fossil eggshell cuticle elucidates dinosaur nesting ecology. *PeerJ* 6:e5144. [DOI](https://doi.org/10.7717/peerj.5144)
 - Yano JM, Yu K, Donaldson GP, et al. (2015). Indigenous bacteria from the gut microbiota regulate host serotonin biosynthesis. *Cell* 161:264–276. [DOI](https://doi.org/10.1016/j.cell.2015.02.047)
+- Yoon K-H, Lee TY, Moon J-H, et al. (2020). Consumption of oleic acid during matriphagy in free-living nematodes alleviates the toxic effects of the bacterial metabolite violacein. *Scientific Reports* 10:8087. [DOI](https://doi.org/10.1038/s41598-020-64953-x)
+- Yoshida K, Fujisawa T, Hwang JS, Ikeo K, Gojobori T (2006). Degeneration after sexual differentiation in hydra and its relevance to the evolution of aging. *Gene* 385:64–70. [DOI](https://doi.org/10.1016/j.gene.2006.06.031)
 - Yoshida K, Sanada-Morimura S, Huang S-H, Tokuda M (2019). Influences of two coexisting endosymbionts, CI-inducing *Wolbachia* and male-killing *Spiroplasma*, on the performance of their host *Laodelphax striatellus*. *Ecology and Evolution* 9:8214–8224. [DOI](https://doi.org/10.1002/ece3.5392)
 - Zaher H, Dantas RT, Hsiou AS, et al. (2022). The skull of *Sanajeh indicus*, a Cretaceous snake with an upper temporal bar, and the origin of ophidian wide-gaped feeding. *Zoological Journal of the Linnean Society* 197:656–697. [DOI](https://doi.org/10.1093/zoolinnean/zlac001)
 - Zhan X, Stamova B, Sharp FR (2018). Lipopolysaccharide associates with amyloid plaques, neurons and oligodendrocytes in Alzheimer's disease brain: a review. *Frontiers in Aging Neuroscience* 10:42. [DOI](https://doi.org/10.3389/fnagi.2018.00042)

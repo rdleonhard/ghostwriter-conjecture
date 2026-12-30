@@ -1327,6 +1327,37 @@ In the author's favour: the mouse mating memory is one event, lasts weeks, is ab
 
 *The author, on the misses:* "look closer."
 
+## 38. Two bundles: the dogs sorted by trade, and the two sides of the brain
+
+This section records an exchange of 30 December 2026. The author's idea came first. No prediction was worded or agreed before the search, so what follows is support found afterwards and not a test. Papers were read as abstracts. Suggestions made by Claude are marked †.
+
+### The author's idea
+
+*The author:* "To help consolidate memory, I'm thinking the dogs got bundled into two groups. I think this effected the hemispheres of the brain, especially if the sensors involved different specialties. For example, one hemisphere could be for chemical sensors, which became the olfactory, and another hemisphere would be vision, spacial and the like. This may have contributed to the two-sided structure adopted."
+
+On where it belongs: "Let's add it to the supporting research in the repo, keeping the book for things that survive retrospective scrutiny."
+
+In the terms of section 37: the dogs of Guil were gathered into two bundles by trade, chemical on one side and light, shadow and position on the other, because a store that sorts its reports costs less than one that does not. The two bundles are then one source of the two-sided brain.
+
+### What the record holds
+
+- **Light on one side, smell on the other.** In larval zebrafish the sensory responses of the habenulae are lateralised. Most habenular neurons that respond to light are on the left, and neurons that respond to odour are more frequent on the right. Manipulations that reverse the direction of brain asymmetry reverse those properties. A brain made with two left sides loses its habenular response to odour, and a brain with two right sides loses its response to light ([Dreosti et al. 2014](https://doi.org/10.1016/j.cub.2014.01.016)). This is the nearest published match to the idea: one paired structure, split by sense, in the same two classes the author named.
+- **The smell side does work.** In the same animal, neurons responding to food odour sit preferentially in the right dorsal habenula, and damaging that side or its downstream target impairs the rise in swimming that goes with seeking food ([Chen et al. 2019](https://doi.org/10.1016/j.neuroscience.2019.01.057)).
+- **The store is split as well.** In mice, silencing either the left or the right CA3 region of the hippocampus impaired short-term memory, and only silencing the left impaired an associative spatial long-term memory task. Synapses from CA3 to CA1 strengthened only when the input came from the left ([Shipton et al. 2014](https://doi.org/10.1073/pnas.1405648111)). In split-brain mice, animals forced to use the right hippocampus performed a spatial maze more accurately than animals forced to use the left, while a non-spatial task that depends on the hippocampus showed no difference between sides ([Shinohara et al. 2012](https://doi.org/10.1002/hipo.20886)).
+- **The reason given by the researchers is the author's reason.** Dreosti et al. and Shipton et al. each open by saying that left-right asymmetries probably serve to increase neural capacity, or to make the best use of a two-sided nervous system, by specialising equivalent structures on the two sides for different roles. Neither paper concerns bacteria or this conjecture.
+
+### Where the record does not match
+
+- **The split is partial.** In animals with a backbone each hemisphere has its own olfactory bulb and its own hippocampus, and both hemispheres receive vision. No hemisphere is the chemical one. What the papers above show is two matching structures that differ by degree and by task. "One hemisphere became the olfactory" is stronger than the record.†
+- **Asymmetry may be older than Guil.** Dreosti et al. describe left-right asymmetries as most likely a universal feature of bilaterian nervous systems. That reaches the insects and worms, which the ruling in section 35 places below the Alchemist. So either the bundling began lower on the ladder than Guil, or the two-sided body came first and the dogs were sorted onto it. The author's wording, "may have contributed", is compatible with the second.†
+- **The hippocampal results do not sort by sense.** The mouse studies show a left-right difference in spatial and long-term memory. They do not show a chemical side and a visual side.
+
+### Not tested by anyone
+
+- Whether the left-right split of sensory responses in the zebrafish habenula depends on the animal's bacteria. Germ-free zebrafish are a standard preparation, so the experiment is available.†
+- Whether an animal's olfactory memories and its spatial memories are held preferentially on opposite sides, tested in one species in one study.
+- Whether lateralisation by sense is found in animals placed below the Alchemist on the ladder of section 35, and in which senses.
+
 ## How this page was made
 
 The literature below was located with PubMed and Europe PMC searches and verified against Crossref for author, year, title, journal and DOI before being written down. Every DOI on the page as it stood on 23 December 2026 was checked programmatically that day. Sections added after that date carry their own dates, and their sources were checked against PubMed when they were written. On 28 December 2026 the reference list was checked against the text, and four papers cited in the text but missing from the list were added. The same day all 170 DOIs on the page were resolved against Crossref and compared with the reference list by first author, year and title. Every one resolves to the paper cited, and every title in the list matches. Crossref records a published correction or erratum for two papers cited here whose corrections Claude has not read: Yano et al. 2015 and the curli paper in *PNAS* 2021. Two figures that could not be re-verified against a citation are flagged in place as unverified rather than cited. Full texts were read where openly available; where only an abstract was available, the claim drawn from it is limited to what the abstract states.
@@ -1384,6 +1415,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Chapman PA, Hudson D, Morgan XC, Beck CW (2024). The role of family and environment in determining the skin bacterial communities of captive aquatic frogs, *Xenopus laevis*. *FEMS Microbiology Ecology* 100:fiae131. [DOI](https://doi.org/10.1093/femsec/fiae131)
 - Chekan JR, McKinnie SMK, Moore ML, Poplawski SG, Michael TP, Moore BS (2019). Scalable biosynthesis of the seaweed neurochemical, kainic acid. *Angewandte Chemie International Edition* 58:8454–8457. [DOI](https://doi.org/10.1002/anie.201902910)
 - Chen GQ, Cui C, Mayer ML, Gouaux E (1999). Functional characterization of a potassium-selective prokaryotic glutamate receptor. *Nature* 402:817–821. [DOI](https://doi.org/10.1038/45568)
+- Chen WY, Peng XL, Deng QS, Chen MJ, Du JL, Zhang BB (2019). Role of olfactorily responsive neurons in the right dorsal habenula-ventral interpeduncular nucleus pathway in food-seeking behaviors of larval zebrafish. *Neuroscience* 404:259–267. [DOI](https://doi.org/10.1016/j.neuroscience.2019.01.057)
 - Chernet BT, Levin M (2014). Transmembrane voltage potential of somatic cells controls oncogene-mediated tumorigenesis at long-range. *Oncotarget* 5:3287–3306. [DOI](https://doi.org/10.18632/oncotarget.1935)
 - Chess MM, Foley S, Ettensohn CA (2025). Horizontal transfer of *msp130* genes and the evolution of metazoan biocalcification. *Genome Biology and Evolution* 17(2). [DOI](https://doi.org/10.1093/gbe/evaf028)
 - Chhadva P, Lee T, Sarantopoulos CD, et al. (2015). Human tear serotonin levels correlate with symptoms and signs of dry eye. *Ophthalmology* 122:1675–1680. [DOI](https://doi.org/10.1016/j.ophtha.2015.04.010)
@@ -1403,6 +1435,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Di Fiore A, Nesca A, D'Armiento M (2012). Thyroid phylogeny: from seaweeds to man [in Italian]. *La Clinica Terapeutica* 163:e73–76. PMID 22555839; no DOI listed.
 - Dias BG, Ressler KJ (2014). Parental olfactory experience influences behavior and neural structure in subsequent generations. *Nature Neuroscience* 17:89–96. [DOI](https://doi.org/10.1038/nn.3594)
 - dos Reis M, Inoue J, Hasegawa M, Asher RJ, Donoghue PCJ, Yang Z (2012). Phylogenomic datasets provide both precision and accuracy in estimating the timescale of placental mammal phylogeny. *Proceedings of the Royal Society B* 279:3491–3500. [DOI](https://doi.org/10.1098/rspb.2012.0683)
+- Dreosti E, Vendrell Llopis N, Carl M, Yaksi E, Wilson SW (2014). Left-right asymmetry is required for the habenulae to respond to both visual and olfactory stimuli. *Current Biology* 24:440–445. [DOI](https://doi.org/10.1016/j.cub.2014.01.016)
 - Drobnis EZ, Nangia AK (2017). Antimicrobials and male reproduction. *Advances in Experimental Medicine and Biology* 1034:131–161. [DOI](https://doi.org/10.1007/978-3-319-69535-8_10)
 - Du Y, Wang C, Zhang Y, Liu H (2025). Evolutionary origins and adaptive significance of A-to-I RNA editing in animals and fungi. *BioEssays* 47:e202400220. [DOI](https://doi.org/10.1002/bies.202400220)
 - Dunsmoor JE, Murty VP, Davachi L, et al. (2015). Emotional learning selectively and retroactively strengthens memories for related events. *Nature* 520:345–348. [DOI](https://doi.org/10.1038/nature14106)
@@ -1551,6 +1584,8 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Shaw AK, Binning SA (2016). Migratory recovery from infection as a selective pressure for the evolution of migration. *The American Naturalist* 187:491–501. [DOI](https://doi.org/10.1086/685386)
 - Shen LR, Lai CQ, Feng X, et al. (2010). *Drosophila* lacks C20 and C22 PUFAs. *Journal of Lipid Research* 51:2985–2992. [DOI](https://doi.org/10.1194/jlr.M008524)
 - Shine R (2002). Reconstructing an adaptationist scenario: what selective forces favor the evolution of viviparity in montane reptiles? *The American Naturalist* 160:582–593. [DOI](https://doi.org/10.1086/342815)
+- Shinohara Y, Hosoya A, Yamasaki N, Ahmed H, Hattori S, Eguchi M, Yamaguchi S, Miyakawa T, Hirase H, Shigemoto R (2012). Right-hemispheric dominance of spatial memory in split-brain mice. *Hippocampus* 22:117–121. [DOI](https://doi.org/10.1002/hipo.20886)
+- Shipton OA, El-Gaby M, Apergis-Schoute J, Deisseroth K, Bannerman DM, Paulsen O, Kohl MM (2014). Left-right dissociation of hippocampal memory processes in mice. *Proceedings of the National Academy of Sciences* 111:15238–15243. [DOI](https://doi.org/10.1073/pnas.1405648111)
 - Si K, Lindquist S, Kandel ER (2003). A neuronal isoform of the *Aplysia* CPEB has prion-like properties. *Cell* 115:879–891. [DOI](https://doi.org/10.1016/s0092-8674(03)01020-1)
 - Siboni N, Abrego D, Seneca F, et al. (2012). Using bacterial extract along with differential gene expression in *Acropora millepora* larvae to decouple the processes of attachment and metamorphosis. *PLoS ONE* 7:e37774. [DOI](https://doi.org/10.1371/journal.pone.0037774)
 - Slungaard A, Mahoney JR (1991). Bromide-dependent toxicity of eosinophil peroxidase for endothelium and isolated working rat hearts: a model for eosinophilic endocarditis. *Journal of Experimental Medicine* 173:117–126. [DOI](https://doi.org/10.1084/jem.173.1.117)

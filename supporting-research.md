@@ -1358,6 +1358,146 @@ In the terms of section 37: the dogs of Guil were gathered into two bundles by t
 - Whether an animal's olfactory memories and its spatial memories are held preferentially on opposite sides, tested in one species in one study.
 - Whether lateralisation by sense is found in animals placed below the Alchemist on the ladder of section 35, and in which senses.
 
+## 39. The iodine clock: what the thyroid is for, and the climb from larva to adult
+
+This section records an exchange of 30 and 31 December 2026. The author's account was built up over several messages while Claude searched, so the searches and the account are interleaved. No prediction was worded or agreed before any search. What follows is support found afterwards and not a test. Papers were read as abstracts unless marked. Suggestions and readings made by Claude are marked †.
+
+It builds on the halogen reaction of section 29, the layers of section 31, the grades of section 35 and Guil in section 37.
+
+### The author's account
+
+It began with a question about what the thyroid does for Guil, and whether the answer is known. On hearing that thyroid hormone times the change from larva to adult and acts on the mitochondria:
+
+*The author:* "So maybe the body is preparing the young to say, basically, don't become an adult yet. There aren't enough chemicals to go around." And: "you're collecting these chemicals and you're letting the mitochondria know, when to step on the gas".
+
+On hearing that iodide is a published antidote to peroxide:
+
+*The author:* "it could be that the thyroid's entire purpose is to like prepare every cell in its body for rising to that level of where the peroxide actually is in order to create an antidote."
+
+On hearing that one red alga, the bromoform maker, is reported to hold iodine at the level of a kelp:
+
+*The author:* "Let's assume that's our species. Layer 1 then has the bromoform and the iodine store. We pause there and start the clock. The iodine is gathered and absorbed into each cell. Like putting on sunscreen."
+
+The account as it stood at the end:
+
+*The author:* "Okay, so we don't need to 'feast' on iodine, but instead prepare our cells for adulthood. The animal ventures forth with new dogs and memory to the layer of furanones to complete its adulthood. The thyroid acts as a clock because the Pros can't talk to each other. Once we've converted the histamine, we continue. Here the hull tougher, guarded against peroxide and reactive bromine (how?). It's about to get the prize: eating the Dread. Except the evil Dread attacked the memory itself with kainic acid. Is this why the hippocampus formed?"
+
+In the terms of section 31, by layer:
+
+| Layer | What the author has happen there |
+|---|---|
+| Far field: bromoform | The young hull pauses. The alga here is also an iodine store. Iodine is taken into every cell, and the clock starts. |
+| Near field: furanones | The crew cannot talk, so the iodine organ keeps the time. The animal completes its adulthood here, with more dogs and memory. |
+| Contact: peroxide and reactive bromine | The adult hull is tougher and guarded. |
+| Ingestion: kainic acid | The Dread attacks the memory itself. |
+
+This places the iodine chemistry at the first layer. Section 35 places the iodine organ at Adeptus Major, above the Alchemist. The two are compatible if the chemistry is old and the organ is late, which is what the record below shows, but section 35 has not been revised.†
+
+### What the thyroid is known to do
+
+- **Memory depends on it, in the hippocampus.** Rats with the thyroid removed lose spatial learning and short- and long-term memory, and the strengthening of hippocampal connections is severely reduced ([Alzoubi et al. 2006](https://doi.org/10.1002/jnr.21014)). Thyroxine replacement prevents the molecular losses ([Alzoubi & Alkadhi 2023](https://doi.org/10.2174/1874467215666220920122039)). A review of adult-onset hypothyroidism reports structural change in the hippocampus and prefrontal cortex and reduced birth of new neurons in the dentate gyrus ([Amano et al. 2025](https://doi.org/10.1507/endocrj.EJ25-0163)).
+- **Too much harms memory as well.** Rats given extra thyroxine did worse on a spatial memory task and showed weaker strengthening of connections ([Taşkın et al. 2011](https://doi.org/10.1159/000328513)). It behaves as a setting held at a level.†
+- **It governs the two places where the adult brain still makes neurons.** New neurons continue to form in a zone that serves smell and in the dentate gyrus of the hippocampus. In both, thyroid hormone sets the balance between making neurons and making insulating cells ([Remaud & Demeneix 2019](https://doi.org/10.1051/jbio/2019007)). These are the two things the author says Guil became.†
+- **It sets the rate of energy spending, mostly through the mitochondria.** More mitochondria are built, and they are made to run less efficiently (Joshi 2018).
+- **The mitochondrion has its own receptor for it.** A shortened form of the thyroid receptor, p43, sits inside the mitochondrion and switches on the mitochondrial genome when the hormone arrives. It raises mitochondrial protein synthesis, respiration and the building of new mitochondria ([Wrutniak-Cabello et al. 2008](https://doi.org/10.1051/jbio:2008010)).
+- **It times the change from larva to adult.** In frogs it runs the whole cascade through two receptors ([Laudet 2011](https://doi.org/10.1016/j.cub.2011.07.030)). One review argues that every chordate has the same hormone-timed stage, dramatic in frogs and subtle in mammals ([Paris & Laudet 2008](https://doi.org/10.1002/dvg.20443)).
+- **It reaches beyond the backboned animals.** Sea urchins and sea hares make the hormone themselves, and in urchins it speeds development to the adult form. Their genes for making it resemble both thyroid peroxidase and peroxidasin ([Heyland et al. 2006](https://doi.org/10.1002/jez.b.21113)). In urchins the hormone acts partly by ordering larval cells to die ([Wynen et al. 2022](https://doi.org/10.1242/jeb.244560)), which sits close to section 34.†
+- **The larva collects it from its food.** Urchin larvae make some hormone and also take it in when they eat phytoplankton. The authors say this links the outside food supply to the animal's internal regulation ([Miller & Heyland 2010](https://doi.org/10.1016/j.ygcen.2009.09.016)). This is the author's "not enough to go around yet" gauge, already in print.
+
+### What is not known
+
+A review of thyroid signalling across the animals lists as unanswered: how the hormone speeds metamorphosis in sea squirts and urchins when their receptors have not been shown to bind it, whether it does anything in insects and cnidarians, which have no receptor for it, and what its basic function is in the other invertebrates ([Holzer et al. 2017](https://doi.org/10.1016/j.mce.2017.03.021)).
+
+No paper found explains why one iodine compound should govern the mitochondria, the change from larva to adult and the making of memory neurons together. The jobs are listed side by side and not derived from one purpose. The author's account offers one purpose.†
+
+### Iodine as the antidote to peroxide
+
+- **Kelps hold iodine as a shield.** Kelps are the strongest iodine accumulators among living organisms. They hold it as iodide, which scavenges reactive oxygen species, and release it under oxidative stress. The authors propose that its role is an inorganic antioxidant ([Küpper et al. 2008](https://doi.org/10.1073/pnas.0709959105)). Bromide is the weaker shield against most reactive oxygen species ([Küpper et al. 2013](https://doi.org/10.1093/jxb/ert110)).
+- **The author's antidote idea has been proposed before.** Venturi and colleagues argue that iodide had an ancestral antioxidant function in all iodide-concentrating cells from algae to vertebrates, that a peroxidase passes electrons from iodide to hydrogen peroxide and so protects the cell, and that thyroid cells descend from iodide-concentrating gut cells (Venturi et al. 2000; [Venturi & Venturi 2009](https://doi.org/10.1177/026010600902000204)). These are hypothesis papers. They tie iodine storage to the move from sea to land, not to red algae.
+- **The organ began in the gut.** In sea squirts and lancelets the iodine-concentrating organ is the endostyle, which empties into the food canal, and the closed gland first appears in the adult lamprey (Di Fiore et al. 2012, cited in section 28).
+
+### Where the iodine is among the red algae
+
+The author asked for the numbers. Converted by Claude to milligrams of iodine per kilogram of dry seaweed:
+
+| Seaweed | Group | Iodine | Source |
+|---|---|---|---|
+| Kelps, fresh | Brown | over 10,000 | [Nitschke & Stengel 2015](https://doi.org/10.1016/j.foodchem.2014.09.030) |
+| Kelps, Irish survey | Brown | about 1,300 to 12,700 | [Nitschke et al. 2018](https://doi.org/10.1111/jpy.12606) |
+| Kelp granules | Brown | 8,165 | [Teas et al. 2004](https://doi.org/10.1089/thy.2004.14.836) |
+| Wracks | Brown | about 130 to 1,300 | Nitschke et al. 2018 |
+| *Asparagopsis taxiformis*, whole alga | Red | 11,600 | [Nunes et al. 2018](https://doi.org/10.1016/j.heliyon.2018.e00957), full text |
+| *Asparagopsis*, Indian figure quoted by Nunes et al. | Red | 4,993 | source not identified |
+| "Some red species" | Red | about 500 | Nitschke & Stengel 2015 |
+| Red algae, Irish survey | Red | about 13 to 127 | Nitschke et al. 2018 |
+| Nori | Red | 16 | Teas et al. 2004 |
+| Irish moss | Red | 3.86 | [Darias-Rosales et al. 2020](https://doi.org/10.1007/s11356-020-10478-9) |
+| Five tropical reds | Red | 1 to 5 | [Choudhary et al. 2023](https://doi.org/10.3390/plants12122302), full text |
+| Green algae | Green | about 13 to 50 | Nitschke & Stengel 2015; Nitschke et al. 2018 |
+
+A Norwegian survey of red, green and brown seaweeds found iodine particularly high in the two kelp species ([Maehre et al. 2014](https://doi.org/10.1002/jsfa.6681)), and a North Atlantic study ranked sugar kelp above winged kelp above the red alga dulse ([Roleda et al. 2018](https://doi.org/10.1016/j.foodchem.2018.02.024)).
+
+So the red algae as a group are low in iodine and the kelps are high. The exception on record is *Asparagopsis*, the bromoform maker of the first layer.
+
+- **Indirect support for the *Asparagopsis* figure.** Cows fed it at 0.3 per cent of the diet gave milk with nine times the iodine and five times the bromine ([Angellotti et al. 2025](https://doi.org/10.3168/jds.2024-25258)). A second study also found raised iodine and bromide in milk ([Stefenoni et al. 2021](https://doi.org/10.3168/jds.2020-19686)).
+- **Weaknesses of the figure.** It rests on one paper, which used a colour assay and has unit errors in its methods. Its abstract gives a higher figure, 3.37 grams per 100 grams, which the full text shows to be per dried extract and not per seaweed. The tropical survey does not state whether its iodine values are per dry or fresh weight. Methods differ between the papers in the table.
+
+### The first two layers are made by one family
+
+- *Asparagopsis*, which makes the bromoform, and *Delisea*, which makes the furanones, are sister genera in the family Bonnemaisoniaceae. For *Asparagopsis* this is stated in the papers themselves ([Zhao et al. 2025](https://doi.org/10.3390/plants14101523)). For *Delisea* it rests on the NCBI taxonomy record, which NCBI says is not an authoritative source for classification.
+- Members of this family have vesicle cells that hold bromine and fail to form without bromide. Grown with bromide, they oxidise iodide to iodine, and in one member this happens at those cells ([Wolk 1968](https://doi.org/10.1007/BF00387095)). In *Asparagopsis* the abundance of those cells tracks its output of bromoform and dibromomethane ([Marshall et al. 2003](https://doi.org/10.1016/S0045-6535(03)00197-8)).
+
+In one family, then, the bromine store, the bromoform, the furanones and the handling of iodine sit together.
+
+### An animal that becomes an adult at the furanone layer
+
+- **The urchin on the furanone alga.** Larvae of the Australian urchin *Holopneustes purpurascens* settle and metamorphose on *Delisea pulchra*, the main home of the young adults. The cue is histamine, which the alga releases into the surrounding water. It is not the furanones ([Swanson et al. 2004](https://doi.org/10.2307/1543640)).
+- **There is a clock.** Newly competent larvae need a strong signal. Older larvae respond to weaker signals and shorter exposure, though they still require some. The authors call it larval desperation ([Swanson et al. 2007](https://doi.org/10.1242/jeb.004192)).
+- **Bacteria give the signal in another urchin.** Larvae of *Heliocidaris erythrogramma* settle in response to bacteria on coralline red algae. Antibiotics reduced settlement and single strains induced it ([Huggett et al. 2006](https://doi.org/10.1007/s00442-006-0470-8)). Settlement tracks the makeup of the bacterial community ([Nielsen et al. 2015](https://doi.org/10.1093/femsec/fiu011)).
+
+The histamine is in the water near the alga and the change happens on reaching it. In the terms of section 31 the adult body is built at the border of the near field and contact, as the peroxide begins.†
+
+### The guard at the contact layer
+
+Section 29 already records it: peroxidasin converts bromide to hypobromous acid and uses it to cross-link collagen IV, and bromine is essential in the fruit fly ([McCall et al. 2014](https://doi.org/10.1016/j.cell.2014.05.009)). One enzyme spends the peroxide and the bromine together to build the hull's scaffolding. The urchin and sea hare genes for making thyroid hormone belong to the same enzyme family (Heyland et al. 2006, above). The tougher body and the iodine hormone are then two uses of one family of peroxide-handling enzymes.†
+
+### Kainic acid and the question of the hippocampus
+
+This adds to the Memory passage of section 31, where the author's idea that the Dread evolved a chemical to wipe an existing memory is recorded, and where kainic acid was kept as an illustration and not offered as a test.
+
+- **It kills hippocampal cells selectively, and one part resists.** Injected into the CA3 field of the rat hippocampus, kainic acid destroys most of the pyramidal cells there, while the granule cells of the dentate gyrus resist it ([Magloczky & Freund 1993](https://doi.org/10.1016/0306-4522(93)90334-c)).
+- **The killing runs through peroxide chemistry.** A toxic product of lipid peroxidation appears in the doomed cells one day after injection, before any cell death can be seen ([Ong et al. 2000](https://doi.org/10.1016/s0891-5849(00)00238-0)).
+- **The resistant part makes new cells in response.** Seizures, including those raised by kainic acid, increase the birth of new neurons in the dentate gyrus ([Scott et al. 2000](https://doi.org/10.1006/exnr.2000.7458)).
+- **Its relative strikes smell and memory together.** A rat model of domoic acid poisoning traces the delayed epilepsy to an origin in the olfactory bulb, maturing in the olfactory cortex ([Ramsdell & Gulland 2014](https://doi.org/10.3390/md12031185), cited in section 31).
+
+*The author asked:* "Is this why the hippocampus formed?"
+
+**Claude's answer.** Not shown, and the order runs against it: a weapon aimed at memory needs a memory to aim at, which is the author's own order in section 31. What the record does fit is that the attack shaped the store. The hippocampus has a resistant gate in front of the vulnerable cells. That gate is one of the two places in the adult brain that keeps making neurons, the other being the smell zone, and thyroid hormone sets the rate in both. In the author's terms the Dread's last weapon hits the dogs and the store, the surviving design is a store with a renewable front end, and the iodine organ is what resupplies it. That would tie Adeptus Major and Adeptus Exemptus to the ingestion layer. And if the killing is done by peroxidation, the antidote of the contact layer matters again at ingestion.†
+
+### Where the record does not match
+
+- **The hormone says go.** In frogs and urchins, adding thyroid hormone speeds the change to the adult. "Not yet" is the low level. The author's later wording, collecting until there is enough, is the version that fits.
+- **Not every cell.** Venturi names particular tissues that concentrate iodide: thyroid, stomach, salivary glands, breast and thymus. What reaches every cell is the hormone, which carries iodine atoms that cells remove (*general knowledge*), so the hormone could be read as the delivery vehicle.†
+- **No lifetime supply.** Nothing found says an animal stores enough for life. Backboned animals take in iodine throughout life (*general knowledge*).
+- **More dogs while waiting.** No paper found ties low hormone to growing more sensors. In adult mammals low hormone means fewer new neurons in the smell zone and the hippocampus.
+- **Iodine is not fuel.** Nothing found shows iodine feeding the mitochondria. The published effect is a signal that makes them work harder.
+- **No iodine in the urchin story.** The settlement papers do not measure iodine or thyroid hormone. The link between the histamine cue and the hormone timer is the author's.
+- **Sensed, not converted.** The papers show the larva sensing histamine. None shows it converting histamine.
+- **Because the Pros cannot talk.** That the iodine organ keeps time because furanones silence the crew is the author's alone. In a tube worm, the bacterial signals that furanones block made larvae slow and crawl but did not make them settle (not cited; abstract only).
+- **Sunscreen.** Nothing found on iodide and sunlight. The kelp paper concerns peroxide and ozone.
+- **Close relatives are not one alga.** No paper shows a single species making bromoform, furanones and a kelp-level iodine store. The 1968 result is about converting iodide, not storing it. A third member of the family, *Bonnemaisonia*, was called low in iodine in a paper whose units cannot be compared.
+- **Living species only.** Every figure here is from a living alga or animal. None bears directly on the period the conjecture is about.
+- **The kainic acid targets are not unique to the hippocampus,** as section 31 already records.
+
+### Not tested by anyone
+
+- Whether larvae that metamorphose on *Delisea* or *Asparagopsis* carry more iodine or thyroid hormone at the moment of change than before it.
+- Whether the mitochondrial receptor p43 is older than the nuclear receptor. If the setting is an order to the crew, the mitochondrial response should be the older one.†
+- Whether the iodine content of *Asparagopsis* holds up when measured by mass spectrometry beside a kelp in one study.
+- Whether iodide protects hippocampal cells against kainic acid.
+
+No wording has been agreed for any of these. Claude has read the abstracts above, so it is not blind on the first two.
+
 ## How this page was made
 
 The literature below was located with PubMed and Europe PMC searches and verified against Crossref for author, year, title, journal and DOI before being written down. Every DOI on the page as it stood on 23 December 2026 was checked programmatically that day. Sections added after that date carry their own dates, and their sources were checked against PubMed when they were written. On 28 December 2026 the reference list was checked against the text, and four papers cited in the text but missing from the list were added. The same day all 170 DOIs on the page were resolved against Crossref and compared with the reference list by first author, year and title. Every one resolves to the paper cited, and every title in the list matches. Crossref records a published correction or erratum for two papers cited here whose corrections Claude has not read: Yano et al. 2015 and the curli paper in *PNAS* 2021. Two figures that could not be re-verified against a citation are flagged in place as unverified rather than cited. Full texts were read where openly available; where only an abstract was available, the claim drawn from it is limited to what the abstract states.
@@ -1379,8 +1519,12 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Alam U, Medlock J, Brelsfoard C, et al. (2011). *Wolbachia* symbiont infections induce strong cytoplasmic incompatibility in the tsetse fly *Glossina morsitans*. *PLoS Pathogens* 7:e1002415. [DOI](https://doi.org/10.1371/journal.ppat.1002415)
 - Alcock J, Maley CC, Aktipis CA (2014). Is eating behavior manipulated by the gastrointestinal microbiota? Evolutionary pressures and potential mechanisms. *BioEssays* 36:940–949. [DOI](https://doi.org/10.1002/bies.201400071)
 - Altizer S, Bartel R, Han BA (2011). Animal migration and infectious disease risk. *Science* 331:296–302. [DOI](https://doi.org/10.1126/science.1194694)
+- Alzoubi K, Alkadhi K (2023). Thyroidectomy and PTU-induced hypothyroidism: effect of L-thyroxine on suppression of spatial and non-spatial memory related signaling molecules. *Current Molecular Pharmacology* 16:654–663. [DOI](https://doi.org/10.2174/1874467215666220920122039)
+- Alzoubi KH, Aleisa AM, Gerges NZ, Alkadhi KA (2006). Nicotine reverses adult-onset hypothyroidism-induced impairment of learning and memory: behavioral and electrophysiological studies. *Journal of Neuroscience Research* 84:944–953. [DOI](https://doi.org/10.1002/jnr.21014)
+- Amano I, Ninomiya A, Koibuchi N (2025). Neurological consequences of adult-onset hypothyroidism. *Endocrine Journal* 72:1175–1187. [DOI](https://doi.org/10.1507/endocrj.EJ25-0163)
 - Amery-Gale J, Vaz PK, Whiteley P, et al. (2014). Detection and identification of a gammaherpesvirus in *Antechinus* spp. in Australia. *Journal of Wildlife Diseases* 50:334–339. [DOI](https://doi.org/10.7589/2013-07-165)
 - Anderson JS, Reisz RR, Scott D, Fröbisch NB, Sumida SS (2008). A stem batrachian from the Early Permian of Texas and the origin of frogs and salamanders. *Nature* 453:515–518. [DOI](https://doi.org/10.1038/nature06865)
+- Angellotti M, Lindberg M, Ramin M, Krizsan SJ, Danielsson R (2025). *Asparagopsis taxiformis* supplementation to mitigate enteric methane emissions in dairy cows: effects on performance and metabolism. *Journal of Dairy Science* 108:2503–2516. [DOI](https://doi.org/10.3168/jds.2024-25258)
 - Anstey ML, Rogers SM, Ott SR, Burrows M, Simpson SJ (2009). Serotonin mediates behavioral gregarization underlying swarm formation in desert locusts. *Science* 323:627–630. [DOI](https://doi.org/10.1126/science.1165939)
 - Asante EA, Smidak M, Grimshaw A, et al. (2015). A naturally occurring variant of the human prion protein completely prevents prion disease. *Nature* 522:478–481. [DOI](https://doi.org/10.1038/nature14510)
 - Atoji Y, Wild JM (2016). Proposed homology of the dorsomedial subdivision and V-shaped layer of the avian hippocampus to Ammon's horn and dentate gyrus, respectively. *Hippocampus* 26:1608–1617. [DOI](https://doi.org/10.1002/hipo.22660)
@@ -1419,6 +1563,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Chernet BT, Levin M (2014). Transmembrane voltage potential of somatic cells controls oncogene-mediated tumorigenesis at long-range. *Oncotarget* 5:3287–3306. [DOI](https://doi.org/10.18632/oncotarget.1935)
 - Chess MM, Foley S, Ettensohn CA (2025). Horizontal transfer of *msp130* genes and the evolution of metazoan biocalcification. *Genome Biology and Evolution* 17(2). [DOI](https://doi.org/10.1093/gbe/evaf028)
 - Chhadva P, Lee T, Sarantopoulos CD, et al. (2015). Human tear serotonin levels correlate with symptoms and signs of dry eye. *Ophthalmology* 122:1675–1680. [DOI](https://doi.org/10.1016/j.ophtha.2015.04.010)
+- Choudhary B, Khandwal D, Gupta NK, Patel J, Mishra A (2023). Nutrient composition, physicobiochemical analyses, oxidative stability and antinutritional assessment of abundant tropical seaweeds from the Arabian Sea. *Plants* 12:2302. [DOI](https://doi.org/10.3390/plants12122302)
 - Contopoulos-Ioannidis DG, Gianniki M, Ai-Nhi Truong A, Montoya JG (2022). Toxoplasmosis and schizophrenia: a systematic review and meta-analysis of prevalence and associations and future directions. *Psychiatric Research and Clinical Practice* 4:48–60. [DOI](https://doi.org/10.1176/appi.prcp.20210041)
 - Cook MI, Beissinger SR, Toranzos GA, Arendt WJ (2005). Incubation reduces microbial growth on eggshells and the opportunity for trans-shell infection. *Ecology Letters* 8:532–537. [DOI](https://doi.org/10.1111/j.1461-0248.2005.00748.x)
 - Cook MI, Beissinger SR, Toranzos GA, Rodriguez RA, Arendt WJ (2003). Trans-shell infection by pathogenic micro-organisms reduces the shelf life of non-incubated bird's eggs: a constraint on the onset of incubation? *Proceedings of the Royal Society B* 270:2233–2240. [DOI](https://doi.org/10.1098/rspb.2003.2508)
@@ -1427,6 +1572,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Croset V, Rytz R, Cummins SF, et al. (2010). Ancient protostome origin of chemosensory ionotropic glutamate receptors and the evolution of insect taste and olfaction. *PLoS Genetics* 6:e1001064. [DOI](https://doi.org/10.1371/journal.pgen.1001064)
 - D'Alba L, Torres R, Waterhouse GIN, Eliason C, Hauber ME, Shawkey MD (2016). The evolution of eggshell cuticle in relation to nesting ecology. *Proceedings of the Royal Society B* 283:20160687. [DOI](https://doi.org/10.1098/rspb.2016.0687)
 - Daeschler EB, Shubin NH, Jenkins FA (2006). A Devonian tetrapod-like fish and the evolution of the tetrapod body plan. *Nature* 440:757–763. [DOI](https://doi.org/10.1038/nature04639)
+- Darias-Rosales J, Rubio C, Gutiérrez ÁJ, Paz S, Hardisson A (2020). Risk assessment of iodine intake from the consumption of red seaweeds (*Palmaria palmata* and *Chondrus crispus*). *Environmental Science and Pollution Research* 27:45737–45741. [DOI](https://doi.org/10.1007/s11356-020-10478-9)
 - DasGupta S, Waddell S (2008). Learned odor discrimination in *Drosophila* without combinatorial odor maps in the antennal lobe. *Current Biology* 18:1668–1674. [DOI](https://doi.org/10.1016/j.cub.2008.08.071)
 - Davis EW, Tabima JF, Weisberg AJ, et al. (2018). Evolution of the U.S. Biological Select Agent *Rathayibacter toxicus*. *mBio* 9(4). [DOI](https://doi.org/10.1128/mBio.01280-18)
 - De Buck J, Van Immerseel F, Haesebrouck F, Ducatelle R (2004). Tubular glands of the isthmus are the predominant colonization site of *Salmonella* Enteritidis in the upper oviduct of laying hens. *Poultry Science* 83:352–358. [DOI](https://doi.org/10.1093/ps/83.3.352)
@@ -1474,9 +1620,12 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Herhold HW, Davis SR, Millena RJA, Eichert A, Markee A, Grimaldi DA (2026). Convergence of alimentary air inflation and adult non-feeding in insects, and possible adaptive functions. *PLoS ONE* 21:e0351543. [DOI](https://doi.org/10.1371/journal.pone.0351543)
 - Herrera-Rincon C, Paré JF, Martyniuk CJ, et al. (2020). An in vivo brain-bacteria interface: the developing brain as a key regulator of innate immunity. *NPJ Regenerative Medicine* 5:2. [DOI](https://doi.org/10.1038/s41536-020-0087-2)
 - Hervas R, Rau MJ, Park Y, et al. (2020). Cryo-EM structure of a neuronal functional amyloid implicated in memory persistence in *Drosophila*. *Science* 367:1230–1234. [DOI](https://doi.org/10.1126/science.aba3526)
+- Heyland A, Price DA, Bodnarova-Buganova M, Moroz LL (2006). Thyroid hormone metabolism and peroxidase function in two non-chordate animals. *Journal of Experimental Zoology Part B* 306:551–566. [DOI](https://doi.org/10.1002/jez.b.21113)
 - Hoffman EA, Rowe TB (2018). Jurassic stem-mammal perinates and the origin of mammalian reproduction and growth. *Nature* 561:104–108. [DOI](https://doi.org/10.1038/s41586-018-0441-3)
+- Holzer G, Roux N, Laudet V (2017). Evolution of ligands, receptors and metabolizing enzymes of thyroid signaling. *Molecular and Cellular Endocrinology* 459:5–13. [DOI](https://doi.org/10.1016/j.mce.2017.03.021)
 - Hosokawa T, Koga R, Kikuchi Y, Meng XY, Fukatsu T (2010). *Wolbachia* as a bacteriocyte-associated nutritional mutualist. *PNAS* 107:769–774. [DOI](https://doi.org/10.1073/pnas.0911476107)
 - Høj L, Levy N, Baillie BK, et al. (2018). Crown-of-thorns sea star *Acanthaster* cf. *solaris* has tissue-characteristic microbiomes with potential roles in health and reproduction. *Applied and Environmental Microbiology* 84(13). [DOI](https://doi.org/10.1128/AEM.00181-18)
+- Huggett MJ, Williamson JE, de Nys R, Kjelleberg S, Steinberg PD (2006). Larval settlement of the common Australian sea urchin *Heliocidaris erythrogramma* in response to bacteria from the surface of coralline algae. *Oecologia* 149:604–619. [DOI](https://doi.org/10.1007/s00442-006-0470-8)
 - Ibi K, Murakami T, Goda WM, et al. (2015). Prevalence of amyloid deposition in mature healthy chickens in the flock that previously had outbreaks of vaccine-associated amyloidosis. *Journal of Veterinary Medical Science* 77:1241–1245. [DOI](https://doi.org/10.1292/jvms.15-0029)
 - Ibler AEM, ElGhazaly M, Naylor KL, Bulgakova NA, F El-Khamisy S, Humphreys D (2019). Typhoid toxin exhausts the RPA response to DNA replication stress driving senescence and *Salmonella* infection. *Nature Communications* 10:4040. [DOI](https://doi.org/10.1038/s41467-019-12064-1)
 - Iizuka M, Tsuji M, Yamamoto T, et al. (2021). Activation-induced cytidine deaminase is a possible regulator of cross-talk between oocytes and granulosa cells through GDF-9 and SCF feedback system. *Scientific Reports* 11:3833. [DOI](https://doi.org/10.1038/s41598-021-83529-x)
@@ -1484,6 +1633,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Jeon KW (1972). Development of cellular dependence on infective organisms: micrurgical studies in amoebas. *Science* 176:1122–1123. [DOI](https://doi.org/10.1126/science.176.4039.1122)
 - Jing X, Behmer ST (2020). Insect sterol nutrition: physiological mechanisms, ecology, and applications. *Annual Review of Entomology* 65:251–271. [DOI](https://doi.org/10.1146/annurev-ento-011019-025017)
 - Jonsson T, Atwal JK, Steinberg S, et al. (2012). A mutation in *APP* protects against Alzheimer's disease and age-related cognitive decline. *Nature* 488:96–99. [DOI](https://doi.org/10.1038/nature11283)
+- Joshi SR (2018). Thyro-weight: unlocking the link between thyroid disorders and weight. *Journal of the Association of Physicians of India* 66(3):75–78. PMID 30341874; no DOI listed.
 - Kaletsky R, Moore RS, Sengupta T, et al. (2025). Molecular requirements for *C. elegans* transgenerational epigenetic inheritance of pathogen avoidance. *eLife* 14. [DOI](https://doi.org/10.7554/eLife.105673)
 - Kaletsky R, Moore RS, Vrla GD, et al. (2020). *C. elegans* interprets bacterial non-coding RNAs to learn pathogenic avoidance. *Nature* 586:445–451. [DOI](https://doi.org/10.1038/s41586-020-2699-5)
 - Kaminsky V, Lozano-Blasco A, et al. (2026). Prenatal maternal infection and risk of schizophrenia in offspring: a systematic review and meta-analysis. *Schizophrenia Research*. [DOI](https://doi.org/10.1016/j.schres.2026.11.014)
@@ -1501,8 +1651,11 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Kowarsky M, Camunas-Soler J, Kertesz M, et al. (2017). Numerous uncharacterized and highly divergent microbes which colonize humans are revealed by circulating cell-free DNA. *PNAS* 114:9623–9628. [DOI](https://doi.org/10.1073/pnas.1707009114)
 - Krashes MJ, Waddell S (2008). Rapid consolidation to a radish and protein synthesis-dependent long-term memory after single-session appetitive olfactory conditioning in *Drosophila*. *Journal of Neuroscience* 28:3103–3113. [DOI](https://doi.org/10.1523/JNEUROSCI.5333-07.2008)
 - Kumar DKV, Choi SH, Washicosky KJ, et al. (2016). Amyloid-β peptide protects against microbial infection in mouse and worm models of Alzheimer's disease. *Science Translational Medicine* 8:340ra72. [DOI](https://doi.org/10.1126/scitranslmed.aaf1059)
+- Küpper FC, Carpenter LJ, Leblanc C, et al. (2013). In vivo speciation studies and antioxidant properties of bromine in *Laminaria digitata* reinforce the significance of iodine accumulation for kelps. *Journal of Experimental Botany* 64:2653–2664. [DOI](https://doi.org/10.1093/jxb/ert110)
+- Küpper FC, Carpenter LJ, McFiggans GB, et al. (2008). Iodide accumulation provides kelp with an inorganic antioxidant impacting atmospheric chemistry. *Proceedings of the National Academy of Sciences* 105:6954–6958. [DOI](https://doi.org/10.1073/pnas.0709959105)
 - Landman WJM, Bogaard AEJM van den, Doornenbal P, Tooten PCJ, Elbers ARW, Gruys E (2000). Contamination of Marek's disease vaccine suspensions with *Enterococcus faecalis* and its possible role in amyloid arthropathy. *Avian Pathology* 29:21–25. [DOI](https://doi.org/10.1080/03079450094234)
 - Laska M, Genzel D, Wieser A (2005). The number of functional olfactory receptor genes and the relative size of olfactory brain structures are poor predictors of olfactory discrimination performance with enantiomers. *Chemical Senses* 30:171–175. [DOI](https://doi.org/10.1093/chemse/bji013)
+- Laudet V (2011). The origins and evolution of vertebrate metamorphosis. *Current Biology* 21:R726–R737. [DOI](https://doi.org/10.1016/j.cub.2011.07.030)
 - Lavelle MJ, Phillips GE, Fischer JW, et al. (2014). Mineral licks: motivational factors for visitation and accompanying disease risk at communal use sites of elk and deer. *Environmental Geochemistry and Health* 36:1049–1061. [DOI](https://doi.org/10.1007/s10653-014-9600-0)
 - Lee J, et al. (2025). Structurally diverse viral inhibitors converge on a shared mechanism to stall the antigen transporter TAP. *PNAS* 122:e2516676122. [DOI](https://doi.org/10.1073/pnas.2516676122)
 - Leitão-Gonçalves R, Carvalho-Santos Z, Francisco AP, et al. (2017). Commensal bacteria and essential amino acids control food choice behavior and reproduction. *PLoS Biology* 15:e2000862. [DOI](https://doi.org/10.1371/journal.pbio.2000862)
@@ -1518,10 +1671,13 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Luo Z-X, Yuan C-X, Meng Q-J, Ji Q (2011). A Jurassic eutherian mammal and divergence of marsupials and placentals. *Nature* 476:442–445. [DOI](https://doi.org/10.1038/nature10291)
 - López-Beltrán A, Botelho J, Iranzo J (2024). Dynamics of CRISPR-mediated virus-host interactions in the human gut microbiome. *The ISME Journal* 18(1). [DOI](https://doi.org/10.1093/ismejo/wrae134)
 - Mackin KA, Roy RA, Theobald DL (2014). An empirical test of convergent evolution in rhodopsins. *Molecular Biology and Evolution* 31:85–95. [DOI](https://doi.org/10.1093/molbev/mst171)
+- Maehre HK, Malde MK, Eilertsen KE, Elvevoll EO (2014). Characterization of protein, lipid and mineral contents in common Norwegian seaweeds and evaluation of their potential as food and feed. *Journal of the Science of Food and Agriculture* 94:3281–3290. [DOI](https://doi.org/10.1002/jsfa.6681)
+- Magloczky Z, Freund TF (1993). Selective neuronal death in the contralateral hippocampus following unilateral kainate injections into the CA3 subfield. *Neuroscience* 56:317–335. [DOI](https://doi.org/10.1016/0306-4522(93)90334-c)
 - Maire J, Vincent-Monégat C, Masson F, Zaidman-Rémy A, Heddi A (2018). An IMD-like pathway mediates both endosymbiont control and host immunity in the cereal weevil *Sitophilus* spp. *Microbiome* 6:6. [DOI](https://doi.org/10.1186/s40168-017-0397-9)
 - Majumdar A, Cesario WC, White-Grindley E, et al. (2012). Critical role of amyloid-like oligomers of *Drosophila* Orb2 in the persistence of memory. *Cell* 148:515–529. [DOI](https://doi.org/10.1016/j.cell.2012.01.004)
 - Mancuso K, Hauswirth WW, Li Q, et al. (2009). Gene therapy for red-green colour blindness in adult primates. *Nature* 461:784–787. [DOI](https://doi.org/10.1038/nature08401)
 - Mariconti M, Epis S, Gaibani P, et al. (2012). Humans parasitized by the hard tick *Ixodes ricinus* are seropositive to *Midichloria mitochondrii*: is *Midichloria* a novel pathogen, or just a marker of tick bite? *Pathogens and Global Health* 106:391–396. [DOI](https://doi.org/10.1179/2047773212Y.0000000050)
+- Marshall RA, Hamilton JTG, Dring MJ, Harper DB (2003). Do vesicle cells of the red alga *Asparagopsis* (*Falkenbergia* stage) play a role in bromocarbon production? *Chemosphere* 52:471–475. [DOI](https://doi.org/10.1016/S0045-6535(03)00197-8)
 - Martínez-Renau E, Mazorra-Alonso M, Ruiz-Castellano C, Martín-Vivaldi M, Martín-Platero AM, Barón MD, Soler JJ (2022). Microbial infection risk predicts antimicrobial potential of avian symbionts. *Frontiers in Microbiology* 13:1010961. [DOI](https://doi.org/10.3389/fmicb.2022.1010961)
 - Masson F, Zaidman-Rémy A, Heddi A (2016). Antimicrobial peptides and cell processes tracking endosymbiont dynamics. *Philosophical Transactions of the Royal Society B* 371:20150298. [DOI](https://doi.org/10.1098/rstb.2015.0298)
 - Matsuda H, Shi YB (2010). An essential and evolutionarily conserved role of protein arginine methyltransferase 1 for adult intestinal stem cells during postembryonic development. *Stem Cells* 28:2073–2083. [DOI](https://doi.org/10.1002/stem.529)
@@ -1531,6 +1687,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - McLarnon JG, Quastel DM (1988). A voltage clamp study of the glutamate responsive neuromuscular junction in *Drosophila melanogaster*. *Canadian Journal of Physiology and Pharmacology* 66:321–327. [DOI](https://doi.org/10.1139/y88-055)
 - Mead S, Stumpf MPH, Whitfield J, et al. (2003). Balancing selection at the prion protein gene consistent with prehistoric kurulike epidemics. *Science* 300:640–643. [DOI](https://doi.org/10.1126/science.1083320)
 - Mead S, Whitfield J, Poulter M, et al. (2008). Genetic susceptibility, evolution and the kuru epidemic. *Philosophical Transactions of the Royal Society B* 363:3741–3746. [DOI](https://doi.org/10.1098/rstb.2008.0087)
+- Miller AEM, Heyland A (2010). Endocrine interactions between plants and animals: implications of exogenous hormone sources for the evolution of hormone signaling. *General and Comparative Endocrinology* 166:455–461. [DOI](https://doi.org/10.1016/j.ygcen.2009.09.016)
 - Mirchandani C, Wang P, Jacobs J, et al. (2024). Mixed *Wolbachia* infections resolve rapidly during in vitro evolution. *PLoS Pathogens* 20:e1012149. [DOI](https://doi.org/10.1371/journal.ppat.1012149)
 - Misof B, Liu S, Meusemann K, et al. (2014). Phylogenomics resolves the timing and pattern of insect evolution. *Science* 346:763–767. [DOI](https://doi.org/10.1126/science.1257570)
 - Mitra R, Han R, Scott TJ, et al. (2026). Evolution of a core ribosomal innovation in octopus. *Current Biology* 36:4059–4068.e9. [DOI](https://doi.org/10.1016/j.cub.2026.07.008)
@@ -1542,15 +1699,21 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Nakayama Y, Kamiie J, Watanabe G, Suzuki K, Murakami T (2017). Spontaneous, experimentally induced, and transmissible AA amyloidosis in Japanese quail (*Coturnix japonica*). *Veterinary Pathology* 54:912–921. [DOI](https://doi.org/10.1177/0300985817723692)
 - Naylor R, Richardson SJ, McAllan BM (2008). Boom and bust: a review of the physiology of the marsupial genus *Antechinus*. *Journal of Comparative Physiology B* 178:545–562. [DOI](https://doi.org/10.1007/s00360-007-0250-8)
 - Niedźwiedzki G, Szrek P, Narkiewicz K, Narkiewicz M, Ahlberg PE (2010). Tetrapod trackways from the early Middle Devonian period of Poland. *Nature* 463:43–48. [DOI](https://doi.org/10.1038/nature08623)
+- Nielsen SJ, Harder T, Steinberg PD (2015). Sea urchin larvae decipher the epiphytic bacterial community composition when selecting sites for attachment and metamorphosis. *FEMS Microbiology Ecology* 91:1–9. [DOI](https://doi.org/10.1093/femsec/fiu011)
+- Nitschke U, Stengel DB (2015). A new HPLC method for the detection of iodine applied to natural samples of edible seaweeds and commercial seaweed food products. *Food Chemistry* 172:326–334. [DOI](https://doi.org/10.1016/j.foodchem.2014.09.030)
+- Nitschke U, Walsh P, McDaid J, Stengel DB (2018). Variability in iodine in temperate seaweeds and iodine accumulation kinetics of *Fucus vesiculosus* and *Laminaria digitata* (Phaeophyceae, Ochrophyta). *Journal of Phycology* 54:114–125. [DOI](https://doi.org/10.1111/jpy.12606)
 - Nomoto K, Takemoto T, Maeda M, et al. (1992). Conformational feature of neuroactive domoic acid: X-ray structural comparison with isodomoic acid A and alpha-kainic acid. *Biochemical and Biophysical Research Communications* 187:325–331. [DOI](https://doi.org/10.1016/s0006-291x(05)81496-2)
 - Notar JC, Meja B, Johnsen S (2022). Testing mechanisms of vision: sea urchin spine density does not correlate with vision-related environmental characteristics. *Integrative and Comparative Biology*. [DOI](https://doi.org/10.1093/icb/icac119)
+- Nunes N, Valente S, Ferraz S, Barreto MC, Pinheiro de Carvalho MAA (2018). Nutraceutical potential of *Asparagopsis taxiformis* (Delile) Trevisan extracts and assessment of a downstream purification strategy. *Heliyon* 4:e00957. [DOI](https://doi.org/10.1016/j.heliyon.2018.e00957)
 - Ogasawara M (2000). Overlapping expression of amphioxus homologs of the thyroid transcription factor-1 gene and thyroid peroxidase gene in the endostyle: insight into evolution of the thyroid gland. *Development Genes and Evolution* 210:231–242. [DOI](https://doi.org/10.1007/s004270050309)
 - Oh JJ, et al. (2024). The anti-apoptotic function of HSV-1 LAT in neuronal cell cultures but not its function during reactivation correlates with expression of two small non-coding RNAs. *PLoS Pathogens* 20:e1012307. [DOI](https://doi.org/10.1371/journal.ppat.1012307)
 - Okamura M, Kamijima Y, Miyamoto T, Tani H, Sasai K, Baba E (2001). Differences among six *Salmonella* serovars in abilities to colonize reproductive organs and to contaminate eggs in laying hens. *Avian Diseases* 45(1):61–69. PMID 11332500. *(No DOI located; cite by PMID.)*
 - Oldfield SC (1975). Surface fine structure of the globiferous pedicellariae of the regular echinoid, *Psammechinus miliaris* Gmelin. *Cell and Tissue Research* 162:377–385. [DOI](https://doi.org/10.1007/BF00220184)
+- Ong WY, Lu XR, Hu CY, Halliwell B (2000). Distribution of hydroxynonenal-modified proteins in the kainate-lesioned rat hippocampus: evidence that hydroxynonenal formation precedes neuronal cell death. *Free Radical Biology and Medicine* 28:1214–1221. [DOI](https://doi.org/10.1016/s0891-5849(00)00238-0)
 - Orr MT, Edelmann KH, Vieira J, Corey L, Raulet DH, Wilson CB (2005). Inhibition of MHC class I is a virulence factor in herpes simplex virus infection of mice. *PLoS Pathogens* 1:e7. [DOI](https://doi.org/10.1371/journal.ppat.0010007)
 - Panossian B, Kolp MR, Wu T, et al. (2026). Phenotypic divergence is driven by mobile genetic elements in a heritable insect symbiont. *PNAS* 123:e2607226123. [DOI](https://doi.org/10.1073/pnas.2607226123)
 - Pantry SN, Medveczky PG (2017). Latency, integration, and reactivation of human herpesvirus-6. *Viruses* 9:194. [DOI](https://doi.org/10.3390/v9070194)
+- Paris M, Laudet V (2008). The history of a developmental stage: metamorphosis in chordates. *Genesis* 46:657–672. [DOI](https://doi.org/10.1002/dvg.20443)
 - Pastuzyn ED, Day CE, Kearns RB, et al. (2018). The neuronal gene *Arc* encodes a repurposed retrotransposon Gag protein that mediates intercellular RNA transfer. *Cell* 172:275–288.e18. [DOI](https://doi.org/10.1016/j.cell.2017.12.024)
 - Petrakis V, et al. (2026). Real-world effectiveness and safety profile of recombinant zoster vaccine (RZV) among high-risk adult populations in Greece. *Virology* 614:111171. [DOI](https://doi.org/10.1016/j.virol.2026.111171)
 - Peyrache A, Seibt J (2020). A mechanism for learning with sleep spindles. *Philosophical Transactions of the Royal Society B* 375:20190230. [DOI](https://doi.org/10.1098/rstb.2019.0230)
@@ -1563,9 +1726,11 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Rana S, et al. (2021). Activation of epigenetic regulator KDM6B by *Salmonella* Typhimurium enables chronic infections. *Gut Microbes* 13:1986665. [DOI](https://doi.org/10.1080/19490976.2021.1986665)
 - Rasmussen TB, Manefield M, Andersen JB, et al. (2000). How *Delisea pulchra* furanones affect quorum sensing and swarming motility in *Serratia liquefaciens* MG1. *Microbiology* 146:3237–3244. [DOI](https://doi.org/10.1099/00221287-146-12-3237)
 - Redondo RL, Okuno H, Spooner PA, et al. (2010). Synaptic tagging and capture: differential role of distinct calcium/calmodulin kinases in protein synthesis-dependent long-term potentiation. *Journal of Neuroscience* 30:4981–4989. [DOI](https://doi.org/10.1523/JNEUROSCI.3140-09.2010)
+- Remaud S, Demeneix B (2019). Thyroid hormones regulate neural stem cell fate [in French]. *Biologie Aujourd'hui* 213:7–16. [DOI](https://doi.org/10.1051/jbio/2019007)
 - Rizvanovic A, Amundin M, Laska M (2013). Olfactory discrimination ability of Asian elephants (*Elephas maximus*) for structurally related odorants. *Chemical Senses* 38:107–118. [DOI](https://doi.org/10.1093/chemse/bjs097)
 - Robertson OH (1961). Prolongation of the life span of kokanee salmon (*Oncorhynchus nerka kennerlyi*) by castration before beginning of gonad development. *Proceedings of the National Academy of Sciences USA* 47:609–621. [DOI](https://doi.org/10.1073/pnas.47.4.609)
 - Rodríguez-Barreras R, Dominicci-Maura A, Tosado-Rodríguez EL, et al. (2023). The epibiotic microbiota of wild Caribbean sea urchin spines is species specific. *Microorganisms* 11(2). [DOI](https://doi.org/10.3390/microorganisms11020391)
+- Roleda MY, Skjermo J, Marfaing H, et al. (2018). Iodine content in bulk biomass of wild-harvested and cultivated edible seaweeds: inherent variations determine species-specific daily allowable consumption. *Food Chemistry* 254:333–339. [DOI](https://doi.org/10.1016/j.foodchem.2018.02.024)
 - Romero D, Aguilar C, Losick R, Kolter R (2010). Amyloid fibers provide structural integrity to *Bacillus subtilis* biofilms. *Proceedings of the National Academy of Sciences USA* 107:2230–2234. [DOI](https://doi.org/10.1073/pnas.0910560107)
 - Rook N, Letzner S, Packheiser J, Güntürkün O, Beste C (2023). Neuronal circuits within the homing pigeon hippocampal formation. *Journal of Comparative Neurology* 531:790–813. [DOI](https://doi.org/10.1002/cne.25462)
 - Russo V, Udroiu I, Cianfanelli V, et al. (2026). Conditional senescence and longevity mechanisms in early-branching metazoans: insights from *Hydra*. *Current Issues in Molecular Biology* 48(9):956. [DOI](https://doi.org/10.3390/cimb48090956)
@@ -1579,6 +1744,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Satterfield DA, Maerz JC, Altizer S (2015). Loss of migratory behaviour increases infection risk for a butterfly host. *Proceedings of the Royal Society B* 282:20141734. [DOI](https://doi.org/10.1098/rspb.2014.1734)
 - Schubert T, Adrian L, Sawers RG, Diekert G (2018). Organohalide respiratory chains: composition, topology and key enzymes. *FEMS Microbiology Ecology* 94:fiy035. [DOI](https://doi.org/10.1093/femsec/fiy035)
 - Schäberle TF, Schiefer A, Schmitz A, König GM, Hoerauf A, Pfarr K (2014). Corallopyronin A — a promising antibiotic for treatment of filariasis. *International Journal of Medical Microbiology* 304:72–78. [DOI](https://doi.org/10.1016/j.ijmm.2013.08.010)
+- Scott BW, Wojtowicz JM, Burnham WM (2000). Neurogenesis in the dentate gyrus of the rat following electroconvulsive shock seizures. *Experimental Neurology* 165:231–236. [DOI](https://doi.org/10.1006/exnr.2000.7458)
 - Sengupta T, St Ange J, Kaletsky R, et al. (2024). A natural bacterial pathogen of *C. elegans* uses a small RNA to induce transgenerational inheritance of learned avoidance. *PLoS Genetics* 20:e1011178. [DOI](https://doi.org/10.1371/journal.pgen.1011178)
 - Seto RJ, Brown R, Kaletsky R, et al. (2025). *C. elegans* transgenerational avoidance of *P. fluorescens* is mediated by the Pfs1 sRNA and *vab-1*. *Science Advances* 11:eadt3850. [DOI](https://doi.org/10.1126/sciadv.adt3850)
 - Shaw AK, Binning SA (2016). Migratory recovery from infection as a selective pressure for the evolution of migration. *The American Naturalist* 187:491–501. [DOI](https://doi.org/10.1086/685386)
@@ -1593,13 +1759,18 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Stecher B, Robbiani R, Walker AW, et al. (2007). *Salmonella enterica* serovar Typhimurium exploits inflammation to compete with the intestinal microbiota. *PLoS Biology* 5:2177–2189. [DOI](https://doi.org/10.1371/journal.pbio.0050244)
 - Steele MI, Moran NA (2021). Evolution of interbacterial antagonism in bee gut microbiota reflects host and symbiont diversification. *mSystems* 6:e00063-21. [DOI](https://doi.org/10.1128/mSystems.00063-21)
 - Steentjes A, Veldman KT, Mevius DJ, Landman WJM (2002). Molecular epidemiology of unilateral amyloid arthropathy in broiler breeders associated with *Enterococcus faecalis*. *Avian Pathology* 31:31–39. [DOI](https://doi.org/10.1080/03079450120106606)
+- Stefenoni HA, Räisänen SE, Cueva SF, et al. (2021). Effects of the macroalga *Asparagopsis taxiformis* and oregano leaves on methane emission, rumen fermentation, and lactational performance of dairy cows. *Journal of Dairy Science* 104:4157–4173. [DOI](https://doi.org/10.3168/jds.2020-19686)
 - Stocker MR, Nesbitt SJ, Kligman BT, et al. (2019). The earliest equatorial record of frogs from the Late Triassic of Arizona. *Biology Letters* 15:20180922. [DOI](https://doi.org/10.1098/rsbl.2018.0922)
 - Sullivan RJ, Hagen EH, Hammerstein P (2008). Revealing the paradox of drug reward in human evolution. *Proceedings of the Royal Society B* 275:1231–1241. [DOI](https://doi.org/10.1098/rspb.2007.1673)
 - Sun S, White RR, Fischer KE, Zhang Z, Austad SN, Vijg J (2020). Inducible aging in *Hydra oligactis* implicates sexual reproduction, loss of stem cells, and genome maintenance as major pathways. *GeroScience* 42:1119–1132. [DOI](https://doi.org/10.1007/s11357-020-00214-z)
 - Sun XH, et al. (2025). Human papillomavirus infection in males: implications for fertility, assisted reproductive outcomes, and vaccination strategies. *Virology Journal* 22:203. [DOI](https://doi.org/10.1186/s12985-025-02833-4)
 - Sutton MA, Ide J, Masters SE, et al. (2002). Interaction between amount and pattern of training in the induction of intermediate- and long-term memory for sensitization in *Aplysia*. *Learning & Memory* 9:29–40. [DOI](https://doi.org/10.1101/lm.44802)
+- Swanson RL, Marshall DJ, Steinberg PD (2007). Larval desperation and histamine: how simple responses can lead to complex changes in larval behaviour. *Journal of Experimental Biology* 210:3228–3235. [DOI](https://doi.org/10.1242/jeb.004192)
+- Swanson RL, Williamson JE, de Nys R, Kumar N, Bucknall MP, Steinberg PD (2004). Induction of settlement of larvae of the sea urchin *Holopneustes purpurascens* by histamine from a host alga. *Biological Bulletin* 206:161–172. [DOI](https://doi.org/10.2307/1543640)
 - Tanaka K, Zelenitsky DK, Therrien F (2015). Eggshell porosity provides insight on evolution of nesting in dinosaurs. *PLoS ONE* 10:e0142829. [DOI](https://doi.org/10.1371/journal.pone.0142829)
+- Taşkın E, Artis AS, Bitiktas S, Dolu N, Liman N, Süer C (2011). Experimentally induced hyperthyroidism disrupts hippocampal long-term potentiation in adult rats. *Neuroendocrinology* 94:218–227. [DOI](https://doi.org/10.1159/000328513)
 - Taylor MJ, Bandi C, Hoerauf A (2005). *Wolbachia* bacterial endosymbionts of filarial nematodes. *Advances in Parasitology* 60:245–284. [DOI](https://doi.org/10.1016/S0065-308X(05)60004-8)
+- Teas J, Pino S, Critchley A, Braverman LE (2004). Variability of iodine content in common commercially available edible seaweeds. *Thyroid* 14:836–841. [DOI](https://doi.org/10.1089/thy.2004.14.836)
 - Tebben J, Tapiolas DM, Motti CA, et al. (2011). Induction of larval metamorphosis of the coral *Acropora millepora* by tetrabromopyrrole isolated from a *Pseudoalteromonas* bacterium. *PLoS ONE* 6:e19082. [DOI](https://doi.org/10.1371/journal.pone.0019082)
 - Teitelbaum CS, Huang S, Hall RJ, Altizer S (2018). Migratory behaviour predicts greater parasite diversity in ungulates. *Proceedings of the Royal Society B* 285:20180089. [DOI](https://doi.org/10.1098/rspb.2018.0089)
 - Thiagarajan D, Saeed AM, Asem EK (1994). Mechanism of transovarian transmission of *Salmonella enteritidis* in laying hens. *Poultry Science* 73:89–98. [DOI](https://doi.org/10.3382/ps.0730089)
@@ -1611,6 +1782,8 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Tsai CJ, Sun Pan B (2012). Identification of sulfoglycolipid bioactivities and characteristic fatty acids of marine macroalgae. *Journal of Agricultural and Food Chemistry* 60:8404–8410. [DOI](https://doi.org/10.1021/jf302241d)
 - Ullrich-Lüter EM, Dupont S, Arboleda E, et al. (2011). Unique system of photoreceptors in sea urchin tube feet. *Proceedings of the National Academy of Sciences USA* 108:8367–8372. [DOI](https://doi.org/10.1073/pnas.1018495108)
 - Ungerfeld EM, Cancino-Padilla N (2026). Interaction of vitamin B12 with bromoform, other halogenated methane analogues, and *Asparagopsis* on methanogenesis in mixed ruminal cultures. *Animal* 20:101994. [DOI](https://doi.org/10.1016/j.animal.2026.101994)
+- Venturi S, Donati FM, Venturi A, Venturi M, Grossi L, Guidi A (2000). Role of iodine in evolution and carcinogenesis of thyroid, breast and stomach. *Advances in Clinical Pathology* 4:11–17. PMID 10936894; no DOI listed.
+- Venturi S, Venturi M (2009). Iodine in evolution of salivary glands and in oral health. *Nutrition and Health* 20:119–134. [DOI](https://doi.org/10.1177/026010600902000204)
 - Vigneron A, Masson F, Vallier A, et al. (2014). Insects recycle endosymbionts when the benefit is over. *Current Biology* 24:2267–2273. [DOI](https://doi.org/10.1016/j.cub.2014.07.065)
 - Voss G, Rosenthal JJC (2023). High-level RNA editing diversifies the coleoid cephalopod brain proteome. *Briefings in Functional Genomics* 22:525–532. [DOI](https://doi.org/10.1093/bfgp/elad034)
 - Walther DJ, Bader M (2003). A unique central tryptophan hydroxylase isoform. *Biochemical Pharmacology* 66:1673–1680. [DOI](https://doi.org/10.1016/s0006-2952(03)00556-2)
@@ -1628,9 +1801,12 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Winger BM, Auteri GG, Pegan TM, Weeks BC (2019). A long winter for the Red Queen: rethinking the evolution of seasonal migration. *Biological Reviews* 94:737–752. [DOI](https://doi.org/10.1111/brv.12476)
 - Winter SE, Thiennimitr P, Winter MG, et al. (2010). Gut inflammation provides a respiratory electron acceptor for *Salmonella*. *Nature* 467:426–429. [DOI](https://doi.org/10.1038/nature09415)
 - Wodinsky J (1977). Hormonal inhibition of feeding and death in octopus: control by optic gland secretion. *Science* 198:948–951. [DOI](https://doi.org/10.1126/science.198.4320.948)
+- Wolk CP (1968). Role of bromine in the formation of the refractile inclusions of the vesicle cells of the Bonnemaisoniaceae (Rhodophyta). *Planta* 78:371–378. [DOI](https://doi.org/10.1007/BF00387095)
 - Wood ML, et al. (2025). Inherited chromosomally integrated human herpesvirus 6: regional variation in prevalence, association with angina, and identification of ancestral haplotypes. *Journal of Virology*. [DOI](https://doi.org/10.1128/jvi.02160-24)
 - Wood ML, Veal CD, Neumann R, et al. (2021). Variation in human herpesvirus 6B telomeric integration, excision, and transmission between tissues and individuals. *eLife* 10:e70452. [DOI](https://doi.org/10.7554/eLife.70452)
 - Wozniak MA, Mee AP, Itzhaki RF (2009). Herpes simplex virus type 1 DNA is located within Alzheimer's disease amyloid plaques. *Journal of Pathology* 217:131–138. [DOI](https://doi.org/10.1002/path.2449)
+- Wrutniak-Cabello C, Carazo A, Casas F, Cabello G (2008). Triiodothyronine mitochondrial receptors: import and molecular mechanisms [in French]. *Journal de la Société de Biologie* 202:83–92. [DOI](https://doi.org/10.1051/jbio:2008010)
+- Wynen H, Taylor E, Heyland A (2022). Thyroid hormone-induced cell death in sea urchin metamorphic development. *Journal of Experimental Biology* 225:jeb244560. [DOI](https://doi.org/10.1242/jeb.244560)
 - Yan Q, Wu X, Zhou P, et al. (2022). HERV-W envelope triggers abnormal dopaminergic neuron process through DRD2/PP2A/AKT1/GSK3 for schizophrenia risk. *Viruses* 14:145. [DOI](https://doi.org/10.3390/v14010145)
 - Yang CY, Bialecka-Fornal M, Weatherwax C, et al. (2020). Encoding membrane-potential-based memory within a microbial community. *Cell Systems* 10:417–423.e3. [DOI](https://doi.org/10.1016/j.cels.2020.04.002)
 - Yang K, Xie K, Zhu Y-X, Huo S-M, Hoffmann A, Hong X-Y (2020). *Wolbachia* dominate *Spiroplasma* in the co-infected spider mite *Tetranychus truncatus*. *Insect Molecular Biology* 29:19–37. [DOI](https://doi.org/10.1111/imb.12607)
@@ -1643,4 +1819,5 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Yoshida K, Sanada-Morimura S, Huang S-H, Tokuda M (2019). Influences of two coexisting endosymbionts, CI-inducing *Wolbachia* and male-killing *Spiroplasma*, on the performance of their host *Laodelphax striatellus*. *Ecology and Evolution* 9:8214–8224. [DOI](https://doi.org/10.1002/ece3.5392)
 - Zaher H, Dantas RT, Hsiou AS, et al. (2022). The skull of *Sanajeh indicus*, a Cretaceous snake with an upper temporal bar, and the origin of ophidian wide-gaped feeding. *Zoological Journal of the Linnean Society* 197:656–697. [DOI](https://doi.org/10.1093/zoolinnean/zlac001)
 - Zhan X, Stamova B, Sharp FR (2018). Lipopolysaccharide associates with amyloid plaques, neurons and oligodendrocytes in Alzheimer's disease brain: a review. *Frontiers in Aging Neuroscience* 10:42. [DOI](https://doi.org/10.3389/fnagi.2018.00042)
+- Zhao M, Lang T, Patwary Z, et al. (2025). Insights into the red seaweed *Asparagopsis taxiformis* using an integrative multi-omics analysis. *Plants* 14:1523. [DOI](https://doi.org/10.3390/plants14101523)
 - Ziegenhorn MA (2016). Best dressed test: a study of the covering behavior of the collector urchin *Tripneustes gratilla*. *PLoS ONE* 11:e0153581. [DOI](https://doi.org/10.1371/journal.pone.0153581)

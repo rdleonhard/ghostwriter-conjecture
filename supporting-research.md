@@ -1106,7 +1106,7 @@ Claude checked insect physiology against the ladder on PubMed, reading abstracts
 
 - *The tree.* Insects and slugs sit on one branch of the two-sided animals and the backboned line on the other (*general knowledge*). The ladder now divides them where the standard tree does, so the disagreement recorded in section 29 no longer arises.
 - *Practicus.* The Hydra-like animal moves from Alchemist to Practicus. The ladder keeps six splits.
-- *Ros.* Ros are the Alchemist's descendants, so insects, slugs and worms are not Ros. The wording drafted in section 29, which names "a Hydra-like animal ancestral to all two-sided animals", is superseded and has to be redrafted before it is run.
+- *Ros.* Ros are the Alchemist's descendants, so insects, slugs and worms are not Ros. *On 1 January 2027 the author ruled that Ros is the crew and not the hull (section 41). Read this as: insects, slugs and worms are not hulls that carry Ros.* The wording drafted in section 29, which names "a Hydra-like animal ancestral to all two-sided animals", is superseded and has to be redrafted before it is run.
 - *Wolbachia.* The author's question in section 32, whether *Wolbachia* and the Ghost split before the Alchemist, is answered yes on this ladder.
 
 Starfish and sea urchins were added by Claude only because they are on the backboned side of the tree and have no iodine organ (*general knowledge*). No row of the animal column has been tested.
@@ -1682,7 +1682,53 @@ So the answer to the question as asked is no. The author's point that the Lower 
 
 **What his reading could still mean: Claude's suggestion†.** On the author's premises the Pros pass tools sideways and are not tied to one line of hulls. The ancestry of a hull does not fix the ancestry of its crew. What he sees in the cuttlefish could then be the Rosicrewship's descendants, or their tools, at work in a mollusc's hull. That can be checked: the same clade of bacterium found in a cuttlefish's brain and in the hippocampus of a backboned animal would show it. The bromine-making *Pseudoalteromonas* in the squid's egg gland is a hint and no more.
 
-**For the author to rule on.** Whether "Ros" names a line of hulls descended from the Alchemist, as worded on 28 December, or a crew that more than one kind of hull can carry.
+**For the author to rule on.** Whether "Ros" names a line of hulls descended from the Alchemist, as worded on 28 December, or a crew that more than one kind of hull can carry. *Ruled on the same day: see below.*
+
+### The author's ruling: Ros is the crew. And the crew that was eaten
+
+*Added later on 1 January 2027, in answer to the question just above. The message was dictated, and it is quoted in part. Names are spelled as the author spells them elsewhere.*
+
+**The ruling.** *The author:* "I'm glad you brought up that point about the Ros is the evolution of the crew, not the evolution of the whole." And at the end: "So to answer your question, Ros is the crew."
+
+So Ros names the crew: the Rosicrewship as it has evolved since, in whatever hull carries it. This replaces the wording of 28 December, "any lineage evolved from the Alchemist", where that was read as a line of hulls. Where sections 29, 35 and 40 say "the Ros" of the backboned animals, read "the hulls that carry Ros". The ruling of 28 December on the Alchemist is untouched: the Alchemist is still the hull in the line that leads to the backboned animals.
+
+**The idea.** *The author:* "you could imagine them snatching up a hull that contains the crew, you know, and then like them remaking the hull. So, you know, you could like imagine some kind of like more primitive form of the octopus or of you know, a cuttlefish, just having some kind of like tongue that comes out and snatches, you know, and then the crew is inside and it starts building."
+
+And: "the crew shows up and it starts making the hull with the tools it knows, you know, and especially if they have their old hull with them, you know, and they can just maybe splice up the DNA in the stomach and then start, you know, adding adaptations to the new hull."
+
+On why the cuttlefish suggests it: "adding features that don't even belong there". "Why does it have a toxin pouch? You know, it doesn't even use it like on anything really." And "several other adaptations that just look like they're almost pasted together."
+
+On the eye, he recalled Richard Dawkins's argument that the eye has been invented more than once, with the octopus as the example.
+
+**The steps, as Claude restates them.** (1) An early cephalopod catches and swallows a hull that carries Ros. (2) Ros is not digested. It settles in the new hull. (3) It builds on the new hull with the tools it already has. (4) It may also use the old hull's DNA, taken up in the stomach.
+
+**Where the author has said this before.** Steps 1 to 3 are the author's own account of the Cambrian in the book draft, chapter 11: a hull that eats another hull takes in that hull's crew, some of the newcomers settle, and crews mix. That chapter builds on a published proposal for single cells, that the first Yukes replaced their own genes with genes from the bacteria they ate ([Doolittle 1998](https://doi.org/10.1016/s0168-9525(98)01494-2)). What is new on 1 January is the particular case, the cephalopods, and step 4.
+
+**What the record holds.** The nearest cases are in sea slugs, which are molluscs and so relatives of the cuttlefish (*general knowledge*). None is in a cephalopod.
+
+- **A mollusc that keeps a working part of what it eats.** The sea slug *Elysia chlorotica* takes the plastids, the light-harvesting bodies, out of the alga it eats, keeps them working for months in the cells of its gut, and needs them to develop ([Bhattacharya et al. 2013](https://doi.org/10.1093/molbev/mst084)).
+- **A mollusc that wears its prey's weapons.** Aeolid sea slugs take the stinging capsules of the jelly relatives they eat and use them for their own defence. Lines that changed to other food lost the organ, at least three times ([Ekimova et al. 2022](https://doi.org/10.1186/s12983-022-00474-9)). This is a feature that "doesn't belong there", taken from prey.
+- **The timing.** Cephalopods arose in the Cambrian ([Kröger et al. 2011](https://doi.org/10.1002/bies.201100001), from fossils, embryos and molecular estimates), and the first backboned fish are in Lower Cambrian rock (Shu et al. 2003). The eater and the hull to be eaten were in the same seas.
+- **The diet.** Cephalopods are predators (Albertin et al. 2015).
+- **The eye.** The camera eye of the octopus and the camera eye of the backboned animals are the usual example of one device invented twice (*general knowledge*; Albertin et al. 2015 call the cephalopod eye "camera-like"). On the ruling above there is a third reading, which is Claude's†: one crew, two hulls, built twice.
+
+**Where the record does not match.**
+
+- **The egg.** This is the author's own requirement. A crew in the stomach changes nothing in the descendants until it, or its work, reaches the egg. In the one animal where that was looked for, it was not found: the egg DNA of *Elysia* shows no evidence of genes from the alga, although earlier studies had supported such a transfer. Pieces of algal DNA are in the adult's body and not in its germ line (Bhattacharya et al. 2013). Both sea slugs take their stolen parts again in every generation, by eating. So step 4 as worded, DNA spliced in the stomach, has a counter-case. Steps 1 to 3 do not depend on it, because a crew that reaches the egg gland travels with the egg (the consortium of Suria et al. 2020, above).
+- **The "toxin pouch".** Claude cannot tell which organ is meant. If the ink sac: the female's ink goes into the egg case (Cornet et al. 2015), and ink in escape is *general knowledge*. If the venom: the cuttlefish paralyses a crab with toxins from its saliva (Chichery & Chichery 1988). Either way the organ is in use.
+- **What the genome paper credits.** The octopus's core set of genes is broadly like that of other invertebrates, and its authors credit the novelties to a few expanded gene families and to rearrangement (Albertin et al. 2015). The abstract does not speak of genes from elsewhere, for or against.
+- **The hull was not empty.** The eater already had a hull and, on the conjecture, a crew. The idea needs Ros to join that crew or displace it.
+
+**Predictions, not yet worded.** Forms that could be run, for the author to choose between or replace†:
+
+1. "At least one of the cuttlefish's added features (the colour-changing skin, the ink sac, the cuttlebone, the eye) runs on a Protool."
+2. "The cuttlefish eye and the backboned eye share a Protool."
+3. "A bacterium of one clade lives in the egg gland or the brain of a cephalopod and in the hippocampus of a backboned animal."
+4. "The cephalopod genome holds genes whose nearest relatives are in the backboned line and not in other molluscs."
+
+Claude has searched none of them. It has *general knowledge* that bears on the first two, so it is not blind, and it will not say what it expects until a wording is agreed.
+
+**Not tested by anyone.** Whether a bacterium swallowed with prey ever takes up residence in a cephalopod's egg gland.†
 
 ### The prediction, not yet worded
 
@@ -1739,6 +1785,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Benton R, Dessimoz C, Moi D (2020). A putative origin of the insect chemosensory receptor superfamily in the last common eukaryotic ancestor. *eLife* 9. [DOI](https://doi.org/10.7554/eLife.62507)
 - Bernstein DI, Flechtner JB, McNeil LK, et al. (2019). Therapeutic HSV-2 vaccine decreases recurrent virus shedding and recurrent genital herpes disease. *Vaccine* 37:3443–3450. [DOI](https://doi.org/10.1016/j.vaccine.2019.05.009)
 - Bernstein DI, Wald A, Warren T, et al. (2017). Therapeutic vaccine for genital herpes simplex virus-2 infection: findings from a randomized trial. *Journal of Infectious Diseases* 215:856–864. [DOI](https://doi.org/10.1093/infdis/jix004)
+- Bhattacharya D, Pelletreau KN, Price DC, Sarver KE, Rumpho ME (2013). Genome analysis of *Elysia chlorotica* egg DNA provides no evidence for horizontal gene transfer into the germ line of this kleptoplastic mollusc. *Molecular Biology and Evolution* 30:1843–1852. [DOI](https://doi.org/10.1093/molbev/mst084)
 - Birk MA, Liscovitch-Brauer N, Dominguez MJ, et al. (2023). Temperature-dependent RNA editing in octopus extensively recodes the neural proteome. *Cell* 186:2544–2555.e13. [DOI](https://doi.org/10.1016/j.cell.2023.05.004)
 - Bocquet N, Prado de Carvalho L, Cartaud J, et al. (2007). A prokaryotic proton-gated ion channel from the nicotinic acetylcholine receptor family. *Nature* 445:116–119. [DOI](https://doi.org/10.1038/nature05371)
 - Brams M, Kusch J, Spurny R, et al. (2014). Family of prokaryote cyclic nucleotide-modulated ion channels. *Proceedings of the National Academy of Sciences USA* 111:7855–7860. [DOI](https://doi.org/10.1073/pnas.1401917111)
@@ -1789,6 +1836,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Dewan A, Pacifico R, Zhan R, et al. (2013). Non-redundant coding of aversive odours in the main olfactory pathway. *Nature* 497:486–489. [DOI](https://doi.org/10.1038/nature12114)
 - Di Fiore A, Nesca A, D'Armiento M (2012). Thyroid phylogeny: from seaweeds to man [in Italian]. *La Clinica Terapeutica* 163:e73–76. PMID 22555839; no DOI listed.
 - Dias BG, Ressler KJ (2014). Parental olfactory experience influences behavior and neural structure in subsequent generations. *Nature Neuroscience* 17:89–96. [DOI](https://doi.org/10.1038/nn.3594)
+- Doolittle WF (1998). You are what you eat: a gene transfer ratchet could account for bacterial genes in eukaryotic nuclear genomes. *Trends in Genetics* 14:307–311. [DOI](https://doi.org/10.1016/s0168-9525(98)01494-2)
 - dos Reis M, Inoue J, Hasegawa M, Asher RJ, Donoghue PCJ, Yang Z (2012). Phylogenomic datasets provide both precision and accuracy in estimating the timescale of placental mammal phylogeny. *Proceedings of the Royal Society B* 279:3491–3500. [DOI](https://doi.org/10.1098/rspb.2012.0683)
 - Dreosti E, Vendrell Llopis N, Carl M, Yaksi E, Wilson SW (2014). Left-right asymmetry is required for the habenulae to respond to both visual and olfactory stimuli. *Current Biology* 24:440–445. [DOI](https://doi.org/10.1016/j.cub.2014.01.016)
 - Drobnis EZ, Nangia AK (2017). Antimicrobials and male reproduction. *Advances in Experimental Medicine and Biology* 1034:131–161. [DOI](https://doi.org/10.1007/978-3-319-69535-8_10)
@@ -1799,6 +1847,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Egan K, Hook LM, Naughton A, Friedman HM, Awasthi S (2020). Vaccines to prevent genital herpes. *Translational Research* 220:138–152. [DOI](https://doi.org/10.1016/j.trsl.2020.03.004)
 - Eimer WA, Vijaya Kumar DK, Navalpur Shanmugam NK, et al. (2018). Alzheimer's disease-associated β-amyloid is rapidly seeded by Herpesviridae to protect against brain infection. *Neuron* 99:56–63.e3. [DOI](https://doi.org/10.1016/j.neuron.2018.06.030)
 - Eimer WA, Vijaya Kumar DK, Navalpur Shanmugam NK, et al. (2018). Erratum: Alzheimer's disease-associated β-amyloid is rapidly seeded by *Herpesviridae* to protect against brain infection. *Neuron* 100:1527–1532. [DOI](https://doi.org/10.1016/j.neuron.2018.11.043)
+- Ekimova IA, Vorobyeva OA, Mikhlina AL, et al. (2022). Nematocyst sequestration within the family Fionidae (Gastropoda: Nudibranchia) considering ecological properties and evolution. *Frontiers in Zoology* 19:29. [DOI](https://doi.org/10.1186/s12983-022-00474-9)
 - Emlet RB (2010). Morphological evolution of newly metamorphosed sea urchins: a phylogenetic and functional analysis. *Integrative and Comparative Biology* 50:571–588. [DOI](https://doi.org/10.1093/icb/icq073)
 - Engel MS, Grimaldi DA (2004). New light shed on the oldest insect. *Nature* 427:627–630. [DOI](https://doi.org/10.1038/nature02291)
 - Engel P, Vizcaino MI, Crawford JM (2015). Gut symbionts from distinct hosts exhibit genotoxic activity via divergent colibactin biosynthesis pathways. *Applied and Environmental Microbiology* 81:1502–1512. [DOI](https://doi.org/10.1128/AEM.03283-14)

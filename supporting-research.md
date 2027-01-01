@@ -1775,6 +1775,59 @@ Claude has not searched either. It has *general knowledge* of cuttlefish camoufl
 - Whether the bacteria of the egg gland, or any other bacterium, are found in the cephalopod brain.†
 - Whether a backward jet lowers the dose of a waterborne toxin reaching the eyes and brain.
 
+## 42. Infection as a hijack of the old system: the author's analogy
+
+*Recorded 1 January 2027.* This section records an analogy of the author's and sets it against what is already on this page. It follows from his ruling on the versions of the Ghost the same day (insects: *Wolbachia*; birds: *Salmonella*), in [MECHANISMS.md](MECHANISMS.md#versions-of-the-ghost-the-authors-ruling-of-1-january-2027), and from prediction P1 there. It does not repeat [section 9](#9-salmonella-what-it-does-to-eggs-and-what-it-cannot-do), which examined *Salmonella* as a rival of the proposed editor, or [section 20](#20-the-gut-flush-a-bacterium-that-makes-the-host-purge-its-own-microbiota), which recorded his prediction of the gut purge and the published work that met it. Both bear on this directly and are cited below. Nothing new was searched for the analogy itself; the papers cited were either already on this page or read as abstracts on the day.
+
+### The analogy, in the author's words
+
+*The author:* "Yeah, so we can see a situation in Ros descendants. To give an analogy: imagine a high security area, say area 51 for example, and someone shows credentials that look normal, then that someone enters a code that initiates a self destruct. From there he runs down to a hall where the mainframe USED to be kept and knocks three times which USED to open the door. He is then neutralized. What can we infer happened? Given no other information, we must assume that he knew how to hijack the OLD system. That's salmonella. It kind of knows how to hijack humans, but then a healthy immune system stops it. I think that's the ghost using its tricks to try to takeover the body: purge the status quo, signal the yukes, begin the hijacking. I think we often see these wars play out as infection."
+
+**The form of the argument.** An intruder performs a sequence of moves that do not work now. From that alone, infer a system they once worked on. Applied: the moves of an infection are the Ghost's own repertoire, used against a body that has changed its locks, and infection is what such an attempt looks like from outside.
+
+### The three moves, against the record
+
+**1. Purge the status quo.** Documented, and already recorded in section 20 as a prediction of his that published work met. *Salmonella* Typhimurium uses the inflammation it causes to clear the resident microbiota; an avirulent mutant that cannot trigger colitis is outcompeted, and the defect is reverted when inflammation is supplied from elsewhere, so inflammation is necessary and sufficient for overcoming colonisation resistance ([Stecher et al. 2007](https://doi.org/10.1371/journal.pbio.0050244)). The reactive oxygen of that inflammation converts luminal thiosulphate into tetrathionate, which *Salmonella* can respire and the fermenting residents cannot ([Winter et al. 2010](https://doi.org/10.1038/nature09415)). The self-destruct code, in the analogy's terms, is entered and it fires.
+
+**2. Credentials that look normal.** *Salmonella* carries two type III secretion systems that inject an array of proteins into the host cell, modulating actin dynamics, nuclear responses and endocytic trafficking. The review's own account of how they work is the analogy's first step almost word for word: many of them operate by faithful mimicry of host proteins, in some cases the result of convergent evolution ([Galán 2001](https://doi.org/10.1146/annurev.cellbio.17.1.53)).
+
+**3. Signal the Yukes, and reach for the controls.** Bacterial proteins that enter the host nucleus are a recognised family, named nucleomodulins. They interfere with transcription, chromatin remodelling, RNA splicing, and DNA replication and repair; a few bacteria enter the nucleus themselves; and the reviewers state that such attacks may have permanent genetic or long-term epigenetic effects on the host ([Bierne & Cossart 2012](https://doi.org/10.1111/j.1462-5822.2012.01758.x)). In the chicken, infection of the caecum changed methylation at thousands of genes, densest in the microRNA genes (Wang et al. 2020, section 9). So the hall is real and something knocks at it.
+
+**4. He is then neutralized.** Partly on record. In healthy wild songbirds *Salmonella* is mostly absent: 2.0 per cent of 1,990 apparently healthy birds in Norway, none of 364 house sparrows in Belgium, none in healthy migrating siskins in Switzerland (the three surveys are cited in MECHANISMS.md under P1). Against that, in the bird it is matched to it is not neutralized at all: *Salmonella* Pullorum persisted in the spleen and reproductive tract of chickens for over 40 weeks without disease, inside macrophages, and reached 6 per cent of laid eggs ([Wigley et al. 2001](https://doi.org/10.1128/IAI.69.12.7873-7879.2001); section 9).
+
+### Where the record does not match
+
+The first four points are section 9's findings, restated here because they bear on this analogy and not on the one section 9 was written for.
+
+- **Nothing reaches the genome.** No *Salmonella* effector binds host DNA and the organism encodes no histone-modifying enzyme. Where it changes host chromatin it does so by turning on a host enzyme, the demethylase KDM6B (Rana et al. 2021, section 9). The knock is at the door; nothing is shown going through it.
+- **Nothing places it in a germ cell,** in any animal.
+- **The DNase is in the wrong serovars.** The typhoid toxin's CdtB subunit is a DNase and is shown to damage host DNA, in serotype Typhi and in several nontyphoidal serotypes ([Miller & Wiedmann 2016](https://doi.org/10.1128/mBio.02109-16)). Enteritidis and Typhimurium, the serovars that get into eggs, do not carry it.
+- **The apparatus has a conventional pedigree.** The secretion system is an exaptation of the bacterial flagellum, acquired in at least two steps (Abby & Rocha 2012, section 9). On that reading the credentials were not issued by an older authority; they were built out of a propeller.
+- **The inference needs a premise that is not established, and a simpler rival is available.** To conclude "he knew the old system" the moves must be useless now. The simpler reading is that they are not useless: they are credentials for a different building. *Salmonella* Pullorum is matched to the chicken and succeeds there, including entry to the egg. A lineage matched to one host failing in another is host restriction, which is the field's ordinary account and needs no former system. The analogy is a way of reading a missing fit as evidence of an old fit, and on present evidence the fit is simply elsewhere.
+- **The intruder is often not neutralized.** In the analogy he is stopped, which is what makes the moves look antique. In the chicken he is not stopped; he is carried for most of a year and handed to the next generation.
+- **Timing.** The egg-associated serovars are recent, with most recent common ancestors placed in the medieval and modern periods (section 9). Whatever old system they might be knocking on, these particular lineages are not old.
+
+### What the analogy would need to be testable: Claude's note†
+
+The argument is a real form of argument: a vestige is inferred from behaviour that makes no sense against the present arrangement. Its premise, here, is that the moves bring the bacterium no benefit now. That premise is checkable and nobody appears to have checked it, because the field's question is what each effector does *for* the bacterium, not whether any of them does nothing. An effector conserved across the genus, expressed in infection, and with no measurable benefit in any current host would be the thing the analogy predicts. Claude has not searched for one.
+
+### The one version that is shown to write
+
+If *Wolbachia* is the insects' more primitive version, then the primitive version does leave sequence behind. *Wolbachia* DNA is present in the nuclear genomes of four insect and four nematode species, from under 500 base pairs to more than a megabase, and some of the inserted genes are transcribed in hosts that no longer carry the symbiont ([Dunning Hotopp et al. 2007](https://doi.org/10.1126/science.1142490); parent paper, sections 5 and 8). Two other bacteria are shown to mark a host genome: *Escherichia coli* carrying the *pks* island leaves a distinct mutational signature in human intestinal organoids, and the same signature is found in human colorectal cancer genomes ([Pleguezuelos-Manzano et al. 2020](https://doi.org/10.1038/s41586-020-2080-8)), and the honeybee gut symbiont makes the same genotoxin (section 7). None of that is design, and all of it is damage or insertion rather than authorship. But it sets the contrast sharply: for the insects' version there is sequence in host genomes to point at, and for *Salmonella* in birds there is none on record.
+
+### Not tested by anyone
+
+- *Salmonella* sequence in the nuclear genome of any bird, as *Wolbachia* sequence is in insects. Not searched. A candidate prediction, for the author to word first.
+- Any *Salmonella* effector shown to be conserved, expressed, and without benefit to the bacterium.
+- *Salmonella*, or any *Salmonella* protein, inside an avian germ cell.
+- Whether a bird carrying *Salmonella* is harder for a second strain to colonise, which is the defensive half left open in section 20.
+
+### For the author to rule on
+
+1. Whether "hijack" is a fifth relation beside add, strip, farm and write, or an attempt at add or write that failed. MECHANISMS.md does not yet have a place to file it.
+2. Whether the prediction on *Salmonella* sequence in bird genomes should be worded, and in what words.
+3. Whether the analogy is meant to cover infection generally, or only those infections whose agent is a relative of a known crew.
+
 ## How this page was made
 
 The literature below was located with PubMed and Europe PMC searches and verified against Crossref for author, year, title, journal and DOI before being written down. Every DOI on the page as it stood on 23 December 2026 was checked programmatically that day. Sections added after that date carry their own dates, and their sources were checked against PubMed when they were written. On 28 December 2026 the reference list was checked against the text, and four papers cited in the text but missing from the list were added. The same day all 170 DOIs on the page were resolved against Crossref and compared with the reference list by first author, year and title. Every one resolves to the paper cited, and every title in the list matches. Crossref records a published correction or erratum for two papers cited here whose corrections Claude has not read: Yano et al. 2015 and the curli paper in *PNAS* 2021. Two figures that could not be re-verified against a citation are flagged in place as unverified rather than cited. Full texts were read where openly available; where only an abstract was available, the claim drawn from it is limited to what the abstract states.
@@ -1823,6 +1876,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Brennan P, Kaba H, Keverne EB (1990). Olfactory recognition: a simple memory system. *Science* 250:1223–1226. [DOI](https://doi.org/10.1126/science.2147078)
 - Briani C, Dalla Torre C, Citton V, et al. (2013). Cobalamin deficiency: clinical picture and radiological findings. *Nutrients* 5:4521–4539. [DOI](https://doi.org/10.3390/nu5114521)
 - Brock DA, Douglas TE, Queller DC, Strassmann JE (2011). Primitive agriculture in a social amoeba. *Nature* 469:393–396. [DOI](https://doi.org/10.1038/nature09668)
+- Bierne H, Cossart P (2012). When bacteria target the nucleus: the emerging family of nucleomodulins. *Cellular Microbiology* 14:622-633. [DOI](https://doi.org/10.1111/j.1462-5822.2012.01758.x)
 - Brown CR, Brown MB, Roche EA (2017). Why come back home? Breeding-site fidelity varies with group size and parasite load in a colonial bird. *Animal Behaviour* 132:167–180. [DOI](https://doi.org/10.1016/j.anbehav.2017.08.009)
 - Brune A (2014). Symbiotic digestion of lignocellulose in termite guts. *Nature Reviews Microbiology* 12:168–180. [DOI](https://doi.org/10.1038/nrmicro3182)
 - Bueno APA, de Paiva JPQ, Corrêa MDS, et al. (2017). Corticosterone administration after a single-trial contextual fear conditioning does not influence the strength and specificity of recent and remote memory in rats. *Physiology & Behavior* 171:175–180. [DOI](https://doi.org/10.1016/j.physbeh.2017.01.011)
@@ -1872,6 +1926,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Drobnis EZ, Nangia AK (2017). Antimicrobials and male reproduction. *Advances in Experimental Medicine and Biology* 1034:131–161. [DOI](https://doi.org/10.1007/978-3-319-69535-8_10)
 - Du Y, Wang C, Zhang Y, Liu H (2025). Evolutionary origins and adaptive significance of A-to-I RNA editing in animals and fungi. *BioEssays* 47:e202400220. [DOI](https://doi.org/10.1002/bies.202400220)
 - Dubilier N, Bergin C, Lott C (2008). Symbiotic diversity in marine animals: the art of harnessing chemosynthesis. *Nature Reviews Microbiology* 6:725–740. [DOI](https://doi.org/10.1038/nrmicro1992)
+- Dunning Hotopp JC, Clark ME, Oliveira DCSG, et al. (2007). Widespread lateral gene transfer from intracellular bacteria to multicellular eukaryotes. *Science* 317:1753-1756. [DOI](https://doi.org/10.1126/science.1142490)
 - Dunsmoor JE, Murty VP, Davachi L, et al. (2015). Emotional learning selectively and retroactively strengthens memories for related events. *Nature* 520:345–348. [DOI](https://doi.org/10.1038/nature14106)
 - Durmaz Y, Monteiro M, Koru E, Bandarra N (2007). Concentration of sterols of *Porphyridium cruentum* biomass at stationary phase. *Pakistan Journal of Biological Sciences* 10:1144–1146. [DOI](https://doi.org/10.3923/pjbs.2007.1144.1146)
 - Egan K, Hook LM, Naughton A, Friedman HM, Awasthi S (2020). Vaccines to prevent genital herpes. *Translational Research* 220:138–152. [DOI](https://doi.org/10.1016/j.trsl.2020.03.004)
@@ -1894,6 +1949,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Froesch D (1979). Antigen-induced secretion in the optic gland of *Octopus vulgaris*. *Proceedings of the Royal Society of London B* 205:379–384. [DOI](https://doi.org/10.1098/rspb.1979.0071)
 - Früh K, Ahn K, Djaballah H, et al. (1995). A viral inhibitor of peptide transporters for antigen presentation. *Nature* 375:415–418. [DOI](https://doi.org/10.1038/375415a0)
 - Gainey DP, Shubin AV, Hunter CP (2025). Reported transgenerational responses to *Pseudomonas aeruginosa* in *Caenorhabditis elegans* are not robust. *eLife* 13:RP100254. [DOI](https://doi.org/10.7554/eLife.100254)
+- Galán JE (2001). *Salmonella* interactions with host cells: type III secretion at work. *Annual Review of Cell and Developmental Biology* 17:53-86. [DOI](https://doi.org/10.1146/annurev.cellbio.17.1.53)
 - Gantois I, Ducatelle R, Pasmans F, Haesebrouck F, Gast R, Humphrey TJ, Van Immerseel F (2009). Mechanisms of egg contamination by *Salmonella* Enteritidis. *FEMS Microbiology Reviews* 33:718–738. [DOI](https://doi.org/10.1111/j.1574-6976.2008.00161.x)
 - Garolla A, Pizzol D, Bertoldo A, Menegazzo M, Barzon L, Foresta C (2013). Sperm viral infection and male infertility: focus on HBV, HCV, HIV, HPV, HSV, HCMV, and AAV. *Journal of Reproductive Immunology* 100:20–29. [DOI](https://doi.org/10.1016/j.jri.2013.03.004)
 - Genise JF, Sarzetti LC (2011). Fossil cocoons associated with a dinosaur egg from Patagonia, Argentina. *Palaeontology* 54:815–823. [DOI](https://doi.org/10.1111/j.1475-4983.2011.01064.x)
@@ -1991,6 +2047,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Mead S, Stumpf MPH, Whitfield J, et al. (2003). Balancing selection at the prion protein gene consistent with prehistoric kurulike epidemics. *Science* 300:640–643. [DOI](https://doi.org/10.1126/science.1083320)
 - Mead S, Whitfield J, Poulter M, et al. (2008). Genetic susceptibility, evolution and the kuru epidemic. *Philosophical Transactions of the Royal Society B* 363:3741–3746. [DOI](https://doi.org/10.1098/rstb.2008.0087)
 - Mi S, Lee X, Li X, et al. (2000). Syncytin is a captive retroviral envelope protein involved in human placental morphogenesis. *Nature* 403:785–789. [DOI](https://doi.org/10.1038/35001608)
+- Miller RA, Wiedmann M (2016). The cytolethal distending toxin produced by nontyphoidal *Salmonella* serotypes Javiana, Montevideo, Oranienburg, and Mississippi induces DNA damage in a manner similar to that of serotype Typhi. *mBio* 7:e02109-16. [DOI](https://doi.org/10.1128/mBio.02109-16)
 - Miller AEM, Heyland A (2010). Endocrine interactions between plants and animals: implications of exogenous hormone sources for the evolution of hormone signaling. *General and Comparative Endocrinology* 166:455–461. [DOI](https://doi.org/10.1016/j.ygcen.2009.09.016)
 - Mirchandani C, Wang P, Jacobs J, et al. (2024). Mixed *Wolbachia* infections resolve rapidly during in vitro evolution. *PLoS Pathogens* 20:e1012149. [DOI](https://doi.org/10.1371/journal.ppat.1012149)
 - Misof B, Liu S, Meusemann K, et al. (2014). Phylogenomics resolves the timing and pattern of insect evolution. *Science* 346:763–767. [DOI](https://doi.org/10.1126/science.1257570)
@@ -2024,6 +2081,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Pastuzyn ED, Day CE, Kearns RB, et al. (2018). The neuronal gene *Arc* encodes a repurposed retrotransposon Gag protein that mediates intercellular RNA transfer. *Cell* 172:275–288.e18. [DOI](https://doi.org/10.1016/j.cell.2017.12.024)
 - Petrakis V, et al. (2026). Real-world effectiveness and safety profile of recombinant zoster vaccine (RZV) among high-risk adult populations in Greece. *Virology* 614:111171. [DOI](https://doi.org/10.1016/j.virol.2026.111171)
 - Peyrache A, Seibt J (2020). A mechanism for learning with sleep spindles. *Philosophical Transactions of the Royal Society B* 375:20190230. [DOI](https://doi.org/10.1098/rstb.2019.0230)
+- Pleguezuelos-Manzano C, Puschhof J, Rosendahl Huber A, et al. (2020). Mutational signature in colorectal cancer caused by genotoxic pks+ *E. coli*. *Nature* 580:269-273. [DOI](https://doi.org/10.1038/s41586-020-2080-8)
 - Prod'homme V, Tomasec P, Montag C, et al. (2012). Human cytomegalovirus UL40 signal peptide regulates cell surface expression of the NK cell ligands HLA-E and gpUL18. *Journal of Immunology* 188:2794–2804. [DOI](https://doi.org/10.4049/jimmunol.1102068)
 - Rabsch W, Hargis BM, Tsolis RM, Kingsley RA, Hinz K-H, Tschäpe H, Bäumler AJ (2000). Competitive exclusion of *Salmonella* Enteritidis by *Salmonella* Gallinarum in poultry. *Emerging Infectious Diseases* 6:443–448. [DOI](https://doi.org/10.3201/eid0605.000501)
 - Radolf JD, Strle K, Lemieux JE, Strle F (2021). Lyme disease in humans. *Current Issues in Molecular Biology* 42:333–384. [DOI](https://doi.org/10.21775/cimb.042.333)

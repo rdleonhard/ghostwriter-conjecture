@@ -269,6 +269,8 @@ A prediction is entered here once the author has worded it or chosen its wording
 
 **For the author to rule on.** Whether this goes into the Add table as a case in a hull with the Ghost. Claude has not filed it there, because every source treats it as an infection.
 
+**What came next.** On the same day the author gave an analogy for what an infection is: an intruder using the codes of a system that has changed. It is recorded, with what the record holds for each of its steps and where it does not match, in [section 42 of the supporting research](supporting-research.md#42-infection-as-a-hijack-of-the-old-system-the-authors-analogy).
+
 Candidates that have been raised and are not yet worded, none of them searched:
 
 - The steps listed under "Gaps left open" in section 40: jaws, limbs and going ashore, lungs, the shelled egg, feathers and flight, warm blood, hair, flowers and fruit, the large brain, speech. All but flowers and fruit are in hulls with a Ghost.

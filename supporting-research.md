@@ -1106,7 +1106,7 @@ Claude checked insect physiology against the ladder on PubMed, reading abstracts
 
 - *The tree.* Insects and slugs sit on one branch of the two-sided animals and the backboned line on the other (*general knowledge*). The ladder now divides them where the standard tree does, so the disagreement recorded in section 29 no longer arises.
 - *Practicus.* The Hydra-like animal moves from Alchemist to Practicus. The ladder keeps six splits.
-- *Ros.* Ros are the Alchemist's descendants, so insects, slugs and worms are not Ros. *On 1 January 2027 the author ruled that Ros is the crew and not the hull (section 41). Read this as: insects, slugs and worms are not hulls that carry Ros.* The wording drafted in section 29, which names "a Hydra-like animal ancestral to all two-sided animals", is superseded and has to be redrafted before it is run.
+- *Ros.* Ros are the Alchemist's descendants, so insects, slugs and worms are not Ros. *On 1 January 2027 the author confirmed his names of 21 December: the Ros are the Alchemist's lineage, and the Rosa Crew is their inherited crew (section 41).* The wording drafted in section 29, which names "a Hydra-like animal ancestral to all two-sided animals", is superseded and has to be redrafted before it is run.
 - *Wolbachia.* The author's question in section 32, whether *Wolbachia* and the Ghost split before the Alchemist, is answered yes on this ladder.
 
 Starfish and sea urchins were added by Claude only because they are on the backboned side of the tree and have no iodine organ (*general knowledge*). No row of the animal column has been tested.
@@ -1680,17 +1680,32 @@ This section records part of a message of 1 January 2027. The author asked three
 
 So the answer to the question as asked is no. The author's point that the Lower Cambrian is well after the Dread stands, and it applies to the fish.
 
-**What his reading could still mean: Claude's suggestion†.** On the author's premises the Pros pass tools sideways and are not tied to one line of hulls. The ancestry of a hull does not fix the ancestry of its crew. What he sees in the cuttlefish could then be the Rosicrewship's descendants, or their tools, at work in a mollusc's hull. That can be checked: the same clade of bacterium found in a cuttlefish's brain and in the hippocampus of a backboned animal would show it. The bromine-making *Pseudoalteromonas* in the squid's egg gland is a hint and no more.
+**What his reading could still mean: Claude's suggestion†.** On the author's premises the Pros pass tools sideways and are not tied to one line of hulls. The ancestry of a hull does not fix the ancestry of its crew. What he sees in the cuttlefish could then be the Rosa Crew's descendants, or their tools, at work in a mollusc's hull. That can be checked: the same clade of bacterium found in a cuttlefish's brain and in the hippocampus of a backboned animal would show it. The bromine-making *Pseudoalteromonas* in the squid's egg gland is a hint and no more.
 
-**For the author to rule on.** Whether "Ros" names a line of hulls descended from the Alchemist, as worded on 28 December, or a crew that more than one kind of hull can carry. *Ruled on the same day: see below.*
+**For the author to rule on.** Whether "Ros" names a line of hulls descended from the Alchemist, as worded on 28 December, or a crew that more than one kind of hull can carry. *Answered the same day: see below.*
 
-### The author's ruling: Ros is the crew. And the crew that was eaten
+### The names: a ruling given and withdrawn the same day
 
-*Added later on 1 January 2027, in answer to the question just above. The message was dictated, and it is quoted in part. Names are spelled as the author spells them elsewhere.*
+*Added later on 1 January 2027, in answer to the question just above. The messages were dictated and are quoted in part, with names spelled as the author spells them elsewhere.*
 
-**The ruling.** *The author:* "I'm glad you brought up that point about the Ros is the evolution of the crew, not the evolution of the whole." And at the end: "So to answer your question, Ros is the crew."
+**First.** *The author:* "So to answer your question, Ros is the crew."
 
-So Ros names the crew: the Rosicrewship as it has evolved since, in whatever hull carries it. This replaces the wording of 28 December, "any lineage evolved from the Alchemist", where that was read as a line of hulls. Where sections 29, 35 and 40 say "the Ros" of the backboned animals, read "the hulls that carry Ros". The ruling of 28 December on the Alchemist is untouched: the Alchemist is still the hull in the line that leads to the backboned animals.
+**Then, the same day,** Claude set out the record: on 21 December 2026 the author had named the Alchemist's lineage Rosicrewship, the Ros for short, and its inherited bacteria the Rosa Crew; on 28 December he had used Rosicrewship for the crew. *The author:* "I think I just like the name 'Ros' and keep using it when I mean something else. Honestly, all today I'm thinking I meant 'alchemist', like the cuttlefish perhaps became that. But it led to great discussion. And it does fit that the Rosa Crew ended up eaten and was able to redesign other hulls. Let's go back to the terminology of Dec 21."
+
+**The names that stand,** each in his words of 21 December as printed in [After the Red Dread](https://github.com/rdleonhard/after-the-red-dread):
+
+| Name | What it names | His words |
+|---|---|---|
+| The Alchemist | The hull that faced the Dread, attached to the red algae and ate them | "the alchemist attaches and eats" |
+| Rosicrewship, or the Ros | The Alchemist's lineage: the hulls descended from it | "Alchemist, and its lineage as Rosicrewship"; "the Ros (shorthand for Rosicrewship)" |
+| The Rosa Crew | The inherited bacteria of the Ros | "the Rosa Crew (refers specifically to the inherited crew of the Ros)" |
+| The Pho | Those that did not descend from the Alchemist | "the Pho, who didn't descend from the Alchemist" |
+
+Withdrawn: "Ros is the crew" (1 January 2027), and the two statements of 28 December 2026 that made Rosicrewship the crew. The ruling of 28 December on the Apothecary is a separate matter and stands.
+
+**How to read this section.** Where the author wrote "Ros" in his first message above, he has said he meant the Alchemist. Claude reads that as: the cuttlefish is a candidate for something the Alchemist's line became. The fossil order set out above still answers that reading. The idea that follows does not need it, because it has the cuttlefish's ancestor swallow the crew and not descend from the hull.
+
+### The crew that was eaten
 
 **The idea.** *The author:* "you could imagine them snatching up a hull that contains the crew, you know, and then like them remaking the hull. So, you know, you could like imagine some kind of like more primitive form of the octopus or of you know, a cuttlefish, just having some kind of like tongue that comes out and snatches, you know, and then the crew is inside and it starts building."
 
@@ -1700,7 +1715,7 @@ On why the cuttlefish suggests it: "adding features that don't even belong there
 
 On the eye, he recalled Richard Dawkins's argument that the eye has been invented more than once, with the octopus as the example.
 
-**The steps, as Claude restates them.** (1) An early cephalopod catches and swallows a hull that carries Ros. (2) Ros is not digested. It settles in the new hull. (3) It builds on the new hull with the tools it already has. (4) It may also use the old hull's DNA, taken up in the stomach.
+**The steps, as Claude restates them.** (1) An early cephalopod catches and swallows one of the Ros, with the Rosa Crew inside. (2) The Rosa Crew is not digested. It settles in the new hull. (3) It builds on the new hull with the tools it already has. (4) It may also use the old hull's DNA, taken up in the stomach.
 
 **Where the author has said this before.** Steps 1 to 3 are the author's own account of the Cambrian in the book draft, chapter 11: a hull that eats another hull takes in that hull's crew, some of the newcomers settle, and crews mix. That chapter builds on a published proposal for single cells, that the first Yukes replaced their own genes with genes from the bacteria they ate ([Doolittle 1998](https://doi.org/10.1016/s0168-9525(98)01494-2)). What is new on 1 January is the particular case, the cephalopods, and step 4.
 
@@ -1708,27 +1723,40 @@ On the eye, he recalled Richard Dawkins's argument that the eye has been invente
 
 - **A mollusc that keeps a working part of what it eats.** The sea slug *Elysia chlorotica* takes the plastids, the light-harvesting bodies, out of the alga it eats, keeps them working for months in the cells of its gut, and needs them to develop ([Bhattacharya et al. 2013](https://doi.org/10.1093/molbev/mst084)).
 - **A mollusc that wears its prey's weapons.** Aeolid sea slugs take the stinging capsules of the jelly relatives they eat and use them for their own defence. Lines that changed to other food lost the organ, at least three times ([Ekimova et al. 2022](https://doi.org/10.1186/s12983-022-00474-9)). This is a feature that "doesn't belong there", taken from prey.
-- **The timing.** Cephalopods arose in the Cambrian ([Kröger et al. 2011](https://doi.org/10.1002/bies.201100001), from fossils, embryos and molecular estimates), and the first backboned fish are in Lower Cambrian rock (Shu et al. 2003). The eater and the hull to be eaten were in the same seas.
+- **The timing.** Cephalopods arose in the Cambrian ([Kröger et al. 2011](https://doi.org/10.1002/bies.201100001), from fossils, embryos and molecular estimates), and the first backboned fish are in Lower Cambrian rock (Shu et al. 2003). The eater and the Ros to be eaten were in the same seas.
 - **The diet.** Cephalopods are predators (Albertin et al. 2015).
-- **The eye.** The camera eye of the octopus and the camera eye of the backboned animals are the usual example of one device invented twice (*general knowledge*; Albertin et al. 2015 call the cephalopod eye "camera-like"). On the ruling above there is a third reading, which is Claude's†: one crew, two hulls, built twice.
+- **The eye.** The camera eye of the octopus and the camera eye of the backboned animals are the usual example of one device invented twice (*general knowledge*; Albertin et al. 2015 call the cephalopod eye "camera-like"). On the idea above there is a third reading, which is Claude's†: one crew, two hulls, built twice.
 
 **Where the record does not match.**
 
 - **The egg.** This is the author's own requirement. A crew in the stomach changes nothing in the descendants until it, or its work, reaches the egg. In the one animal where that was looked for, it was not found: the egg DNA of *Elysia* shows no evidence of genes from the alga, although earlier studies had supported such a transfer. Pieces of algal DNA are in the adult's body and not in its germ line (Bhattacharya et al. 2013). Both sea slugs take their stolen parts again in every generation, by eating. So step 4 as worded, DNA spliced in the stomach, has a counter-case. Steps 1 to 3 do not depend on it, because a crew that reaches the egg gland travels with the egg (the consortium of Suria et al. 2020, above).
 - **The "toxin pouch".** Claude cannot tell which organ is meant. If the ink sac: the female's ink goes into the egg case (Cornet et al. 2015), and ink in escape is *general knowledge*. If the venom: the cuttlefish paralyses a crab with toxins from its saliva (Chichery & Chichery 1988). Either way the organ is in use.
 - **What the genome paper credits.** The octopus's core set of genes is broadly like that of other invertebrates, and its authors credit the novelties to a few expanded gene families and to rearrangement (Albertin et al. 2015). The abstract does not speak of genes from elsewhere, for or against.
-- **The hull was not empty.** The eater already had a hull and, on the conjecture, a crew. The idea needs Ros to join that crew or displace it.
+- **The hull was not empty.** The eater already had a hull and, on the conjecture, a crew. The idea needs the Rosa Crew to join that crew or displace it.
 
 **Predictions, not yet worded.** Forms that could be run, for the author to choose between or replace†:
 
 1. "At least one of the cuttlefish's added features (the colour-changing skin, the ink sac, the cuttlebone, the eye) runs on a Protool."
 2. "The cuttlefish eye and the backboned eye share a Protool."
-3. "A bacterium of one clade lives in the egg gland or the brain of a cephalopod and in the hippocampus of a backboned animal."
+3. "A bacterium of one clade lives in the egg gland or the vertical lobe of a cephalopod and in the hippocampus of a backboned animal."
 4. "The cephalopod genome holds genes whose nearest relatives are in the backboned line and not in other molluscs."
 
 Claude has searched none of them. It has *general knowledge* that bears on the first two, so it is not blind, and it will not say what it expects until a wording is agreed.
 
 **Not tested by anyone.** Whether a bacterium swallowed with prey ever takes up residence in a cephalopod's egg gland.†
+
+### The cuttlefish brain: the author's question
+
+*The author, 1 January 2027:* "Also, what is the cuttlefish's brain structure like? No hippocampus, I assume?"
+
+There is no hippocampus. The hippocampus is a part of the backboned brain (*general knowledge*). The cuttlefish has an organ that does the same kind of work and is built on the same plan of wiring.
+
+- **The layout.** A brain atlas of the dwarf cuttlefish, *Sepia bandensis*, identifies 32 lobes. The two optic lobes make up 75 per cent of the brain's volume. Chromatophore lobes hold the motor nerve cells that run directly to the colour sacs in the skin. A vertical lobe has been implicated in learning and memory ([Montague et al. 2023](https://doi.org/10.1016/j.cub.2023.06.007)).
+- **The vertical lobe.** J. Z. Young described its likeness in form to the hippocampus and cerebellum of mammals and to the mushroom body of insects. In octopus and cuttlefish its wiring is a network that fans out and then fans in, with connections that strengthen lastingly with use. The kinds of nerve cell, the signalling molecules, and the way the strengthening is brought about differ between species. The reviewers conclude that such networks may have evolved independently several times ([Shomrat et al. 2015](https://doi.org/10.1007/s00359-015-1023-6)).
+
+**What this means for the ladder of section 35.** The top grade there is named for the hippocampus. The cuttlefish does not hold it, and it has an organ of the same plan reached by another road.
+
+**On the eaten crew: Claude's note†.** One plan of wiring in two unrelated hulls is what a single crew building twice would leave. Different molecules doing the work in each species is what separate invention would leave. The papers cannot tell the two apart. Finding the crew would (prediction 3 above).
 
 ### The prediction, not yet worded
 
@@ -1967,6 +1995,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Mitra R, Han R, Scott TJ, et al. (2026). Evolution of a core ribosomal innovation in octopus. *Current Biology* 36:4059–4068.e9. [DOI](https://doi.org/10.1016/j.cub.2026.07.008)
 - Miura H, et al. (2025). Inherited chromosomally integrated HHV-6: diagnosis and clinical features. *Pediatric Infectious Disease Journal*. [DOI](https://doi.org/10.1097/INF.0000000000004890)
 - Moncada D, Viola H (2007). Induction of long-term memory by exposure to novelty requires protein synthesis: evidence for a behavioral tagging. *Journal of Neuroscience* 27:7476–7481. [DOI](https://doi.org/10.1523/JNEUROSCI.1083-07.2007)
+- Montague TG, Rieth IJ, Gjerswold-Selleck S, et al. (2023). A brain atlas for the camouflaging dwarf cuttlefish, *Sepia bandensis*. *Current Biology* 33:2794–2801. [DOI](https://doi.org/10.1016/j.cub.2023.06.007)
 - Moore RS, Kaletsky R, Lesnik C, et al. (2021). The role of the Cer1 transposon in horizontal transfer of transgenerational memory. *Cell* 184:4697–4712.e18. [DOI](https://doi.org/10.1016/j.cell.2021.07.022)
 - Moore RS, Kaletsky R, Murphy CT (2019). Piwi/PRG-1 Argonaute and TGF-β mediate transgenerational learned pathogenic avoidance. *Cell* 177:1827–1841.e12. [DOI](https://doi.org/10.1016/j.cell.2019.05.024)
 - Murdoch ME (2010). Onchodermatitis. *Current Opinion in Infectious Diseases* 23:124–131. [DOI](https://doi.org/10.1097/QCO.0b013e328336a256)
@@ -2030,6 +2059,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Shine R (2002). Reconstructing an adaptationist scenario: what selective forces favor the evolution of viviparity in montane reptiles? *The American Naturalist* 160:582–593. [DOI](https://doi.org/10.1086/342815)
 - Shinohara Y, Hosoya A, Yamasaki N, Ahmed H, Hattori S, Eguchi M, Yamaguchi S, Miyakawa T, Hirase H, Shigemoto R (2012). Right-hemispheric dominance of spatial memory in split-brain mice. *Hippocampus* 22:117–121. [DOI](https://doi.org/10.1002/hipo.20886)
 - Shipton OA, El-Gaby M, Apergis-Schoute J, Deisseroth K, Bannerman DM, Paulsen O, Kohl MM (2014). Left-right dissociation of hippocampal memory processes in mice. *Proceedings of the National Academy of Sciences* 111:15238–15243. [DOI](https://doi.org/10.1073/pnas.1405648111)
+- Shomrat T, Turchetti-Maia AL, Stern-Mentch N, Basil JA, Hochner B (2015). The vertical lobe of cephalopods: an attractive brain structure for understanding the evolution of advanced learning and memory systems. *Journal of Comparative Physiology A* 201:947–956. [DOI](https://doi.org/10.1007/s00359-015-1023-6)
 - Shu D-G, Conway Morris S, Han J, et al. (2003). Head and backbone of the Early Cambrian vertebrate *Haikouichthys*. *Nature* 421:526–529. [DOI](https://doi.org/10.1038/nature01264)
 - Si K, Lindquist S, Kandel ER (2003). A neuronal isoform of the *Aplysia* CPEB has prion-like properties. *Cell* 115:879–891. [DOI](https://doi.org/10.1016/s0092-8674(03)01020-1)
 - Siboni N, Abrego D, Seneca F, et al. (2012). Using bacterial extract along with differential gene expression in *Acropora millepora* larvae to decouple the processes of attachment and metamorphosis. *PLoS ONE* 7:e37774. [DOI](https://doi.org/10.1371/journal.pone.0037774)

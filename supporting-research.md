@@ -1569,11 +1569,29 @@ The parent paper, section 5, adds one more to the Security row: the enzyme that 
 
 ### Where the record does not match
 
-- **The later the lineage, the less stripping is on record.** The authors of the toxin paper say that documented transfers from bacteria to eukaryotes remain rare. In land plants the rate fell quickly in seed plants (Ma et al. 2022). The largest change on record at the base of the backboned animals is two doublings of the whole genome ([Dehal & Boore 2005](https://doi.org/10.1371/journal.pbio.0030314)), which is neither adding nor stripping. The eye protein is the only tool in the table that the backboned line is shown to have stripped from a Pro. So "mainly" is best supported among insects, worms, early plants and single-celled Yukes, and least supported among the Ros.
+- **The later the lineage, the less stripping is on record.** The authors of the toxin paper say that documented transfers from bacteria to eukaryotes remain rare. In land plants the rate fell quickly in seed plants (Ma et al. 2022). The largest change on record at the base of the backboned animals is two doublings of the whole genome ([Dehal & Boore 2005](https://doi.org/10.1371/journal.pbio.0030314)), which is neither adding nor stripping. The eye protein is the only tool in the table that the backboned line is shown to have stripped from a Pro. So "mainly" is best supported among insects, worms, early plants and single-celled Yukes, and least supported among the Ros. The author's question on this point, and the answer on his logic, follow this list.
 - **The donors are not all Pros.** Fungi supplied part of the beetle and nematode enzymes, a virus supplied the placental protein, and the insect survey counts all donors that are not animals.
 - **Rule 1 is shown in two rows only.** The termite and the milk rows show a harvest. Nothing else in the table shows who, if anyone, farms the hull.
 - **The explanations in the papers are the ordinary ones.** Each is read by its authors as selection acting on the host. "Adding" and "stripping" are the author's words for what they call symbiosis and horizontal gene transfer.
 - **Not checked.** That fungi on roots are an older and more widespread partner of plants than nodules is *general knowledge* here. Fungi are Yukes, so that partnership would sit outside rule 2 as worded.
+
+### Why the Ros strip least: the author's question, and the answer on his logic
+
+*Added later on 1 January 2027.* The first point under "Where the record does not match" says that stripping is least on record among the Ros. *The author's reply:* "Why would you think that is? Use my logic. What tool does Ros have?"
+
+The answer below was drafted by Claude† on the author's logic, at his prompt, and he asked for it to be added here. No search was run for it. The two papers it leans on were already on this page or in the parent paper.
+
+**The Ros have the Ghostwriter.** A crew that can write does not need to steal a finished gene. It copies the pattern and writes it into the hull in the hull's own hand, and that leaves no foreign gene to find. So rule 2 has a third arm for the Ros: add, strip, or **write**. "Mainly" then holds across the whole tree, with the method changing by grade.
+
+Three things in this section read differently on that answer.
+
+- **The two genome doublings.** They were entered above as neither adding nor stripping. The author, 24 December 2026, on the pattern maker from which he suggests the Ghost evolved: "The evolutionary trait would be copying patterns, learning where they go." Copying the whole genome twice and then editing the copies is that trait at full scale (Dehal & Boore 2005).
+- **The gradient.** The ladder of section 35 puts insects at Practicus, below the Alchemist. The author, 27 December 2026: "They would have a version of the Ghost, and they do in wolbachia" (section 32). If that version cannot write, its method is to cut and paste, and the insects are where the survey finds transferred genes in number, with moths and butterflies carrying the most (Li et al. 2022). Stripping is then what a lineage does when its engineer cannot write, and it fades on the way up to the Ros.†
+- **Strangers are kept out.** The author, 27 December 2026, on what the Ros came out of the Dread with: "Ros can process whatever the Dread throws at it" (section 32). A hull with that security, and a germline that only the engineer reaches, gives a passing Pro little chance to leave a gene behind.†
+
+The Ros do carry an editing tool of their own: the enzyme that cuts and rejoins DNA in immune cells, which derives from a mobile element ([Kapitonov & Jurka 2005](https://doi.org/10.1371/journal.pbio.0030181); parent paper, section 5).
+
+**What this does and does not settle: Claude's note.** This is the Authorship claim of the parent paper, and it is untested. As stated here it reads a missing trace as the mark of a better tool, so it cannot be checked by counting transferred genes. It needs a trace of its own. The one already on the record is test H1: the engineer found in place. The published authors read the genome doublings and the insect transfers without reference to any of this.
 
 ### Gaps left open, with nothing searched
 
@@ -1587,6 +1605,7 @@ For each, rule 2 says to look for a resident or a gene of bacterial ancestry at 
 2. Who does the stripping. In the seaweed case it is a member of the crew. In the eye it is the hull's own germline. Section 33 left the same point open.
 3. Whether stripping strangers and food, as in *Paulinella* and the mealybug, is what he means, or whether rule 2 needs the resident's own genes to move.
 4. Which of the open gaps to word first.
+5. Whether "write" stands as the third arm of rule 2 in those words, and whether a *Wolbachia* that strips but cannot write is what he means by the insects' version of the Ghost.
 
 ## How this page was made
 
@@ -1737,6 +1756,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Kaletsky R, Moore RS, Vrla GD, et al. (2020). *C. elegans* interprets bacterial non-coding RNAs to learn pathogenic avoidance. *Nature* 586:445–451. [DOI](https://doi.org/10.1038/s41586-020-2699-5)
 - Kalluraya CA, Weitzel AJ, Tsu BV, Daugherty MD (2023). Bacterial origin of a key innovation in the evolution of the vertebrate eye. *PNAS* 120:e2214815120. [DOI](https://doi.org/10.1073/pnas.2214815120)
 - Kaminsky V, Lozano-Blasco A, et al. (2026). Prenatal maternal infection and risk of schizophrenia in offspring: a systematic review and meta-analysis. *Schizophrenia Research*. [DOI](https://doi.org/10.1016/j.schres.2026.11.014)
+- Kapitonov VV, Jurka J (2005). RAG1 core and V(D)J recombination signal sequences were derived from Transib transposons. *PLoS Biology* 3:e181. [DOI](https://doi.org/10.1371/journal.pbio.0030181)
 - Keller A, Zhuang H, Chi Q, et al. (2007). Genetic variation in a human odorant receptor alters odour perception. *Nature* 449:468–472. [DOI](https://doi.org/10.1038/nature06162)
 - Keller LH, Benz CE, Schifferli DM, Eckroade RJ (1995). *Salmonella enteritidis* colonization of the reproductive tract and forming and freshly laid eggs of chickens. *Infection and Immunity* 63:2443–2449. [DOI](https://doi.org/10.1128/iai.63.7.2443-2449.1995)
 - Kelly MS, Barker MF, McKenzie JD, et al. (1995). The incidence and morphology of subcuticular bacteria in the echinoderm fauna of New Zealand. *Biological Bulletin* 189:91–105. [DOI](https://doi.org/10.2307/1542459)

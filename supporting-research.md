@@ -51,6 +51,9 @@ A note on model provenance, at the author's request: the main paper (`evolutiona
 - [35. Grades of the climb: a ladder from Neophyte to the hippocampus](#35-grades-of-the-climb-a-ladder-from-neophyte-to-the-hippocampus)
 - [36. Memory: sensors, the bark, and whether a learned smell is inherited](#36-memory-sensors-the-bark-and-whether-a-learned-smell-is-inherited)
 - [37. Guil: the Ghost and his dogs, and five predictions put to the record](#37-guil-the-ghost-and-his-dogs-and-five-predictions-put-to-the-record)
+- [38. Two bundles: the dogs sorted by trade, and the two sides of the brain](#38-two-bundles-the-dogs-sorted-by-trade-and-the-two-sides-of-the-brain)
+- [39. The iodine clock: what the thyroid is for, and the climb from larva to adult](#39-the-iodine-clock-what-the-thyroid-is-for-and-the-climb-from-larva-to-adult)
+- [40. After the Alchemist: a first pass at the rest of evolution, on two rules](#40-after-the-alchemist-a-first-pass-at-the-rest-of-evolution-on-two-rules)
 - [References](#references)
 
 ## 1. The hypothesis this entry was run on
@@ -1510,6 +1513,81 @@ This adds to the Memory passage of section 31, where the author's idea that the 
 
 No wording has been agreed for any of these. Claude has read the abstracts above, so it is not blind on the first two.
 
+## 40. After the Alchemist: a first pass at the rest of evolution, on two rules
+
+This section records an instruction of 1 January 2027 and Claude's first pass at carrying it out. The two rules are the author's. The arrangement, and every entry in the column headed "On the author's logic", are Claude's† and are offered for his ruling. They are not yet his claims. No prediction was worded or agreed before the search, so the published cases are support found afterwards and not a test. Papers were read as abstracts. None of them concerns this conjecture.
+
+It builds on the ladder of section 33, the halogen reaction of section 29 and the grades of section 35. Section 5 of the parent paper already sets out that genetic material crosses from microbes into hosts.
+
+### The author's instruction
+
+*The author:* "Using my logic and view, start filling out the rest of evolution. Yukes are farmed. Innovation mainly comes from adding Pros and/or stripping them of their tools. Start filling in the gaps."
+
+### The two rules, and what each leaves behind
+
+1. **Yukes are farmed.** A body is kept because something lives on it. For any new kind of body the first question is who keeps it, and what they take.
+2. **Innovation comes mainly from adding Pros, or from stripping them of their tools.** In the terms of section 33, adding is partner, domesticate and absorb. Stripping is dissect, which ends in transform.
+
+Each leaves a different trace, and that is what makes the rules usable.†
+
+- **Add** leaves a resident: a Pro living in or on the hull, handed down or picked up afresh, doing a job the hull cannot do.
+- **Strip** leaves a gene: a working gene in the host's own genome whose nearest relatives are in bacteria.
+- **Farm** leaves a harvest: something the hull makes or gathers that it cannot itself use, and a resident that lives on it.
+
+A fourth kind of change leaves none of these: the hull's own genes rearranged from inside. That is the Authorship claim of the parent paper. "Mainly" in the author's wording leaves room for it, and this section does not address it.
+
+### The rules where they can be watched at work
+
+- **A second plastid, still young.** The amoeba *Paulinella chromatophora* holds a photosynthetic body that began as a cyanobacterium, much more recently than the plastid of plants. As the resident lost genes, the host's nucleus gained at least 229 genes from bacteria. About a quarter of them came from the resident. The rest came from various other bacteria, and many fill gaps in the resident's pathways. The authors suggest that eating bacteria may be a major driver of such transfers ([Nowack et al. 2016](https://doi.org/10.1073/pnas.1608016113)). In the author's terms: one Pro added, and many more stripped.
+- **The Red's own tools, taken within recorded history.** The enzymes that digest porphyran, a sulphated sugar of the red alga *Porphyra* (nori), were first characterised in a marine bacterium. Genes for them are also found in a gut bacterium isolated from Japanese individuals. They are frequent in gut samples from the Japanese population and absent from the North American data examined. The authors propose that seaweed, eaten with the marine bacteria on it, was the route ([Hehemann et al. 2010](https://doi.org/10.1038/nature08937)). In the author's terms: a hull began to eat the Red, and a member of its crew stripped the tool from a Pro that lives on the Red. The human genome gained nothing. The innovation is in the crew.
+
+### The map
+
+Order is rough, and no dates are given. "Kind" uses the three traces above.
+
+| Step | On the author's logic† | Kind | On record |
+|---|---|---|---|
+| **Sight in the backboned line** | A part for the eye was taken from a Pro | Strip | The protein that shuttles retinoids between cell types in the vertebrate eye began as a bacterial peptidase gene. It was acquired before living vertebrates diverged, then duplicated and put to new use ([Kalluraya et al. 2023](https://doi.org/10.1073/pnas.2214815120)) |
+| **The sea squirt's coat** | A hull that sits still took a Pro's wall-making tool | Strip | Sea squirts are the only animals that make cellulose. Their enzyme is most similar to those of bacteria, fungi and a social amoeba, and it restored cellulose-making to a mutant bacterium lacking its own. The authors take this to support acquisition by horizontal transfer ([Matthysse et al. 2004](https://doi.org/10.1073/pnas.0303623101)). Sea squirts hold the Adeptus Major row of section 35 |
+| **Security** | The weapons Pros made against each other were taken and turned on Pros. The author, 24 December 2026: "security that developed into an immune response" | Strip | Bacteria inject cell-wall-destroying toxins into rival bacteria. Genes for these toxins have passed into eukaryotes on at least six occasions and been kept for hundreds of millions of years. In a tick, one of them limits the bacterium of Lyme disease ([Chou et al. 2015](https://doi.org/10.1038/nature13965)) |
+| **Plants go ashore** | The soil's Pros supplied the tools for living dry | Strip | Two gene families that raise resistance to stress in land plants, drying out above all, were gained from soil bacteria in the common ancestor of land plants and their nearest algal relatives ([Cheng et al. 2019](https://doi.org/10.1016/j.cell.2019.10.019)). A survey found two major episodes of transfer into the plant line, one early and one at the origin of land plants, with most of those genes kept since ([Ma et al. 2022](https://doi.org/10.1016/j.molp.2022.02.001)) |
+| **Nitrogen from the air** | The hull builds quarters for a Pro that can fix nitrogen | Add | Root nodules house rhizobia or the bacterium *Frankia*. Non-nodulating relatives have lost the key genes in parallel, which raises the possibility that nodules arose once and were lost in many descendants ([van Velzen et al. 2018](https://doi.org/10.1073/pnas.1721395115)) |
+| **Living on sap** | A food too poor to live on, made good by an inherited Pro | Add, then strip | The aphid's bacterium *Buchnera* passes through the eggs, and neither partner can reproduce alone. It keeps the genes for the amino acids the aphid needs and has lost those for the ones it does not ([Shigenobu et al. 2000](https://doi.org/10.1038/35024074)). In a mealybug the resident bacterium holds a second bacterium inside it, and the insect's own genome carries at least 22 working genes from several other bacteria ([Husnik et al. 2013](https://doi.org/10.1016/j.cell.2013.05.040)) |
+| **Eating leaf and wood with one's own enzymes** | The tools for breaking a plant wall were stripped from the Pros and fungi that rot plants | Strip | In beetles, wall-digesting enzymes came from bacteria and fungi, and both origins of specialised plant-feeding coincide with their first appearance ([McKenna et al. 2019](https://doi.org/10.1073/pnas.1909655116)). Plant parasitism arose at least three times in nematodes, each time with genes from bacteria and fungi ([Haegeman et al. 2011](https://doi.org/10.1094/MPMI-03-11-0055)). Across 218 insect genomes, 1,410 genes arrived by 741 transfers from donors that are not animals. Male moths lacking one of them court less ([Li et al. 2022](https://doi.org/10.1016/j.cell.2022.06.014)) |
+| **Eating wood with a crew** | The hull gathers the wood and the crew eats it | Farm | Termites digest wood through bacteria, archaea and microbial Yukes in the gut, and also live on what those residents make ([Brune 2014](https://doi.org/10.1038/nrmicro3182)). The cow is the same arrangement (section 29) |
+| **The dark sea floor** | Where there is no light, the hull houses a Pro that lives on chemistry | Add | Animals of at least seven phyla host chemosynthetic bacteria. The partnerships arose on multiple occasions ([Dubilier et al. 2008](https://doi.org/10.1038/nrmicro1992)) |
+| **Milk** | The mother's hull feeds the infant's crew | Farm | The gut of a breast-fed infant is often dominated by bifidobacteria. One of them targets molecules in milk that have no food value to the newborn, and carries a 43-kilobase gene cluster predicted to act on milk sugars ([Sela et al. 2008](https://doi.org/10.1073/pnas.0809584105)) |
+| **Carrying the young inside** | A tool was taken, though not from a Pro | Strip, from a virus | The protein that fuses cells in the human placenta is the envelope gene of a retrovirus lodged in the genome ([Mi et al. 2000](https://doi.org/10.1038/35001608)). The author's account of why the egg moved inside is in section 1 |
+
+The parent paper, section 5, adds one more to the Security row: the enzyme that cuts and rejoins DNA in immune cells came from a mobile element of animals.
+
+### What the cases have in common: Claude's reading†
+
+- **A new food is usually the prize.** Sap, leaf, wood, nitrogen from the air, the chemistry of the sea floor, milk and seaweed are each a food that was out of reach until a Pro, or a Pro's tool, was brought in. That is the last turn of the wheel: innovation, then new food.
+- **The Pro that is kept is not the Pro that is stripped.** In *Paulinella* three quarters of the transferred genes came from bacteria other than the resident. In the mealybug none came from the resident. Section 33 has "transform" as the resident's own genes moving to the host. On these two cases, keeping and stripping are separate: the resident is kept and reduced, and the tools are taken from passers-by and from food.
+- **The same tool is taken more than once.** The toxin genes were taken on at least six occasions. Plant-wall enzymes were taken twice in beetles and again in each line of plant-parasitic nematodes. The bacterial gene family behind the eye protein entered other eukaryotes separately. On the author's logic this is what a common stock of finished tools looks like from the taking side.
+
+### Where the record does not match
+
+- **The later the lineage, the less stripping is on record.** The authors of the toxin paper say that documented transfers from bacteria to eukaryotes remain rare. In land plants the rate fell quickly in seed plants (Ma et al. 2022). The largest change on record at the base of the backboned animals is two doublings of the whole genome ([Dehal & Boore 2005](https://doi.org/10.1371/journal.pbio.0030314)), which is neither adding nor stripping. The eye protein is the only tool in the table that the backboned line is shown to have stripped from a Pro. So "mainly" is best supported among insects, worms, early plants and single-celled Yukes, and least supported among the Ros.
+- **The donors are not all Pros.** Fungi supplied part of the beetle and nematode enzymes, a virus supplied the placental protein, and the insect survey counts all donors that are not animals.
+- **Rule 1 is shown in two rows only.** The termite and the milk rows show a harvest. Nothing else in the table shows who, if anyone, farms the hull.
+- **The explanations in the papers are the ordinary ones.** Each is read by its authors as selection acting on the host. "Adding" and "stripping" are the author's words for what they call symbiosis and horizontal gene transfer.
+- **Not checked.** That fungi on roots are an older and more widespread partner of plants than nodules is *general knowledge* here. Fungi are Yukes, so that partnership would sit outside rule 2 as worded.
+
+### Gaps left open, with nothing searched
+
+Jaws. Limbs, and the backboned animals going ashore. Lungs. The shelled egg. Feathers and flight. Warm blood. Hair. Flowers and fruit. The large brain. Speech.
+
+For each, rule 2 says to look for a resident or a gene of bacterial ancestry at the step, and rule 1 says to ask who is fed. Claude ran no search on any of them for this section, so that the wording of each prediction can be agreed first. Claude has *general knowledge* of these subjects and is not blind.
+
+### For the author to rule on
+
+1. Whether a tool taken from a virus or a fungus counts under rule 2, or only a tool taken from a Pro.
+2. Who does the stripping. In the seaweed case it is a member of the crew. In the eye it is the hull's own germline. Section 33 left the same point open.
+3. Whether stripping strangers and food, as in *Paulinella* and the mealybug, is what he means, or whether rule 2 needs the resident's own genes to move.
+4. Which of the open gaps to word first.
+
 ## How this page was made
 
 The literature below was located with PubMed and Europe PMC searches and verified against Crossref for author, year, title, journal and DOI before being written down. Every DOI on the page as it stood on 23 December 2026 was checked programmatically that day. Sections added after that date carry their own dates, and their sources were checked against PubMed when they were written. On 28 December 2026 the reference list was checked against the text, and four papers cited in the text but missing from the list were added. The same day all 170 DOIs on the page were resolved against Crossref and compared with the reference list by first author, year and title. Every one resolves to the paper cited, and every title in the list matches. Crossref records a published correction or erratum for two papers cited here whose corrections Claude has not read: Yano et al. 2015 and the curli paper in *PNAS* 2021. Two figures that could not be re-verified against a citation are flagged in place as unverified rather than cited. Full texts were read where openly available; where only an abstract was available, the claim drawn from it is limited to what the abstract states.
@@ -1557,6 +1635,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Briani C, Dalla Torre C, Citton V, et al. (2013). Cobalamin deficiency: clinical picture and radiological findings. *Nutrients* 5:4521–4539. [DOI](https://doi.org/10.3390/nu5114521)
 - Brock DA, Douglas TE, Queller DC, Strassmann JE (2011). Primitive agriculture in a social amoeba. *Nature* 469:393–396. [DOI](https://doi.org/10.1038/nature09668)
 - Brown CR, Brown MB, Roche EA (2017). Why come back home? Breeding-site fidelity varies with group size and parasite load in a colonial bird. *Animal Behaviour* 132:167–180. [DOI](https://doi.org/10.1016/j.anbehav.2017.08.009)
+- Brune A (2014). Symbiotic digestion of lignocellulose in termite guts. *Nature Reviews Microbiology* 12:168–180. [DOI](https://doi.org/10.1038/nrmicro3182)
 - Bueno APA, de Paiva JPQ, Corrêa MDS, et al. (2017). Corticosterone administration after a single-trial contextual fear conditioning does not influence the strength and specificity of recent and remote memory in rats. *Physiology & Behavior* 171:175–180. [DOI](https://doi.org/10.1016/j.physbeh.2017.01.011)
 - Bunker ME, Elliott G, Heyer-Gray H, Martin MO, Arnold AE, Weiss SL (2021). Vertically transmitted microbiome protects eggs from fungal infection and egg failure. *Animal Microbiome* 3:43. [DOI](https://doi.org/10.1186/s42523-021-00104-5)
 - Burgos JS, Ramirez C, Sastre I, Valdivieso F (2006). ICP47 mediates viral neuroinvasiveness by induction of TAP protein following intravenous inoculation of herpes simplex virus type 1 in mice. *Journal of NeuroVirology* 12:420–427. [DOI](https://doi.org/10.1080/13550280601009546)
@@ -1572,9 +1651,11 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Chekan JR, McKinnie SMK, Moore ML, Poplawski SG, Michael TP, Moore BS (2019). Scalable biosynthesis of the seaweed neurochemical, kainic acid. *Angewandte Chemie International Edition* 58:8454–8457. [DOI](https://doi.org/10.1002/anie.201902910)
 - Chen GQ, Cui C, Mayer ML, Gouaux E (1999). Functional characterization of a potassium-selective prokaryotic glutamate receptor. *Nature* 402:817–821. [DOI](https://doi.org/10.1038/45568)
 - Chen WY, Peng XL, Deng QS, Chen MJ, Du JL, Zhang BB (2019). Role of olfactorily responsive neurons in the right dorsal habenula-ventral interpeduncular nucleus pathway in food-seeking behaviors of larval zebrafish. *Neuroscience* 404:259–267. [DOI](https://doi.org/10.1016/j.neuroscience.2019.01.057)
+- Cheng S, Xian W, Fu Y, et al. (2019). Genomes of subaerial Zygnematophyceae provide insights into land plant evolution. *Cell* 179:1057–1067.e14. [DOI](https://doi.org/10.1016/j.cell.2019.10.019)
 - Chernet BT, Levin M (2014). Transmembrane voltage potential of somatic cells controls oncogene-mediated tumorigenesis at long-range. *Oncotarget* 5:3287–3306. [DOI](https://doi.org/10.18632/oncotarget.1935)
 - Chess MM, Foley S, Ettensohn CA (2025). Horizontal transfer of *msp130* genes and the evolution of metazoan biocalcification. *Genome Biology and Evolution* 17(2). [DOI](https://doi.org/10.1093/gbe/evaf028)
 - Chhadva P, Lee T, Sarantopoulos CD, et al. (2015). Human tear serotonin levels correlate with symptoms and signs of dry eye. *Ophthalmology* 122:1675–1680. [DOI](https://doi.org/10.1016/j.ophtha.2015.04.010)
+- Chou S, Daugherty MD, Peterson SB, et al. (2015). Transferred interbacterial antagonism genes augment eukaryotic innate immune function. *Nature* 518:98–101. [DOI](https://doi.org/10.1038/nature13965)
 - Choudhary B, Khandwal D, Gupta NK, Patel J, Mishra A (2023). Nutrient composition, physicobiochemical analyses, oxidative stability and antinutritional assessment of abundant tropical seaweeds from the Arabian Sea. *Plants* 12:2302. [DOI](https://doi.org/10.3390/plants12122302)
 - Contopoulos-Ioannidis DG, Gianniki M, Ai-Nhi Truong A, Montoya JG (2022). Toxoplasmosis and schizophrenia: a systematic review and meta-analysis of prevalence and associations and future directions. *Psychiatric Research and Clinical Practice* 4:48–60. [DOI](https://doi.org/10.1176/appi.prcp.20210041)
 - Cook MI, Beissinger SR, Toranzos GA, Arendt WJ (2005). Incubation reduces microbial growth on eggshells and the opportunity for trans-shell infection. *Ecology Letters* 8:532–537. [DOI](https://doi.org/10.1111/j.1461-0248.2005.00748.x)
@@ -1588,6 +1669,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - DasGupta S, Waddell S (2008). Learned odor discrimination in *Drosophila* without combinatorial odor maps in the antennal lobe. *Current Biology* 18:1668–1674. [DOI](https://doi.org/10.1016/j.cub.2008.08.071)
 - Davis EW, Tabima JF, Weisberg AJ, et al. (2018). Evolution of the U.S. Biological Select Agent *Rathayibacter toxicus*. *mBio* 9(4). [DOI](https://doi.org/10.1128/mBio.01280-18)
 - De Buck J, Van Immerseel F, Haesebrouck F, Ducatelle R (2004). Tubular glands of the isthmus are the predominant colonization site of *Salmonella* Enteritidis in the upper oviduct of laying hens. *Poultry Science* 83:352–358. [DOI](https://doi.org/10.1093/ps/83.3.352)
+- Dehal P, Boore JL (2005). Two rounds of whole genome duplication in the ancestral vertebrate. *PLoS Biology* 3:e314. [DOI](https://doi.org/10.1371/journal.pbio.0030314)
 - Del Bel Belluz L, Guidi R, Pateras IS, et al. (2016). The typhoid toxin promotes host survival and the establishment of a persistent asymptomatic infection. *PLoS Pathogens* 12:e1005528. [DOI](https://doi.org/10.1371/journal.ppat.1005528)
 - Dewan A, Pacifico R, Zhan R, et al. (2013). Non-redundant coding of aversive odours in the main olfactory pathway. *Nature* 497:486–489. [DOI](https://doi.org/10.1038/nature12114)
 - Di Fiore A, Nesca A, D'Armiento M (2012). Thyroid phylogeny: from seaweeds to man [in Italian]. *La Clinica Terapeutica* 163:e73–76. PMID 22555839; no DOI listed.
@@ -1596,6 +1678,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Dreosti E, Vendrell Llopis N, Carl M, Yaksi E, Wilson SW (2014). Left-right asymmetry is required for the habenulae to respond to both visual and olfactory stimuli. *Current Biology* 24:440–445. [DOI](https://doi.org/10.1016/j.cub.2014.01.016)
 - Drobnis EZ, Nangia AK (2017). Antimicrobials and male reproduction. *Advances in Experimental Medicine and Biology* 1034:131–161. [DOI](https://doi.org/10.1007/978-3-319-69535-8_10)
 - Du Y, Wang C, Zhang Y, Liu H (2025). Evolutionary origins and adaptive significance of A-to-I RNA editing in animals and fungi. *BioEssays* 47:e202400220. [DOI](https://doi.org/10.1002/bies.202400220)
+- Dubilier N, Bergin C, Lott C (2008). Symbiotic diversity in marine animals: the art of harnessing chemosynthesis. *Nature Reviews Microbiology* 6:725–740. [DOI](https://doi.org/10.1038/nrmicro1992)
 - Dunsmoor JE, Murty VP, Davachi L, et al. (2015). Emotional learning selectively and retroactively strengthens memories for related events. *Nature* 520:345–348. [DOI](https://doi.org/10.1038/nature14106)
 - Durmaz Y, Monteiro M, Koru E, Bandarra N (2007). Concentration of sterols of *Porphyridium cruentum* biomass at stationary phase. *Pakistan Journal of Biological Sciences* 10:1144–1146. [DOI](https://doi.org/10.3923/pjbs.2007.1144.1146)
 - Egan K, Hook LM, Naughton A, Friedman HM, Awasthi S (2020). Vaccines to prevent genital herpes. *Translational Research* 220:138–152. [DOI](https://doi.org/10.1016/j.trsl.2020.03.004)
@@ -1626,9 +1709,11 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Graham ER, Fay SA, Davey A, Sanders RW (2013). Intracapsular algae provide fixed carbon to developing embryos of the salamander *Ambystoma maculatum*. *Journal of Experimental Biology* 216:452–459. [DOI](https://doi.org/10.1242/jeb.076711)
 - Grossnickle DM, Smith SM, Wilson GP (2019). Untangling the multiple ecological radiations of early mammals. *Trends in Ecology & Evolution* 34:936–949. [DOI](https://doi.org/10.1016/j.tree.2019.05.008)
 - Guidi R, Levi L, Rouf SF, Puiac S, Rhen M, Frisan T (2016). Bacterial genotoxin functions as immune-modulator and promotes host survival. *Microbial Cell* 3:355–357. [DOI](https://doi.org/10.15698/mic2016.08.520)
+- Haegeman A, Jones JT, Danchin EGJ (2011). Horizontal gene transfer in nematodes: a catalyst for plant parasitism? *Molecular Plant-Microbe Interactions* 24:879–887. [DOI](https://doi.org/10.1094/MPMI-03-11-0055)
 - Halem HA, Cherry JA, Baum MJ (2001). Central forebrain Fos responses to familiar male odours are attenuated in recently mated female mice. *European Journal of Neuroscience* 13:389–399. [PubMed](https://pubmed.ncbi.nlm.nih.gov/11168544/)
 - Halimi H, et al. (2025). The roles of functional bacterial amyloids in neurological physiology and pathophysiology: pros and cons for neurodegeneration. *Microbial Pathogenesis* 200:107363. [DOI](https://doi.org/10.1016/j.micpath.2025.107363)
 - Hardie J, Leckstein P (2007). Antibiotics, primary symbionts and wing polyphenism in three aphid species. *Insect Biochemistry and Molecular Biology* 37:886–890. [DOI](https://doi.org/10.1016/j.ibmb.2007.05.005)
+- Hehemann J-H, Correc G, Barbeyron T, et al. (2010). Transfer of carbohydrate-active enzymes from marine bacteria to Japanese gut microbiota. *Nature* 464:908–912. [DOI](https://doi.org/10.1038/nature08937)
 - Heller A (2008). Apoptosis-inducing high NO concentrations are not sustained either in nascent or in developed cancers. *ChemMedChem* 3:1493–1499. [DOI](https://doi.org/10.1002/cmdc.200800257)
 - Herhold HW, Davis SR, Millena RJA, Eichert A, Markee A, Grimaldi DA (2026). Convergence of alimentary air inflation and adult non-feeding in insects, and possible adaptive functions. *PLoS ONE* 21:e0351543. [DOI](https://doi.org/10.1371/journal.pone.0351543)
 - Herrera-Rincon C, Paré JF, Martyniuk CJ, et al. (2020). An in vivo brain-bacteria interface: the developing brain as a key regulator of innate immunity. *NPJ Regenerative Medicine* 5:2. [DOI](https://doi.org/10.1038/s41536-020-0087-2)
@@ -1637,6 +1722,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Hoffman EA, Rowe TB (2018). Jurassic stem-mammal perinates and the origin of mammalian reproduction and growth. *Nature* 561:104–108. [DOI](https://doi.org/10.1038/s41586-018-0441-3)
 - Holzer G, Roux N, Laudet V (2017). Evolution of ligands, receptors and metabolizing enzymes of thyroid signaling. *Molecular and Cellular Endocrinology* 459:5–13. [DOI](https://doi.org/10.1016/j.mce.2017.03.021)
 - Hosokawa T, Koga R, Kikuchi Y, Meng XY, Fukatsu T (2010). *Wolbachia* as a bacteriocyte-associated nutritional mutualist. *PNAS* 107:769–774. [DOI](https://doi.org/10.1073/pnas.0911476107)
+- Husnik F, Nikoh N, Koga R, et al. (2013). Horizontal gene transfer from diverse bacteria to an insect genome enables a tripartite nested mealybug symbiosis. *Cell* 153:1567–1578. [DOI](https://doi.org/10.1016/j.cell.2013.05.040)
 - Høj L, Levy N, Baillie BK, et al. (2018). Crown-of-thorns sea star *Acanthaster* cf. *solaris* has tissue-characteristic microbiomes with potential roles in health and reproduction. *Applied and Environmental Microbiology* 84(13). [DOI](https://doi.org/10.1128/AEM.00181-18)
 - Huggett MJ, Williamson JE, de Nys R, Kjelleberg S, Steinberg PD (2006). Larval settlement of the common Australian sea urchin *Heliocidaris erythrogramma* in response to bacteria from the surface of coralline algae. *Oecologia* 149:604–619. [DOI](https://doi.org/10.1007/s00442-006-0470-8)
 - Ibi K, Murakami T, Goda WM, et al. (2015). Prevalence of amyloid deposition in mature healthy chickens in the flock that previously had outbreaks of vaccine-associated amyloidosis. *Journal of Veterinary Medical Science* 77:1241–1245. [DOI](https://doi.org/10.1292/jvms.15-0029)
@@ -1649,6 +1735,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Joshi SR (2018). Thyro-weight: unlocking the link between thyroid disorders and weight. *Journal of the Association of Physicians of India* 66(3):75–78. PMID 30341874; no DOI listed.
 - Kaletsky R, Moore RS, Sengupta T, et al. (2025). Molecular requirements for *C. elegans* transgenerational epigenetic inheritance of pathogen avoidance. *eLife* 14. [DOI](https://doi.org/10.7554/eLife.105673)
 - Kaletsky R, Moore RS, Vrla GD, et al. (2020). *C. elegans* interprets bacterial non-coding RNAs to learn pathogenic avoidance. *Nature* 586:445–451. [DOI](https://doi.org/10.1038/s41586-020-2699-5)
+- Kalluraya CA, Weitzel AJ, Tsu BV, Daugherty MD (2023). Bacterial origin of a key innovation in the evolution of the vertebrate eye. *PNAS* 120:e2214815120. [DOI](https://doi.org/10.1073/pnas.2214815120)
 - Kaminsky V, Lozano-Blasco A, et al. (2026). Prenatal maternal infection and risk of schizophrenia in offspring: a systematic review and meta-analysis. *Schizophrenia Research*. [DOI](https://doi.org/10.1016/j.schres.2026.11.014)
 - Keller A, Zhuang H, Chi Q, et al. (2007). Genetic variation in a human odorant receptor alters odour perception. *Nature* 449:468–472. [DOI](https://doi.org/10.1038/nature06162)
 - Keller LH, Benz CE, Schifferli DM, Eckroade RJ (1995). *Salmonella enteritidis* colonization of the reproductive tract and forming and freshly laid eggs of chickens. *Infection and Immunity* 63:2443–2449. [DOI](https://doi.org/10.1128/iai.63.7.2443-2449.1995)
@@ -1676,6 +1763,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Leitão-Gonçalves R, Carvalho-Santos Z, Francisco AP, et al. (2017). Commensal bacteria and essential amino acids control food choice behavior and reproduction. *PLoS Biology* 15:e2000862. [DOI](https://doi.org/10.1371/journal.pbio.2000862)
 - Lesné S, Koh MT, Kotilinek L, et al. (2006). A specific amyloid-β protein assembly in the brain impairs memory. *Nature* 440:352–357. Retracted 2024. [DOI](https://doi.org/10.1038/nature04533)
 - Lesné S, Koh MT, Kotilinek L, et al. (2024). Retraction note: A specific amyloid-β protein assembly in the brain impairs memory. *Nature* 631:240. [DOI](https://doi.org/10.1038/s41586-024-07691-8)
+- Li Y, Liu Z, Liu C, et al. (2022). HGT is widespread in insects and contributes to male courtship in lepidopterans. *Cell* 185:2975–2987.e10. [DOI](https://doi.org/10.1016/j.cell.2022.06.014)
 - Liff CW, Ayman YR, Jaeger ECB, et al. (2026). Fear conditioning biases olfactory sensory neuron frequencies across generations. *eLife* 12:RP92882. [DOI](https://doi.org/10.7554/eLife.92882)
 - Lindoo SJ, Noodén LD (1977). Studies on the behavior of the senescence signal in Anoka soybeans. *Plant Physiology* 59:1136–1140. [DOI](https://doi.org/10.1104/pp.59.6.1136)
 - Link CD (2021). Is there a brain microbiome? *Neuroscience Insights* 16:26331055211018709. [DOI](https://doi.org/10.1177/26331055211018709)
@@ -1685,6 +1773,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Lopes G, Sousa C, Bernardo J, et al. (2011). Sterol profiles in 18 macroalgae of the Portuguese coast. *Journal of Phycology* 47:1210–1218. [DOI](https://doi.org/10.1111/j.1529-8817.2011.01028.x)
 - Luo Z-X, Yuan C-X, Meng Q-J, Ji Q (2011). A Jurassic eutherian mammal and divergence of marsupials and placentals. *Nature* 476:442–445. [DOI](https://doi.org/10.1038/nature10291)
 - López-Beltrán A, Botelho J, Iranzo J (2024). Dynamics of CRISPR-mediated virus-host interactions in the human gut microbiome. *The ISME Journal* 18(1). [DOI](https://doi.org/10.1093/ismejo/wrae134)
+- Ma J, Wang S, Zhu X, et al. (2022). Major episodes of horizontal gene transfer drove the evolution of land plants. *Molecular Plant* 15:857–871. [DOI](https://doi.org/10.1016/j.molp.2022.02.001)
 - Mackin KA, Roy RA, Theobald DL (2014). An empirical test of convergent evolution in rhodopsins. *Molecular Biology and Evolution* 31:85–95. [DOI](https://doi.org/10.1093/molbev/mst171)
 - Maehre HK, Malde MK, Eilertsen KE, Elvevoll EO (2014). Characterization of protein, lipid and mineral contents in common Norwegian seaweeds and evaluation of their potential as food and feed. *Journal of the Science of Food and Agriculture* 94:3281–3290. [DOI](https://doi.org/10.1002/jsfa.6681)
 - Magloczky Z, Freund TF (1993). Selective neuronal death in the contralateral hippocampus following unilateral kainate injections into the CA3 subfield. *Neuroscience* 56:317–335. [DOI](https://doi.org/10.1016/0306-4522(93)90334-c)
@@ -1697,12 +1786,15 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Martínez-Renau E, Mazorra-Alonso M, Ruiz-Castellano C, Martín-Vivaldi M, Martín-Platero AM, Barón MD, Soler JJ (2022). Microbial infection risk predicts antimicrobial potential of avian symbionts. *Frontiers in Microbiology* 13:1010961. [DOI](https://doi.org/10.3389/fmicb.2022.1010961)
 - Masson F, Zaidman-Rémy A, Heddi A (2016). Antimicrobial peptides and cell processes tracking endosymbiont dynamics. *Philosophical Transactions of the Royal Society B* 371:20150298. [DOI](https://doi.org/10.1098/rstb.2015.0298)
 - Matsuda H, Shi YB (2010). An essential and evolutionarily conserved role of protein arginine methyltransferase 1 for adult intestinal stem cells during postembryonic development. *Stem Cells* 28:2073–2083. [DOI](https://doi.org/10.1002/stem.529)
+- Matthysse AG, Deschet K, Williams M, et al. (2004). A functional cellulose synthase from ascidian epidermis. *PNAS* 101:986–991. [DOI](https://doi.org/10.1073/pnas.0303623101)
 - McCall AS, Cummings CF, Bhave G, Vanacore R, Page-McCaw A, Hudson BG (2014). Bromine is an essential trace element for assembly of collagen IV scaffolds in tissue development and architecture. *Cell* 157:1380–1392. [DOI](https://doi.org/10.1016/j.cell.2014.05.009)
 - McGaugh JL (2004). The amygdala modulates the consolidation of memories of emotionally arousing experiences. *Annual Review of Neuroscience* 27:1–28. [DOI](https://doi.org/10.1146/annurev.neuro.27.070203.144157)
 - McIntyre CK, Power AE, Roozendaal B, McGaugh JL (2003). Role of the basolateral amygdala in memory consolidation. *Annals of the New York Academy of Sciences* 985:273–293. [DOI](https://doi.org/10.1111/j.1749-6632.2003.tb07088.x)
+- McKenna DD, Shin S, Ahrens D, et al. (2019). The evolution and genomic basis of beetle diversity. *PNAS* 116:24729–24737. [DOI](https://doi.org/10.1073/pnas.1909655116)
 - McLarnon JG, Quastel DM (1988). A voltage clamp study of the glutamate responsive neuromuscular junction in *Drosophila melanogaster*. *Canadian Journal of Physiology and Pharmacology* 66:321–327. [DOI](https://doi.org/10.1139/y88-055)
 - Mead S, Stumpf MPH, Whitfield J, et al. (2003). Balancing selection at the prion protein gene consistent with prehistoric kurulike epidemics. *Science* 300:640–643. [DOI](https://doi.org/10.1126/science.1083320)
 - Mead S, Whitfield J, Poulter M, et al. (2008). Genetic susceptibility, evolution and the kuru epidemic. *Philosophical Transactions of the Royal Society B* 363:3741–3746. [DOI](https://doi.org/10.1098/rstb.2008.0087)
+- Mi S, Lee X, Li X, et al. (2000). Syncytin is a captive retroviral envelope protein involved in human placental morphogenesis. *Nature* 403:785–789. [DOI](https://doi.org/10.1038/35001608)
 - Miller AEM, Heyland A (2010). Endocrine interactions between plants and animals: implications of exogenous hormone sources for the evolution of hormone signaling. *General and Comparative Endocrinology* 166:455–461. [DOI](https://doi.org/10.1016/j.ygcen.2009.09.016)
 - Mirchandani C, Wang P, Jacobs J, et al. (2024). Mixed *Wolbachia* infections resolve rapidly during in vitro evolution. *PLoS Pathogens* 20:e1012149. [DOI](https://doi.org/10.1371/journal.ppat.1012149)
 - Misof B, Liu S, Meusemann K, et al. (2014). Phylogenomics resolves the timing and pattern of insect evolution. *Science* 346:763–767. [DOI](https://doi.org/10.1126/science.1257570)
@@ -1720,6 +1812,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Nitschke U, Walsh P, McDaid J, Stengel DB (2018). Variability in iodine in temperate seaweeds and iodine accumulation kinetics of *Fucus vesiculosus* and *Laminaria digitata* (Phaeophyceae, Ochrophyta). *Journal of Phycology* 54:114–125. [DOI](https://doi.org/10.1111/jpy.12606)
 - Nomoto K, Takemoto T, Maeda M, et al. (1992). Conformational feature of neuroactive domoic acid: X-ray structural comparison with isodomoic acid A and alpha-kainic acid. *Biochemical and Biophysical Research Communications* 187:325–331. [DOI](https://doi.org/10.1016/s0006-291x(05)81496-2)
 - Notar JC, Meja B, Johnsen S (2022). Testing mechanisms of vision: sea urchin spine density does not correlate with vision-related environmental characteristics. *Integrative and Comparative Biology*. [DOI](https://doi.org/10.1093/icb/icac119)
+- Nowack ECM, Price DC, Bhattacharya D, et al. (2016). Gene transfers from diverse bacteria compensate for reductive genome evolution in the chromatophore of *Paulinella chromatophora*. *PNAS* 113:12214–12219. [DOI](https://doi.org/10.1073/pnas.1608016113)
 - Nunes N, Valente S, Ferraz S, Barreto MC, Pinheiro de Carvalho MAA (2018). Nutraceutical potential of *Asparagopsis taxiformis* (Delile) Trevisan extracts and assessment of a downstream purification strategy. *Heliyon* 4:e00957. [DOI](https://doi.org/10.1016/j.heliyon.2018.e00957)
 - Ogasawara M (2000). Overlapping expression of amphioxus homologs of the thyroid transcription factor-1 gene and thyroid peroxidase gene in the endostyle: insight into evolution of the thyroid gland. *Development Genes and Evolution* 210:231–242. [DOI](https://doi.org/10.1007/s004270050309)
 - Oh JJ, et al. (2024). The anti-apoptotic function of HSV-1 LAT in neuronal cell cultures but not its function during reactivation correlates with expression of two small non-coding RNAs. *PLoS Pathogens* 20:e1012307. [DOI](https://doi.org/10.1371/journal.ppat.1012307)
@@ -1761,10 +1854,12 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Schubert T, Adrian L, Sawers RG, Diekert G (2018). Organohalide respiratory chains: composition, topology and key enzymes. *FEMS Microbiology Ecology* 94:fiy035. [DOI](https://doi.org/10.1093/femsec/fiy035)
 - Schäberle TF, Schiefer A, Schmitz A, König GM, Hoerauf A, Pfarr K (2014). Corallopyronin A — a promising antibiotic for treatment of filariasis. *International Journal of Medical Microbiology* 304:72–78. [DOI](https://doi.org/10.1016/j.ijmm.2013.08.010)
 - Scott BW, Wojtowicz JM, Burnham WM (2000). Neurogenesis in the dentate gyrus of the rat following electroconvulsive shock seizures. *Experimental Neurology* 165:231–236. [DOI](https://doi.org/10.1006/exnr.2000.7458)
+- Sela DA, Chapman J, Adeuya A, et al. (2008). The genome sequence of *Bifidobacterium longum* subsp. *infantis* reveals adaptations for milk utilization within the infant microbiome. *PNAS* 105:18964–18969. [DOI](https://doi.org/10.1073/pnas.0809584105)
 - Sengupta T, St Ange J, Kaletsky R, et al. (2024). A natural bacterial pathogen of *C. elegans* uses a small RNA to induce transgenerational inheritance of learned avoidance. *PLoS Genetics* 20:e1011178. [DOI](https://doi.org/10.1371/journal.pgen.1011178)
 - Seto RJ, Brown R, Kaletsky R, et al. (2025). *C. elegans* transgenerational avoidance of *P. fluorescens* is mediated by the Pfs1 sRNA and *vab-1*. *Science Advances* 11:eadt3850. [DOI](https://doi.org/10.1126/sciadv.adt3850)
 - Shaw AK, Binning SA (2016). Migratory recovery from infection as a selective pressure for the evolution of migration. *The American Naturalist* 187:491–501. [DOI](https://doi.org/10.1086/685386)
 - Shen LR, Lai CQ, Feng X, et al. (2010). *Drosophila* lacks C20 and C22 PUFAs. *Journal of Lipid Research* 51:2985–2992. [DOI](https://doi.org/10.1194/jlr.M008524)
+- Shigenobu S, Watanabe H, Hattori M, Sakaki Y, Ishikawa H (2000). Genome sequence of the endocellular bacterial symbiont of aphids *Buchnera* sp. APS. *Nature* 407:81–86. [DOI](https://doi.org/10.1038/35024074)
 - Shine R (2002). Reconstructing an adaptationist scenario: what selective forces favor the evolution of viviparity in montane reptiles? *The American Naturalist* 160:582–593. [DOI](https://doi.org/10.1086/342815)
 - Shinohara Y, Hosoya A, Yamasaki N, Ahmed H, Hattori S, Eguchi M, Yamaguchi S, Miyakawa T, Hirase H, Shigemoto R (2012). Right-hemispheric dominance of spatial memory in split-brain mice. *Hippocampus* 22:117–121. [DOI](https://doi.org/10.1002/hipo.20886)
 - Shipton OA, El-Gaby M, Apergis-Schoute J, Deisseroth K, Bannerman DM, Paulsen O, Kohl MM (2014). Left-right dissociation of hippocampal memory processes in mice. *Proceedings of the National Academy of Sciences* 111:15238–15243. [DOI](https://doi.org/10.1073/pnas.1405648111)
@@ -1798,6 +1893,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Tsai CJ, Sun Pan B (2012). Identification of sulfoglycolipid bioactivities and characteristic fatty acids of marine macroalgae. *Journal of Agricultural and Food Chemistry* 60:8404–8410. [DOI](https://doi.org/10.1021/jf302241d)
 - Ullrich-Lüter EM, Dupont S, Arboleda E, et al. (2011). Unique system of photoreceptors in sea urchin tube feet. *Proceedings of the National Academy of Sciences USA* 108:8367–8372. [DOI](https://doi.org/10.1073/pnas.1018495108)
 - Ungerfeld EM, Cancino-Padilla N (2026). Interaction of vitamin B12 with bromoform, other halogenated methane analogues, and *Asparagopsis* on methanogenesis in mixed ruminal cultures. *Animal* 20:101994. [DOI](https://doi.org/10.1016/j.animal.2026.101994)
+- van Velzen R, Holmer R, Bu F, et al. (2018). Comparative genomics of the nonlegume *Parasponia* reveals insights into evolution of nitrogen-fixing rhizobium symbioses. *PNAS* 115:E4700–E4709. [DOI](https://doi.org/10.1073/pnas.1721395115)
 - Venturi S, Donati FM, Venturi A, Venturi M, Grossi L, Guidi A (2000). Role of iodine in evolution and carcinogenesis of thyroid, breast and stomach. *Advances in Clinical Pathology* 4:11–17. PMID 10936894; no DOI listed.
 - Venturi S, Venturi M (2009). Iodine in evolution of salivary glands and in oral health. *Nutrition and Health* 20:119–134. [DOI](https://doi.org/10.1177/026010600902000204)
 - Vigneron A, Masson F, Vallier A, et al. (2014). Insects recycle endosymbionts when the benefit is over. *Current Biology* 24:2267–2273. [DOI](https://doi.org/10.1016/j.cub.2014.07.065)

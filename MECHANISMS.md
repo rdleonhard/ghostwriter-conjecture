@@ -53,12 +53,12 @@ The middle column was added on the author's ruling of 1 January 2027, set out be
 
 *The author:* "Insects have wolbachia, which is similar, but more primitive than the ghost. I think the avian version is salmonella."
 
-This settles the insects, which he had left open on 27 December 2026: "They would have a version of the Ghost, and they do in wolbachia. I wonder if wolbachia and ghost split prior to the alchemist." The second sentence is new. It is offered with "I think", and Claude has searched nothing on it.
+This settles the insects, which he had left open on 27 December 2026: "They would have a version of the Ghost, and they do in wolbachia. I wonder if wolbachia and ghost split prior to the alchemist." The second sentence is new, and is offered with "I think". Nothing was searched on it until he had chosen a wording.
 
 | Hull | Version | The author's standing | On record in this repository |
 |---|---|---|---|
 | Insects | *Wolbachia* | Ruled, 1 January 2027: similar to the Ghost, and more primitive | Case A8. The defence survey in [analysis/](analysis/anaplasmataceae-defence-survey/README.md) |
-| Birds | *Salmonella* | "I think", 1 January 2027 | Nothing. Not searched |
+| Birds | *Salmonella* | "I think", 1 January 2027 | Prediction P1 in the [register](#8-register-of-predictions), searched after he chose its wording |
 | Mammals | The Ghost: one alphaproteobacterium in the hippocampus | His headline prediction | [Test H1](TESTS.md#h1-one-alphaproteobacterium-in-a-healthy-hippocampus). Not run |
 
 **What the record holds on the insects.**
@@ -74,7 +74,7 @@ This settles the insects, which he had left open on 27 December 2026: "They woul
 - **Birds are backboned animals.** They are Ros, and were filed as carrying the Ghost itself. The author has not said whether *Salmonella* stands in the Ghost's place in a bird or sits beside it.
 - **Descent, or the same job.** *Wolbachia* is an alphaproteobacterium, and so is the Ghost of test H1. *Salmonella* belongs to a different class of bacteria, the gammaproteobacteria. Both statements are *general knowledge*. So if "version" means a descendant of one line, which is what the author's question of 27 December supposes for *Wolbachia*, *Salmonella* does not fit it. If "version" means a different Pro doing the same job, it can.
 
-**The statement on birds, not yet worded as a prediction.** Three candidate wordings follow. They are Claude's†, and each borrows a trace from the one version that is documented here, the fly's *Wolbachia* (A8). Claude has *general knowledge* bearing on some of them and is not blind. It will not say what it expects, and will search nothing, until the author has chosen or changed the wording.
+**The statement on birds, not yet worded as a prediction.** Three candidate wordings follow. They are Claude's†, and each borrows a trace from the one version that is documented here, the fly's *Wolbachia* (A8). Claude has *general knowledge* bearing on some of them and is not blind. It will not say what it expects, and will search nothing, until the author has chosen or changed the wording. *Later the same day the author chose the first.* It is prediction P1 in the [register](#8-register-of-predictions). The other two are unsearched.
 
 1. In healthy birds, *Salmonella* is passed from the hen to the chick inside the egg.
 2. In a healthy bird, *Salmonella* is found at a set address in the brain.
@@ -235,17 +235,45 @@ Result:
 
 ## 8. Register of predictions
 
-None yet. A prediction is entered here once the author has worded it, and it is searched only after that.
+A prediction is entered here once the author has worded it or chosen its wording, and it is searched only after that.
 
-| No. | Prediction, in the author's words | Worded | Searched | Result |
+| No. | Prediction | Worded | Searched | Result |
 |---|---|---|---|---|
-| | | | | |
+| P1 | In healthy birds, *Salmonella* is passed from the hen to the chick inside the egg | 1 January 2027. Claude's† wording, chosen by the author from three | 1 January 2027, after the choice | Holds in the chicken, for two kinds of *Salmonella*. Not shown for birds in general. Details below |
+
+### P1: *Salmonella* passed inside the egg
+
+**How it came to be worded.** The author said: "I think the avian version is salmonella." Claude drafted three wordings, and he chose this one with the words "Passed in the egg". Two things limit what the result is worth. Claude wrote the wording while holding *general knowledge* that eggs can carry *Salmonella*, so it was not a risky wording from Claude's side. And nothing was set down beforehand as to what would count as a miss. The author chose without seeing any result.
+
+**What the record holds.** All of it is from the domestic chicken.
+
+- **A hen can carry it without disease for most of a year, and pass it into her eggs.** *Salmonella* Pullorum persisted in the spleen and the reproductive tract for over 40 weeks after experimental infection, in the absence of clinical disease. In the spleen it sat mainly inside macrophages, cells of the hen's own defences. When the hens reached sexual maturity it colonised the ovary and the oviduct, and 6 per cent of the eggs laid were infected. The authors say this can result in infected progeny ([Wigley et al. 2001](https://doi.org/10.1128/IAI.69.12.7873-7879.2001)).
+- **It reaches the chick.** *Salmonella* Pullorum survives in egg white, which is antibacterial, and so can be passed to newly hatched chicks ([Kang et al. 2024](https://doi.org/10.1128/msphere.00362-24)).
+- **A second kind does the same as far as the egg.** With *Salmonella* Enteritidis the contents of an egg can be contaminated before it is laid, from infection of the hen's reproductive organs ([Gantois et al. 2009](https://doi.org/10.1111/j.1574-6976.2008.00161.x)).
+- **The door opens when laying begins, and only in hens.** Both sexes can become carriers. The rise in bacterial numbers and the spread to the reproductive tract happen only in hens, at the onset of laying. At that point the hen's T-cell responses fall sharply, in infected and uninfected birds alike, and they begin to recover about three weeks later ([Wigley et al. 2005](https://doi.org/10.1128/IAI.73.5.2986-2990.2005)).
+
+**Where the record does not match.**
+
+- **"Healthy" holds for the hen and not for the chick.** The carrier hen shows no disease, but she is a survivor. The same papers describe *Salmonella* Pullorum as a poultry pathogen with characteristically high death rates among young chicks, and the 2024 paper says the disease causes serious embryo death.
+- **Most eggs do not carry it.** Six per cent of eggs, in birds infected by experiment. The aphid's *Buchnera* (A1), by contrast, is in every aphid, and neither partner can reproduce alone.
+- **It is the chicken, not birds.** Claude found no report of *Salmonella* passed inside the egg in a wild bird. One search was run on that, so this is "not found" and not "absent".
+- **Healthy wild songbirds mostly do not carry it at all.** In Norway, 40 of 1,990 apparently healthy small songbirds, 2.0 per cent, carried *Salmonella* Typhimurium in the gut, while the same strain was killing birds at feeding places ([Refsum et al. 2003](https://doi.org/10.7589/0090-3558-39.1.64)). In Belgium none of 364 apparently healthy house sparrows did ([Rouffaer et al. 2016](https://doi.org/10.1371/journal.pone.0155366)). In Switzerland healthy migrating siskins yielded none, after an epidemic that had killed siskins the winter before ([Giovannini et al. 2013](https://doi.org/10.1177/0300985812465328)). A version of the Ghost would be expected in every bird.
+- **The authors read all of it as disease.** To them this is a pathogen with a carrier state, and the passing into the egg is how the disease spreads.
+
+**Two things that fit the author's picture: Claude's reading†.**
+
+- The residents handed down in this file sit inside the hull's own cells (A1, A3, A8). So does this one, in the macrophage.
+- The hen lowers her guard at the moment she begins to lay, whether or not she is infected, and the bacterium moves to the ovary then and in females only. The authors call this a window of opportunity for a pathogen. On the author's view it is the hull opening the escape pod to its crew. The published work cannot tell those two readings apart.
+
+**Not tested by anyone.** Whether a hen cleared of all *Salmonella* breeds any differently. Whether *Salmonella* sits at a set address in a bird's brain. Those are the other two candidate wordings, and Claude has not searched them. Whether *Salmonella* of any kind is passed in the egg of a wild bird.
+
+**For the author to rule on.** Whether this goes into the Add table as a case in a hull with the Ghost. Claude has not filed it there, because every source treats it as an infection.
 
 Candidates that have been raised and are not yet worded, none of them searched:
 
 - The steps listed under "Gaps left open" in section 40: jaws, limbs and going ashore, lungs, the shelled egg, feathers and flight, warm blood, hair, flowers and fruit, the large brain, speech. All but flowers and fruit are in hulls with a Ghost.
 - The prediction on the cuttlefish posing as red alga, and the four on the crew that was eaten, in section 41.
-- The author's statement that the avian version of the Ghost is *Salmonella*, with three candidate wordings in [section 1](#versions-of-the-ghost-the-authors-ruling-of-1-january-2027).
+- The second and third wordings on *Salmonella* in birds, in [section 1](#versions-of-the-ghost-the-authors-ruling-of-1-january-2027): a set address in the brain, and breeding without it.
 
 Claude has *general knowledge* bearing on some of these and is not blind. It will not say what it expects until the wording is agreed.
 
@@ -262,7 +290,7 @@ Claude has not searched any of these for this file.
 
 ## 10. For the author to rule on
 
-1. **The versions of the Ghost.** Insects were ruled on 1 January 2027. Still open: whether the more primitive version can write; whether *Salmonella* replaces the Ghost in a bird or sits beside it; whether "version" means a descendant of one line or a different Pro doing the same job; the wording of the prediction on birds; and the seven cases in other animals that remain Open.
+1. **The versions of the Ghost.** Insects were ruled on 1 January 2027. Still open: whether the more primitive version can write; whether *Salmonella* replaces the Ghost in a bird or sits beside it; whether "version" means a descendant of one line or a different Pro doing the same job; whether the chicken's *Salmonella* (P1) is filed as a case of Add; and the seven cases in other animals that remain Open.
 2. **Whether a harvest is "farm" in his sense,** or only a ration is.
 3. **Whether a tool taken from a virus, a fungus or a plant counts as stripping** (S5, S6, S10, S12). Carried over from section 40, item 1.
 4. **Who does the stripping:** the hull's own germline, as in S1, or a member of the crew, as in S11. Carried over from section 40, item 2.
@@ -281,6 +309,8 @@ Papers were read as abstracts on PubMed. A dagger (†) in the text marks Claude
 - Dehal P, Boore JL (2005). Two rounds of whole genome duplication in the ancestral vertebrate. *PLoS Biology* 3:e314. [DOI](https://doi.org/10.1371/journal.pbio.0030314)
 - Doolittle WF (1998). You are what you eat: a gene transfer ratchet could account for bacterial genes in eukaryotic nuclear genomes. *Trends in Genetics* 14:307–311. [DOI](https://doi.org/10.1016/s0168-9525(98)01494-2)
 - Dubilier N, Bergin C, Lott C (2008). Symbiotic diversity in marine animals: the art of harnessing chemosynthesis. *Nature Reviews Microbiology* 6:725–740. [DOI](https://doi.org/10.1038/nrmicro1992)
+- Gantois I, Ducatelle R, Pasmans F, et al. (2009). Mechanisms of egg contamination by *Salmonella* Enteritidis. *FEMS Microbiology Reviews* 33:718–738. [DOI](https://doi.org/10.1111/j.1574-6976.2008.00161.x)
+- Giovannini S, Pewsner M, Hüssy D, et al. (2013). Epidemic of salmonellosis in passerine birds in Switzerland with spillover to domestic cats. *Veterinary Pathology* 50:597–606. [DOI](https://doi.org/10.1177/0300985812465328)
 - Gladyshev EA, Meselson M, Arkhipova IR (2008). Massive horizontal gene transfer in bdelloid rotifers. *Science* 320:1210–1213. [DOI](https://doi.org/10.1126/science.1156407)
 - González-Montaña JR, Escalera-Valente F, Alonso AJ, et al. (2020). Relationship between vitamin B12 and cobalt metabolism in domestic ruminant: an update. *Animals* 10:1855. [DOI](https://doi.org/10.3390/ani10101855)
 - Haegeman A, Jones JT, Danchin EGJ (2011). Horizontal gene transfer in nematodes: a catalyst for plant parasitism? *Molecular Plant-Microbe Interactions* 24:879–887. [DOI](https://doi.org/10.1094/MPMI-03-11-0055)
@@ -288,6 +318,7 @@ Papers were read as abstracts on PubMed. A dagger (†) in the text marks Claude
 - Husnik F, Nikoh N, Koga R, et al. (2013). Horizontal gene transfer from diverse bacteria to an insect genome enables a tripartite nested mealybug symbiosis. *Cell* 153:1567–1578. [DOI](https://doi.org/10.1016/j.cell.2013.05.040)
 - Kalluraya CA, Weitzel AJ, Tsu BV, Daugherty MD (2023). Bacterial origin of a key innovation in the evolution of the vertebrate eye. *PNAS* 120:e2214815120. [DOI](https://doi.org/10.1073/pnas.2214815120)
 - Kaltenpoth M, Göttler W, Herzner G, Strohm E (2005). Symbiotic bacteria protect wasp larvae from fungal infestation. *Current Biology* 15:475–479. [DOI](https://doi.org/10.1016/j.cub.2004.12.084) A correction was published in 2005, which Claude has not read.
+- Kang X, An H, Wang B, et al. (2024). Integrated OMICs approach reveals energy metabolism pathway is vital for *Salmonella* Pullorum survival within the egg white. *mSphere* 9:e0036224. [DOI](https://doi.org/10.1128/msphere.00362-24)
 - Kapitonov VV, Jurka J (2005). RAG1 core and V(D)J recombination signal sequences were derived from Transib transposons. *PLoS Biology* 3:e181. [DOI](https://doi.org/10.1371/journal.pbio.0030181)
 - Kikuchi Y, Hayatsu M, Hosokawa T, Nagayama A, Tago K, Fukatsu T (2012). Symbiont-mediated insecticide resistance. *PNAS* 109:8618–8622. [DOI](https://doi.org/10.1073/pnas.1200231109)
 - Li Y, Liu Z, Liu C, et al. (2022). HGT is widespread in insects and contributes to male courtship in lepidopterans. *Cell* 185:2975–2987.e10. [DOI](https://doi.org/10.1016/j.cell.2022.06.014)
@@ -300,6 +331,8 @@ Papers were read as abstracts on PubMed. A dagger (†) in the text marks Claude
 - Nowack ECM, Price DC, Bhattacharya D, et al. (2016). Gene transfers from diverse bacteria compensate for reductive genome evolution in the chromatophore of *Paulinella chromatophora*. *PNAS* 113:12214–12219. [DOI](https://doi.org/10.1073/pnas.1608016113)
 - Nyholm SV, McFall-Ngai MJ (2021). A lasting symbiosis: how the Hawaiian bobtail squid finds and keeps its bioluminescent bacterial partner. *Nature Reviews Microbiology* 19:666–679. [DOI](https://doi.org/10.1038/s41579-021-00567-y) A correction was published in 2022, which Claude has not read.
 - Oliver KM, Russell JA, Moran NA, Hunter MS (2003). Facultative bacterial symbionts in aphids confer resistance to parasitic wasps. *PNAS* 100:1803–1807. [DOI](https://doi.org/10.1073/pnas.0335320100)
+- Refsum T, Vikøren T, Handeland K, Kapperud G, Holstad G (2003). Epidemiologic and pathologic aspects of *Salmonella typhimurium* infection in passerine birds in Norway. *Journal of Wildlife Diseases* 39:64–72. [DOI](https://doi.org/10.7589/0090-3558-39.1.64)
+- Rouffaer LO, Lens L, Haesendonck R, et al. (2016). House sparrows do not constitute a significant *Salmonella* Typhimurium reservoir across urban gradients in Flanders, Belgium. *PLoS ONE* 11:e0155366. [DOI](https://doi.org/10.1371/journal.pone.0155366)
 - Sela DA, Chapman J, Adeuya A, et al. (2008). The genome sequence of *Bifidobacterium longum* subsp. *infantis* reveals adaptations for milk utilization within the infant microbiome. *PNAS* 105:18964–18969. [DOI](https://doi.org/10.1073/pnas.0809584105)
 - Shigenobu S, Watanabe H, Hattori M, Sakaki Y, Ishikawa H (2000). Genome sequence of the endocellular bacterial symbiont of aphids *Buchnera* sp. APS. *Nature* 407:81–86. [DOI](https://doi.org/10.1038/35024074)
 - Sonnenburg JL, Xu J, Leip DD, et al. (2005). Glycan foraging in vivo by an intestine-adapted bacterial symbiont. *Science* 307:1955–1959. [DOI](https://doi.org/10.1126/science.1109051)
@@ -308,4 +341,6 @@ Papers were read as abstracts on PubMed. A dagger (†) in the text marks Claude
 - van Velzen R, Holmer R, Bu F, et al. (2018). Comparative genomics of the nonlegume *Parasponia* reveals insights into evolution of nitrogen-fixing rhizobium symbioses. *PNAS* 115:E4700–E4709. [DOI](https://doi.org/10.1073/pnas.1721395115)
 - Vigneron A, Masson F, Vallier A, et al. (2014). Insects recycle endosymbionts when the benefit is over. *Current Biology* 24:2267–2273. [DOI](https://doi.org/10.1016/j.cub.2014.07.065)
 - Weinert LA, Araujo-Jnr EV, Ahmed MZ, Welch JJ (2015). The incidence of bacterial endosymbionts in terrestrial arthropods. *Proceedings of the Royal Society B* 282:20150249. [DOI](https://doi.org/10.1098/rspb.2015.0249)
+- Wigley P, Berchieri A, Page KL, Smith AL, Barrow PA (2001). *Salmonella enterica* serovar Pullorum persists in splenic macrophages and in the reproductive tract during persistent, disease-free carriage in chickens. *Infection and Immunity* 69:7873–7879. [DOI](https://doi.org/10.1128/IAI.69.12.7873-7879.2001)
+- Wigley P, Hulme SD, Powers C, et al. (2005). Infection of the reproductive tract and eggs with *Salmonella enterica* serovar Pullorum in the chicken is associated with suppression of cellular immunity at sexual maturity. *Infection and Immunity* 73:2986–2990. [DOI](https://doi.org/10.1128/IAI.73.5.2986-2990.2005)
 - Zug R, Hammerstein P (2012). Still a host of hosts for *Wolbachia*: analysis of recent data suggests that 40% of terrestrial arthropod species are infected. *PLoS ONE* 7:e38544. [DOI](https://doi.org/10.1371/journal.pone.0038544)

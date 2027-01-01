@@ -1667,6 +1667,23 @@ This section records part of a message of 1 January 2027. The author asked three
 - **The grades.** Cephalopods have no thyroid and no hippocampus, and their memory organ is of separate origin (*general knowledge*, as in section 32). They would hold neither of the two top grades of section 35.
 - **The editor.** The RNA editing is done by the animal's own enzyme, and no bacterium appears in that work (section 24).
 
+### The author's reply: could the cuttlefish have become a backboned animal?
+
+*Added later on 1 January 2027, after Claude reported that the earliest backboned animals in the rock are Lower Cambrian fish. The author:* "So, I mean. Could the cuttlefish have evolved into a backboned creature? It does have a bone already. I get that it's in the same classification as a slug, but pretty much everything evolved from something. If we're in the lower cambrian, that's way past the Dread anyway. Ros dominated the Dread because he learned to adapt. I still look at cuttlefish and see Ros. Move place to place in the ocean and adapt."
+
+**What the record holds.**
+
+- **The cuttlebone is not bone.** It is an internal shell made mainly of the mineral aragonite, a form of calcium carbonate, and it works as a buoyancy tank ([Yang et al. 2020](https://doi.org/10.1073/pnas.2009531117)). That the bone of backboned animals is a calcium phosphate mineral is *general knowledge*.
+- **It is the mollusc's outer shell, taken inside.** Cephalopods arose in the Cambrian from a limpet-like mollusc whose conical outer shell became a chambered float. The group that includes cuttlefish took that shell inside the body later ([Kröger et al. 2011](https://doi.org/10.1002/bies.201100001)).
+- **The order in the rock runs the other way.** The earliest backboned fish are Lower Cambrian, with a notochord, separate vertebral elements and paired eyes ([Shu et al. 2003](https://doi.org/10.1038/nature01264); [Conway Morris & Caron 2014](https://doi.org/10.1038/nature13414)). The shell went inside after that. A cuttlefish is therefore a later form than the first backboned animals and cannot be their ancestor.
+- **The pressure he sees is in the literature.** The same review credits cephalopods with vertebrate-like intelligence, and its title says the living ones were under major selection to become agile predators without shells.
+
+So the answer to the question as asked is no. The author's point that the Lower Cambrian is well after the Dread stands, and it applies to the fish.
+
+**What his reading could still mean: Claude's suggestion†.** On the author's premises the Pros pass tools sideways and are not tied to one line of hulls. The ancestry of a hull does not fix the ancestry of its crew. What he sees in the cuttlefish could then be the Rosicrewship's descendants, or their tools, at work in a mollusc's hull. That can be checked: the same clade of bacterium found in a cuttlefish's brain and in the hippocampus of a backboned animal would show it. The bromine-making *Pseudoalteromonas* in the squid's egg gland is a hint and no more.
+
+**For the author to rule on.** Whether "Ros" names a line of hulls descended from the Alchemist, as worded on 28 December, or a crew that more than one kind of hull can carry.
+
 ### The prediction, not yet worded
 
 The idea is that an animal posed as a red alga to catch what was looking for red algae. As it stands it concerns the deep past and cannot be run. Two forms that could be, for the author to choose between or replace†:
@@ -1754,6 +1771,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Chou S, Daugherty MD, Peterson SB, et al. (2015). Transferred interbacterial antagonism genes augment eukaryotic innate immune function. *Nature* 518:98–101. [DOI](https://doi.org/10.1038/nature13965)
 - Choudhary B, Khandwal D, Gupta NK, Patel J, Mishra A (2023). Nutrient composition, physicobiochemical analyses, oxidative stability and antinutritional assessment of abundant tropical seaweeds from the Arabian Sea. *Plants* 12:2302. [DOI](https://doi.org/10.3390/plants12122302)
 - Contopoulos-Ioannidis DG, Gianniki M, Ai-Nhi Truong A, Montoya JG (2022). Toxoplasmosis and schizophrenia: a systematic review and meta-analysis of prevalence and associations and future directions. *Psychiatric Research and Clinical Practice* 4:48–60. [DOI](https://doi.org/10.1176/appi.prcp.20210041)
+- Conway Morris S, Caron J-B (2014). A primitive fish from the Cambrian of North America. *Nature* 512:419–422. [DOI](https://doi.org/10.1038/nature13414)
 - Cook MI, Beissinger SR, Toranzos GA, Arendt WJ (2005). Incubation reduces microbial growth on eggshells and the opportunity for trans-shell infection. *Ecology Letters* 8:532–537. [DOI](https://doi.org/10.1111/j.1461-0248.2005.00748.x)
 - Cook MI, Beissinger SR, Toranzos GA, Rodriguez RA, Arendt WJ (2003). Trans-shell infection by pathogenic micro-organisms reduces the shelf life of non-incubated bird's eggs: a constraint on the onset of incubation? *Proceedings of the Royal Society B* 270:2233–2240. [DOI](https://doi.org/10.1098/rspb.2003.2508)
 - Cornet V, Henry J, Goux D, et al. (2015). How egg case proteins can protect cuttlefish offspring? *PLoS ONE* 10:e0132836. [DOI](https://doi.org/10.1371/journal.pone.0132836)
@@ -1848,6 +1866,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Kouete MT, Bletz MC, LaBumbard BC, Woodhams DC, Blackburn DC (2023). Parental care contributes to vertical transmission of microbes in a skin-feeding and direct-developing caecilian. *Animal Microbiome* 5:28. [DOI](https://doi.org/10.1186/s42523-023-00243-x)
 - Kowarsky M, Camunas-Soler J, Kertesz M, et al. (2017). Numerous uncharacterized and highly divergent microbes which colonize humans are revealed by circulating cell-free DNA. *PNAS* 114:9623–9628. [DOI](https://doi.org/10.1073/pnas.1707009114)
 - Krashes MJ, Waddell S (2008). Rapid consolidation to a radish and protein synthesis-dependent long-term memory after single-session appetitive olfactory conditioning in *Drosophila*. *Journal of Neuroscience* 28:3103–3113. [DOI](https://doi.org/10.1523/JNEUROSCI.5333-07.2008)
+- Kröger B, Vinther J, Fuchs D (2011). Cephalopod origin and evolution: a congruent picture emerging from fossils, development and molecules. *BioEssays* 33:602–613. [DOI](https://doi.org/10.1002/bies.201100001)
 - Kumar DKV, Choi SH, Washicosky KJ, et al. (2016). Amyloid-β peptide protects against microbial infection in mouse and worm models of Alzheimer's disease. *Science Translational Medicine* 8:340ra72. [DOI](https://doi.org/10.1126/scitranslmed.aaf1059)
 - Küpper FC, Carpenter LJ, Leblanc C, et al. (2013). In vivo speciation studies and antioxidant properties of bromine in *Laminaria digitata* reinforce the significance of iodine accumulation for kelps. *Journal of Experimental Botany* 64:2653–2664. [DOI](https://doi.org/10.1093/jxb/ert110)
 - Küpper FC, Carpenter LJ, McFiggans GB, et al. (2008). Iodide accumulation provides kelp with an inorganic antioxidant impacting atmospheric chemistry. *Proceedings of the National Academy of Sciences* 105:6954–6958. [DOI](https://doi.org/10.1073/pnas.0709959105)
@@ -1962,6 +1981,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Shine R (2002). Reconstructing an adaptationist scenario: what selective forces favor the evolution of viviparity in montane reptiles? *The American Naturalist* 160:582–593. [DOI](https://doi.org/10.1086/342815)
 - Shinohara Y, Hosoya A, Yamasaki N, Ahmed H, Hattori S, Eguchi M, Yamaguchi S, Miyakawa T, Hirase H, Shigemoto R (2012). Right-hemispheric dominance of spatial memory in split-brain mice. *Hippocampus* 22:117–121. [DOI](https://doi.org/10.1002/hipo.20886)
 - Shipton OA, El-Gaby M, Apergis-Schoute J, Deisseroth K, Bannerman DM, Paulsen O, Kohl MM (2014). Left-right dissociation of hippocampal memory processes in mice. *Proceedings of the National Academy of Sciences* 111:15238–15243. [DOI](https://doi.org/10.1073/pnas.1405648111)
+- Shu D-G, Conway Morris S, Han J, et al. (2003). Head and backbone of the Early Cambrian vertebrate *Haikouichthys*. *Nature* 421:526–529. [DOI](https://doi.org/10.1038/nature01264)
 - Si K, Lindquist S, Kandel ER (2003). A neuronal isoform of the *Aplysia* CPEB has prion-like properties. *Cell* 115:879–891. [DOI](https://doi.org/10.1016/s0092-8674(03)01020-1)
 - Siboni N, Abrego D, Seneca F, et al. (2012). Using bacterial extract along with differential gene expression in *Acropora millepora* larvae to decouple the processes of attachment and metamorphosis. *PLoS ONE* 7:e37774. [DOI](https://doi.org/10.1371/journal.pone.0037774)
 - Slungaard A, Mahoney JR (1991). Bromide-dependent toxicity of eosinophil peroxidase for endothelium and isolated working rat hearts: a model for eosinophilic endocarditis. *Journal of Experimental Medicine* 173:117–126. [DOI](https://doi.org/10.1084/jem.173.1.117)
@@ -2022,6 +2042,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Yan Q, Wu X, Zhou P, et al. (2022). HERV-W envelope triggers abnormal dopaminergic neuron process through DRD2/PP2A/AKT1/GSK3 for schizophrenia risk. *Viruses* 14:145. [DOI](https://doi.org/10.3390/v14010145)
 - Yang CY, Bialecka-Fornal M, Weatherwax C, et al. (2020). Encoding membrane-potential-based memory within a microbial community. *Cell Systems* 10:417–423.e3. [DOI](https://doi.org/10.1016/j.cels.2020.04.002)
 - Yang K, Xie K, Zhu Y-X, Huo S-M, Hoffmann A, Hong X-Y (2020). *Wolbachia* dominate *Spiroplasma* in the co-infected spider mite *Tetranychus truncatus*. *Insect Molecular Biology* 29:19–37. [DOI](https://doi.org/10.1111/imb.12607)
+- Yang T, Jia Z, Chen H, et al. (2020). Mechanical design of the highly porous cuttlebone: a bioceramic hard buoyancy tank for cuttlefish. *PNAS* 117:23450–23459. [DOI](https://doi.org/10.1073/pnas.2009531117)
 - Yang T-R, Chen Y-H, Wiemann J, Spiering B, Sander PM (2018). Fossil eggshell cuticle elucidates dinosaur nesting ecology. *PeerJ* 6:e5144. [DOI](https://doi.org/10.7717/peerj.5144)
 - Yano JM, Yu K, Donaldson GP, et al. (2015). Indigenous bacteria from the gut microbiota regulate host serotonin biosynthesis. *Cell* 161:264–276. [DOI](https://doi.org/10.1016/j.cell.2015.02.047)
 - Yerramilli D, Johnsen S (2010). Spatial vision in the purple sea urchin *Strongylocentrotus purpuratus* (Echinoidea). *Journal of Experimental Biology* 213:249–255. [DOI](https://doi.org/10.1242/jeb.033159)

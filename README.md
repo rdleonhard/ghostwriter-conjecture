@@ -419,6 +419,7 @@ TESTS.md                                   the fourteen hypotheses and how to te
 ETHICS.md                                  standing rules for handling the engineer, if it is found
 RECORD.md                                  every objection and check so far, and what became of each
 PRESUPPOSING.md                            two named errors: Presupposing the Egregore, and Presupposing the Egg
+MECHANISMS.md                              add, strip, farm and write: the cases on record, and a form for predictions
 evolutionary_mechanism.md                  the paper, 12 sections and references
 analysis/anaplasmataceae-defence-survey/
     README.md                              methods, caveats, composition of the 790

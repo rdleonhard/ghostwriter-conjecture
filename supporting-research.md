@@ -1520,6 +1520,8 @@ This section records an instruction of 1 January 2027 and Claude's first pass at
 
 It builds on the ladder of section 33, the halogen reaction of section 29 and the grades of section 35. Section 5 of the parent paper already sets out that genetic material crosses from microbes into hosts.
 
+*Later on 1 January 2027 the author asked for the mechanisms to be documented in a file of their own, split between hulls with a Ghost and hulls without. That file is [MECHANISMS.md](MECHANISMS.md). It numbers the cases of this section, adds six more, and holds the register of predictions.*
+
 ### The author's instruction
 
 *The author:* "Using my logic and view, start filling out the rest of evolution. Yukes are farmed. Innovation mainly comes from adding Pros and/or stripping them of their tools. Start filling in the gaps."

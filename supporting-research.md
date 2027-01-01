@@ -1638,7 +1638,7 @@ For each, rule 2 says to look for a resident or a gene of bacterial ancestry at 
 2. Who does the stripping. In the seaweed case it is a member of the crew. In the eye it is the hull's own germline. Section 33 left the same point open.
 3. Whether stripping strangers and food, as in *Paulinella* and the mealybug, is what he means, or whether rule 2 needs the resident's own genes to move.
 4. Which of the open gaps to word first.
-5. "Write" was adopted by the author on 1 January 2027. Still open: whether a *Wolbachia* that strips but cannot write is what he means by the insects' version of the Ghost.
+5. "Write" was adopted by the author on 1 January 2027. Still open: whether a *Wolbachia* that strips but cannot write is what he means by the insects' version of the Ghost. *Later the same day the author ruled on the insects:* "Insects have wolbachia, which is similar, but more primitive than the ghost. I think the avian version is salmonella." Whether the more primitive version can write is still open. The ruling, and the statement on birds, are set out in [MECHANISMS.md](MECHANISMS.md#versions-of-the-ghost-the-authors-ruling-of-1-january-2027).
 6. Whether Claude's readings of Laagering, Protool and Protooling are what he means.
 
 ## 41. The cuttlefish: a candidate for what the Ros became, and a prediction not yet worded

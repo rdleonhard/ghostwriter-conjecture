@@ -29,22 +29,56 @@ This file documents the mechanisms by which, on the author's view, a hull change
 
 ## 1. The split
 
-| Mechanism | What it is | The trace it leaves | Hulls without a Ghost | Hulls with a Ghost |
-|---|---|---|---|---|
-| **Add** | A Pro is taken aboard | A resident: a Pro in or on the hull, doing a job the hull cannot do | Yes | Yes |
-| **Strip** | A Pro's tool is taken, and the Pro is not kept | A Protool: a working gene in the hull whose nearest relatives are in Pros | Yes | Yes |
-| **Farm** | The hull is kept because something lives on it | A ration or a harvest: something the hull makes or gathers for its residents, or takes from them | Yes | Yes |
-| **Write** | The Ghost changes the hull's own genes from inside | No foreign gene. See [section 5](#5-write) | No | Yes |
+| Mechanism | What it is | The trace it leaves | No Ghost | A more primitive version | The Ghost |
+|---|---|---|---|---|---|
+| **Add** | A Pro is taken aboard | A resident: a Pro in or on the hull, doing a job the hull cannot do | Yes | Yes | Yes |
+| **Strip** | A Pro's tool is taken, and the Pro is not kept | A Protool: a working gene in the hull whose nearest relatives are in Pros | Yes | Yes | Yes |
+| **Farm** | The hull is kept because something lives on it | A ration or a harvest: something the hull makes or gathers for its residents, or takes from them | Yes | Yes | Yes |
+| **Write** | The Ghost changes the hull's own genes from inside | No foreign gene. See [section 5](#5-write) | No | Not ruled | Yes |
+
+The middle column was added on the author's ruling of 1 January 2027, set out below.
 
 **The author's presumption holds on the record.** He presumed that add, strip and farm are found in hulls with a Ghost as well. The backboned animals show all three: add in case A12, strip in S1, and farm in F1, F2 and F3.
 
-**Which hulls carry a Ghost.** The column headed "Ghost?" in the tables below is filed on this rule, which is Claude's† reading of what the author has said.
+**Which hulls carry a Ghost.** The column headed "Ghost?" in the tables below is filed on this rule. The second line is the author's ruling. The rest is Claude's† reading of what he has said.
 
 - **Yes:** the backboned animals, the Ros. Section 40 records the answer he asked for and approved: the Ros have the Ghostwriter.
-- **Open:** every other animal above the sponge. That is the insects, worms, rotifers, the tick, the squid and the sea squirt in this file. The author, 27 December 2026, on the insects: "They would have a version of the Ghost, and they do in wolbachia." He gave no ruling then. Whether that version can write is item 5 of section 40.
+- **Version:** the insects. *The author, 1 January 2027:* "Insects have wolbachia, which is similar, but more primitive than the ghost."
+- **Open:** every other animal above the sponge. In this file that is the nematodes, the rotifers, the tick, the squid, the sea squirt and the sea-floor animals of A10.
 - **No:** plants and single-celled Yukes. He has not said this in so many words. Claude has filed them so.
 
-**What the filing shows†.** Of the 30 cases filed under add, strip and farm below, 8 are in hulls with a Ghost, 4 are in hulls without, and 18 are Open. Eleven of the 18 are insects. The split cannot do much work until the Open hulls are ruled on, because most of what is on record sits in them.
+**What the filing shows†.** Of the 30 cases filed under add, strip and farm below, 8 are in hulls with the Ghost, 11 in hulls with the more primitive version, 4 in hulls with none, and 7 are Open.
+
+### Versions of the Ghost: the author's ruling of 1 January 2027
+
+*The author:* "Insects have wolbachia, which is similar, but more primitive than the ghost. I think the avian version is salmonella."
+
+This settles the insects, which he had left open on 27 December 2026: "They would have a version of the Ghost, and they do in wolbachia. I wonder if wolbachia and ghost split prior to the alchemist." The second sentence is new. It is offered with "I think", and Claude has searched nothing on it.
+
+| Hull | Version | The author's standing | On record in this repository |
+|---|---|---|---|
+| Insects | *Wolbachia* | Ruled, 1 January 2027: similar to the Ghost, and more primitive | Case A8. The defence survey in [analysis/](analysis/anaplasmataceae-defence-survey/README.md) |
+| Birds | *Salmonella* | "I think", 1 January 2027 | Nothing. Not searched |
+| Mammals | The Ghost: one alphaproteobacterium in the hippocampus | His headline prediction | [Test H1](TESTS.md#h1-one-alphaproteobacterium-in-a-healthy-hippocampus). Not run |
+
+**What the record holds on the insects.**
+
+- *Wolbachia* live inside cells. They pass mainly from mother to offspring, and occasionally between species. They are the most abundant bacteria of that kind among arthropod species ([Zug & Hammerstein 2012](https://doi.org/10.1371/journal.pone.0038544)).
+- How many species carry them is known only as an estimate from screening. One analysis puts it at around 40 per cent of land arthropod species (Zug & Hammerstein 2012). A later one, on more than 3,600 species, puts it at 52 per cent ([Weinert et al. 2015](https://doi.org/10.1098/rspb.2015.0249)). An earlier estimate, quoted in the first paper, was 66 per cent.
+- Within a species, typically either most individuals carry it or only a few do (Zug & Hammerstein 2012).
+
+**Where the record does not match, and what is left to rule.**
+
+- **Not every insect has it.** On those estimates about half of arthropod species carry *Wolbachia*, and in some species only a few individuals do. Of the eleven insect cases in this file, *Wolbachia* is recorded in one, A8. For the other ten this file does not say whether the hull carries it. Claude has filed all eleven as Version on the author's ruling.
+- **Whether the more primitive version can write.** Not ruled. It decides whether an insect has three mechanisms or four, and so whether a prediction about an insect can miss ([section 7](#7-making-a-prediction-from-this-file)).
+- **Birds are backboned animals.** They are Ros, and were filed as carrying the Ghost itself. The author has not said whether *Salmonella* stands in the Ghost's place in a bird or sits beside it.
+- **Descent, or the same job.** *Wolbachia* is an alphaproteobacterium, and so is the Ghost of test H1. *Salmonella* belongs to a different class of bacteria, the gammaproteobacteria. Both statements are *general knowledge*. So if "version" means a descendant of one line, which is what the author's question of 27 December supposes for *Wolbachia*, *Salmonella* does not fit it. If "version" means a different Pro doing the same job, it can.
+
+**The statement on birds, not yet worded as a prediction.** Three candidate wordings follow. They are Claude's†, and each borrows a trace from the one version that is documented here, the fly's *Wolbachia* (A8). Claude has *general knowledge* bearing on some of them and is not blind. It will not say what it expects, and will search nothing, until the author has chosen or changed the wording.
+
+1. In healthy birds, *Salmonella* is passed from the hen to the chick inside the egg.
+2. In a healthy bird, *Salmonella* is found at a set address in the brain.
+3. A bird cleared of *Salmonella* breeds less well than one that carries it.
 
 ## 2. Add
 
@@ -56,14 +90,14 @@ This file documents the mechanisms by which, on the author's view, a hull change
 
 | No. | Hull | Pro | Job | Housed | Passed on | Ghost? | Source |
 |---|---|---|---|---|---|---|---|
-| A1 | Aphids | *Buchnera* | Makes the amino acids the aphid needs | Inside 60 to 80 huge cells, the bacteriocytes | By the mother, to eggs and embryos | Open | [Shigenobu et al. 2000](https://doi.org/10.1038/35024074) |
-| A2 | Pea aphid | A second bacterium, which the aphid can live without | Kills the developing larvae of a parasitic wasp | Not stated | Parent to offspring | Open | [Oliver et al. 2003](https://doi.org/10.1073/pnas.0335320100) |
-| A3 | Cereal weevil | *Sodalis pierantonius* | Supplies tyrosine and phenylalanine for building the cuticle | Specialised cells | Parent to offspring | Open | [Vigneron et al. 2014](https://doi.org/10.1016/j.cub.2014.07.065) |
-| A4 | Bean bug | *Burkholderia* | Breaks down an insecticide, fenitrothion, and so makes the bug resistant | The gut | Picked up from the soil by the young, every generation | Open | [Kikuchi et al. 2012](https://doi.org/10.1073/pnas.1200231109) |
-| A5 | European beewolf, a hunting wasp | *Streptomyces* | Protects the cocoon from fungus | Specialised glands in the female's antennae | The mother applies it to the brood cell before she lays, and the larva takes it up | Open | [Kaltenpoth et al. 2005](https://doi.org/10.1016/j.cub.2004.12.084) |
+| A1 | Aphids | *Buchnera* | Makes the amino acids the aphid needs | Inside 60 to 80 huge cells, the bacteriocytes | By the mother, to eggs and embryos | Version | [Shigenobu et al. 2000](https://doi.org/10.1038/35024074) |
+| A2 | Pea aphid | A second bacterium, which the aphid can live without | Kills the developing larvae of a parasitic wasp | Not stated | Parent to offspring | Version | [Oliver et al. 2003](https://doi.org/10.1073/pnas.0335320100) |
+| A3 | Cereal weevil | *Sodalis pierantonius* | Supplies tyrosine and phenylalanine for building the cuticle | Specialised cells | Parent to offspring | Version | [Vigneron et al. 2014](https://doi.org/10.1016/j.cub.2014.07.065) |
+| A4 | Bean bug | *Burkholderia* | Breaks down an insecticide, fenitrothion, and so makes the bug resistant | The gut | Picked up from the soil by the young, every generation | Version | [Kikuchi et al. 2012](https://doi.org/10.1073/pnas.1200231109) |
+| A5 | European beewolf, a hunting wasp | *Streptomyces* | Protects the cocoon from fungus | Specialised glands in the female's antennae | The mother applies it to the brood cell before she lays, and the larva takes it up | Version | [Kaltenpoth et al. 2005](https://doi.org/10.1016/j.cub.2004.12.084) |
 | A6 | Hawaiian bobtail squid | *Vibrio fischeri* | Makes light | The light organ | Not stated in the abstract. Picked up from seawater by each hatchling (*general knowledge*) | Open | [Nyholm & McFall-Ngai 2021](https://doi.org/10.1038/s41579-021-00567-y) |
 | A7 | Hawaiian bobtail squid | A consortium, with *Leisingera* and *Pseudoalteromonas* among its members | Protects the eggs from fouling microbes | A female reproductive gland, and the eggs | Not stated | Open | [Suria et al. 2020](https://doi.org/10.1128/mSphere.00166-20) |
-| A8 | The fly *Drosophila paulistorum* | *Wolbachia* | Fertility, sex ratio and choice of mate all depend on it | In the brain it is confined to set regions, on one side, in structures like bacteriocytes | By the mother | Open | [Miller et al. 2010](https://doi.org/10.1371/journal.ppat.1001214); [Strunov et al. 2017](https://doi.org/10.1111/cmi.12639) |
+| A8 | The fly *Drosophila paulistorum* | *Wolbachia* | Fertility, sex ratio and choice of mate all depend on it | In the brain it is confined to set regions, on one side, in structures like bacteriocytes | By the mother | Version | [Miller et al. 2010](https://doi.org/10.1371/journal.ppat.1001214); [Strunov et al. 2017](https://doi.org/10.1111/cmi.12639) |
 | A9 | Legumes, and the tree *Parasponia* | Rhizobia, or *Frankia* | Takes nitrogen from the air | Root nodules | Not stated in the abstract. Picked up from the soil (*general knowledge*) | No | [van Velzen et al. 2018](https://doi.org/10.1073/pnas.1721395115) |
 | A10 | Sea animals of at least seven phyla | Bacteria that live on chemistry and not on light | Food where there is no light | Not recorded here | Not recorded here | Open | [Dubilier et al. 2008](https://doi.org/10.1038/nrmicro1992) |
 | A11 | The amoeba *Paulinella chromatophora* | A cyanobacterium | Photosynthesis | Inside the amoeba | Not recorded here | No | [Nowack et al. 2016](https://doi.org/10.1073/pnas.1608016113) |
@@ -94,10 +128,10 @@ This file documents the mechanisms by which, on the author's view, a hull change
 | S2 | Sea squirts | An enzyme that makes cellulose. Most similar to those of bacteria, fungi and a social amoeba | Builds the coat. Sea squirts are the only animals that make cellulose | Not stated | Open | [Matthysse et al. 2004](https://doi.org/10.1073/pnas.0303623101) |
 | S3 | Several eukaryotes, a tick among them | Toxins that bacteria inject into rival bacteria to destroy the cell wall | Defence against bacteria. In the tick, one limits the bacterium of Lyme disease | At least six times | Open | [Chou et al. 2015](https://doi.org/10.1038/nature13965) |
 | S4 | Land plants and their nearest algal relatives | Two gene families, from soil bacteria | Resisting stress, drying out above all | In their common ancestor | No | [Cheng et al. 2019](https://doi.org/10.1016/j.cell.2019.10.019); [Ma et al. 2022](https://doi.org/10.1016/j.molp.2022.02.001) |
-| S5 | Beetles | Enzymes that digest the plant cell wall, from bacteria and fungi | Eating plants | Both origins of specialised plant-feeding coincide with their first appearance | Open | [McKenna et al. 2019](https://doi.org/10.1073/pnas.1909655116) |
+| S5 | Beetles | Enzymes that digest the plant cell wall, from bacteria and fungi | Eating plants | Both origins of specialised plant-feeding coincide with their first appearance | Version | [McKenna et al. 2019](https://doi.org/10.1073/pnas.1909655116) |
 | S6 | Nematodes that parasitise plants | The same kind of enzyme, from bacteria and fungi | Parasitising plants | At least three times | Open | [Haegeman et al. 2011](https://doi.org/10.1094/MPMI-03-11-0055) |
-| S7 | Insects, 218 genomes | 1,410 genes from donors that are not animals | Various. Male moths lacking one of them court less | 741 transfers | Open | [Li et al. 2022](https://doi.org/10.1016/j.cell.2022.06.014) |
-| S8 | A mealybug | At least 22 working genes, from several bacteria. None from its own resident | Supports a resident bacterium that holds a second bacterium inside it | Not stated | Open | [Husnik et al. 2013](https://doi.org/10.1016/j.cell.2013.05.040) |
+| S7 | Insects, 218 genomes | 1,410 genes from donors that are not animals | Various. Male moths lacking one of them court less | 741 transfers | Version | [Li et al. 2022](https://doi.org/10.1016/j.cell.2022.06.014) |
+| S8 | A mealybug | At least 22 working genes, from several bacteria. None from its own resident | Supports a resident bacterium that holds a second bacterium inside it | Not stated | Version | [Husnik et al. 2013](https://doi.org/10.1016/j.cell.2013.05.040) |
 | S9 | The amoeba *Paulinella* | At least 229 genes from bacteria. About a quarter from its own resident | Many fill gaps in the resident's pathways | The authors suggest eating bacteria as a major driver | No | [Nowack et al. 2016](https://doi.org/10.1073/pnas.1608016113) |
 | S10 | Bdelloid rotifers | Many genes from bacteria, fungi and plants | Some are broken. Others are whole and in use, and one of bacterial origin yielded an active enzyme | Not stated. They sit near the ends of the chromosomes, among mobile elements | Open | [Gladyshev et al. 2008](https://doi.org/10.1126/science.1156407) |
 | S11 | A bacterium of the human gut, in Japanese individuals | Enzymes that digest porphyran, a sugar of the red seaweed nori. From a marine bacterium | Digests the seaweed | The authors propose seaweed eaten with the marine bacteria on it | Yes, the hull | [Hehemann et al. 2010](https://doi.org/10.1038/nature08937) |
@@ -124,9 +158,9 @@ This file documents the mechanisms by which, on the author's view, a hull change
 | F1 | Human mother and infant | Milk carries molecules with no food value to the newborn. A bifidobacterium of the infant gut targets them, and carries a 43-kilobase gene cluster predicted to act on milk sugars | Ration | Yes | [Sela et al. 2008](https://doi.org/10.1073/pnas.0809584105) |
 | F2 | Mouse | The lining of the small intestine makes fucose-bearing sugars only when the normal gut microbes are present. One gut bacterium, given alone to a germ-free mouse, restored the programme. A mutant of it that cannot use fucose as food did not | Ration, made to order | Yes | [Bry et al. 1996](https://doi.org/10.1126/science.273.5280.1380) |
 | F3 | Mouse | When the diet held no complex sugars, the same bacterium turned to the sugars of the hull's own mucus | Ration, as a reserve | Yes | [Sonnenburg et al. 2005](https://doi.org/10.1126/science.1109051) |
-| F4 | Termites | The termite gathers wood. Bacteria, archaea and microbial Yukes in its gut digest it, and the termite lives in part on what they make | Harvest | Open | [Brune 2014](https://doi.org/10.1038/nrmicro3182) |
+| F4 | Termites | The termite gathers wood. Bacteria, archaea and microbial Yukes in its gut digest it, and the termite lives in part on what they make | Harvest | Version | [Brune 2014](https://doi.org/10.1038/nrmicro3182) |
 | F5 | The cow | The cow gathers grass. The microorganisms of the rumen make vitamin B12, and need cobalt to do so. That the cow also digests the rumen bacteria themselves is *general knowledge* (section 29) | Harvest | Yes | [González-Montaña et al. 2020](https://doi.org/10.3390/ani10101855) |
-| F6 | Cereal weevil | The resident multiplies in the young adult. Once the cuticle is built it is eliminated within days, digested and recycled | Harvest, on a schedule | Open | [Vigneron et al. 2014](https://doi.org/10.1016/j.cub.2014.07.065) |
+| F6 | Cereal weevil | The resident multiplies in the young adult. Once the cuticle is built it is eliminated within days, digested and recycled | Harvest, on a schedule | Version | [Vigneron et al. 2014](https://doi.org/10.1016/j.cub.2014.07.065) |
 
 **What the cases have in common†.**
 
@@ -174,7 +208,7 @@ The rule, set by the author and recorded in section 29: the wording of a predict
 ```
 Hull:
 Step (what is new in this hull):
-Side of the split: Ghost / no Ghost
+Side of the split: Ghost / more primitive version / no Ghost
 Mechanism expected: Add / Strip / Farm / Write
 Trace expected:
   Add   - what Pro, where housed, how passed on
@@ -197,7 +231,7 @@ Result:
 | Defence against Pros | A Protool that was a Pro's own weapon | S3 |
 | A resident that has lost tools | Protools in the hull that fill the gaps, taken from other Pros | S8, S9 |
 
-**Where a prediction can miss: Claude's note.** A hull without a Ghost has three mechanisms, and each leaves a trace. So a prediction there can fail: a new thing with no resident, no Protool and no ration or harvest behind it would count against the author's rule that innovation comes mainly from adding and stripping. A hull with a Ghost also has write, and write leaves no foreign gene. There a missing trace can always be put down to writing, and so it cannot count against the rule until write has a trace of its own (W4 or W5). The first predictions will therefore be sharpest on hulls without a Ghost. That is one more reason the Open hulls of section 1 need a ruling.
+**Where a prediction can miss: Claude's note.** A hull without a Ghost has three mechanisms, and each leaves a trace. So a prediction there can fail: a new thing with no resident, no Protool and no ration or harvest behind it would count against the author's rule that innovation comes mainly from adding and stripping. A hull with a Ghost also has write, and write leaves no foreign gene. There a missing trace can always be put down to writing, and so it cannot count against the rule until write has a trace of its own (W4 or W5). The first predictions will therefore be sharpest on hulls without a Ghost. Whether an insect is such a hull, for this purpose, depends on whether the more primitive version can write ([section 1](#versions-of-the-ghost-the-authors-ruling-of-1-january-2027)).
 
 ## 8. Register of predictions
 
@@ -211,6 +245,7 @@ Candidates that have been raised and are not yet worded, none of them searched:
 
 - The steps listed under "Gaps left open" in section 40: jaws, limbs and going ashore, lungs, the shelled egg, feathers and flight, warm blood, hair, flowers and fruit, the large brain, speech. All but flowers and fruit are in hulls with a Ghost.
 - The prediction on the cuttlefish posing as red alga, and the four on the crew that was eaten, in section 41.
+- The author's statement that the avian version of the Ghost is *Salmonella*, with three candidate wordings in [section 1](#versions-of-the-ghost-the-authors-ruling-of-1-january-2027).
 
 Claude has *general knowledge* bearing on some of these and is not blind. It will not say what it expects until the wording is agreed.
 
@@ -227,7 +262,7 @@ Claude has not searched any of these for this file.
 
 ## 10. For the author to rule on
 
-1. **Which hulls carry a Ghost.** Claude filed the backboned animals as Yes, plants and single-celled Yukes as No, and every other animal above the sponge as Open. Eighteen of the thirty cases are Open.
+1. **The versions of the Ghost.** Insects were ruled on 1 January 2027. Still open: whether the more primitive version can write; whether *Salmonella* replaces the Ghost in a bird or sits beside it; whether "version" means a descendant of one line or a different Pro doing the same job; the wording of the prediction on birds; and the seven cases in other animals that remain Open.
 2. **Whether a harvest is "farm" in his sense,** or only a ration is.
 3. **Whether a tool taken from a virus, a fungus or a plant counts as stripping** (S5, S6, S10, S12). Carried over from section 40, item 1.
 4. **Who does the stripping:** the hull's own germline, as in S1, or a member of the crew, as in S11. Carried over from section 40, item 2.
@@ -272,3 +307,5 @@ Papers were read as abstracts on PubMed. A dagger (†) in the text marks Claude
 - Suria AM, Tan KC, Kerwin AH, et al. (2020). Hawaiian bobtail squid symbionts inhibit marine bacteria via production of specialized metabolites, including new bromoalterochromides BAC-D/D′. *mSphere* 5:e00166-20. [DOI](https://doi.org/10.1128/mSphere.00166-20)
 - van Velzen R, Holmer R, Bu F, et al. (2018). Comparative genomics of the nonlegume *Parasponia* reveals insights into evolution of nitrogen-fixing rhizobium symbioses. *PNAS* 115:E4700–E4709. [DOI](https://doi.org/10.1073/pnas.1721395115)
 - Vigneron A, Masson F, Vallier A, et al. (2014). Insects recycle endosymbionts when the benefit is over. *Current Biology* 24:2267–2273. [DOI](https://doi.org/10.1016/j.cub.2014.07.065)
+- Weinert LA, Araujo-Jnr EV, Ahmed MZ, Welch JJ (2015). The incidence of bacterial endosymbionts in terrestrial arthropods. *Proceedings of the Royal Society B* 282:20150249. [DOI](https://doi.org/10.1098/rspb.2015.0249)
+- Zug R, Hammerstein P (2012). Still a host of hosts for *Wolbachia*: analysis of recent data suggests that 40% of terrestrial arthropod species are infected. *PLoS ONE* 7:e38544. [DOI](https://doi.org/10.1371/journal.pone.0038544)

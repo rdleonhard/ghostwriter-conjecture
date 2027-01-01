@@ -54,6 +54,7 @@ A note on model provenance, at the author's request: the main paper (`evolutiona
 - [38. Two bundles: the dogs sorted by trade, and the two sides of the brain](#38-two-bundles-the-dogs-sorted-by-trade-and-the-two-sides-of-the-brain)
 - [39. The iodine clock: what the thyroid is for, and the climb from larva to adult](#39-the-iodine-clock-what-the-thyroid-is-for-and-the-climb-from-larva-to-adult)
 - [40. After the Alchemist: a first pass at the rest of evolution, on two rules](#40-after-the-alchemist-a-first-pass-at-the-rest-of-evolution-on-two-rules)
+- [41. The cuttlefish: a candidate for what the Ros became, and a prediction not yet worded](#41-the-cuttlefish-a-candidate-for-what-the-ros-became-and-a-prediction-not-yet-worded)
 - [References](#references)
 
 ## 1. The hypothesis this entry was run on
@@ -1528,13 +1529,13 @@ It builds on the ladder of section 33, the halogen reaction of section 29 and th
 1. **Yukes are farmed.** A body is kept because something lives on it. For any new kind of body the first question is who keeps it, and what they take.
 2. **Innovation comes mainly from adding Pros, or from stripping them of their tools.** In the terms of section 33, adding is partner, domesticate and absorb. Stripping is dissect, which ends in transform.
 
-Each leaves a different trace, and that is what makes the rules usable.†
+Each kind leaves a different trace, and that is what makes the rules usable.† The first three kinds were Claude's arrangement. The author accepted it on 1 January 2027 and added the fourth.
 
 - **Add** leaves a resident: a Pro living in or on the hull, handed down or picked up afresh, doing a job the hull cannot do.
 - **Strip** leaves a gene: a working gene in the host's own genome whose nearest relatives are in bacteria.
 - **Farm** leaves a harvest: something the hull makes or gathers that it cannot itself use, and a resident that lives on it.
 
-A fourth kind of change leaves none of these: the hull's own genes rearranged from inside. That is the Authorship claim of the parent paper. "Mainly" in the author's wording leaves room for it, and this section does not address it.
+- **Write** leaves none of those three: the hull's own genes copied and changed from inside. That is the Authorship claim of the parent paper. What could be looked for is set out under "What to look for" below.
 
 ### The rules where they can be watched at work
 
@@ -1593,6 +1594,36 @@ The Ros do carry an editing tool of their own: the enzyme that cuts and rejoins 
 
 **What this does and does not settle: Claude's note.** This is the Authorship claim of the parent paper, and it is untested. As stated here it reads a missing trace as the mark of a better tool, so it cannot be checked by counting transferred genes. It needs a trace of its own. The one already on the record is test H1: the engineer found in place. The published authors read the genome doublings and the insect transfers without reference to any of this.
 
+### What to look for: the author's terms, and Claude's suggestions
+
+*Added later on 1 January 2027. The author:* "I like the categorization, but let's add 'write'. Also, what observation do we look for? Laagaring is a big one. Maybe we use Protool and Protooling. What else?"
+
+**Write** is therefore the fourth kind, beside add, strip and farm.
+
+**The two terms, as Claude reads them.** The author has not yet confirmed either reading.
+
+- **Laagering**, from laager, a camp inside a ring of wagons: the hull drawing its own tissue into a ring around a Pro, so that the Pro is held inside and strangers are kept out.
+- **Protool**: a Pro's tool at work in a hull. **Protooling**: the taking of it.
+
+**The list.** Each kind is matched to what an observer would see. The two names are the author's. The rest of the list is Claude's†, in answer to "What else?"
+
+| Kind | What to look for | Name | A case on this page |
+|---|---|---|---|
+| Add | Host tissue built as a ring, pouch or special cell around one kind of Pro | **Laagering** | The root nodule and the aphid's bacterium (above). The squid's light organ (section 41) |
+| Add | Pros in or on the egg, or in the organ that makes the egg | The crew in the escape pod | The aphid (above). The squid's egg gland (section 41) |
+| Add | A resident that has lost tools of its own and cannot live outside | | *Buchnera* (above) |
+| Strip | A working gene in the hull whose nearest relatives are in Pros | **Protool** | The eye protein, the toxin genes (above) |
+| Strip | The same Protool in unrelated hulls | | The toxin genes, taken at least six times (above) |
+| Farm | Something the hull makes at a cost, cannot use, and a resident lives on | A ration† | The milk sugars (above) |
+| Farm | The hull digests its own residents | A harvest† | The cow (section 29). The weevil (section 27) |
+| Write | A pattern copied, and the copies changed | | The two genome doublings (above). The expanded gene families of the octopus (section 41) |
+| Write | An editor at work on the hull's own DNA or RNA, in one tissue | | The immune cell's enzyme (above). The octopus's editing of its RNA (section 24) |
+| Write | The engineer found in place | | Test H1. Not yet run |
+| Write | A change in the offspring that follows what the parent met | | Section 36 |
+| Any | A molecule made by a Pro that the hull's tissues obey | An order† | Sections 30 and 39 |
+
+**A limit on the write rows: Claude's note.** Copying and editing are on record, but in every case cited here they are carried out by the hull's own machinery as far as anyone has shown. They count as writing in the author's sense only if a Pro is shown to direct them. Of the four write rows, the last two are the ones that could show that.
+
 ### Gaps left open, with nothing searched
 
 Jaws. Limbs, and the backboned animals going ashore. Lungs. The shelled egg. Feathers and flight. Warm blood. Hair. Flowers and fruit. The large brain. Speech.
@@ -1605,7 +1636,51 @@ For each, rule 2 says to look for a resident or a gene of bacterial ancestry at 
 2. Who does the stripping. In the seaweed case it is a member of the crew. In the eye it is the hull's own germline. Section 33 left the same point open.
 3. Whether stripping strangers and food, as in *Paulinella* and the mealybug, is what he means, or whether rule 2 needs the resident's own genes to move.
 4. Which of the open gaps to word first.
-5. Whether "write" stands as the third arm of rule 2 in those words, and whether a *Wolbachia* that strips but cannot write is what he means by the insects' version of the Ghost.
+5. "Write" was adopted by the author on 1 January 2027. Still open: whether a *Wolbachia* that strips but cannot write is what he means by the insects' version of the Ghost.
+6. Whether Claude's readings of Laagering, Protool and Protooling are what he means.
+
+## 41. The cuttlefish: a candidate for what the Ros became, and a prediction not yet worded
+
+This section records part of a message of 1 January 2027. The author asked three plain questions of fact, and those were checked. He also floated a prediction. No wording has been agreed for it, so no search was run on it. Papers were read as abstracts. None concerns this conjecture. Suggestions made by Claude are marked †.
+
+### The author's idea
+
+*The author:* "Also, I'm thinking cuttlefish are top contenders for something Ros became. When the red alga started getting rare, and all the plankton was still looking for it, I wonder if Ros started posing red alga and eating up the plankton. Basically the meal would be green alga, supplementing with animals. I don't know if that's the cuttlefish's diet. But it does have some odd features that make it seem like it was forced under enormous evolutionary pressures to become highly adaptive and intelligent. It has other features I imagined Ros would have like swimming facing away, basically shielding the important equipment from potential toxins. I'm curious what other creatures came out of that lineage."
+
+### The three questions of fact
+
+- **Its diet.** Cuttlefish, squid and octopus are described as active, resourceful predators ([Albertin et al. 2015](https://doi.org/10.1038/nature14668)). A cuttlefish that catches a crab turns it with all eight arms, wounds it near the mouth, and paralyses it, probably with toxins from its saliva ([Chichery & Chichery 1988](https://doi.org/10.1016/0376-6357(88)90049-6)). That cuttlefish eat no algae at any age is *general knowledge* here. So "supplementing with animals" holds and "the meal would be green alga" does not, for the living animal.
+- **Swimming facing away.** Cephalopods jet backwards, body first, with the head and arms trailing, and cuttlefish also swim slowly forwards with their fins. This is *general knowledge* and was not checked. In a backward jet the eyes and brain are at the rear, facing what the animal is leaving. Whether that shields anything from a toxin has not been tested.
+- **What else came out of that lineage.** Cuttlefish, squid and octopus form one group, the coleoid cephalopods (Albertin et al. 2015). The nautilus is the living relative that kept its outer shell, and the ammonites and belemnites are extinct relatives. Cephalopods are molluscs, along with snails, slugs and clams. Those three statements are *general knowledge*.
+
+### What the record holds that fits the picture
+
+- **Pressure towards a large brain.** The group has the largest nervous systems among invertebrates, camera-like eyes, and a sophisticated system for changing colour (Albertin et al. 2015).
+- **Laagering, in a near relative.** The Hawaiian bobtail squid keeps a single kind of light-making bacterium, *Vibrio fischeri*, in one organ, and the partnership has been studied for more than thirty years as the model of a hull with one partner ([Nyholm & McFall-Ngai 2021](https://doi.org/10.1038/s41579-021-00567-y)). That bobtail squid are close relatives of cuttlefish is *general knowledge*.
+- **A crew around the egg.** The female bobtail squid carries a consortium of bacteria in a reproductive organ, the accessory nidamental gland, and the consortium protects the eggs from fouling. One member, a *Pseudoalteromonas*, makes bromine-bearing compounds that inhibit other marine bacteria ([Suria et al. 2020](https://doi.org/10.1128/mSphere.00166-20)). *Pseudoalteromonas* is on the author's list of candidates in section 3 of [After the Red Dread](https://github.com/rdleonhard/after-the-red-dread), and bromine is the subject of section 29. In the cuttlefish itself, the egg case is a tight mesh of proteins, sugars, ink pigment and bacteria ([Cornet et al. 2015](https://doi.org/10.1371/journal.pone.0132836)).
+- **Writing, by another method.** The octopus genome shows no doubling of the whole genome. It shows two gene families greatly expanded, hundreds of genes found only in cephalopods, large rearrangements tied to mobile elements, and extensive editing of RNA (Albertin et al. 2015; section 24). In the terms of section 40, that is copying and editing without the doublings seen in the backboned line.
+
+### Where the record does not match
+
+- **The tree, and the ruling of 28 December.** Cuttlefish are molluscs. The ruling in section 35 puts slugs, which are molluscs, below the Alchemist, and makes the Ros the backboned animals. On that ruling a cuttlefish cannot be something the Ros became. Two ways through, both Claude's†: (a) the cephalopods are a second climb, a mollusc line that went up by its own road and arrived at its own kind of writing, which would fit the different method in the genome; or (b) the ruling is revised.
+- **The diet.** As above, no algae.
+- **The grades.** Cephalopods have no thyroid and no hippocampus, and their memory organ is of separate origin (*general knowledge*, as in section 32). They would hold neither of the two top grades of section 35.
+- **The editor.** The RNA editing is done by the animal's own enzyme, and no bacterium appears in that work (section 24).
+
+### The prediction, not yet worded
+
+The idea is that an animal posed as a red alga to catch what was looking for red algae. As it stands it concerns the deep past and cannot be run. Two forms that could be, for the author to choose between or replace†:
+
+1. "Among living cephalopods, when a species takes the look of some other object in order to hunt, the object is a red alga more often than any other single thing."
+2. "The animals that young cuttlefish catch include, more often than chance, animals that settle on red algae or graze them."
+
+Claude has not searched either. It has *general knowledge* of cuttlefish camouflage, so it is not blind, and it will not say what it expects until a wording is agreed.
+
+### Not tested by anyone
+
+- Whether the editing of RNA in a cephalopod's nerve cells changes when its bacteria are removed.†
+- Whether the bacteria of the egg gland, or any other bacterium, are found in the cephalopod brain.†
+- Whether a backward jet lowers the dose of a waterborne toxin reaching the eyes and brain.
 
 ## How this page was made
 
@@ -1626,6 +1701,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Agca C, Elhajj MC, Klein WH, et al. (2011). Neurosensory and neuromuscular organization in tube feet of the sea urchin *Strongylocentrotus purpuratus*. *Journal of Comparative Neurology* 519:3566–3579. [DOI](https://doi.org/10.1002/cne.22724)
 - Akinosho A, Alexander J, Floyd K, Vidal-Gadea AG (2025). Independent validation of transgenerational inheritance of learned pathogen avoidance in *Caenorhabditis elegans*. *eLife* 14. [DOI](https://doi.org/10.7554/eLife.107034)
 - Alam U, Medlock J, Brelsfoard C, et al. (2011). *Wolbachia* symbiont infections induce strong cytoplasmic incompatibility in the tsetse fly *Glossina morsitans*. *PLoS Pathogens* 7:e1002415. [DOI](https://doi.org/10.1371/journal.ppat.1002415)
+- Albertin CB, Simakov O, Mitros T, et al. (2015). The octopus genome and the evolution of cephalopod neural and morphological novelties. *Nature* 524:220–224. [DOI](https://doi.org/10.1038/nature14668)
 - Alcock J, Maley CC, Aktipis CA (2014). Is eating behavior manipulated by the gastrointestinal microbiota? Evolutionary pressures and potential mechanisms. *BioEssays* 36:940–949. [DOI](https://doi.org/10.1002/bies.201400071)
 - Altizer S, Bartel R, Han BA (2011). Animal migration and infectious disease risk. *Science* 331:296–302. [DOI](https://doi.org/10.1126/science.1194694)
 - Alzoubi K, Alkadhi K (2023). Thyroidectomy and PTU-induced hypothyroidism: effect of L-thyroxine on suppression of spatial and non-spatial memory related signaling molecules. *Current Molecular Pharmacology* 16:654–663. [DOI](https://doi.org/10.2174/1874467215666220920122039)
@@ -1674,11 +1750,13 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Chernet BT, Levin M (2014). Transmembrane voltage potential of somatic cells controls oncogene-mediated tumorigenesis at long-range. *Oncotarget* 5:3287–3306. [DOI](https://doi.org/10.18632/oncotarget.1935)
 - Chess MM, Foley S, Ettensohn CA (2025). Horizontal transfer of *msp130* genes and the evolution of metazoan biocalcification. *Genome Biology and Evolution* 17(2). [DOI](https://doi.org/10.1093/gbe/evaf028)
 - Chhadva P, Lee T, Sarantopoulos CD, et al. (2015). Human tear serotonin levels correlate with symptoms and signs of dry eye. *Ophthalmology* 122:1675–1680. [DOI](https://doi.org/10.1016/j.ophtha.2015.04.010)
+- Chichery MP, Chichery R (1988). Manipulative motor activity of the cuttlefish *Sepia officinalis* during prey-capture. *Behavioural Processes* 17:45–56. [DOI](https://doi.org/10.1016/0376-6357(88)90049-6)
 - Chou S, Daugherty MD, Peterson SB, et al. (2015). Transferred interbacterial antagonism genes augment eukaryotic innate immune function. *Nature* 518:98–101. [DOI](https://doi.org/10.1038/nature13965)
 - Choudhary B, Khandwal D, Gupta NK, Patel J, Mishra A (2023). Nutrient composition, physicobiochemical analyses, oxidative stability and antinutritional assessment of abundant tropical seaweeds from the Arabian Sea. *Plants* 12:2302. [DOI](https://doi.org/10.3390/plants12122302)
 - Contopoulos-Ioannidis DG, Gianniki M, Ai-Nhi Truong A, Montoya JG (2022). Toxoplasmosis and schizophrenia: a systematic review and meta-analysis of prevalence and associations and future directions. *Psychiatric Research and Clinical Practice* 4:48–60. [DOI](https://doi.org/10.1176/appi.prcp.20210041)
 - Cook MI, Beissinger SR, Toranzos GA, Arendt WJ (2005). Incubation reduces microbial growth on eggshells and the opportunity for trans-shell infection. *Ecology Letters* 8:532–537. [DOI](https://doi.org/10.1111/j.1461-0248.2005.00748.x)
 - Cook MI, Beissinger SR, Toranzos GA, Rodriguez RA, Arendt WJ (2003). Trans-shell infection by pathogenic micro-organisms reduces the shelf life of non-incubated bird's eggs: a constraint on the onset of incubation? *Proceedings of the Royal Society B* 270:2233–2240. [DOI](https://doi.org/10.1098/rspb.2003.2508)
+- Cornet V, Henry J, Goux D, et al. (2015). How egg case proteins can protect cuttlefish offspring? *PLoS ONE* 10:e0132836. [DOI](https://doi.org/10.1371/journal.pone.0132836)
 - Couch CE, Neal WT, Herron CL, Kent ML, Schreck CB, Peterson JT (2023). Gut microbiome composition associates with corticosteroid treatment, morbidity, and senescence in Chinook salmon (*Oncorhynchus tshawytscha*). *Scientific Reports* 13:2567. [DOI](https://doi.org/10.1038/s41598-023-29663-0)
 - Croft MT, Lawrence AD, Raux-Deery E, Warren MJ, Smith AG (2005). Algae acquire vitamin B12 through a symbiotic relationship with bacteria. *Nature* 438:90–93. [DOI](https://doi.org/10.1038/nature04056)
 - Croset V, Rytz R, Cummins SF, et al. (2010). Ancient protostome origin of chemosensory ionotropic glutamate receptors and the evolution of insect taste and olfaction. *PLoS Genetics* 6:e1001064. [DOI](https://doi.org/10.1371/journal.pgen.1001064)
@@ -1834,6 +1912,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Notar JC, Meja B, Johnsen S (2022). Testing mechanisms of vision: sea urchin spine density does not correlate with vision-related environmental characteristics. *Integrative and Comparative Biology*. [DOI](https://doi.org/10.1093/icb/icac119)
 - Nowack ECM, Price DC, Bhattacharya D, et al. (2016). Gene transfers from diverse bacteria compensate for reductive genome evolution in the chromatophore of *Paulinella chromatophora*. *PNAS* 113:12214–12219. [DOI](https://doi.org/10.1073/pnas.1608016113)
 - Nunes N, Valente S, Ferraz S, Barreto MC, Pinheiro de Carvalho MAA (2018). Nutraceutical potential of *Asparagopsis taxiformis* (Delile) Trevisan extracts and assessment of a downstream purification strategy. *Heliyon* 4:e00957. [DOI](https://doi.org/10.1016/j.heliyon.2018.e00957)
+- Nyholm SV, McFall-Ngai MJ (2021). A lasting symbiosis: how the Hawaiian bobtail squid finds and keeps its bioluminescent bacterial partner. *Nature Reviews Microbiology* 19:666–679. [DOI](https://doi.org/10.1038/s41579-021-00567-y) A correction was published in 2022, which Claude has not read.
 - Ogasawara M (2000). Overlapping expression of amphioxus homologs of the thyroid transcription factor-1 gene and thyroid peroxidase gene in the endostyle: insight into evolution of the thyroid gland. *Development Genes and Evolution* 210:231–242. [DOI](https://doi.org/10.1007/s004270050309)
 - Oh JJ, et al. (2024). The anti-apoptotic function of HSV-1 LAT in neuronal cell cultures but not its function during reactivation correlates with expression of two small non-coding RNAs. *PLoS Pathogens* 20:e1012307. [DOI](https://doi.org/10.1371/journal.ppat.1012307)
 - Okamura M, Kamijima Y, Miyamoto T, Tani H, Sasai K, Baba E (2001). Differences among six *Salmonella* serovars in abilities to colonize reproductive organs and to contaminate eggs in laying hens. *Avian Diseases* 45(1):61–69. PMID 11332500. *(No DOI located; cite by PMID.)*
@@ -1895,6 +1974,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Sullivan RJ, Hagen EH, Hammerstein P (2008). Revealing the paradox of drug reward in human evolution. *Proceedings of the Royal Society B* 275:1231–1241. [DOI](https://doi.org/10.1098/rspb.2007.1673)
 - Sun S, White RR, Fischer KE, Zhang Z, Austad SN, Vijg J (2020). Inducible aging in *Hydra oligactis* implicates sexual reproduction, loss of stem cells, and genome maintenance as major pathways. *GeroScience* 42:1119–1132. [DOI](https://doi.org/10.1007/s11357-020-00214-z)
 - Sun XH, et al. (2025). Human papillomavirus infection in males: implications for fertility, assisted reproductive outcomes, and vaccination strategies. *Virology Journal* 22:203. [DOI](https://doi.org/10.1186/s12985-025-02833-4)
+- Suria AM, Tan KC, Kerwin AH, et al. (2020). Hawaiian bobtail squid symbionts inhibit marine bacteria via production of specialized metabolites, including new bromoalterochromides BAC-D/D′. *mSphere* 5:e00166-20. [DOI](https://doi.org/10.1128/mSphere.00166-20)
 - Sutton MA, Ide J, Masters SE, et al. (2002). Interaction between amount and pattern of training in the induction of intermediate- and long-term memory for sensitization in *Aplysia*. *Learning & Memory* 9:29–40. [DOI](https://doi.org/10.1101/lm.44802)
 - Swanson RL, Marshall DJ, Steinberg PD (2007). Larval desperation and histamine: how simple responses can lead to complex changes in larval behaviour. *Journal of Experimental Biology* 210:3228–3235. [DOI](https://doi.org/10.1242/jeb.004192)
 - Swanson RL, Williamson JE, de Nys R, Kumar N, Bucknall MP, Steinberg PD (2004). Induction of settlement of larvae of the sea urchin *Holopneustes purpurascens* by histamine from a host alga. *Biological Bulletin* 206:161–172. [DOI](https://doi.org/10.2307/1543640)

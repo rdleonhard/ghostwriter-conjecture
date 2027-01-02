@@ -55,6 +55,8 @@ A note on model provenance, at the author's request: the main paper (`evolutiona
 - [39. The iodine clock: what the thyroid is for, and the climb from larva to adult](#39-the-iodine-clock-what-the-thyroid-is-for-and-the-climb-from-larva-to-adult)
 - [40. After the Alchemist: a first pass at the rest of evolution, on two rules](#40-after-the-alchemist-a-first-pass-at-the-rest-of-evolution-on-two-rules)
 - [41. The cuttlefish: a candidate for what the Ros became, and a prediction not yet worded](#41-the-cuttlefish-a-candidate-for-what-the-ros-became-and-a-prediction-not-yet-worded)
+- [42. Infection as a hijack of the old system: the author's analogy](#42-infection-as-a-hijack-of-the-old-system-the-authors-analogy)
+- [43. The wiring: where the hull's electricity came from, and what the nerves were first for](#43-the-wiring-where-the-hulls-electricity-came-from-and-what-the-nerves-were-first-for)
 - [References](#references)
 
 ## 1. The hypothesis this entry was run on
@@ -1828,6 +1830,77 @@ If *Wolbachia* is the insects' more primitive version, then the primitive versio
 2. Whether the prediction on *Salmonella* sequence in bird genomes should be worded, and in what words.
 3. Whether the analogy is meant to cover infection generally, or only those infections whose agent is a relative of a known crew.
 
+## 43. The wiring: where the hull's electricity came from, and what the nerves were first for
+
+This section records a question and an idea of 2 January 2027, and what Claude found on them. No prediction was worded or agreed before the search, so what follows is support found afterwards and not a test. Papers were read as abstracts. None of them concerns this conjecture. The arrangement of the record, and every passage marked †, are Claude's.
+
+It builds on the grades of section 35, the broadcast signal of section 30, and the "order" row of the table in section 40.
+
+### The author's question and idea
+
+*The author, 2 January 2027:* "I'm curious as to when the crew discovered electricity. If the sea squit had a primitive heart in the form of a pump, we can assume an autonomous system. When did the nerves come into play? It's something we likely need to assume. Jelly fish operate with a primitive nervous system I'd assume. So there's this trick that must've been learn where wires get connected to the yukes and a current is sent. Tell me more about that architecture and how it could apply to my view. I'd imagine the nervous system was spun up to expel waste and move the hull. Like a primitive method of travel. It had the benefit of blowing garbage at whatever was coming while moving away."
+
+### What the record holds: the architecture, in the order it is built up
+
+**1. The current is older than the hull. Pros have it.**
+
+- In a biofilm of bacteria, potassium channels carry electrical signals over long range. A metabolic trigger makes a cell release potassium, which depolarises its neighbours, which release their own. The wave runs through the community and coordinates the cells of the interior with those at the edge. Delete the channel and the signal is gone. The authors call this a prokaryotic model for active, long-range electrical signalling in a community of cells, and they note that it was the study of bacterial ion channels that gave the structural basis of signalling in neurons ([Prindle et al. 2015](https://doi.org/10.1038/nature15709)).
+- A bacterium has a sodium channel that opens on voltage. It is built from one unit, where the animal's channel is four such units in a row, and its sequence resembles that of the animal's calcium channels ([Ren et al. 2001](https://doi.org/10.1126/science.1065635)).
+
+**2. The parts were in single-celled Yukes before there were nerves.** A choanoflagellate, a single-celled relative of the animals, has a gene homologous to the animal's sodium channel. So do placozoans, which are animals with no nervous system. The authors' title states the conclusion: the sodium channel predates the nervous system ([Liebeskind et al. 2011](https://doi.org/10.1073/pnas.1106363108)).
+
+**3. The sponge coordinates its whole body with no nerves, and what it coordinates is the expelling of waste.**
+
+- A freshwater sponge answers a disturbance with a series of contractions like peristalsis, which expels clumps of waste from its canals. The contractions are coordinated in time and place across the whole animal, although it has no neurons and no true muscle. They travel at 0.3 to 122 micrometres a second, depending on the tissue. The authors conclude that control over a water-filled body evolved before nerves and true muscle ([Elliott & Leys 2007](https://doi.org/10.1242/jeb.003392)).
+- A Caribbean tube sponge moves mucus loaded with particles against its own water current and ejects it from its inlet pores by periodic contractions of the surface. The authors call it sneezing ([Kornder et al. 2022](https://doi.org/10.1016/j.cub.2022.07.017)).
+- The sponge's genome holds a nearly complete set of the proteins that sit on the receiving side of a synapse, and in one key scaffold protein the binding residues are identical in sponge and human. What it lacks are receptors, among them the whole family of glutamate-gated channels ([Sakarya et al. 2007](https://doi.org/10.1371/journal.pone.0000506)).
+- A review of all this reads the sponge's toolkit as an early system used to protect the filter, and not as the remains of a nervous system that was lost ([Leys 2015](https://doi.org/10.1242/jeb.110817)).
+
+**4. A placozoan coordinates by broadcast.** It has no synapses. A few secreting cells, about 4 per cent of the lower surface, release a peptide that stops the beating of the cilia the animal glides on, so that it pauses to feed. The peptide makes neighbouring cells release more, and the pause spreads across the animal, and from one animal to the next ([Senatore et al. 2017](https://doi.org/10.1242/jeb.162396)). This is the broadcast of section 30, with no wire.
+
+**5. The jellyfish has the wire, and a clock to drive it.** Pacemakers at the rim of the bell fire impulses through a net of motor nerves, and the net signals the muscle to contract ([Hoover et al. 2021](https://doi.org/10.1073/pnas.2020025118)). Wires are not the only conductor even here: in some jellyfish, sheets of skin cells carry electrical impulses themselves, and so does the tissue of glass sponges. The same review says electrical signalling appears to have evolved independently in a variety of animal and plant lineages ([Meech 2015](https://doi.org/10.1242/jeb.111955)).
+
+**6. The wire may have been invented twice.** Comb jellies have a complex nervous system, yet many of the genes that mark neurons in other animals are missing from theirs or are not used in their neurons. The authors argue that comb-jelly nerves evolved independently ([Moroz et al. 2014](https://doi.org/10.1038/nature13400)). The nerve net of a comb jelly is also built differently: its neurons share one continuous membrane, so the net is a single fused wire and not a chain of separate cells ([Burkhardt et al. 2023](https://doi.org/10.1126/science.ade5645)).
+
+**7. In the Hydra, the crew has a hand on the clock.**
+
+- A Hydra raised without bacteria contracts much less often and less regularly. Giving back its natural bacteria partly restores the rhythm, and a soluble molecule made by the bacteria may be involved. The animal can still contract, so the authors place the effect on the pacemakers ([Murillo-Rincon et al. 2017](https://doi.org/10.1038/s41598-017-16191-x)).
+- The Hydra's pacemaker neurons express a rich set of immune genes through which they deal with the bacteria around them. The authors propose that pacemaker cells arose as neurons that used parts of innate immunity to interact with microbes and ion channels to generate rhythm ([Klimovich et al. 2020](https://doi.org/10.1073/pnas.1920469117)).
+
+**8. The sea squirt's heart runs itself.** It is a tube. Cut out of the animal, it goes on beating at 20 to 25 beats a minute. A pacemaker sits at each end, and only the last 5 per cent of the tube at either end keeps a rhythm when cut off. Every 1 to 10 minutes the direction of pumping reverses, according to which pacemaker is running faster ([Fujikake et al. 2024](https://doi.org/10.1242/jeb.246810)). So the author's "autonomous system" holds for the heart: it needs no signal from outside itself to beat.
+
+### How it applies to the author's view: Claude's arrangement†
+
+- **The crew did not discover electricity. It brought it.** On this record the Pros were signalling by current in their own communities, and the hull's channels have counterparts in Pros. That every Yuke cell is powered by a voltage across the membrane of its mitochondria, which began as Pros, is *general knowledge* here. Whether the animal's channels are Protools, taken from Pros by stripping, or were inherited from before Pros and Yukes parted, these abstracts do not say.
+- **The trick was the wire, and not the current.** The order on record is: current in every cell; then conduction through sheets of ordinary tissue, as in the sponge and the jellyfish's skin; then a broadcast by secreted molecule, as in the placozoan; then cells drawn out into wires, with a clock to drive them. The sponge already had the receiving scaffold and lacked only the receptor.
+- **On the ladder of section 35, the wire appears between the sponge and the Hydra-like jelly.** That is between Neophyte and Practicus, and below the Alchemist. No date is given here.
+- **The author's idea of the first job.** The oldest coordinated act on record in an animal without nerves is the expelling of waste (item 3). That is his first half. His second half follows from the shape of the act: squeezing a water-filled body pushes the water out. In a sponge fixed to a rock the waste leaves. In a body that is free, the body moves the other way. That the jellyfish swims by the same squeeze, and that squid, cuttlefish and octopus send waste, ink and the jet through one funnel, is *general knowledge* and was not searched. The second links this to the author's remark in section 41 that the cuttlefish swims facing away.
+- **The crew and the clock.** In the Hydra a molecule from the bacteria sets how often the hull contracts. Section 40 has a row for that: a molecule made by a Pro that the hull's tissues obey. The published model in item 7 goes further than Claude expected: it has the first pacemaker neurons arising as the hull's point of contact with its bacteria.
+
+### Where the record does not match
+
+- **The expelling came before the nerves, so the nerves were not spun up to do it.** The sponge expels waste with no nerves at all. On this record the squeeze was already there, and nerves took it over. What nerves add is speed: the sponge's wave crosses it at a fraction of a millimetre a second. A reading that keeps the author's idea: the squeeze was for waste, and the wire was what made it fast enough to move a hull.† He has not said this.
+- **Movement at the bottom of the tree is mostly done by cilia, with or without nerves.** The placozoan glides on cilia and has no nerves. The comb jelly swims by cilia and has a complex nervous system (Moroz et al. 2014).
+- **Other first jobs have been proposed.** Protecting the filter, for the sponge (Leys 2015), which is close to the author's. Pausing to feed, in the placozoan. Dealing with microbes, in the Hydra.
+- **Nothing found on "blowing garbage at whatever was coming".** Claude found no paper on waste expelled as a defence while fleeing, and ran no search aimed at it.
+- **The authors read all of it as selection acting on the animal.** The Hydra papers describe an interaction between host and microbes, and not a crew that runs the hull.
+
+### Not tested by anyone, and predictions not yet worded
+
+The author's statement, as he gave it: the nervous system was spun up to expel waste and move the hull. The record above was found after he said it and cannot count as a test of it.
+
+Three candidate predictions that the section suggests. They are Claude's†, none is worded by the author, and none has been searched. Claude has *general knowledge* bearing on the second and is not blind.
+
+1. A jellyfish raised without bacteria pulses less often and less regularly, as the Hydra does.
+2. The channels that carry the nerve impulse are Protools: their nearest relatives outside the Yukes are in Pros, and they arrived by transfer.
+3. The rhythm of the sea squirt's heart, or of its reversals, changes when its bacteria are removed.
+
+### For the author to rule on
+
+1. Whether "the squeeze was for waste, and the wire made it fast enough to travel" is what he means.
+2. Whether the pacemaker as the point of contact between hull and crew (item 7) belongs in his picture, and if so whether it is a case of farm, of an order, or something else in MECHANISMS.md.
+3. Which of the three candidate predictions to word, if any.
+
 ## How this page was made
 
 The literature below was located with PubMed and Europe PMC searches and verified against Crossref for author, year, title, journal and DOI before being written down. Every DOI on the page as it stood on 23 December 2026 was checked programmatically that day. Sections added after that date carry their own dates, and their sources were checked against PubMed when they were written. On 28 December 2026 the reference list was checked against the text, and four papers cited in the text but missing from the list were added. The same day all 170 DOIs on the page were resolved against Crossref and compared with the reference list by first author, year and title. Every one resolves to the paper cited, and every title in the list matches. Crossref records a published correction or erratum for two papers cited here whose corrections Claude has not read: Yano et al. 2015 and the curli paper in *PNAS* 2021. Two figures that could not be re-verified against a citation are flagged in place as unverified rather than cited. Full texts were read where openly available; where only an abstract was available, the claim drawn from it is limited to what the abstract states.
@@ -1882,6 +1955,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Bueno APA, de Paiva JPQ, Corrêa MDS, et al. (2017). Corticosterone administration after a single-trial contextual fear conditioning does not influence the strength and specificity of recent and remote memory in rats. *Physiology & Behavior* 171:175–180. [DOI](https://doi.org/10.1016/j.physbeh.2017.01.011)
 - Bunker ME, Elliott G, Heyer-Gray H, Martin MO, Arnold AE, Weiss SL (2021). Vertically transmitted microbiome protects eggs from fungal infection and egg failure. *Animal Microbiome* 3:43. [DOI](https://doi.org/10.1186/s42523-021-00104-5)
 - Burgos JS, Ramirez C, Sastre I, Valdivieso F (2006). ICP47 mediates viral neuroinvasiveness by induction of TAP protein following intravenous inoculation of herpes simplex virus type 1 in mice. *Journal of NeuroVirology* 12:420–427. [DOI](https://doi.org/10.1080/13550280601009546)
+- Burkhardt P, Colgren J, Medhus A, et al. (2023). Syncytial nerve net in a ctenophore adds insights on the evolution of nervous systems. *Science* 380:293–297. [DOI](https://doi.org/10.1126/science.ade5645)
 - Burns JA, Kerney R, Duhamel S (2020). Heterotrophic carbon fixation in a salamander-alga symbiosis. *Frontiers in Microbiology* 11:1815. [DOI](https://doi.org/10.3389/fmicb.2020.01815)
 - Butler AB (2017). Of horse-caterpillars and homologies: evolution of the hippocampus and its name. *Brain, Behavior and Evolution* 90:7–14. [DOI](https://doi.org/10.1159/000475981)
 - Buzsáki G (2015). Hippocampal sharp wave-ripple: a cognitive biomarker for episodic memory and planning. *Hippocampus* 25:1073–1188. [DOI](https://doi.org/10.1002/hipo.22488)
@@ -1933,6 +2007,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Eimer WA, Vijaya Kumar DK, Navalpur Shanmugam NK, et al. (2018). Alzheimer's disease-associated β-amyloid is rapidly seeded by Herpesviridae to protect against brain infection. *Neuron* 99:56–63.e3. [DOI](https://doi.org/10.1016/j.neuron.2018.06.030)
 - Eimer WA, Vijaya Kumar DK, Navalpur Shanmugam NK, et al. (2018). Erratum: Alzheimer's disease-associated β-amyloid is rapidly seeded by *Herpesviridae* to protect against brain infection. *Neuron* 100:1527–1532. [DOI](https://doi.org/10.1016/j.neuron.2018.11.043)
 - Ekimova IA, Vorobyeva OA, Mikhlina AL, et al. (2022). Nematocyst sequestration within the family Fionidae (Gastropoda: Nudibranchia) considering ecological properties and evolution. *Frontiers in Zoology* 19:29. [DOI](https://doi.org/10.1186/s12983-022-00474-9)
+- Elliott GR, Leys SP (2007). Coordinated contractions effectively expel water from the aquiferous system of a freshwater sponge. *Journal of Experimental Biology* 210:3736–3748. [DOI](https://doi.org/10.1242/jeb.003392)
 - Emlet RB (2010). Morphological evolution of newly metamorphosed sea urchins: a phylogenetic and functional analysis. *Integrative and Comparative Biology* 50:571–588. [DOI](https://doi.org/10.1093/icb/icq073)
 - Engel MS, Grimaldi DA (2004). New light shed on the oldest insect. *Nature* 427:627–630. [DOI](https://doi.org/10.1038/nature02291)
 - Engel P, Vizcaino MI, Crawford JM (2015). Gut symbionts from distinct hosts exhibit genotoxic activity via divergent colibactin biosynthesis pathways. *Applied and Environmental Microbiology* 81:1502–1512. [DOI](https://doi.org/10.1128/AEM.03283-14)
@@ -1948,6 +2023,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Frey U, Morris RG (1997). Synaptic tagging and long-term potentiation. *Nature* 385:533–536. [DOI](https://doi.org/10.1038/385533a0)
 - Froesch D (1979). Antigen-induced secretion in the optic gland of *Octopus vulgaris*. *Proceedings of the Royal Society of London B* 205:379–384. [DOI](https://doi.org/10.1098/rspb.1979.0071)
 - Früh K, Ahn K, Djaballah H, et al. (1995). A viral inhibitor of peptide transporters for antigen presentation. *Nature* 375:415–418. [DOI](https://doi.org/10.1038/375415a0)
+- Fujikake Y, Fukuda K, Matsushita K, et al. (2024). Pulsation waves along the *Ciona* heart tube reverse by bimodal rhythms expressed by a remote pair of pacemakers. *Journal of Experimental Biology* 227:jeb246810. [DOI](https://doi.org/10.1242/jeb.246810)
 - Gainey DP, Shubin AV, Hunter CP (2025). Reported transgenerational responses to *Pseudomonas aeruginosa* in *Caenorhabditis elegans* are not robust. *eLife* 13:RP100254. [DOI](https://doi.org/10.7554/eLife.100254)
 - Galán JE (2001). *Salmonella* interactions with host cells: type III secretion at work. *Annual Review of Cell and Developmental Biology* 17:53-86. [DOI](https://doi.org/10.1146/annurev.cellbio.17.1.53)
 - Gantois I, Ducatelle R, Pasmans F, Haesebrouck F, Gast R, Humphrey TJ, Van Immerseel F (2009). Mechanisms of egg contamination by *Salmonella* Enteritidis. *FEMS Microbiology Reviews* 33:718–738. [DOI](https://doi.org/10.1111/j.1574-6976.2008.00161.x)
@@ -1971,6 +2047,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Heyland A, Price DA, Bodnarova-Buganova M, Moroz LL (2006). Thyroid hormone metabolism and peroxidase function in two non-chordate animals. *Journal of Experimental Zoology Part B* 306:551–566. [DOI](https://doi.org/10.1002/jez.b.21113)
 - Hoffman EA, Rowe TB (2018). Jurassic stem-mammal perinates and the origin of mammalian reproduction and growth. *Nature* 561:104–108. [DOI](https://doi.org/10.1038/s41586-018-0441-3)
 - Holzer G, Roux N, Laudet V (2017). Evolution of ligands, receptors and metabolizing enzymes of thyroid signaling. *Molecular and Cellular Endocrinology* 459:5–13. [DOI](https://doi.org/10.1016/j.mce.2017.03.021)
+- Hoover AP, Xu NW, Gemmell BJ, et al. (2021). Neuromechanical wave resonance in jellyfish swimming. *PNAS* 118:e2020025118. [DOI](https://doi.org/10.1073/pnas.2020025118)
 - Hosokawa T, Koga R, Kikuchi Y, Meng XY, Fukatsu T (2010). *Wolbachia* as a bacteriocyte-associated nutritional mutualist. *PNAS* 107:769–774. [DOI](https://doi.org/10.1073/pnas.0911476107)
 - Husnik F, Nikoh N, Koga R, et al. (2013). Horizontal gene transfer from diverse bacteria to an insect genome enables a tripartite nested mealybug symbiosis. *Cell* 153:1567–1578. [DOI](https://doi.org/10.1016/j.cell.2013.05.040)
 - Høj L, Levy N, Baillie BK, et al. (2018). Crown-of-thorns sea star *Acanthaster* cf. *solaris* has tissue-characteristic microbiomes with potential roles in health and reproduction. *Applied and Environmental Microbiology* 84(13). [DOI](https://doi.org/10.1128/AEM.00181-18)
@@ -1996,8 +2073,10 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Kicklighter CE, Kamio M, Nguyen L, Germann MW, Derby CD (2011). Mycosporine-like amino acids are multifunctional molecules in sea hares and their marine community. *PNAS* 108:11494–11499. [DOI](https://doi.org/10.1073/pnas.1103906108)
 - Kim KW, Roland C (2000). Trophic egg laying in the spider, *Amaurobius ferox*: mother-offspring interactions and functional value. *Behavioural Processes* 50:31–42. [DOI](https://doi.org/10.1016/s0376-6357(00)00091-7)
 - Kim Y, Park B, Cho S, et al. (2008). Human cytomegalovirus UL18 utilizes US6 for evading the NK and T-cell responses. *PLoS Pathogens* 4:e1000123. [DOI](https://doi.org/10.1371/journal.ppat.1000123)
+- Klimovich A, Giacomello S, Björklund Å, et al. (2020). Prototypical pacemaker neurons interact with the resident microbiota. *PNAS* 117:17854–17863. [DOI](https://doi.org/10.1073/pnas.1920469117)
 - Kogan JH, Frankland PW, Silva AJ (2000). Long-term memory underlying hippocampus-dependent social recognition in mice. *Hippocampus* 10:47–56. [PubMed](https://pubmed.ncbi.nlm.nih.gov/10706216/)
 - Kojima K, Sudo Y (2023). Convergent evolution of animal and microbial rhodopsins. *RSC Advances* 13:5367–5381. [DOI](https://doi.org/10.1039/d2ra07073a)
+- Kornder NA, Esser Y, Stoupin D, et al. (2022). Sponges sneeze mucus to shed particulate waste from their seawater inlet pores. *Current Biology* 32:3855–3861.e3. [DOI](https://doi.org/10.1016/j.cub.2022.07.017)
 - Kouete MT, Bletz MC, LaBumbard BC, Woodhams DC, Blackburn DC (2023). Parental care contributes to vertical transmission of microbes in a skin-feeding and direct-developing caecilian. *Animal Microbiome* 5:28. [DOI](https://doi.org/10.1186/s42523-023-00243-x)
 - Kowarsky M, Camunas-Soler J, Kertesz M, et al. (2017). Numerous uncharacterized and highly divergent microbes which colonize humans are revealed by circulating cell-free DNA. *PNAS* 114:9623–9628. [DOI](https://doi.org/10.1073/pnas.1707009114)
 - Krashes MJ, Waddell S (2008). Rapid consolidation to a radish and protein synthesis-dependent long-term memory after single-session appetitive olfactory conditioning in *Drosophila*. *Journal of Neuroscience* 28:3103–3113. [DOI](https://doi.org/10.1523/JNEUROSCI.5333-07.2008)
@@ -2015,7 +2094,9 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Leitão-Gonçalves R, Carvalho-Santos Z, Francisco AP, et al. (2017). Commensal bacteria and essential amino acids control food choice behavior and reproduction. *PLoS Biology* 15:e2000862. [DOI](https://doi.org/10.1371/journal.pbio.2000862)
 - Lesné S, Koh MT, Kotilinek L, et al. (2006). A specific amyloid-β protein assembly in the brain impairs memory. *Nature* 440:352–357. Retracted 2024. [DOI](https://doi.org/10.1038/nature04533)
 - Lesné S, Koh MT, Kotilinek L, et al. (2024). Retraction note: A specific amyloid-β protein assembly in the brain impairs memory. *Nature* 631:240. [DOI](https://doi.org/10.1038/s41586-024-07691-8)
+- Leys SP (2015). Elements of a 'nervous system' in sponges. *Journal of Experimental Biology* 218:581–591. [DOI](https://doi.org/10.1242/jeb.110817)
 - Li Y, Liu Z, Liu C, et al. (2022). HGT is widespread in insects and contributes to male courtship in lepidopterans. *Cell* 185:2975–2987.e10. [DOI](https://doi.org/10.1016/j.cell.2022.06.014)
+- Liebeskind BJ, Hillis DM, Zakon HH (2011). Evolution of sodium channels predates the origin of nervous systems in animals. *PNAS* 108:9154–9159. [DOI](https://doi.org/10.1073/pnas.1106363108)
 - Liff CW, Ayman YR, Jaeger ECB, et al. (2026). Fear conditioning biases olfactory sensory neuron frequencies across generations. *eLife* 12:RP92882. [DOI](https://doi.org/10.7554/eLife.92882)
 - Lindoo SJ, Noodén LD (1977). Studies on the behavior of the senescence signal in Anoka soybeans. *Plant Physiology* 59:1136–1140. [DOI](https://doi.org/10.1104/pp.59.6.1136)
 - Link CD (2021). Is there a brain microbiome? *Neuroscience Insights* 16:26331055211018709. [DOI](https://doi.org/10.1177/26331055211018709)
@@ -2046,6 +2127,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - McLarnon JG, Quastel DM (1988). A voltage clamp study of the glutamate responsive neuromuscular junction in *Drosophila melanogaster*. *Canadian Journal of Physiology and Pharmacology* 66:321–327. [DOI](https://doi.org/10.1139/y88-055)
 - Mead S, Stumpf MPH, Whitfield J, et al. (2003). Balancing selection at the prion protein gene consistent with prehistoric kurulike epidemics. *Science* 300:640–643. [DOI](https://doi.org/10.1126/science.1083320)
 - Mead S, Whitfield J, Poulter M, et al. (2008). Genetic susceptibility, evolution and the kuru epidemic. *Philosophical Transactions of the Royal Society B* 363:3741–3746. [DOI](https://doi.org/10.1098/rstb.2008.0087)
+- Meech RW (2015). Electrogenesis in the lower Metazoa and implications for neuronal integration. *Journal of Experimental Biology* 218:537–550. [DOI](https://doi.org/10.1242/jeb.111955)
 - Mi S, Lee X, Li X, et al. (2000). Syncytin is a captive retroviral envelope protein involved in human placental morphogenesis. *Nature* 403:785–789. [DOI](https://doi.org/10.1038/35001608)
 - Miller AEM, Heyland A (2010). Endocrine interactions between plants and animals: implications of exogenous hormone sources for the evolution of hormone signaling. *General and Comparative Endocrinology* 166:455–461. [DOI](https://doi.org/10.1016/j.ygcen.2009.09.016)
 - Miller RA, Wiedmann M (2016). The cytolethal distending toxin produced by nontyphoidal *Salmonella* serotypes Javiana, Montevideo, Oranienburg, and Mississippi induces DNA damage in a manner similar to that of serotype Typhi. *mBio* 7:e02109-16. [DOI](https://doi.org/10.1128/mBio.02109-16)
@@ -2057,7 +2139,9 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Montague TG, Rieth IJ, Gjerswold-Selleck S, et al. (2023). A brain atlas for the camouflaging dwarf cuttlefish, *Sepia bandensis*. *Current Biology* 33:2794–2801. [DOI](https://doi.org/10.1016/j.cub.2023.06.007)
 - Moore RS, Kaletsky R, Lesnik C, et al. (2021). The role of the Cer1 transposon in horizontal transfer of transgenerational memory. *Cell* 184:4697–4712.e18. [DOI](https://doi.org/10.1016/j.cell.2021.07.022)
 - Moore RS, Kaletsky R, Murphy CT (2019). Piwi/PRG-1 Argonaute and TGF-β mediate transgenerational learned pathogenic avoidance. *Cell* 177:1827–1841.e12. [DOI](https://doi.org/10.1016/j.cell.2019.05.024)
+- Moroz LL, Kocot KM, Citarella MR, et al. (2014). The ctenophore genome and the evolutionary origins of neural systems. *Nature* 510:109–114. [DOI](https://doi.org/10.1038/nature13400)
 - Murdoch ME (2010). Onchodermatitis. *Current Opinion in Infectious Diseases* 23:124–131. [DOI](https://doi.org/10.1097/QCO.0b013e328336a256)
+- Murillo-Rincon AP, Klimovich A, Pemöller E, et al. (2017). Spontaneous body contractions are modulated by the microbiome of *Hydra*. *Scientific Reports* 7:15937. [DOI](https://doi.org/10.1038/s41598-017-16191-x)
 - Nakayama Y, Kamiie J, Watanabe G, Suzuki K, Murakami T (2017). Spontaneous, experimentally induced, and transmissible AA amyloidosis in Japanese quail (*Coturnix japonica*). *Veterinary Pathology* 54:912–921. [DOI](https://doi.org/10.1177/0300985817723692)
 - Naylor R, Richardson SJ, McAllan BM (2008). Boom and bust: a review of the physiology of the marsupial genus *Antechinus*. *Journal of Comparative Physiology B* 178:545–562. [DOI](https://doi.org/10.1007/s00360-007-0250-8)
 - Niedźwiedzki G, Szrek P, Narkiewicz K, Narkiewicz M, Ahlberg PE (2010). Tetrapod trackways from the early Middle Devonian period of Poland. *Nature* 463:43–48. [DOI](https://doi.org/10.1038/nature08623)
@@ -2082,6 +2166,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Petrakis V, et al. (2026). Real-world effectiveness and safety profile of recombinant zoster vaccine (RZV) among high-risk adult populations in Greece. *Virology* 614:111171. [DOI](https://doi.org/10.1016/j.virol.2026.111171)
 - Peyrache A, Seibt J (2020). A mechanism for learning with sleep spindles. *Philosophical Transactions of the Royal Society B* 375:20190230. [DOI](https://doi.org/10.1098/rstb.2019.0230)
 - Pleguezuelos-Manzano C, Puschhof J, Rosendahl Huber A, et al. (2020). Mutational signature in colorectal cancer caused by genotoxic pks+ *E. coli*. *Nature* 580:269-273. [DOI](https://doi.org/10.1038/s41586-020-2080-8)
+- Prindle A, Liu J, Asally M, Ly S, Garcia-Ojalvo J, Süel GM (2015). Ion channels enable electrical communication in bacterial communities. *Nature* 527:59–63. [DOI](https://doi.org/10.1038/nature15709)
 - Prod'homme V, Tomasec P, Montag C, et al. (2012). Human cytomegalovirus UL40 signal peptide regulates cell surface expression of the NK cell ligands HLA-E and gpUL18. *Journal of Immunology* 188:2794–2804. [DOI](https://doi.org/10.4049/jimmunol.1102068)
 - Rabsch W, Hargis BM, Tsolis RM, Kingsley RA, Hinz K-H, Tschäpe H, Bäumler AJ (2000). Competitive exclusion of *Salmonella* Enteritidis by *Salmonella* Gallinarum in poultry. *Emerging Infectious Diseases* 6:443–448. [DOI](https://doi.org/10.3201/eid0605.000501)
 - Radolf JD, Strle K, Lemieux JE, Strle F (2021). Lyme disease in humans. *Current Issues in Molecular Biology* 42:333–384. [DOI](https://doi.org/10.21775/cimb.042.333)
@@ -2092,6 +2177,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Rasmussen TB, Manefield M, Andersen JB, et al. (2000). How *Delisea pulchra* furanones affect quorum sensing and swarming motility in *Serratia liquefaciens* MG1. *Microbiology* 146:3237–3244. [DOI](https://doi.org/10.1099/00221287-146-12-3237)
 - Redondo RL, Okuno H, Spooner PA, et al. (2010). Synaptic tagging and capture: differential role of distinct calcium/calmodulin kinases in protein synthesis-dependent long-term potentiation. *Journal of Neuroscience* 30:4981–4989. [DOI](https://doi.org/10.1523/JNEUROSCI.3140-09.2010)
 - Remaud S, Demeneix B (2019). Thyroid hormones regulate neural stem cell fate [in French]. *Biologie Aujourd'hui* 213:7–16. [DOI](https://doi.org/10.1051/jbio/2019007)
+- Ren D, Navarro B, Xu H, Yue L, Shi Q, Clapham DE (2001). A prokaryotic voltage-gated sodium channel. *Science* 294:2372–2375. [DOI](https://doi.org/10.1126/science.1065635)
 - Rizvanovic A, Amundin M, Laska M (2013). Olfactory discrimination ability of Asian elephants (*Elephas maximus*) for structurally related odorants. *Chemical Senses* 38:107–118. [DOI](https://doi.org/10.1093/chemse/bjs097)
 - Robertson OH (1961). Prolongation of the life span of kokanee salmon (*Oncorhynchus nerka kennerlyi*) by castration before beginning of gonad development. *Proceedings of the National Academy of Sciences USA* 47:609–621. [DOI](https://doi.org/10.1073/pnas.47.4.609)
 - Rodríguez-Barreras R, Dominicci-Maura A, Tosado-Rodríguez EL, et al. (2023). The epibiotic microbiota of wild Caribbean sea urchin spines is species specific. *Microorganisms* 11(2). [DOI](https://doi.org/10.3390/microorganisms11020391)
@@ -2101,6 +2187,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Russo V, Udroiu I, Cianfanelli V, et al. (2026). Conditional senescence and longevity mechanisms in early-branching metazoans: insights from *Hydra*. *Current Issues in Molecular Biology* 48(9):956. [DOI](https://doi.org/10.3390/cimb48090956)
 - Ruta M, Coates MI, Quicke DLJ (2003). Early tetrapod relationships revisited. *Biological Reviews* 78:251–345. [DOI](https://doi.org/10.1017/s1464793102006103)
 - Saadatpour F, et al. (2025). Neuroprotection effect of HSV-1 LAT-derived miR-H2 and miR-H3 associated with Tau and alpha-synuclein downregulation. *Brain Research Bulletin* 231:111506. [DOI](https://doi.org/10.1016/j.brainresbull.2025.111506)
+- Sakarya O, Armstrong KA, Adamska M, et al. (2007). A post-synaptic scaffold at the origin of the animal kingdom. *PLoS ONE* 2:e506. [DOI](https://doi.org/10.1371/journal.pone.0000506)
 - Salazar H, Llorente I, Jara-Oseguera A, et al. (2008). A single N-terminal cysteine in TRPV1 determines activation by pungent compounds from onion and garlic. *Nature Neuroscience* 11:255–261. [DOI](https://doi.org/10.1038/nn2056)
 - Sarker A, et al. (2025). NK and T cell evasion mechanism of human cytomegalovirus. *Archives of Virology* 170:259. [DOI](https://doi.org/10.1007/s00705-025-06457-5)
 - Sarmiento-Ramírez JM, Abella E, Martín MP, Tellería MT, López-Jurado LF, Marco A, Diéguez-Uribeondo J (2010). *Fusarium solani* is responsible for mass mortalities in nests of loggerhead sea turtle, *Caretta caretta*, in Boavista, Cape Verde. *FEMS Microbiology Letters* 312:192–200. [DOI](https://doi.org/10.1111/j.1574-6968.2010.02116.x)
@@ -2111,6 +2198,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Schäberle TF, Schiefer A, Schmitz A, König GM, Hoerauf A, Pfarr K (2014). Corallopyronin A — a promising antibiotic for treatment of filariasis. *International Journal of Medical Microbiology* 304:72–78. [DOI](https://doi.org/10.1016/j.ijmm.2013.08.010)
 - Scott BW, Wojtowicz JM, Burnham WM (2000). Neurogenesis in the dentate gyrus of the rat following electroconvulsive shock seizures. *Experimental Neurology* 165:231–236. [DOI](https://doi.org/10.1006/exnr.2000.7458)
 - Sela DA, Chapman J, Adeuya A, et al. (2008). The genome sequence of *Bifidobacterium longum* subsp. *infantis* reveals adaptations for milk utilization within the infant microbiome. *PNAS* 105:18964–18969. [DOI](https://doi.org/10.1073/pnas.0809584105)
+- Senatore A, Reese TS, Smith CL (2017). Neuropeptidergic integration of behavior in *Trichoplax adhaerens*, an animal without synapses. *Journal of Experimental Biology* 220:3381–3390. [DOI](https://doi.org/10.1242/jeb.162396)
 - Sengupta T, St Ange J, Kaletsky R, et al. (2024). A natural bacterial pathogen of *C. elegans* uses a small RNA to induce transgenerational inheritance of learned avoidance. *PLoS Genetics* 20:e1011178. [DOI](https://doi.org/10.1371/journal.pgen.1011178)
 - Seto RJ, Brown R, Kaletsky R, et al. (2025). *C. elegans* transgenerational avoidance of *P. fluorescens* is mediated by the Pfs1 sRNA and *vab-1*. *Science Advances* 11:eadt3850. [DOI](https://doi.org/10.1126/sciadv.adt3850)
 - Shaw AK, Binning SA (2016). Migratory recovery from infection as a selective pressure for the evolution of migration. *The American Naturalist* 187:491–501. [DOI](https://doi.org/10.1086/685386)

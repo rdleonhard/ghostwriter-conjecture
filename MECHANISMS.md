@@ -240,6 +240,7 @@ A prediction is entered here once the author has worded it or chosen its wording
 | No. | Prediction | Worded | Searched | Result |
 |---|---|---|---|---|
 | P1 | In healthy birds, *Salmonella* is passed from the hen to the chick inside the egg | 1 January 2027. Claude's† wording, chosen by the author from three | 1 January 2027, after the choice | Holds in the chicken, for two kinds of *Salmonella*. Not shown for birds in general. Details below |
+| P2 | A jellyfish raised without bacteria pulses less often and less regularly, as the Hydra does | 2 January 2027. Claude's† wording, from section 43 of the supporting research. The author: "Test that one" | Not yet. What counts as a miss was set down first, below | |
 
 ### P1: *Salmonella* passed inside the egg
 
@@ -278,6 +279,17 @@ Candidates that have been raised and are not yet worded, none of them searched:
 - The second and third wordings on *Salmonella* in birds, in [section 1](#versions-of-the-ghost-the-authors-ruling-of-1-january-2027): a set address in the brain, and breeding without it.
 
 Claude has *general knowledge* bearing on some of these and is not blind. It will not say what it expects until the wording is agreed.
+
+### P2: a jellyfish without its bacteria
+
+**How it came to be worded.** Section 43 of the supporting research records that a Hydra raised without bacteria contracts less often and less regularly. Claude† proposed the same for the jellyfish, as one of three candidates, and said it held no *general knowledge* of the answer. The author chose it on 2 January 2027 with the words "Test that one".
+
+**Set down before the search.**
+
+- *Holds:* a study in which a swimming jellyfish, raised without bacteria or cleared of them with antibiotics, pulses less often or less regularly than one that has its bacteria.
+- *A miss:* such a study finds the pulsing unchanged, or more frequent and more regular.
+- *Not found:* no such study. The prediction then stands untested.
+- *Not counted either way:* effects on growth, survival or the change from polyp to jellyfish, and studies of the polyp alone, which does not pulse to swim.
 
 ## 9. Not yet documented
 

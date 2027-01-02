@@ -1879,7 +1879,7 @@ It builds on the grades of section 35, the broadcast signal of section 30, and t
 
 ### Where the record does not match
 
-- **The expelling came before the nerves, so the nerves were not spun up to do it.** The sponge expels waste with no nerves at all. On this record the squeeze was already there, and nerves took it over. What nerves add is speed: the sponge's wave crosses it at a fraction of a millimetre a second. A reading that keeps the author's idea: the squeeze was for waste, and the wire was what made it fast enough to move a hull.† He has not said this.
+- **The expelling came before the nerves, so the nerves were not spun up to do it.** The sponge expels waste with no nerves at all. On this record the squeeze was already there, and nerves took it over. What nerves add is speed: the sponge's wave crosses it at a fraction of a millimetre a second. A reading that keeps the author's idea: the squeeze was for waste, and the wire was what made it fast enough to move a hull.† The author confirmed this reading on 2 January 2027. Asked whether "the squeeze was for waste, and the wire made it fast enough to travel" is what he means, he answered: "Yes, that's it".
 - **Movement at the bottom of the tree is mostly done by cilia, with or without nerves.** The placozoan glides on cilia and has no nerves. The comb jelly swims by cilia and has a complex nervous system (Moroz et al. 2014).
 - **Other first jobs have been proposed.** Protecting the filter, for the sponge (Leys 2015), which is close to the author's. Pausing to feed, in the placozoan. Dealing with microbes, in the Hydra.
 - **Nothing found on "blowing garbage at whatever was coming".** Claude found no paper on waste expelled as a defence while fleeing, and ran no search aimed at it.
@@ -1887,7 +1887,7 @@ It builds on the grades of section 35, the broadcast signal of section 30, and t
 
 ### Not tested by anyone, and predictions not yet worded
 
-The author's statement, as he gave it: the nervous system was spun up to expel waste and move the hull. The record above was found after he said it and cannot count as a test of it.
+The author's statement, as he gave it: the nervous system was spun up to expel waste and move the hull. As he confirmed it on 2 January 2027: the squeeze was for waste, and the wire made it fast enough to travel. The record above was found before he confirmed that wording and cannot count as a test of it.
 
 Three candidate predictions that the section suggests. They are Claude's†, none is worded by the author, and none has been searched. Claude has *general knowledge* bearing on the second and is not blind.
 
@@ -1897,7 +1897,7 @@ Three candidate predictions that the section suggests. They are Claude's†, non
 
 ### For the author to rule on
 
-1. Whether "the squeeze was for waste, and the wire made it fast enough to travel" is what he means.
+1. ~~Whether "the squeeze was for waste, and the wire made it fast enough to travel" is what he means.~~ Ruled, 2 January 2027: it is.
 2. Whether the pacemaker as the point of contact between hull and crew (item 7) belongs in his picture, and if so whether it is a case of farm, of an order, or something else in MECHANISMS.md.
 3. Which of the three candidate predictions to word, if any.
 

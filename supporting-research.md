@@ -1891,7 +1891,7 @@ The author's statement, as he gave it: the nervous system was spun up to expel w
 
 Three candidate predictions that the section suggests. They are Claude's†, none is worded by the author, and none has been searched. Claude has *general knowledge* bearing on the second and is not blind.
 
-1. A jellyfish raised without bacteria pulses less often and less regularly, as the Hydra does.
+1. A jellyfish raised without bacteria pulses less often and less regularly, as the Hydra does. *The author chose this one on 2 January 2027: "Test that one". It was entered as prediction P2 in [MECHANISMS.md](MECHANISMS.md#p2-a-jellyfish-without-its-bacteria) with what would count as a miss, and then searched. Result: not found. No study measures the pulsing of a jellyfish without its bacteria, so it stands untested. The search did find that a sterile polyp of the moon jellyfish cannot produce the swimming stage, because its bacteria supply the beta carotene that sets the change off. That is set out under P2.*
 2. The channels that carry the nerve impulse are Protools: their nearest relatives outside the Yukes are in Pros, and they arrived by transfer.
 3. The rhythm of the sea squirt's heart, or of its reversals, changes when its bacteria are removed.
 
@@ -1899,7 +1899,7 @@ Three candidate predictions that the section suggests. They are Claude's†, non
 
 1. ~~Whether "the squeeze was for waste, and the wire made it fast enough to travel" is what he means.~~ Ruled, 2 January 2027: it is.
 2. Whether the pacemaker as the point of contact between hull and crew (item 7) belongs in his picture, and if so whether it is a case of farm, of an order, or something else in MECHANISMS.md.
-3. Which of the three candidate predictions to word, if any.
+3. Which of the two remaining candidate predictions to word, if any.
 
 ## How this page was made
 
@@ -2056,6 +2056,8 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Ibler AEM, ElGhazaly M, Naylor KL, Bulgakova NA, F El-Khamisy S, Humphreys D (2019). Typhoid toxin exhausts the RPA response to DNA replication stress driving senescence and *Salmonella* infection. *Nature Communications* 10:4040. [DOI](https://doi.org/10.1038/s41467-019-12064-1)
 - Iizuka M, Tsuji M, Yamamoto T, et al. (2021). Activation-induced cytidine deaminase is a possible regulator of cross-talk between oocytes and granulosa cells through GDF-9 and SCF feedback system. *Scientific Reports* 11:3833. [DOI](https://doi.org/10.1038/s41598-021-83529-x)
 - Jacobs GH, Williams GA, Cahill H, et al. (2007). Emergence of novel color vision in mice engineered to express a human cone photopigment. *Science* 315:1723–1725. [DOI](https://doi.org/10.1126/science.1138838)
+- Jensen N, Weiland-Bräuer N, Chibani CM, Schmitz RA (2025). Microbiota-derived β carotene is required for strobilation of *Aurelia aurita* by impacting host retinoic acid signaling. *iScience* 28:111729. [DOI](https://doi.org/10.1016/j.isci.2024.111729)
+- Jensen N, Weiland-Bräuer N, Joel S, Chibani CM, Schmitz RA (2023). The life cycle of *Aurelia aurita* depends on the presence of a microbiome in polyps prior to onset of strobilation. *Microbiology Spectrum* 11:e0026223. [DOI](https://doi.org/10.1128/spectrum.00262-23)
 - Jeon KW (1972). Development of cellular dependence on infective organisms: micrurgical studies in amoebas. *Science* 176:1122–1123. [DOI](https://doi.org/10.1126/science.176.4039.1122)
 - Jing X, Behmer ST (2020). Insect sterol nutrition: physiological mechanisms, ecology, and applications. *Annual Review of Entomology* 65:251–271. [DOI](https://doi.org/10.1146/annurev-ento-011019-025017)
 - Jonsson T, Atwal JK, Steinberg S, et al. (2012). A mutation in *APP* protects against Alzheimer's disease and age-related cognitive decline. *Nature* 488:96–99. [DOI](https://doi.org/10.1038/nature11283)
@@ -2163,6 +2165,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Pantry SN, Medveczky PG (2017). Latency, integration, and reactivation of human herpesvirus-6. *Viruses* 9:194. [DOI](https://doi.org/10.3390/v9070194)
 - Paris M, Laudet V (2008). The history of a developmental stage: metamorphosis in chordates. *Genesis* 46:657–672. [DOI](https://doi.org/10.1002/dvg.20443)
 - Pastuzyn ED, Day CE, Kearns RB, et al. (2018). The neuronal gene *Arc* encodes a repurposed retrotransposon Gag protein that mediates intercellular RNA transfer. *Cell* 172:275–288.e18. [DOI](https://doi.org/10.1016/j.cell.2017.12.024)
+- Peng S, Ye L, Li Y, et al. (2023). Microbiota regulates life-cycle transition and nematocyte dynamics in jellyfish. *iScience* 26:108444. [DOI](https://doi.org/10.1016/j.isci.2023.108444)
 - Petrakis V, et al. (2026). Real-world effectiveness and safety profile of recombinant zoster vaccine (RZV) among high-risk adult populations in Greece. *Virology* 614:111171. [DOI](https://doi.org/10.1016/j.virol.2026.111171)
 - Peyrache A, Seibt J (2020). A mechanism for learning with sleep spindles. *Philosophical Transactions of the Royal Society B* 375:20190230. [DOI](https://doi.org/10.1098/rstb.2019.0230)
 - Pleguezuelos-Manzano C, Puschhof J, Rosendahl Huber A, et al. (2020). Mutational signature in colorectal cancer caused by genotoxic pks+ *E. coli*. *Nature* 580:269-273. [DOI](https://doi.org/10.1038/s41586-020-2080-8)
@@ -2253,6 +2256,7 @@ Gathered by Claude at the author's direction and offered in support. Claude does
 - Warne RW, Kirschman L, Zeglin L (2017). Manipulation of gut microbiota reveals shifting community structure shaped by host developmental windows in amphibian larvae. *Integrative and Comparative Biology* 57:786–794. [DOI](https://doi.org/10.1093/icb/icx100)
 - Watanabe F (2007). Vitamin B12 sources and bioavailability. *Experimental Biology and Medicine* 232:1266–1274. [DOI](https://doi.org/10.3181/0703-MR-67)
 - Watson ZL, Washington SD, Phelan DM, et al. (2018). In vivo knockdown of the herpes simplex virus 1 latency-associated transcript reduces reactivation from latency. *Journal of Virology* 92:e00812-18. [DOI](https://doi.org/10.1128/JVI.00812-18)
+- Weiland-Bräuer N, Pinnow N, Langfeldt D, et al. (2020). The native microbiome is crucial for offspring generation and fitness of *Aurelia aurita*. *mBio* 11:e02336-20. [DOI](https://doi.org/10.1128/mBio.02336-20)
 - Wessel GM, Kiyomoto M, Reitzel AM, et al. (2022). Pigmentation biosynthesis influences the microbiome in sea urchins. *Proceedings of the Royal Society B* 289:20221088. [DOI](https://doi.org/10.1098/rspb.2022.1088)
 - Wigley P, Berchieri A Jr, Page KL, Smith AL, Barrow PA (2001). *Salmonella enterica* serovar Pullorum persists in splenic macrophages and in the reproductive tract during persistent, disease-free carriage in chickens. *Infection and Immunity* 69:7873–7879. [DOI](https://doi.org/10.1128/IAI.69.12.7873-7879.2001)
 - Wilson JA, Mohabey DM, Peters SE, Head JJ (2010). Predation upon hatchling dinosaurs by a new snake from the Late Cretaceous of India. *PLoS Biology* 8:e1000322. [DOI](https://doi.org/10.1371/journal.pbio.1000322)

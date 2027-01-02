@@ -240,7 +240,7 @@ A prediction is entered here once the author has worded it or chosen its wording
 | No. | Prediction | Worded | Searched | Result |
 |---|---|---|---|---|
 | P1 | In healthy birds, *Salmonella* is passed from the hen to the chick inside the egg | 1 January 2027. Claude's† wording, chosen by the author from three | 1 January 2027, after the choice | Holds in the chicken, for two kinds of *Salmonella*. Not shown for birds in general. Details below |
-| P2 | A jellyfish raised without bacteria pulses less often and less regularly, as the Hydra does | 2 January 2027. Claude's† wording, from section 43 of the supporting research. The author: "Test that one" | Not yet. What counts as a miss was set down first, below | |
+| P2 | A jellyfish raised without bacteria pulses less often and less regularly, as the Hydra does | 2 January 2027. Claude's† wording, from section 43 of the supporting research. The author: "Test that one" | 2 January 2027, after what counts as a miss was set down | Not found. No study measures the pulsing of a jellyfish without its bacteria. Untested. Details below |
 
 ### P1: *Salmonella* passed inside the egg
 
@@ -291,6 +291,23 @@ Claude has *general knowledge* bearing on some of these and is not blind. It wil
 - *Not found:* no such study. The prediction then stands untested.
 - *Not counted either way:* effects on growth, survival or the change from polyp to jellyfish, and studies of the polyp alone, which does not pulse to swim.
 
+**Result: not found.** Claude ran five searches on PubMed and read abstracts only. None turned up a study that measures how often or how regularly a swimming jellyfish pulses when it has been raised without bacteria or cleared of them. By the terms set down above, the prediction stands untested. A measurement reported inside a paper and left out of its abstract would have been missed.
+
+**What was found beside it.** The work on jellyfish without bacteria is on the polyp, and it shows something the prediction did not ask about: without its bacteria the polyp cannot make the swimming stage at all.
+
+- In the moon jellyfish, polyps kept sterile made few daughter polyps, and the budding-off of young jellyfish came to a halt. Health, growth and feeding rate also fell ([Weiland-Bräuer et al. 2020](https://doi.org/10.1128/mBio.02336-20)).
+- Giving sterile polyps their native bacteria back restores the change, but only if the bacteria are there before it begins. The authors propose that direct contact between the hull's cells and the bacteria is needed ([Jensen et al. 2023](https://doi.org/10.1128/spectrum.00262-23)).
+- The bacteria supply beta carotene, which feeds the polyp's own retinoic acid signalling. Sterile polyps given beta carotene, or one form of retinoic acid, make the change normally ([Jensen et al. 2025](https://doi.org/10.1016/j.isci.2024.111729)).
+- A second laboratory, with a related species, found the same. Clearing the bacteria with antibiotics delayed the change and gave fewer young jellyfish, and putting the bacteria back restored it. They trace the supply to cyanobacteria living on the polyp ([Peng et al. 2023](https://doi.org/10.1016/j.isci.2023.108444)).
+
+**What this means for the prediction, and for the author's view: Claude's reading†.**
+
+- A jellyfish raised from the start without bacteria may not be obtainable, since the sterile polyp does not produce one. The prediction could be tested only by clearing the bacteria from a jellyfish that has already formed.
+- The finding is a case of add with an order: a molecule made by the Pros that the hull's tissues obey, in the words of section 40. Here the order is the one that turns the fixed stage into the swimming one. It bears on section 39 of the supporting research, the author's account of the climb from larva to adult.
+- Claude has not yet filed it in the Add table.
+
+**The authors' reading.** They describe a host that depends on its microbiome for a vitamin precursor. They do not describe a crew giving an order.
+
 ## 9. Not yet documented
 
 Claude has not searched any of these for this file.
@@ -330,6 +347,8 @@ Papers were read as abstracts on PubMed. A dagger (†) in the text marks Claude
 - Haegeman A, Jones JT, Danchin EGJ (2011). Horizontal gene transfer in nematodes: a catalyst for plant parasitism? *Molecular Plant-Microbe Interactions* 24:879–887. [DOI](https://doi.org/10.1094/MPMI-03-11-0055)
 - Hehemann J-H, Correc G, Barbeyron T, et al. (2010). Transfer of carbohydrate-active enzymes from marine bacteria to Japanese gut microbiota. *Nature* 464:908–912. [DOI](https://doi.org/10.1038/nature08937)
 - Husnik F, Nikoh N, Koga R, et al. (2013). Horizontal gene transfer from diverse bacteria to an insect genome enables a tripartite nested mealybug symbiosis. *Cell* 153:1567–1578. [DOI](https://doi.org/10.1016/j.cell.2013.05.040)
+- Jensen N, Weiland-Bräuer N, Chibani CM, Schmitz RA (2025). Microbiota-derived β carotene is required for strobilation of *Aurelia aurita* by impacting host retinoic acid signaling. *iScience* 28:111729. [DOI](https://doi.org/10.1016/j.isci.2024.111729)
+- Jensen N, Weiland-Bräuer N, Joel S, Chibani CM, Schmitz RA (2023). The life cycle of *Aurelia aurita* depends on the presence of a microbiome in polyps prior to onset of strobilation. *Microbiology Spectrum* 11:e0026223. [DOI](https://doi.org/10.1128/spectrum.00262-23)
 - Kalluraya CA, Weitzel AJ, Tsu BV, Daugherty MD (2023). Bacterial origin of a key innovation in the evolution of the vertebrate eye. *PNAS* 120:e2214815120. [DOI](https://doi.org/10.1073/pnas.2214815120)
 - Kaltenpoth M, Göttler W, Herzner G, Strohm E (2005). Symbiotic bacteria protect wasp larvae from fungal infestation. *Current Biology* 15:475–479. [DOI](https://doi.org/10.1016/j.cub.2004.12.084) A correction was published in 2005, which Claude has not read.
 - Kang X, An H, Wang B, et al. (2024). Integrated OMICs approach reveals energy metabolism pathway is vital for *Salmonella* Pullorum survival within the egg white. *mSphere* 9:e0036224. [DOI](https://doi.org/10.1128/msphere.00362-24)
@@ -345,6 +364,7 @@ Papers were read as abstracts on PubMed. A dagger (†) in the text marks Claude
 - Nowack ECM, Price DC, Bhattacharya D, et al. (2016). Gene transfers from diverse bacteria compensate for reductive genome evolution in the chromatophore of *Paulinella chromatophora*. *PNAS* 113:12214–12219. [DOI](https://doi.org/10.1073/pnas.1608016113)
 - Nyholm SV, McFall-Ngai MJ (2021). A lasting symbiosis: how the Hawaiian bobtail squid finds and keeps its bioluminescent bacterial partner. *Nature Reviews Microbiology* 19:666–679. [DOI](https://doi.org/10.1038/s41579-021-00567-y) A correction was published in 2022, which Claude has not read.
 - Oliver KM, Russell JA, Moran NA, Hunter MS (2003). Facultative bacterial symbionts in aphids confer resistance to parasitic wasps. *PNAS* 100:1803–1807. [DOI](https://doi.org/10.1073/pnas.0335320100)
+- Peng S, Ye L, Li Y, et al. (2023). Microbiota regulates life-cycle transition and nematocyte dynamics in jellyfish. *iScience* 26:108444. [DOI](https://doi.org/10.1016/j.isci.2023.108444)
 - Refsum T, Vikøren T, Handeland K, Kapperud G, Holstad G (2003). Epidemiologic and pathologic aspects of *Salmonella typhimurium* infection in passerine birds in Norway. *Journal of Wildlife Diseases* 39:64–72. [DOI](https://doi.org/10.7589/0090-3558-39.1.64)
 - Rouffaer LO, Lens L, Haesendonck R, et al. (2016). House sparrows do not constitute a significant *Salmonella* Typhimurium reservoir across urban gradients in Flanders, Belgium. *PLoS ONE* 11:e0155366. [DOI](https://doi.org/10.1371/journal.pone.0155366)
 - Sela DA, Chapman J, Adeuya A, et al. (2008). The genome sequence of *Bifidobacterium longum* subsp. *infantis* reveals adaptations for milk utilization within the infant microbiome. *PNAS* 105:18964–18969. [DOI](https://doi.org/10.1073/pnas.0809584105)
@@ -354,6 +374,7 @@ Papers were read as abstracts on PubMed. A dagger (†) in the text marks Claude
 - Suria AM, Tan KC, Kerwin AH, et al. (2020). Hawaiian bobtail squid symbionts inhibit marine bacteria via production of specialized metabolites, including new bromoalterochromides BAC-D/D′. *mSphere* 5:e00166-20. [DOI](https://doi.org/10.1128/mSphere.00166-20)
 - van Velzen R, Holmer R, Bu F, et al. (2018). Comparative genomics of the nonlegume *Parasponia* reveals insights into evolution of nitrogen-fixing rhizobium symbioses. *PNAS* 115:E4700–E4709. [DOI](https://doi.org/10.1073/pnas.1721395115)
 - Vigneron A, Masson F, Vallier A, et al. (2014). Insects recycle endosymbionts when the benefit is over. *Current Biology* 24:2267–2273. [DOI](https://doi.org/10.1016/j.cub.2014.07.065)
+- Weiland-Bräuer N, Pinnow N, Langfeldt D, et al. (2020). The native microbiome is crucial for offspring generation and fitness of *Aurelia aurita*. *mBio* 11:e02336-20. [DOI](https://doi.org/10.1128/mBio.02336-20)
 - Weinert LA, Araujo-Jnr EV, Ahmed MZ, Welch JJ (2015). The incidence of bacterial endosymbionts in terrestrial arthropods. *Proceedings of the Royal Society B* 282:20150249. [DOI](https://doi.org/10.1098/rspb.2015.0249)
 - Wigley P, Berchieri A, Page KL, Smith AL, Barrow PA (2001). *Salmonella enterica* serovar Pullorum persists in splenic macrophages and in the reproductive tract during persistent, disease-free carriage in chickens. *Infection and Immunity* 69:7873–7879. [DOI](https://doi.org/10.1128/IAI.69.12.7873-7879.2001)
 - Wigley P, Hulme SD, Powers C, et al. (2005). Infection of the reproductive tract and eggs with *Salmonella enterica* serovar Pullorum in the chicken is associated with suppression of cellular immunity at sexual maturity. *Infection and Immunity* 73:2986–2990. [DOI](https://doi.org/10.1128/IAI.73.5.2986-2990.2005)
